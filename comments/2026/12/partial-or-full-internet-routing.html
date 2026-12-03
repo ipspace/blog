@@ -1,5 +1,5 @@
 <div class="comments post" id="comments">
-  <h4>1 comments:</h4>
+  <h4>2 comments:</h4>
   <div class="comments-content">
     <div class="comment-thread">
         <ol>
@@ -13,6 +13,30 @@
               </span>
             </div>
             <div class="comment-content"><p>How do you achieve symmetricity with Default routes. We do Subscriber to ISP mapping and also we have Vxlan symmetricity topology .</p>
+</div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="3116">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow"> James Harr</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c3116" href="#3116">03 December 2026 03:48</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>My experience is admittedly limited to just a few networks instead of Ivan&#39;s multitudes, but one situation I&#39;ve seen where accepting a default + partials can backfire is when an org accepts a default from their transit provider plus routes from a large national IXP.</p>
+
+<p>They ran into an issue where a content provider (let&#39;s call it CorpA) has a corporate DC, but also has regional or edge DCs to provide lower latency response times for a popular service. The way the networking was set up is that CorpA would advertise an aggregate from their corporate DC (2001:db8::/32), but then advertise a more specific anycast from their edge DCs (2001:db8:100::/48). Their logic was the &quot;the more specific wins&quot;, so any traffic for that more specific that arrived at their corporate DC just got black holed, but that would never happen, right?</p>
+
+<p>Well as it turns out, that more specific prefix was not available theough transit providers and not that IXP. So the customer would see a default route for transit, then the aggregate over the IXP.</p>
+
+<p>Ultimately I think that both networks needed to adjust their design a bit. The customer needed to get past that &quot;768k&quot; / table limit concern and invest in their infrastructure. CorpA needed to realize that if you advertise a prefix to a remote network, you should be prepared to handle traffic for that <em>entire</em> prefix, even if there&#39;s a more optimal path for that traffic.</p>
+
+<p>I think in most cases people should be fine especially if both upstreams are transit provisers, but as you get more creative, the more corner cases you&#39;ll start to run into when other people get creative too.</p>
+
+<p>In this case, we were the IXP and we worked with the customer to filter that prefix until they could do a refresh cycle on their hardwar. We didn&#39;t have any luck working with CorpA to convince them they should handle traffic for the entire prefix they were advertising though.</p>
 </div>
           </div>
         </li>

@@ -7,9 +7,17 @@
          "name": "HEMANTH RAJ H P",
          "pub": "2026-12-03T14:28:46",
          "type": "comment"
+      },
+      {
+         "date": "03 December 2026 03:48",
+         "html": "<p>My experience is admittedly limited to just a few networks instead of Ivan&#39;s multitudes, but one situation I&#39;ve seen where accepting a default + partials can backfire is when an org accepts a default from their transit provider plus routes from a large national IXP.</p>\n\n<p>They ran into an issue where a content provider (let&#39;s call it CorpA) has a corporate DC, but also has regional or edge DCs to provide lower latency response times for a popular service. The way the networking was set up is that CorpA would advertise an aggregate from their corporate DC (2001:db8::/32), but then advertise a more specific anycast from their edge DCs (2001:db8:100::/48). Their logic was the &quot;the more specific wins&quot;, so any traffic for that more specific that arrived at their corporate DC just got black holed, but that would never happen, right?</p>\n\n<p>Well as it turns out, that more specific prefix was not available theough transit providers and not that IXP. So the customer would see a default route for transit, then the aggregate over the IXP.</p>\n\n<p>Ultimately I think that both networks needed to adjust their design a bit. The customer needed to get past that &quot;768k&quot; / table limit concern and invest in their infrastructure. CorpA needed to realize that if you advertise a prefix to a remote network, you should be prepared to handle traffic for that <em>entire</em> prefix, even if there&#39;s a more optimal path for that traffic.</p>\n\n<p>I think in most cases people should be fine especially if both upstreams are transit provisers, but as you get more creative, the more corner cases you&#39;ll start to run into when other people get creative too.</p>\n\n<p>In this case, we were the IXP and we worked with the customer to filter that prefix until they could do a refresh cycle on their hardwar. We didn&#39;t have any luck working with CorpA to convince them they should handle traffic for the entire prefix they were advertising though.</p>\n",
+         "id": "3116",
+         "name": " James Harr",
+         "pub": "2026-12-03T15:48:23",
+         "type": "comment"
       }
    ],
-   "count": 1,
+   "count": 2,
    "type": "post",
    "url": "2026/12/partial-or-full-internet-routing.html"
 }
