@@ -1,0 +1,99 @@
+# AGENTS.md
+
+Guidance for AI coding agents working on the source of [blog.ipspace.net](https://blog.ipspace.net/).
+
+## Overview
+
+* Static site built with **Hugo** (extended), deployed through a CI/CD pipeline.
+* Thousands of articles dating back to 2006: ~2800 Markdown files and ~2000 legacy HTML files (mostly Blogger imports).
+* Site configuration: `config.yaml`. Production theme: `themes/ipspace`.
+* `themes/minimal` renders "pure" content without sidebars (previews, browser print-to-PDF). Mostly ignore it, but don't delete it -- it carries its own copies of many shortcodes, so a new/changed shortcode in `themes/ipspace` might not render there.
+
+## Repository layout
+
+| Path | Contents |
+|------|----------|
+| `content/posts/YYYY/MM/` | Blog posts (`.md` or legacy `.html`). Permalink: `/:year/:month/:contentbasename` |
+| `content/tags/<tag>/_index.md` | Curated tag landing pages (see *Tag sub-categories*) |
+| `content/series/<series>/_index.md` | Series landing pages |
+| `content/kb/` | Multi-page knowledge-base articles (own layouts in `layouts/kb`, metadata in `data/kb/*.yaml`) |
+| `content/pages/`, `content/eigrp/` | Standalone pages, EIGRP section |
+| `content/archm/`, `content/archy/` | Monthly/yearly archive stub pages |
+| `content/draft/` | Local drafts (ignored by Git) |
+| `static/YYYY/MM/` | Images and other assets for posts, referenced as `/YYYY/MM/file.png` |
+| `comments/YYYY/MM/<post>.html` | Pre-rendered comments, included in posts by `post-comments.html`. Generated outside this repository -- don't edit by hand |
+| `data/` | Generated data (`archive.json`, `comment_count.json`, `popular.json`, tags) and KB metadata |
+| `templates/*.j2`, `snippets/` | Jinja2 templates and generated sidebar snippets used by the `tools/create-*.py` scripts |
+| `layouts/` | Site-level overrides (KB, archives, EIGRP, feeds, `plushy`/`toc`/`explain`/`kb-*` shortcodes) |
+| `themes/ipspace/layouts/` | Main templates, partials, and most shortcodes |
+| `tools/` | Authoring and publishing scripts |
+| `styles/` | Vale styles and the `Blog` vocabulary (`styles/Vocab/Blog`) |
+
+## Blog post format
+
+```markdown
+---
+title: "Post Title"
+date: 2026-12-07 07:49:00+0100
+tags: [ evpn ]
+evpn_tag: tshoot
+---
+**TL&DR:** One-paragraph summary...
+
+Intro paragraph(s)
+<!--more-->
+Rest of the post
+```
+
+* The file must live in `content/posts/YYYY/MM/` matching its `date`.
+* Only one post per publication date within a month directory. Posts are scheduled in advance, normally in the morning (CET, `+0100`/`+0200`).
+* `<!--more-->` marks the end of the summary shown on list pages.
+* Optional front-matter fields: `series` (string or list), `summary`, `intro` + `intro_expires`, `redirect`, `media`, `series_weight`, `draft`.
+* Use existing tags (`data/tags.yaml`); introducing a new tag needs a very good reason.
+* New content should be Markdown. Legacy HTML posts can be converted with `tools/migrate-post.py` (ask the author first).
+
+### Tag sub-categories
+
+If a tag has a landing page directory in `content/tags/<tag>/`, every post using that tag must also have a `<tag>_tag: <section>` front-matter field (for example `evpn_tag: tshoot`). The landing page groups posts with `{{<series-listing tag="<section>">}}`, which filters on `Params.<term>_tag`. Look at the landing page to find valid section names. Series use the same mechanism.
+
+### Commonly used shortcodes
+
+`figure`, `note`, `tldr`, `quote`, `long-quote`, `series-listing`, `next-in-series`, `jump`, `ascii`, `code`, `video`, `plushy`, `toc`. Check `themes/ipspace/layouts/shortcodes/` and `layouts/shortcodes/` for parameters.
+
+Raw HTML is allowed in Markdown (`goldmark.renderer.unsafe: true`), as are block attributes.
+
+## Checks
+
+Pre-commit (`.pre-commit-config.yaml`) runs:
+
+* `yamllint` (except `styles/`)
+* `tools/md-check.py` -- verifies front matter (title, date, tags as a list, `<tag>_tag` fields), path/date consistency, duplicate publication dates, links to the local Hugo server or the internal site, potentially empty links; warns about posts scheduled after 10:00
+* `vale` -- spelling/grammar (Vale, Microsoft, Readability styles; errors only)
+
+Run them manually on changed files, for example:
+
+```bash
+tools/md-check.py content/posts/2026/12/some-post.md
+vale content/posts/2026/12/some-post.md
+```
+
+Python tool dependencies are in `tools/requirements.txt`.
+
+## Building and previewing
+
+```bash
+hugo server            # local preview at http://localhost:1313/
+hugo                   # full build into /public (ignored by Git)
+```
+
+## Publishing workflow (author-only)
+
+* Work is committed to `master`, typically one post (plus its images) per commit with the post title as the commit message.
+* `tools/publish` merges `master` into the `publish` branch, regenerates `data/` (archive, comment counts, popular posts) with `tools/create-*.py`, commits, and pushes; CI/CD builds and deploys from there.
+* Agents should not run `tools/publish`, push, or regenerate `data/` files unless explicitly asked.
+
+## Agent guidelines
+
+* Don't edit generated files (`data/*.json`, `snippets/`, `comments/`, `content/archm|archy`) by hand.
+* Keep changes to existing posts minimal; preserve the author's voice and formatting.
+* Before changing a shortcode or partial, check how widely it is used across `content/` -- thousands of pages depend on them.
