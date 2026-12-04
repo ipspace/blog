@@ -2,7 +2,7 @@
 date: 2022-03-11 08:15:00+00:00
 series_title: Functions-as-a-Service Demo
 tags:
--  cloud
+- cloud
 - video
 title: 'Video: Functions-as-a-Service Demo'
 video_tag: cloud

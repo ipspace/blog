@@ -2,7 +2,7 @@
 title: "EVPN Designs: EVPN EBGP over IPv4 EBGP"
 series_title: "EVPN EBGP over IPv4 EBGP"
 date: 2024-10-29 08:12:00+0200
-tags: [ EVPN, design, netlab, vxlan ]
+tags: [ EVPN, design, netlab, VXLAN ]
 netlab_tag: evpn_dg
 evpn_tag: designs
 pre_scroll: True

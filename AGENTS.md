@@ -67,7 +67,8 @@ Raw HTML is allowed in Markdown (`goldmark.renderer.unsafe: true`), as are block
 Pre-commit (`.pre-commit-config.yaml`) runs:
 
 * `yamllint` (except `styles/`)
-* `tools/md-check.py` -- verifies front matter (title, date, tags as a list, `<tag>_tag` fields), path/date consistency, duplicate publication dates, links to the local Hugo server or the internal site, potentially empty links; warns about posts scheduled after 10:00
+* `tools/md-check.py` -- verifies front matter (title, date, tags as a list, `<tag>_tag` fields), path/date consistency and duplicate publication dates (posts only), links to the local Hugo server or the internal site, potentially empty links; warns about posts scheduled after 10:00
+  * Tags must match the spelling used in the rest of the content: tags that map to the same URL (`/tag/<slug>/`, lowercase with spaces replaced by hyphens) but are spelled differently are errors, because Hugo would generate conflicting pages. Brand-new tags trigger a warning.
 * `vale` -- spelling/grammar (Vale, Microsoft, Readability styles; errors only)
 
 Run them manually on changed files, for example:

@@ -2,7 +2,7 @@
 title: "ARP with Anycast Gateways in EVPN Asymmetric IRB"
 subtitle: "TL&DR: The deeper we dig, the curiouser it gets."
 date: 2026-06-17 08:19:00+0200
-tags: [ evpn ]
+tags: [ EVPN ]
 evpn_tag: details
 ---
 In previous blog posts, I described the ARP issues in EVPN environments, starting with [centralized routing](/2026/05/arp-issues-evpn-central-routing/), and then [asymmetric IRB with unicast (per-leaf-switch) first-hop gateways](/2026/05/arp-issues-evpn-asymmetric-irb/). Of course, no self-respecting vendor would tell you to do that; anycast gateways are all the rage these days.

@@ -2,7 +2,7 @@
 title: "EVPN Designs: Multi-Pod Fabrics"
 series_title: "Multi-Pod Fabrics"
 date: 2025-10-01 07:59:00+0200
-tags: [ EVPN, design, netlab, vxlan ]
+tags: [ EVPN, design, netlab, VXLAN ]
 netlab_tag: evpn_dg
 evpn_tag: designs
 pre_scroll: True

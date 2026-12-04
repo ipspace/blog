@@ -1,7 +1,7 @@
 ---
 title: "Content: New Parameter in Multiple something_config Ansible Modules"
 date: 2026-07-15 07:22:00+0200
-tags: [ ansible ]
+tags: [ Ansible ]
 ---
 Last December, I wrote a [pretty ranty post](/2025/12/ansible-abandoned-network-automation/) explaining how Ansible release 12 broke (some?) network device configuration playbooks. The inevitable anonymous troll (why are they always anonymous?) couldn't resist asking whether I [opened an issue on GitHub](https://blog.ipspace.net/2025/12/ansible-abandoned-network-automation/#2821). I didn't (more about that later), but when the [solution to that rant](https://github.com/ansible-collections/ansible.netcommon/pull/743) was "_we're deprecating using templates in **src**_" parameter, I opened an issue arguing [why that's not a good idea](https://github.com/ansible-collections/ansible.netcommon/issues/745).
 <!--more-->

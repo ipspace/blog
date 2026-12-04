@@ -2,7 +2,7 @@
 title: "Combining BGP and IGP in an Enterprise Network"
 date: 2022-03-28 08:42:00
 lastmod: 2024-05-31 13:51:00+02:00
-tags: [ BGP, IP routing, design ]
+tags: [ BGP, IP routing, design ]
 ---
 Syed Khalid Ali left the following question on an old blog post [describing the use of IBGP and EBGP in an enterprise network](/2011/08/ibgp-or-ebgp-in-enterprise-network/):
 

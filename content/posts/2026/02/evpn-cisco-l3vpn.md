@@ -1,7 +1,7 @@
 ---
 title: "EVPN IP-VRFs on Cisco IOS/XE: Configuration Notes"
 date: 2026-02-18 07:31:00+0100
-tags: [ evpn ]
+tags: [ EVPN ]
 evpn_tag: details
 ---
 Last week, I described some of the gotchas I encountered while [trying to make EVPN MAC-VRFs work on Cisco IOS/XE](/2026/02/evpn-cisco-ios/). In the meantime, I got [IP-VRFs with transit VXLAN segments working](https://github.com/ipspace/netlab/pull/3101). Here are the CliffsNotes:

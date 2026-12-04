@@ -4,7 +4,7 @@ minimal_sidebar: true
 title: When OSPF Becomes a Distance Vector Protocol
 toc_title: Introduction
 url: /kb/Internet/OSPF_DV/
-tags: [ OSPF ]
+tags: [ OSPF ]
 ospf_tag: areas
 date: 2024-12-11 08:05:00+0100
 alt_section: posts

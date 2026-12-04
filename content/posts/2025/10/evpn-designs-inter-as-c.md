@@ -2,7 +2,7 @@
 title: "EVPN Designs: Multi-Pod with IP-Only WAN Routers"
 series_title: "Inter-AS Option C (IP-only WAN routers)"
 date: 2025-10-15 08:12:00+0200
-tags: [ EVPN, design, netlab, vxlan ]
+tags: [ EVPN, design, netlab, VXLAN ]
 netlab_tag: evpn_dg
 evpn_tag: designs
 pre_scroll: True

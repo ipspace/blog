@@ -1,7 +1,7 @@
 ---
 title: "Precedence of Ansible Extra Variables"
 date: 2024-01-31 08:35:00+0100
-tags: [ ansible ]
+tags: [ Ansible ]
 pre_scroll: True
 ---
 I stay as far away from Ansible as possible these days and use it only as a workflow engine to generate device configurations from Jinja2 templates and push them to lab devices. Still, I manage to trigger unexpected behavior even in these simple scenarios.

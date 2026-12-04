@@ -1,7 +1,7 @@
 ---
 title: "EVPN on Cisco IOS/XE: Configuration Notes"
 date: 2026-02-12 07:41:00+0100
-tags: [ evpn ]
+tags: [ EVPN ]
 evpn_tag: details
 ---
 After reading the [L2 Vxlan On Catalyst](https://michaelbecze.github.io/blog/2026/01/25/L2-Vxlan-on-Catalylst.html) blog post, I decided to add EVPN configuration templates to _netlab_-supported Cisco IOS/XE devices. It wasn't the easiest [EVPN implementation](https://netlab.tools/module/evpn/#platform-support) I encountered; here's what I learned (hoping you'll [find it helpful](https://xkcd.com/979/)).

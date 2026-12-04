@@ -1,7 +1,7 @@
 ---
 title: "Why Would You Need an Overlay Network?"
 date: 2022-12-07 07:25:00
-tags: [ overlay networks, VXLAN ]
+tags: [ overlay networks, VXLAN ]
 ---
 I got this question from one of ipSpace.net subscribers:
 

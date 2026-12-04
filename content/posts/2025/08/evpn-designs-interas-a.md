@@ -2,7 +2,7 @@
 title: "EVPN Designs: Layer-3 Inter-AS Option A"
 series_title: "Layer-3 Inter-AS Option A"
 date: 2025-08-26 08:48:00+0200
-tags: [ EVPN, design, netlab, vxlan ]
+tags: [ EVPN, design, netlab, VXLAN ]
 netlab_tag: evpn_dg
 evpn_tag: designs
 pre_scroll: True

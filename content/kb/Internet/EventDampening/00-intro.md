@@ -3,7 +3,7 @@ kb_section: EventDampening
 minimal_sidebar: true
 title: Increase the Stability of your Network
 toc_title: Introduction
-tags: [ IP routing ]
+tags: [ IP routing ]
 date: 2025-01-08 08:18:00+0100
 alt_section: posts
 index: true

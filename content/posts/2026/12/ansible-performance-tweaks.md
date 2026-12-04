@@ -1,7 +1,7 @@
 ---
 title: "Ansible Performance Tweaks"
 date: 2026-12-15 11:33:00+0100
-tags: [ ansible ]
+tags: [ Ansible ]
 draft: True
 ---
 [Cora R](https://www.linkedin.com/in/corarain/) wrote a comment documenting several Ansible performance tweaks. It's too good to waste, and she agreed to have it republished as a blog post, so here we go:

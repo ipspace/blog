@@ -4,7 +4,7 @@ minimal_sidebar: true
 title: Redundant Small Site Multihoming
 toc_title: Introduction
 url: /kb/Internet/MH_Redundancy/
-tags: [ Internet ]
+tags: [ Internet ]
 date: 2025-04-11 07:34:00+0100
 alt_section: posts
 index: true

@@ -3,7 +3,7 @@ title: "EVPN Designs: EBGP Everywhere"
 series_title: "EBGP Everywhere"
 date: 2024-10-08 08:12:00+0200
 lastmod: 2024-10-10 18:04:00+0200
-tags: [ EVPN, design, netlab, vxlan ]
+tags: [ EVPN, design, netlab, VXLAN ]
 netlab_tag: evpn_dg
 evpn_tag: designs
 pre_scroll: True

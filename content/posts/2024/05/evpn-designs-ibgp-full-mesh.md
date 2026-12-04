@@ -2,7 +2,7 @@
 title: "EVPN Designs: IBGP Full Mesh Between Leaf Switches"
 series_title: "IBGP Full Mesh Between Leaf Switches"
 date: 2024-05-23 07:52:00+0100
-tags: [ EVPN, design, netlab, vxlan ]
+tags: [ EVPN, design, netlab, VXLAN ]
 netlab_tag: evpn_dg
 evpn_tag: designs
 pre_scroll: True
