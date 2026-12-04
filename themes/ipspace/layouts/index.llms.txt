@@ -1,0 +1,36 @@
+{{- /* /llms.txt -- an index of the site for AI agents (https://llmstxt.org/) */ -}}
+# {{ site.Title }}
+
+> Ivan Pepelnjak's blog (since 2006) about networking technologies, network design, and network automation: routing protocols (BGP, OSPF, IS-IS), EVPN/VXLAN, MPLS, data center fabrics, SD-WAN, netlab, and the realities of vendor marketing.
+
+Pages written in Markdown have a Markdown version at `<page URL>index.md.txt` (for example, {{ range first 1 (where (where site.RegularPages "Section" "posts") "File.Ext" "md").ByDate.Reverse }}{{ partial "markdown/url.txt" . }}{{ end }}). HTML pages advertise it with `<link rel="alternate" type="text/markdown">`. Older blog posts written in HTML have no Markdown version.
+
+All content is copyrighted by ipSpace.net and guest blog post authors.
+{{ with site.GetPage "/series" }}
+{{-  partial "markdown/resources.txt" . }}
+{{ end }}
+## Articles
+
+{{ with site.GetPage "/kb" -}}
+* [{{ .Title }}]({{ partial "markdown/url.txt" . }})
+{{ end -}}
+{{ range (where (where site.Pages "Section" "kb") "Params.index" true).ByTitle -}}
+* [{{ or .Params.index_title .Title }}]({{ partial "markdown/url.txt" . }})
+{{ end }}
+## Popular Blog Posts
+
+{{ range hugo.Data.popular -}}
+{{   $url := .url -}}
+{{   with index (where site.Pages "RelPermalink" $url) 0 -}}
+* [{{ .Title }}]({{ partial "markdown/url.txt" . }})
+{{   end -}}
+{{ end }}
+## Recent Blog Posts
+
+{{ range first 30 (where site.RegularPages "Section" "posts").ByDate.Reverse -}}
+* [{{ .Title }}]({{ partial "markdown/url.txt" . }}) ({{ .Date.Format "2006-01-02" }})
+{{ end }}
+## Optional
+
+* [Atom feed]({{ "atom.xml" | absURL }})
+* [All tags]({{ with site.GetPage "/tags" }}{{ partial "markdown/url.txt" . }}{{ end }})

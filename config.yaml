@@ -28,10 +28,29 @@ services:
   rss:
     limit: 1024
 
+# Markdown versions of pages (index.md.txt) for AI agents and other tools.
+# Hugo writes the Markdown output only when themes/ipspace/layouts/partials/markdown/enabled.txt
+# says a page has one (the templates render nothing otherwise), so these
+# outputs can be broader than the set of pages that actually get a .md.txt file
+#
+outputFormats:
+  markdown:                     # index.md.txt; text/plain because text/markdown
+    mediaType: text/plain       # is reserved for .md content files, and the
+    baseName: index.md          # .txt template suffix disables HTML escaping
+    isPlainText: true
+    rel: alternate
+  llms:
+    mediaType: text/plain
+    baseName: llms
+    isPlainText: true
+    notAlternative: true
+
 outputs:
-  home: [ html, atom, rss ]
-  section: [ html ]
-  term: [ html, atom ]
+  home: [ html, atom, rss, llms ]
+  page: [ html, markdown ]
+  section: [ html, markdown ]
+  taxonomy: [ html, rss, markdown ]
+  term: [ html, atom, markdown ]
 
 params:
   feedSections: [ posts ]

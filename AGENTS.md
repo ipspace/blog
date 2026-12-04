@@ -87,6 +87,16 @@ hugo server            # local preview at http://localhost:1313/
 hugo                   # full build into /public (ignored by Git)
 ```
 
+## Markdown versions of pages
+
+Pages written in Markdown get a Markdown copy at `<page URL>index.md.txt` (custom `markdown` output format in `config.yaml`), advertised in the HTML `<head>` with `<link rel="alternate" type="text/markdown">`. The home page also produces `/llms.txt` (`themes/ipspace/layouts/index.llms.txt`).
+
+* `themes/ipspace/layouts/partials/markdown/enabled.txt` decides which pages get a Markdown copy: Markdown posts, KB, pages and EIGRP pages, KB sections, and tag/series pages. Legacy HTML posts, archive stubs, and pages whose `url:` names a file (like `/p/foo.html`) are skipped -- the Markdown templates render nothing and Hugo doesn't write an empty file.
+* Page templates: `themes/ipspace/layouts/_default/{single,list}.markdown.txt`; front matter, title, and body come from `themes/ipspace/layouts/partials/markdown/page.txt` and `body.txt`.
+* Every shortcode used in content needs a Markdown variant (`<name>.markdown.txt`) next to the HTML one (in `themes/ipspace/layouts/shortcodes/` or `layouts/shortcodes/`); without it, the HTML output is embedded in the Markdown copy. When you add or change a shortcode, update both.
+* `series-listing.html` and `series-listing.markdown.txt` share the page selection logic in `themes/ipspace/layouts/partials/series-listing-pages.txt`.
+* Partials used by the Markdown templates must *return* strings instead of rendering output. Hugo may HTML-escape the output of `.txt` partials, and string functions like `replace` or `truncate` escape `template.HTML` values.
+
 ## Publishing workflow (author-only)
 
 * Work is committed to `master`, typically one post (plus its images) per commit with the post title as the commit message.
@@ -98,3 +108,5 @@ hugo                   # full build into /public (ignored by Git)
 * Don't edit generated files (`data/*.json`, `snippets/`, `comments/`, `content/archm|archy`) by hand.
 * Keep changes to existing posts minimal; preserve the author's voice and formatting.
 * Before changing a shortcode or partial, check how widely it is used across `content/` -- thousands of pages depend on them.
+* Theme files (`themes/ipspace/layouts/`) must never depend on site-level files (`layouts/`); put partials used by theme templates into the theme. Site-level files may use theme files.
+* Put templates for other output formats (like `*.markdown.txt`) next to their HTML counterparts.

@@ -1,0 +1,29 @@
+{{- /*
+  Page content as Markdown: shortcodes are rendered using their *.markdown
+  templates (falling back to HTML ones), the rest of the source is kept as-is
+*/ -}}
+{{- $body := .RenderShortcodes -}}
+{{- /*
+  RenderShortcodes drops the summary divider together with its line, merging
+  the paragraphs around a stand-alone <!--more--> line. Put the blank line back.
+*/ -}}
+{{- $parts := split .RawContent "<!--more-->" -}}
+{{- if eq (len $parts) 2 -}}
+{{-   $pre := index $parts 0 -}}
+{{-   $post := index $parts 1 -}}
+{{-   if and (strings.HasSuffix $pre "\n") (strings.HasPrefix $post "\n") -}}
+{{-     $lines := split (strings.TrimRight "\n" $pre) "\n" -}}
+{{-     $before := index $lines (sub (len $lines) 1) -}}
+{{-     $after := index (split (strings.TrimLeft "\n" $post) "\n") 0 -}}
+{{-     if and (trim $before " \t") (trim $after " \t") -}}
+{{-       $body = replace $body (printf "%s\n%s" $before $after) (printf "%s\n\n%s" $before $after) 1 -}}
+{{-     end -}}
+{{-   end -}}
+{{- end -}}
+{{- $body = replace $body "<!--more-->" "" -}}
+{{- /* Remove stand-alone Goldmark block attribute lines like '{ .sideicon }' */ -}}
+{{- $body = replaceRE `(?m)^[ \t]*\{[ \t]*[.#][^}\n]*\}[ \t]*\n?` "" $body -}}
+{{- /* Make site-relative links absolute */ -}}
+{{- $base := strings.TrimSuffix "/" site.BaseURL -}}
+{{- $body = replaceRE `(\]\(|\]:[ \t]+|(?:href|src)=["'])/([^/])` (printf "${1}%s/${2}" $base) $body -}}
+{{- return trim $body "\n" -}}

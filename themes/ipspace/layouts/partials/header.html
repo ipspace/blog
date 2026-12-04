@@ -4,6 +4,12 @@
     <link href='/v3/images/favicon.ico' rel='shortcut icon' />
     <link href='/v3/images/favicon.gif' rel='shortcut icon' type='image/gif' />
     <link href="{{ .Permalink }}" rel='canonical' />
+    {{- if partial "markdown/enabled.txt" . }}{{ with .OutputFormats.Get "markdown" }}
+    <link rel="alternate" type="text/markdown" href="{{ .Permalink }}" title="Markdown version" />
+    {{- end }}{{ end }}
+    {{- if .IsHome }}
+    <link rel="alternate" type="text/plain" href="{{ "llms.txt" | absURL }}" title="llms.txt" />
+    {{- end }}
     <link rel="alternate" type="application/atom+xml" title="ipSpace.net Atom Feed" href="/atom.xml" />
     <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ if .IsPage }}{{ .Summary }}{{ else }}{{ with .Site.Params.description }}{{ . }}{{ end }}{{ end }}{{ end }}">
 

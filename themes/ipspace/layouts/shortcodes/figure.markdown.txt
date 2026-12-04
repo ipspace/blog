@@ -1,0 +1,8 @@
+{{- $caption := .Get "caption" -}}
+{{- $alt := .Get "alt" | default ($caption | markdownify | plainify | htmlUnescape) | default (.Get "title") -}}
+{{- $img := printf "![%s](%s)" (replace $alt "]" "\\]") (.Get "src") -}}
+{{- with .Get "link" }}[{{ $img }}]({{ . }}){{ else }}{{ $img }}{{ end -}}
+{{- if and $caption (.Get "alt") }}
+
+{{ $caption }}
+{{- end -}}

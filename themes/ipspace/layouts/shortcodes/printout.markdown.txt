@@ -1,0 +1,7 @@
+{{- with .Get "caption" }}{{ . }}
+{{ end -}}
+{{- $inner := trim .Inner "\n\r" -}}
+{{- if .Get "highlight" }}{{ $inner = $inner | plainify | htmlUnescape }}{{ end -}}
+````text
+{{ $inner }}
+````
