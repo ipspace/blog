@@ -8,6 +8,7 @@ import dateutil.parser
 import dateutil.tz
 
 YAML_DELIMITER="---\n"
+YAML_LOADER=getattr(yaml,'CSafeLoader',yaml.SafeLoader)   # C loader is ~3x faster
 
 def findRootConfig(dir='.',config='config.yaml'):
   while True:
@@ -32,7 +33,7 @@ def read_blog_post(path):
     stream.close()
 
   try:
-    doc = yaml.safe_load(frontmatter)
+    doc = yaml.load(frontmatter,Loader=YAML_LOADER)
   except yaml.YAMLError as exc:
     raise Exception("Error parsing YAML header in %s: %s" % (path,exc))
 

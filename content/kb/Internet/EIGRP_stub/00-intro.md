@@ -4,7 +4,7 @@ minimal_sidebar: true
 title: Scaling EIGRP Networks with Stub Routers
 toc_title: Introduction
 url: /kb/Internet/EIGRP_stub/
-tags: [ EIGRP ]
+tags: [ EIGRP ]
 eigrp_tag: basic
 index: true
 ---

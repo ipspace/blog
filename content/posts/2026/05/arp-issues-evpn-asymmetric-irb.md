@@ -2,7 +2,7 @@
 title: "ARP with EVPN Asymmetric IRB"
 subtitle: "TL&DR: With the right nerd knob settings, it all works"
 date: 2026-05-14 07:45:00+0200
-tags: [ evpn ]
+tags: [ EVPN ]
 evpn_tag: details
 ---
 In a [previous blog post](/2026/05/arp-issues-evpn-central-routing/), I described the ARP issues you'll encounter when using centralized routing (on a spine switch) between two EVPN MAC-VRF instances (a fancy name for a VLAN encapsulated in VXLAN or MPLS).

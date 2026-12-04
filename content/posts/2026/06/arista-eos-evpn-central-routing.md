@@ -2,7 +2,7 @@
 title: "EVPN Centralized Routing with Arista EOS"
 subtitle: "TL&DR: SIP of Networking Was an Understatement 🤦‍♂️"
 date: 2026-06-03 07:44:00+0200
-tags: [ evpn ]
+tags: [ EVPN ]
 evpn_tag: details
 ---
 A month ago, I described [ARP issues in EVPN centralized routing design](/2026/05/arp-issues-evpn-central-routing/), and Naveen Kumar Devaraj was kind enough to add some [Arista EOS implementation details](https://blog.ipspace.net/2026/05/arp-issues-evpn-central-routing/#2976). Today, let's explore what EVPN routes Arista EOS generates in that scenario. We'll use a [very simple lab topology](https://github.com/ipspace/netlab-examples/blob/master/EVPN/central-routing/topology.yml) with a spine switch acting as a router. The leaf switches are layer-2 switches.

@@ -1,7 +1,7 @@
 ---
 title: "Do We Need LFA or FRR for Fast Failover in ECMP Designs?"
 date: 2020-11-04 06:02:00
-tags: [ ip routing, design ]
+tags: [ IP routing, design ]
 ---
 One of my readers sent me a question along these lines:
 

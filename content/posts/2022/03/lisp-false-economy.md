@@ -1,7 +1,8 @@
 ---
 title: "Repost: LISP Is a False Economy"
 date: 2022-03-01 07:13:00
-tags: [ LISP ]
+tags: [ LISP ]
+lisp_tag: notag
 ---
 _Minh Ha left this comment on the *[Packet Forwarding 101](/2022/02/packet-forwarding-header-lookup/)* blog post. As is usually the case, it's fun reading and it would be a shame not to repost it as a standalone blog post (even though I don't necessarily agree with all his conclusions)._
 

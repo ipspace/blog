@@ -1,7 +1,7 @@
 ---
 title: "Configuring Linux Traffic Control in a Sane Way"
 date: 2023-07-11 09:42:00
-tags: [ WAN ]
+tags: [ WAN ]
 ---
 Smart engineers were forever using Linux (in particular, its [traffic control/queue discipline](https://man7.org/linux/man-pages/man8/tc.8.html) functionality) to simulate WAN link impairment. Unfortunately, there's a tiny hurdle you have to jump across: the **tc** CLI is even worse than **iptables**.
 

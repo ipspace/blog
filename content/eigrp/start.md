@@ -1,6 +1,6 @@
 ---
 title: Missing Information for the EIGRP Network Design Solutions Cisco Press Book
-tags: [ eigrp ]
+tags: [ EIGRP ]
 eigrp_tag: basic
 alt_section: posts
 date: 2023-05-24 04:25:00

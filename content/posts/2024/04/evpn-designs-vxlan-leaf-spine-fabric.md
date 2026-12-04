@@ -2,7 +2,7 @@
 title: "EVPN Designs: VXLAN Leaf-and-Spine Fabric"
 series_title: "VXLAN Leaf-and-Spine Fabric"
 date: 2024-04-03 07:45:00+0100
-tags: [ EVPN, design, netlab, vxlan ]
+tags: [ EVPN, design, netlab, VXLAN ]
 netlab_tag: evpn_dg
 evpn_tag: designs
 pre_scroll: True

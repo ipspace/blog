@@ -1,7 +1,7 @@
 ---
 title: "On the Futility of Opening Ansible Issues"
 date: 2026-07-22 08:03:00+0200
-tags: [ ansible ]
+tags: [ Ansible ]
 ---
 Remember the anonymous troll who [chided me](https://blog.ipspace.net/2025/12/ansible-abandoned-network-automation/#2821) for [writing a rant](https://blog.ipspace.net/2025/12/ansible-abandoned-network-automation/) instead of opening a GitHub issue in the relevant Ansible repository? Well, I decided to be an open-source poster boy when I stumbled upon the next Ansible bug, and ended up feeling like a sweet summer child :(
 <!--more-->

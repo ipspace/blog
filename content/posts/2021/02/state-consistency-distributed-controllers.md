@@ -12,7 +12,7 @@ subtitle: Why Can't We Have Good Things Like Partition-Resilient SDN Controllers
 tags:
 - SDN
 - design
-- high-availability
+- high availability
 title: State Consistency in Distributed SDN Controller Clusters
 ---
 Every now and then I get a question along the lines of "_why can't we have a distributed SDN controller (because resiliency) that would survive network partitioning?_" This time, it's not the incompetency of solution architects or programmers, but the fundamental limitations of what can be done when you want to have consistent state across a distributed system.

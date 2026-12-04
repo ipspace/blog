@@ -2,7 +2,7 @@
 title: "ARP Issues in EVPN Centralized Routing Design"
 subtitle: "TL&DR: SIP of Networking Was an Understatement 🤦‍♂️"
 date: 2026-05-05 07:45:00+0200
-tags: [ evpn ]
+tags: [ EVPN ]
 evpn_tag: details
 ---
 Adding IRB to a EVPN MAC-VRFs (the fancy way of saying *stretched VLANs*) seems like a no-brainer:

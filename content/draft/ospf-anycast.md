@@ -1,6 +1,6 @@
 ---
 title: Testing OSPF Anycast Behavior
-tags: [ ospf ]
+tags: [ OSPF ]
 draft: True
 date: 2021-06-12 09:09:00
 ---

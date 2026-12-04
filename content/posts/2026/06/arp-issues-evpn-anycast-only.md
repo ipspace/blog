@@ -3,7 +3,7 @@ title: "Anycast-Only Gateways in EVPN Asymmetric IRB"
 series_title: "ARP with Anycast-Only Gateways in EVPN Asymmetric IRB"
 subtitle: "TL&DR: Making this work in a multi-vendor environment is bound to be great fun."
 date: 2026-06-24 08:19:00+0200
-tags: [ evpn ]
+tags: [ EVPN ]
 evpn_tag: details
 ---
 In the [previous blog post](/2026/06/arp-issues-evpn-anycast-unicast/), I described how ARP works in an EVPN asymmetric IRB environment where the PE devices share an anycast MAC/IP address *in addition to* a unicast MAC/IP address. Today, let's see how well things work if the PE devices have *only* the anycast MAC/IP address:

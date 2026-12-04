@@ -2,7 +2,7 @@
 title: "The Impact of Jumbo Maximum Frame Size on Data Center Switches"
 date: 2022-02-17 07:51:00
 lastmod: 2022-02-19 07:43:00
-tags: [ switching ]
+tags: [ switching ]
 ---
 [Sander Steffann](https://www.linkedin.com/in/sandersteffann/) sent me an intriguing question a long while ago:
 
