@@ -26,4 +26,3 @@ As Hans Verkerk discovered when he tried to [implement zero-touch provisioning w
 -   If you have to provision Cisco Catalyst switches, check out the [FreeZTP server](https://github.com/convergeone/freeztp);
 -   I know someone who solved the same problem with Salt – have to persuade him to talk about it one of these days.
 
-*This blog post was initially sent to the subscribers of my SDN and Network Automation mailing list. *[*Subscribe here*](http://www.ipspace.net/Subscribe/Five_SDN_Tips)*.*

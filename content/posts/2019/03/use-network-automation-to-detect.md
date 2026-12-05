@@ -5,8 +5,6 @@ tags:
 title: Use Network Automation to Detect Software Bugs
 url: /2019/03/use-network-automation-to-detect/
 ---
-*This blog post was initially sent to subscribers of my SDN and Network Automation mailing list. *[*Subscribe here*](http://www.ipspace.net/Subscribe/Five_SDN_Tips)*.*
-
 Here's a question I got from one of the attendees of my [network automation online course](https://www.ipspace.net/Building_Network_Automation_Solutions):
 
 > We had a situation where HSRP was configured on two devices and then a second change was made to use a different group ID. The HRSP mac address got \"corrupted\" into one of devices and according to the vendor FIB was in an inconsistent state. I know this may be vendor specific but was wondering if there is any toolkit available with validation procedures to check if FIB is consistent after implementing L3 changes.

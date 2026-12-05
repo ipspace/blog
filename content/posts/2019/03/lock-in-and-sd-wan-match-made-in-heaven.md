@@ -7,9 +7,7 @@ title: 'Lock-In and SD-WAN: a Match Made in Heaven'
 url: /2019/03/lock-in-and-sd-wan-match-made-in-heaven/
 sd-wan_tag: myth
 ---
-*This blog post was initially sent to subscribers of my SDN and Network Automation mailing list. *[*Subscribe here*](http://www.ipspace.net/Subscribe/Five_SDN_Tips)*.*
-
-I made a statement along these lines in an SD-WAN blog post and related email sent to our [SDN and Network Automation mailing list](https://www.ipspace.net/Subscribe/Five_SDN_Tips):
+I made a statement along these lines in an SD-WAN blog post and related email sent to our SDN and Network Automation mailing list:
 
 > The architecture of most SD-WAN products is thus much cleaner and easier to configure than traditional hybrid networks. However, do keep in mind that most of them use proprietary protocols, resulting in a perfect lock-in.
 

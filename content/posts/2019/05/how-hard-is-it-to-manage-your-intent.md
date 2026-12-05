@@ -7,8 +7,6 @@ title: How Hard Is It to Manage Your Intent?
 url: /2019/05/how-hard-is-it-to-manage-your-intent/
 intent-based-networking_tag: drawback
 ---
-*This blog post was initially sent to subscribers of my SDN and Network Automation mailing list. *[*Subscribe here*](http://www.ipspace.net/Subscribe/Five_SDN_Tips)*.*
-
 Remember the "[*every device configuration is really an expression of our intent*](/2018/06/what-is-intent-based-networking/)" discussion? Forgetting the wrong level of abstraction (we mostly don't want to deal with all the idiosyncratic stuff network devices want to see in their configurations) and box-oriented thinking caused by device-level intent for the moment, let's focus on another aspect: how hard is it to manage your intent?
 <!--more-->
 For example:

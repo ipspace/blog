@@ -10,8 +10,6 @@ tags:
 title: Layers of Single-Pane-of-Glass Abstractions Won’t Solve Your Problems
 url: /2018/05/layers-of-single-pane-of-glass/
 ---
-*This blog post was initially sent to the subscribers of my SDN and Network Automation mailing list. [Subscribe here](http://www.ipspace.net/Subscribe/Five_SDN_Tips).*
-
 We've been told for years how we're over-complicating networking, and how the software-defined or intent-based whatever will remove all that complexity and remove the need for networking engineers.
 
 What never ceases to amaze me is how all these software-defined systems are demonstrated: each one has a fancy GUI that looks great in PowerPoint and might even work in practice assuming you're doing exactly what they demonstrated... trying to be creative could result in interesting disasters.
