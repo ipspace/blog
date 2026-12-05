@@ -24,4 +24,4 @@ All it takes to get Docker Swarm service up and running are three Linux bridges,
 
 {{<figure src="/2020/08/Docker-Swarm-Multihost-Service.jpg" caption="The path to reach a service container on another Docker Swarm node" >}}
 
-For a step-by-step deep dive into behind-the-scenes packet processing, register for the [Docker Networking Deep Dive](https://www.ipspace.net/Docker_Networking_Deep_Dive) live session on September 1st 2020.
+

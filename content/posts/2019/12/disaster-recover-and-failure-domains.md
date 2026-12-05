@@ -31,4 +31,3 @@ Fortunately, you can't (easily) do the same mistake if you use a public cloud as
 
 -   You might want to watch [Building Active-Active and Disaster Recovery Data Centers](https://www.ipspace.net/Designing_Active-Active_and_Disaster_Recovery_Data_Centers) webinar;
 -   We covered hybrid cloud connectivity details in [AWS](https://my.ipspace.net/bin/list?id=AWSNET#EXTERNAL) and [Azure](https://my.ipspace.net/bin/list?id=AzureNet#EXTERNAL);
--   For even more public cloud goodness, register for the [Networking in Public Cloud Deployments](https://www.ipspace.net/PubCloud/) online course.
