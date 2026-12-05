@@ -1,0 +1,7 @@
+{{- with .Get "caption" }}{{ . }}
+{{ end -}}
+{{- $inner := trim .Inner "\n\r" -}}
+{{- if .Get "highlight" }}{{ $inner = $inner | replaceRE `<[^>]+>` "" | htmlUnescape | replaceRE "\u00a0" " " }}{{ end -}}
+````text
+{{ $inner }}
+````

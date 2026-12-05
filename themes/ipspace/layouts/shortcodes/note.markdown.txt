@@ -1,0 +1,7 @@
+{{- $kind := .Get 0 | default "note" | strings.TrimSpace -}}
+{{- $label := index (dict "warn" "Warning" "warning" "Warning" "stop" "Warning" "update" "Update" "free" "Free content") $kind | default "Note" }}
+
+> **{{ $label }}:**
+>
+> {{ replace (trim .Inner "\n") "\n" "\n> " }}
+

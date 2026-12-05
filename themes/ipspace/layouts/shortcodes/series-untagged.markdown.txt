@@ -1,0 +1,17 @@
+{{- $term := replace .Page.Data.Term " " "-" -}}
+{{- $format := or (.Get "format") "2006-01" -}}
+{{- $pages := where .Page.Pages (printf "Params.%s_tag" $term) "eq" nil -}}
+{{- if .Get "noseries" }}{{ $pages = where $pages "Params.series" "eq" nil }}{{ end -}}
+{{- $showseries := .Get "showseries" -}}
+{{- if len $pages }}
+
+### {{ or (.Get "title") "Other Blog Posts in This Category" }}
+{{    range $pages.GroupByDate $format }}
+**{{ .Key }}**
+
+{{      range .Pages -}}
+* [{{ or .Params.series_title .Title }}]({{ partial "markdown/url.txt" . }})
+{{-       if and $showseries .Params.series }} - {{ .Params.series }}{{ end }}
+{{      end -}}
+{{-   end -}}
+{{- end -}}

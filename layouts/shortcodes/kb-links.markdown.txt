@@ -1,0 +1,8 @@
+{{- $data := index .Page.Params (.Get 0) -}}
+{{- with $data }}
+{{   range . -}}
+{{     with site.GetPage . -}}
+* [{{ or .Params.index_title .Params.title }}]({{ partial "markdown/url.txt" . }})
+{{     end -}}
+{{   end -}}
+{{ end -}}

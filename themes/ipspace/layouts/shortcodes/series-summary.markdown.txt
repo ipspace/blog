@@ -1,0 +1,9 @@
+{{- $term := .Page.Data.Term -}}
+{{- $date := .Get "date" -}}
+{{- $pages := .Page.Pages -}}
+{{- if not (.Get "reverse") }}{{ $pages = $pages.Reverse }}{{ end }}
+{{ range $pages -}}
+* **[{{ or (index .Params (printf "%s_title" $term)) .Params.series_title .Title }}]({{ partial "markdown/url.txt" . }})**
+{{- if $date }} ({{ .Date.Format "2006-01-02" }}){{ end }}:
+  {{ with .Params.short_summary }}{{ replace (trim . "\n ") "\n" "\n  " }}{{ else }}{{ .Summary | plainify | htmlUnescape | strings.TrimSpace }}{{ end }}
+{{ end -}}

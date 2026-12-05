@@ -1,0 +1,16 @@
+{{- with .Page.Params.series -}}
+{{-   $me := $.Page.Permalink -}}
+{{-   $series := cond (reflect.IsSlice .) (index . 0) . -}}
+{{-   with site.GetPage (printf "/series/%s" ($series | urlize)) }}
+
+**Blog posts in this series:**
+
+{{      range .Pages.Reverse -}}
+{{-       if eq .Permalink $me -}}
+* {{ .Title }} (this post)
+{{        else -}}
+* [{{ .Title }}]({{ partial "markdown/url.txt" . }})
+{{        end -}}
+{{-     end -}}
+{{-   end -}}
+{{- end -}}

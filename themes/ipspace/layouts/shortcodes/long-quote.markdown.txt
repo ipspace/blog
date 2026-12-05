@@ -1,0 +1,7 @@
+
+> {{ replace (trim .Inner "\n") "\n" "\n> " }}
+{{- with .Get "source" }}
+>
+> Source: {{ with $.Get "link" }}[{{ $.Get "source" }}]({{ . }}){{ else }}{{ . }}{{ end }}
+{{- end }}
+

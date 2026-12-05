@@ -1,0 +1,24 @@
+{{- /*
+  Returns the pages selected by the series-listing shortcode parameters.
+  Context: shortcode. Shared by series-listing.html and series-listing.markdown
+*/ -}}
+{{- $term := replace (or (.Get "series") .Page.Data.Term) " " "-" -}}
+{{- $pages := .Page.Pages -}}
+{{- if .Get "site_tag" -}}
+{{-   $pages = where site.Pages ".Params.tags" "intersect" (slice .Page.Title) -}}
+{{- end -}}
+{{- if .Get "tag" -}}
+{{-   $pages = where $pages (printf "Params.%s_tag" $term) (.Get "tag") -}}
+{{- else if .Get "notag" -}}
+{{-   $pages = where $pages (printf "Params.%s_tag" $term) "eq" nil -}}
+{{- end -}}
+{{- if .Get "bytitle" -}}
+{{-   $pages = $pages.ByTitle -}}
+{{- end -}}
+{{- if not (.Get "reverse") -}}
+{{-   $pages = $pages.Reverse -}}
+{{- end -}}
+{{- if .Get "weight" -}}
+{{-   $pages = ($pages.ByParam "series_weight").Reverse -}}
+{{- end -}}
+{{- return $pages -}}

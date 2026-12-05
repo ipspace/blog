@@ -1,0 +1,5 @@
+{{- /* Preformatted text that might contain HTML markup (<b>) and entities (&nbsp;) */ -}}
+{{- $text := trim .Inner "\n\r" | replaceRE `<[^>]+>` "" | htmlUnescape | replaceRE " " " " }}
+````text
+{{ $text }}
+````
