@@ -10,8 +10,28 @@
 {{-   $d = printf "%s posts from %s" site.Title (.Date.Format "January 2006") }}
 {{- else if and .IsPage (not $d) (eq .Section "archy") }}
 {{-   $d = printf "%s posts from %s" site.Title (.Date.Format "2006") }}
-{{- else if .IsPage }}
-{{-   $d = $d | default .Summary }}
+{{- else if and .IsPage (not $d) }}
+{{- /* Summary as plain text, skipping leading 'Update YYYY-MM-DD:' and mailing list boilerplate paragraphs */}}
+{{-   $paras := slice }}
+{{-   $summary := replaceRE `(?s)<sup[^>]*>.*?</sup>|<h[1-6][^>]*>.*?</h[1-6]>|<div class=["']update["'][^>]*>.*?</div>` "" (string .Summary) }}   {{- /* footnote references, headings, update notes */}}
+{{-   range split $summary "</p>" }}
+{{-     with . | plainify | htmlUnescape | replaceRE `[\s\x{a0}]+` " " | strings.TrimSpace }}
+{{-       if or $paras (not (findRE `(?i)^(updated?\b|\d{4}-\d\d-\d\d\b|this blog post was (initially|originally|first) sent to)` . 1)) }}
+{{-         $paras = $paras | append . }}
+{{-       end }}
+{{-     end }}
+{{-   end }}
+{{-   $d = delimit $paras " " | default ($summary | plainify | htmlUnescape | replaceRE `[\s\x{a0}]+` " " | strings.TrimSpace) }}
+{{-   $d = replaceRE `^TL\s*[&;]\s*DR:?\s*` "" $d }}
+{{- /* Shorten to 160 characters: at a sentence end if possible, otherwise at a word boundary */}}
+{{-   if gt (strings.RuneCount $d) 160 }}
+{{-     $s := replaceRE `^(.{100,159}[.!?])\s.*$` "$1" $d }}
+{{-     if lt (strings.RuneCount $s) (strings.RuneCount $d) }}
+{{-       $d = $s }}
+{{-     else }}
+{{-       $d = printf "%s…" (replaceRE `^(.{0,158}\S)\s.*$` "$1" $d) }}
+{{-     end }}
+{{-   end }}
 {{- else if not $d }}
 {{-   if .IsHome }}
 {{-     $d = site.Params.description }}
