@@ -90,6 +90,6 @@ A1(config-if)#
   FastEthernet0/0, changed state to up
 ```
 
-#### Need help?
+#### More Information
 
-BGP is one of those topics that never cease to intrigue me. If you need help getting it up and running, check out our [*ExpertExpress*](http://www.ipspace.net/ExpertExpress) service.
+You might find similar topics in the [ExpertExpress case studies](https://www.ipspace.net/ExpertExpress_Case_Studies), in particular in [*Redundant Data Center Internet Connectivity*](https://my.ipspace.net/bin/get/ExpressSample/Redundant%20Data%20Center%20Internet%20Connectivity.pdf?doccode=ExpressSample).
