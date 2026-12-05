@@ -24,7 +24,7 @@ Anyway, Alex' comments triggered a major rewrite of the [BGP in EVPN-Based Data 
 
 The [new version of the document is online](http://www.ipspace.net/Data_Center_BGP/BGP_in_EVPN-Based_Data_Center_Fabrics). There are still a few missing bits and pieces, like route target implications of using numerous AS numbers in a single EVPN fabric, or performance differences between IBGP and EBGP-based EVPN designs.
 
-For even more details, watch [*EVPN Technical Deep Dive*](http://www.ipspace.net/EVPN_Technical_Deep_Dive) and [*Leaf and Spine Architectures*](http://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) webinars (both part of [ipSpace.net subscription](http://www.ipspace.net/Subscription)).
+For even more details, watch [*EVPN Technical Deep Dive*](http://www.ipspace.net/EVPN_Technical_Deep_Dive) and [*Leaf and Spine Architectures*](http://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) webinars.
 
 {{<jump>}}
 [More...](http://www.ipspace.net/Data_Center_BGP/BGP_in_EVPN-Based_Data_Center_Fabrics)

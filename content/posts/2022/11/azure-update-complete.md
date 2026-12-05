@@ -20,4 +20,3 @@ I also added descriptions of numerous new features:
 
 Enjoy!
 
-{{<note info>}}The [Microsoft Azure Networking](https://www.ipspace.net/Microsoft_Azure_Networking) webinar is part of [Standard ipSpace.net Subscription](https://www.ipspace.net/Subscription/).{{</note>}}

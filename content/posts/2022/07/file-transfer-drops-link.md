@@ -29,7 +29,7 @@ Once we go that far, it was trivial to solve the problem: open the modem, and fl
 
 ### More to Explore
 
-Why don't you check out _[How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work)_ webinar -- you can watch [numerous videos](https://my.ipspace.net/bin/list?id=Net101) in that webinar with [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free).
+Why don't you check out _[How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work)_ webinar -- you can watch [numerous videos](https://my.ipspace.net/bin/list?id=Net101) in that webinar.
 
 [^AMS]: When we ordered our first international leased line, one of the final steps in the provisioning process involved a 24-hour test of the circuit. We even got a test report proving they did their job.
 

@@ -19,4 +19,4 @@ However, once the conference was over, I went over the to-do list that has been 
 * ALB and NLB minimum healthy targets
 * Zonal ALB target groups
 
-You'll find more details in the _[New AWS Services and Features](https://my.ipspace.net/bin/get/AWSNET/AWS-Update.md?doccode=AWSNET)_ document (you'll need at least the [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free) to access it).
+You'll find more details in the _[New AWS Services and Features](https://my.ipspace.net/bin/get/AWSNET/AWS-Update.md?doccode=AWSNET)_ document.

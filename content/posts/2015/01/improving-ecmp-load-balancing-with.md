@@ -54,4 +54,4 @@ Microsoft started using flowlets in [Windows Server 2012 R2](http://insidevirtua
 ### Need more information?
 
 -   [Data Center Fabrics](http://www.ipspace.net/Data_Center_Fabrics) webinar describes data center solutions from leading networking vendors;
--   [ipSpace.net webinar subscription](https://www.ipspace.net/Subscription) also gives you access to further [data center topics](https://www.ipspace.net/Roadmap/Data_center_webinars), including [leaf-and-spine fabric architectures](http://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) and [design scenarios](http://www.ipspace.net/Data_Center_Design_Case_Studies);
+-   Explore further [data center topics](https://www.ipspace.net/Roadmap/Data_center_webinars), including [leaf-and-spine fabric architectures](http://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) and [design scenarios](http://www.ipspace.net/Data_Center_Design_Case_Studies);

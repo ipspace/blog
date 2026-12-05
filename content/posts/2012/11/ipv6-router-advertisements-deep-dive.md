@@ -62,4 +62,4 @@ Tore Anderson listed numerous other gotchas in his comment (thank you!). The ita
 
 ### More information
 
-You'll find detailed description of RA and DHCPv6 functionality, design recommendations and router configurations in the [Building Large IPv6 Service Provider Networks](http://www.ipspace.net/Building_Large_IPv6_Service_Provider_Networks) webinar (part of [yearly subscription](http://www.ipspace.net/Subscription)).
+You'll find detailed description of RA and DHCPv6 functionality, design recommendations and router configurations in the [Building Large IPv6 Service Provider Networks](http://www.ipspace.net/Building_Large_IPv6_Service_Provider_Networks) webinar.

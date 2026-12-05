@@ -57,7 +57,7 @@ Start with [What is OpenFlow](/2011/04/what-is-openflow/), and then check out th
 * [Data Center Fabric Architectures](https://www.ipspace.net/Data_Center_Fabrics)
 * [Introduction to Virtualized Networking](https://www.ipspace.net/Introduction_to_Virtualized_Networking)
 
-You get all of them with the [ipSpace.net subscription](http://www.ipspace.net/Subscription).
+
 
 ### Revision History
 

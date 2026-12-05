@@ -16,6 +16,3 @@ There are still pockets of Internet desert where [mobile- or residential users h
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/Net101/F2.3%20-%20Bandwidth%20Is%20%28Not%29%20Infinite%20and%20Free.mp4?doccode=Net101){{</jump>}}
 
-{{<note free>}}
-You need [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free) to watch the video and the [Standard ipSpace.net Subscription](https://www.ipspace.net/Subscription/) to register for upcoming live sessions.
-{{</note>}}

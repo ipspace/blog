@@ -26,7 +26,7 @@ No big deal, right? After all, we built the data center fabric to exchange traff
 
 **Lesson learned**: connect all external devices (including network services devices) to leaf switches. Spine switches should provide nothing more than intra-fabric connectivity.
 
-{{<note info>}}[ipSpace.net subscribers](https://www.ipspace.net/Subscription) can find more details in [leaf-and-spine fabrics](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) webinar.{{</note>}}
+{{<note info>}}You’ll find more details in the [leaf-and-spine fabrics](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) webinar.{{</note>}}
 
 There’s another interesting consequence. As you might know, some vendors love [designs that use IBGP or EBGP EVPN sessions between loopback interfaces of leaf and spine switches on top of EBGP underlay](https://www.ipspace.net/Data_Center_BGP/BGP_in_EVPN-Based_Data_Center_Fabrics).
 
@@ -50,6 +50,6 @@ Don’t get me wrong. There might be valid reasons to use IBGP EVPN sessions on 
 
 ### For the Few People Interested in the Red Pill
 
-If you want to know more about leaf-and-spine fabrics (and be able to figure out where exactly the vendor marketers cross the line between unicorn-colored reality and plain bullshit), start with the [Leaf-and-Spine Fabric Architectures](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) and [EVPN Technical Deep Dive](https://www.ipspace.net/EVPN_Technical_Deep_Dive) webinars (both are part of [Standard ipSpace.net subscription](https://www.ipspace.net/Subscription)).
+If you want to know more about leaf-and-spine fabrics (and be able to figure out where exactly the vendor marketers cross the line between unicorn-colored reality and plain bullshit), start with the [Leaf-and-Spine Fabric Architectures](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) and [EVPN Technical Deep Dive](https://www.ipspace.net/EVPN_Technical_Deep_Dive) webinars.
 
 Finally, when you want to be able to design more than just the data center fabrics, check out the [Building Next-Generation Data Center online course](https://www.ipspace.net/Building_Next-Generation_Data_Center).

@@ -41,7 +41,7 @@ As I wrote many times, it's the right architecture, and all scalable solutions (
 -   [Virtual networks: the Skype analogy](/2012/05/virtual-networks-skype-analogy/);
 -   [Smart fabrics versus overlay virtual networks](/2013/07/smart-fabrics-versus-overlay-virtual/).
 
-[ipSpace.net subscribers](https://www.ipspace.net/Subscription) can find more details in [*Networking in Private and Public Clouds*](https://www.ipspace.net/Networking_in_Private_and_Public_Clouds) and [*Overlay Virtual Networking*](https://www.ipspace.net/Overlay_Virtual_Networking) webinars.
+You’ll find more details in [*Networking in Private and Public Clouds*](https://www.ipspace.net/Networking_in_Private_and_Public_Clouds) and [*Overlay Virtual Networking*](https://www.ipspace.net/Overlay_Virtual_Networking) webinars.
 
 > Would this not affect the performance of the hardware Nics on those servers?
 

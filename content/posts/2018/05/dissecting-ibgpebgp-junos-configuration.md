@@ -73,7 +73,7 @@ What you should really ask yourself though is: Why the \*\*\*\* are we discussin
 
 ### Master EVPN and Data Center Fabrics
 
-You can use these ipSpace.net webinars (all of them available with [standard ipSpace.net subscription](http://www.ipspace.net/Subscription)) to learn more about EVPN and data center fabrics:
+You can use these ipSpace.net webinars to learn more about EVPN and data center fabrics:
 
 -   [EVPN Technical Deep Dive](http://www.ipspace.net/EVPN_Technical_Deep_Dive) will tell you all you need to know about EVPN technology;
 -   [Leaf-and-Spine Fabric Architectures](http://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) describes typical fabric designs, including using EVPN to build mixed L2+L3 fabrics;

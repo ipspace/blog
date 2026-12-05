@@ -76,4 +76,4 @@ Yet again, it's CPU cycles and memory consumption. In an NSSA area, every ABR ha
 
 **To recap**: OSPF external routes were designed the way they were because OSPF had to minimize memory utilization while supporting a large number of external routes.
 
-Loved this detour into ancient history? You'll find more of them in _[How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work)_ webinar (approximately half of it is available with [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free)).
+Loved this detour into ancient history? You'll find more of them in _[How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work)_ webinar.

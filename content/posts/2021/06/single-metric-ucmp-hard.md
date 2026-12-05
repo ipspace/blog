@@ -41,4 +41,4 @@ Do we have a set of routing protocols that could do all that? Of course, one of 
 
 ### More to Explore
 
-Interested in challenging networking fundamentals like what we discussed in this blog post? You might find the [How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work) webinar interesting (and parts of it are available with [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free)).
+Interested in challenging networking fundamentals like what we discussed in this blog post? You might find the [How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work) webinar interesting.

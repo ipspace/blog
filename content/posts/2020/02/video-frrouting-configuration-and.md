@@ -14,6 +14,3 @@ After introducing FRRouting architecture, [Donald Sharp](https://www.ipspace.net
 [Watch the video](https://my.ipspace.net/bin/get/FRR/3%20-%20Configuration%20and%20Performance%20Optimizations.mp4?doccode=FRR)
 {{</jump>}}
 
-{{<note free>}}
-You need any [ipSpace subscription](https://www.ipspace.net/Subscription/), including [Free Subscription](https://www.ipspace.net/Subscription/Free), to watch the video.
-{{</note>}}

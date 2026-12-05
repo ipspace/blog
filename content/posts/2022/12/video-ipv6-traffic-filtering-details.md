@@ -12,4 +12,3 @@ Did you like the [traffic filtering in the age of IPv6](/2022/10/video-ipv6-traf
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/IPv6Sec/E4.2%20-%20Traffic%20Filtering%20Details.mp4?doccode=IPv6Sec){{</jump>}}
 
-{{<note info >}}You need [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free) to watch the video.{{</note>}}

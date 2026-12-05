@@ -32,4 +32,4 @@ In properly configured networks, asymmetric MTUs wouldn’t matter; combined wit
 
 To learn more about MTU path discovery and related problems, read the [Never-Ending Story of IP Fragmentation](/kb/Internet/PMTUD/).
 
-You’ll find in-depth description of MPLS/VPN technology and enterprise network deployment hints in our [Enterprise MPLS/VPN Deployment](https://www.ipspace.net/EntMPLS). For more VPN webinars, check our [VPN webinar roadmap](https://www.ipspace.net/Roadmap/VPN_webinars). You get access to all those webinars when you buy the [yearly subscription](https://www.ipspace.net/Subscription).
+You’ll find in-depth description of MPLS/VPN technology and enterprise network deployment hints in our [Enterprise MPLS/VPN Deployment](https://www.ipspace.net/EntMPLS). For more VPN webinars, check our [VPN webinar roadmap](https://www.ipspace.net/Roadmap/VPN_webinars).

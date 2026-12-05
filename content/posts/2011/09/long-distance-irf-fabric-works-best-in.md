@@ -49,7 +49,7 @@ Isn't that great -- not only have you lost the inter-DC link, you've lost one of
 
 ### What Are the Alternatives?
 
-As I've explained in the [Data Center Interconnects](https://www.ipspace.net/DCI) webinar (available as [recording](https://www.ipspace.net/Recordings?code=DCI) or part of the [yearly subscription](https://www.ipspace.net/Subscription) or [Data Center Trilogy](https://www.ipspace.net/Data_Center_trilogy)), there are at least two sensible alternatives if you really want to implement layer-2 DCI and have multiple parallel layer-1 links (otherwise IRF wouldn't work either)
+As I've explained in the [Data Center Interconnects](https://www.ipspace.net/DCI) webinar, there are at least two sensible alternatives if you really want to implement layer-2 DCI and have multiple parallel layer-1 links (otherwise IRF wouldn't work either)
 
 **Bundle multiple links in a port channel between two switches.** If you're not concerned about device redundancy (remember: you can merge no more than two high-end switches in an IRF fabric), use port channel between the two DCI switches.
 

@@ -12,8 +12,5 @@ Did you know most chassis switches look like leaf-and-spine fabrics[^FC] from th
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/DCFabric/AS4%20-%20Chassis%20Architectures.mp4?doccode=DCFabric){{</jump>}}
 
-{{<note free>}}
-You'll need [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free) to watch the video.
-{{</note>}}
 <!--more-->
 [^FC]: Ignoring whether they use cell- or frame-based fabrics and all the *virtual output queue* details.

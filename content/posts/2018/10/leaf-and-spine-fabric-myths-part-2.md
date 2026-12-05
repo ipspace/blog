@@ -43,4 +43,4 @@ As far as I can see, you have (approximately) four options when selecting the un
 -   You use EBGP because you trust your \$vendor;
 -   You figure out how data center fabrics really work (if you do them right, they are nothing more than simple IP networks), and then use the routing and switching knowledge you already have to design them.
 
-If you decide to take the red pill (last option), you might find the [Leaf-and-Spine Fabric Architectures](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) and [EVPN Technical Deep Dive](https://www.ipspace.net/EVPN_Technical_Deep_Dive) webinars useful. They are both part of [Standard ipSpace.net subscription](https://www.ipspace.net/Subscription).
+If you decide to take the red pill (last option), you might find the [Leaf-and-Spine Fabric Architectures](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) and [EVPN Technical Deep Dive](https://www.ipspace.net/EVPN_Technical_Deep_Dive) webinars useful.

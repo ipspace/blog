@@ -50,4 +50,3 @@ I expect to hear a lot about the ["wonderful" idea of moving running VMs 100 mse
 -   [VMware Networking Technical Deep Dive](http://www.ipspace.net/VMware_Networking_Deep_Dive)
 -   [Data Center Interconnects](http://www.ipspace.net/Data_Center_Interconnects)
 -   [Data Center](http://www.ipspace.net/Roadmap/Data_center_webinars) and [Virtualization](http://www.ipspace.net/Roadmap/Virtualization_webinars) webinars
--   [ipSpace.net Subscriptions](https://www.ipspace.net/Subscription)

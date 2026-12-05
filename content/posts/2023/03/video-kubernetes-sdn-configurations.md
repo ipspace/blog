@@ -12,4 +12,4 @@ It's time for another Kubernetes video. After
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/Kubernetes/2.2%20-%20Sample%20Kubernetes%20SDN%20Configurations.mp4?doccode=Kubernetes){{</jump>}}
 
-{{<note free>}}Parts of [Kubernetes Networking Deep Dive](https://www.ipspace.net/Kubernetes_Networking_Deep_Dive) webinar (including this video) are available with [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free).{{</note>}}
+{{<note free>}}The video is part of the [Kubernetes Networking Deep Dive](https://www.ipspace.net/Kubernetes_Networking_Deep_Dive) webinar.{{</note>}}

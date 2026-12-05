@@ -15,6 +15,3 @@ After a [brief overview of FRRouting suite](/2019/12/video-frrouting-overview/) 
 [Watch the video](https://my.ipspace.net/bin/get/FRR/2%20-%20FRRouting%20Architecture.mp4?doccode=FRR)
 {{</jump>}}
 
-{{<note free>}}
-You need [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free) to watch the video.
-{{</note>}}

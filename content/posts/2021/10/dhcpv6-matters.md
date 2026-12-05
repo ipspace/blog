@@ -38,7 +38,7 @@ Here's another workaround: [use targeted Router Advertisement messages to give e
 
 You know there are tons of [IPv6 blog posts](/tag/ipv6/) and [webinars](https://www.ipspace.net/IPv6) on ipSpace.net. This time I want to point out the _[Layer-2 Security Challenges](https://my.ipspace.net/bin/get/IPv6Sec/E5.1%20-%20Layer-2%20IPv6%20Security%20Challenges.mp4?doccode=IPv6Sec)_ video by [Christopher Werny](https://www.ipspace.net/Author:Christopher_Werny). You'll find it in the [IPv6 Enterprise Security](https://my.ipspace.net/bin/list?id=IPv6Sec#ENTERPRISE) part of [IPv6 security webinar](https://www.ipspace.net/IPv6_security). 
 
-You might also watch the slightly older *[Source Address Validation Improvement](https://my.ipspace.net/bin/get/IPv6Sec/D4%20-%20Source%20Address%20Validation%20Improvement.mp4?doccode=IPv6Sec)* video by [Eric Vyncke](https://www.ipspace.net/Author:Eric_Vyncke). Both videos are available with [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free).
+You might also watch the slightly older *[Source Address Validation Improvement](https://my.ipspace.net/bin/get/IPv6Sec/D4%20-%20Source%20Address%20Validation%20Improvement.mp4?doccode=IPv6Sec)* video by [Eric Vyncke](https://www.ipspace.net/Author:Eric_Vyncke).
 
 [^1]: PPPoE session or [PDP context](https://en.wikipedia.org/wiki/GPRS_core_network#PDP_context)
 

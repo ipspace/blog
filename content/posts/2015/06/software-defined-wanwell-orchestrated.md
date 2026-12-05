@@ -66,7 +66,7 @@ The architecture of most SD-WAN products is thus much cleaner and easier to conf
 
 * [Software-Defined WAN (SD-WAN) Overview](https://www.ipspace.net/SD-WAN_Overview) webinar ([free](https://www.ipspace.net/Subscription/Free)) describes the basics of SD-WAN and typical SD-WAN components and architectures.
 * [Cisco SD-WAN Foundations and Design Aspects](https://www.ipspace.net/Cisco_SD-WAN_Foundations_and_Design_Aspects) webinar ([free](https://www.ipspace.net/Subscription/Free)) describes Cisco's SD-WAN solution (formerly known as Viptela)
-* You'll find my [grumpy take on SD-WAN](https://my.ipspace.net/bin/list?id=SDNUseCases#WAN) in the [SDN Use Cases](http://www.ipspace.net/SDNUseCases) webinar ([subscriber-only](https://www.ipspace.net/Subscription)).
+* You'll find my [grumpy take on SD-WAN](https://my.ipspace.net/bin/list?id=SDNUseCases#WAN) in the [SDN Use Cases](http://www.ipspace.net/SDNUseCases) webinar.
 
 ### About the Title
 

@@ -12,4 +12,3 @@ After discussing the [basics of IPv6 security](/2020/03/video-ipv6-security-over
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/IPv6Sec/E2%20-%20IPv6%20Trust%20Model.mp4?doccode=IPv6Sec){{</jump>}}
 
-{{<note info >}}You need [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free) to watch the video.{{</note>}}

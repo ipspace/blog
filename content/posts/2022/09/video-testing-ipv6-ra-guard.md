@@ -12,4 +12,3 @@ After discussing [rogue IPv6 RA challenges](/2022/06/video-rogue-ra-challenges/)
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/IPv6Sec/E5.4%20-%20Testing%20RA%20Guard%20Implementations.mp4?doccode=IPv6Sec){{</jump>}}
 
-{{<note info >}}You need [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free) to watch the video.{{</note>}}

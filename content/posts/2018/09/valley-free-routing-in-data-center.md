@@ -40,4 +40,4 @@ In larger fabrics you’d probably want to use four spine switches, and you need
 
 **Takeaway [recipe](/2011/08/road-to-complex-designs-is-paved-with/):** If you have two spine switches, use OSPF or IS-IS (instead of turning BGP into RIP). If you have more than two spine switches and you think you need BGP as the underlay routing protocol, use the same AS number on all spines to get valley-free routing.
 
-ipSpace.net subscribers can find way more details in [Leaf-and-Spine Fabrics webinar](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures); if you want to add interactive discussions and mentoring to your learning process, go for the [Building Next-Generation Data Centers](https://www.ipspace.net/Building_Next-Generation_Data_Center) online course.
+You’ll find way more details in [Leaf-and-Spine Fabrics webinar](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures); if you want to add interactive discussions and mentoring to your learning process, go for the [Building Next-Generation Data Centers](https://www.ipspace.net/Building_Next-Generation_Data_Center) online course.

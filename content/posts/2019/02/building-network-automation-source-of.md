@@ -32,4 +32,4 @@ In case you want to know more:
 -   We talked about dynamic Ansible inventory in [Putting It All Together](https://my.ipspace.net/bin/list?id=NetAutSol&module=6) module of Building Network Automation Solutions online course;
 -   In the same online course I did a [thorough overview of data models and data stores](https://my.ipspace.net/bin/list?id=NetAutSol&module=3#M3S1) (covering everything from text files to IPAM systems and relational databases).
 
-You can get access to the ipSpace.net webinars with [Standard ipSpace.net Subscription](https://www.ipspace.net/Subscription) and access to the network automation online course with [Expert Subscription](https://www.ipspace.net/Subscription/Individual).
+

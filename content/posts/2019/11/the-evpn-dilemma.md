@@ -73,7 +73,7 @@ Yet again, I'm not saying that EVPN is a flawed technology or that you wouldn't 
 
 ### More Information
 
-You might find these webinars (part of [ipSpace.net subscription](https://www.ipspace.net/Subscription/)) useful if you want to master the technologies I mentioned in this blog post:
+You might find these webinars useful if you want to master the technologies I mentioned in this blog post:
 
 -   [Data Center Infrastructure for Networking Engineers](https://www.ipspace.net/Data_Center_Infrastructure_for_Networking_Engineers)
 -   [EVPN Technical Deep Dive](https://www.ipspace.net/EVPN_Technical_Deep_Dive)

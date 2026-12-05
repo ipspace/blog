@@ -13,4 +13,3 @@ The last [Fallacy of Distributed Computing](https://en.wikipedia.org/wiki/Fallac
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/Net101/F2.6%20-%20Networks%20Are%20%28Not%29%20Homogenous.mp4?doccode=Net101){{</jump>}}
 
-{{<note free>}}You need [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free) to watch the video.{{</note>}}

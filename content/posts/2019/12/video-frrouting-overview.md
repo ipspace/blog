@@ -17,6 +17,3 @@ As always, he started with an [overview of what FRRouting is](https://my.ipspace
 [Watch the video](https://my.ipspace.net/bin/get/FRR/1%20-%20FRRouting%20Overview.mp4?doccode=FRR)
 {{</jump>}}
 
-{{<note free>}}
-You need [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free) to watch the video.
-{{</note>}}

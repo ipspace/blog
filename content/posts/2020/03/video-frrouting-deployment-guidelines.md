@@ -14,6 +14,3 @@ After describing the FRRouting architecture, as well as recent performance optim
 [Watch the video](https://my.ipspace.net/bin/get/FRR/7%20-%20Start%20using%20FRR.mp4?doccode=FRR)
 {{</jump>}}
 
-{{<note free>}}
-You need [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free) to watch the video.
-{{</note>}}
