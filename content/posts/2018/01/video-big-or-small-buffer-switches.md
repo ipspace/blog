@@ -16,4 +16,3 @@ After [describing the basics of internal data center switch architectures](/2017
 [Watch the video](https://my.ipspace.net/bin/get/xBuffers/B2%20-%20Small%20Buffer%20or%20Big%20Buffer%20Switches.mp4?doccode=xBuffers)
 {{</jump>}}
 
-{{<note free>}}You'll need at least the [free ipSpace.net](http://www.ipspace.net/Subscription/Free) subscription to watch the video.{{</note>}}

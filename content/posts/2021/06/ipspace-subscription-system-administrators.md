@@ -25,4 +25,3 @@ Going to cloud? Start with [Introduction to Cloud Computing](https://www.ipspace
 
 IPv6? There’s [plenty of material there](https://www.ipspace.net/IPv6), from getting started to transition technologies. Finally, you might want to [learn a bit of math](https://www.ipspace.net/Fundamentals): graph theory, reliability theory, queueing, and related algorithms.
 
-Heard enough? All that is [just a few clicks](https://www.ipspace.net/Subscription/Individual) (and a credit card) away.

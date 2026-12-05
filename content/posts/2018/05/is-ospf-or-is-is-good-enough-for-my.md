@@ -60,7 +60,7 @@ Is that good enough? It definitely is for [most enterprises](/2017/11/bgp-as-bet
 
 ### Why Is Everyone So Focused on BGP Then?
 
-Dinesh Dutt outlined a few technical reasons why you might consider replacing OSPF or IS-IS with BGP in his part of the [Layer-3 Fabrics](https://my.ipspace.net/bin/list?id=Clos#L3_SINGLE) section of leaf-and-spine fabrics webinar (you need at least [free ipSpace.net subscription](http://www.ipspace.net/Subscription/Free) to watch those videos).
+Dinesh Dutt outlined a few technical reasons why you might consider replacing OSPF or IS-IS with BGP in his part of the [Layer-3 Fabrics](https://my.ipspace.net/bin/list?id=Clos#L3_SINGLE) section of leaf-and-spine fabrics webinar.
 
 Here are a few more cynical ones:
 

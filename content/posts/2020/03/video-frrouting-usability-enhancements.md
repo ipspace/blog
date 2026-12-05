@@ -14,6 +14,3 @@ After covering [configuration and performance optimizations introduced in recent
 [Watch the video](https://my.ipspace.net/bin/get/FRR/4%20-%20Usability%20Enhancements.mp4?doccode=FRR)
 {{</jump>}}
 
-{{<note free>}}
-You need [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free) to watch the video.
-{{</note>}}

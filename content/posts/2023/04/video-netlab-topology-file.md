@@ -14,4 +14,3 @@ As always, use the video only as a starting point. For more details, read the [_
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/NetTools/N4%20-%20netlab%20Topology%20File.mp4?doccode=NetTools){{</jump>}}
 
-{{<note free>}}You need [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free) to watch the video and [Standard ipSpace.net Subscription](https://www.ipspace.net/Subscription) to watch the rest of the webinar.{{</note>}}

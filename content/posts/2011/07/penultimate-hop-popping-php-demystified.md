@@ -135,4 +135,4 @@ A directly connected subnet could also be considered a summary route for a bunch
 
 You’ll find in-depth description of MPLS/VPN technology and enterprise network deployment hints in [Enterprise MPLS/VPN Deployment](https://www.ipspace.net/EntMPLS) webinar.
 
-For more VPN webinars, check the [VPN webinar roadmap](https://www.ipspace.net/Roadmap/VPN_webinars). You get access to all those webinars when you buy the [yearly subscription](https://www.ipspace.net/Subscription).
+For more VPN webinars, check the [VPN webinar roadmap](https://www.ipspace.net/Roadmap/VPN_webinars).

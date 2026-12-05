@@ -11,4 +11,4 @@ After [describing the Kubernetes architecture](/2022/01/video-kubernetes-archite
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/Kubernetes/1.4%20-%20Kubernetes%20Networking%20Model.mp4?doccode=Kubernetes){{</jump>}}
 
-{{<note free>}}Parts of [Kubernetes Networking Deep Dive](https://www.ipspace.net/Kubernetes_Networking_Deep_Dive) webinar (including this video) are available with [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free).{{</note>}}
+{{<note free>}}The video is part of the [Kubernetes Networking Deep Dive](https://www.ipspace.net/Kubernetes_Networking_Deep_Dive) webinar.{{</note>}}

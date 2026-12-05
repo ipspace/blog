@@ -3,7 +3,7 @@ title: New Ansible for Networking Engineers Content
 date: 2020-11-02 17:28:00
 tags: [ Ansible, automation ]
 ---
-When restructuring our [online courses](https://www.ipspace.net/Courses) we decided to make the video content that was previously part of Ansible online course available with [Standard ipSpace.net Subscription](https://www.ipspace.net/Subscription/). 
+When restructuring our [online courses](https://www.ipspace.net/Courses) we decided to make the video content that was previously part of Ansible online course. 
 
 If you haven’t enrolled into our [automation online course](https://www.ipspace.net/Building_Network_Automation_Solutions) (which always included the extra bits) you’ll find the following additional content in our [Ansible for Networking Engineers](https://my.ipspace.net/bin/list?id=Ansible) webinar:
 <!--more-->
@@ -15,4 +15,3 @@ If you haven’t enrolled into our [automation online course](https://www.ipspac
 
 We also added new material explaining [Ansible inventory and variables in more details](https://my.ipspace.net/bin/list?id=Ansible#ANSIBLE_DD), including YAML-formatted inventories, fact caching, and a deep dive into Ansible special (and magic) variables… and I couldn’t resist updating the introductory videos &#x1F601;
 
-{{<note>}}We made no other changes automation course content - you can access it after registering for course, or when choosing the course as part of your Expert subscription.{{</note>}}

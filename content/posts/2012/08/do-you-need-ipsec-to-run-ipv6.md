@@ -28,4 +28,3 @@ No. For example, [IP Base technology package on ISR G2 includes IPv6 support](ht
 
 * To get an overview of IPv6 deployment requirements, watch the [*Enterprise IPv6 -- the first steps*](http://www.ipspace.net/Enterprise_IPv6_-_the_First_Steps) webinar or its [*service provider equivalent*](http://www.ipspace.net/Service_Provider_IPv6_Introduction). 
 * You'll find IPv6 network design and deployment guidelines in the [*Building Large IPv6 Service Provider Networks*](https://www.ipspace.net/Building_Large_IPv6_Service_Provider_Networks) webinar.
-* All three webinars are included in the [yearly subscription](http://www.ipspace.net/Subscription).

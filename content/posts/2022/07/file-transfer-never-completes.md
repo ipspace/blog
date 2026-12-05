@@ -25,7 +25,7 @@ Encryption would probably work equally well, as would [NRZI encoding](https://en
 
 ### More to Explore
 
-Why don't you check out _[How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work)_ webinar -- you can watch [numerous videos](https://my.ipspace.net/bin/list?id=Net101) in that webinar with [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free).
+Why don't you check out _[How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work)_ webinar -- you can watch [numerous videos](https://my.ipspace.net/bin/list?id=Net101) in that webinar.
 
 [^BB]: Some creative modem manufacturers managed to push up to 1 Mbps over a telephone circuit that was supposed to be able to carry 28 kbps, relying on the fact that there was a pair of physical wires (thus _baseband_) between the modems. These tricks worked best when the stars were properly aligned.
 

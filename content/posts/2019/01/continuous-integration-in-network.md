@@ -44,4 +44,4 @@ Want to know more about using CI testing in network automation?
 -   [Gabriele Gerbino](https://www.ipspace.net/Building_Network_Automation_Solutions#GG18) described how you can [build a test harness using virtual network devices](https://my.ipspace.net/bin/list?id=xNetAut183#PIPELINE) in autumn 2018 automation course;
 -   A large enterprise [implemented CI/CD pipeline to deploy changes to firewall rules](/2019/01/firewall-ruleset-automation-with-ci/);
 
-[Guest speaker presentations](https://my.ipspace.net/bin/list?id=NetAutSol) from the [network automation course](https://www.ipspace.net/Building_Network_Automation_Solutions) are accessible to course attendees and ipSpace.net subscribers with [Expert Subscription](https://www.ipspace.net/Subscription/Individual) who chose the automation course as part of their subscription package.
+[Guest speaker presentations](https://my.ipspace.net/bin/list?id=NetAutSol) from the [network automation course](https://www.ipspace.net/Building_Network_Automation_Solutions) are accessible to course attendees.

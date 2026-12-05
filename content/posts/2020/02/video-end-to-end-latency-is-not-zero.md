@@ -16,6 +16,3 @@ After the "shocking" revelation that [a network can never be totally reliable](/
 [Watch the video](https://my.ipspace.net/bin/get/Net101/F2.2%20-%20Latency%20Is%20%28Not%29%20Zero.mp4?doccode=Net101)
 {{</jump>}}
 
-{{<note free>}}
-You need [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free) to watch the video and the [Standard ipSpace.net Subscription](https://www.ipspace.net/Subscription/) to register for upcoming live sessions.
-{{</note>}}

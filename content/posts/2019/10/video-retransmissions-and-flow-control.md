@@ -13,7 +13,6 @@ networking-fundamentals_tag: v_c
 
 Where should we put those modules? As always, the correct answer is *it depends*, in this particular case, on transmission reliability, latency, and bandwidth cost. You'll find more details in the [Retransmissions and Flow Control](https://my.ipspace.net/bin/get/Net101/L2.2%20-%20Retransmissions%20and%20Flow%20Control.mp4?doccode=Net101) part of [How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work) webinar.
 
-{{<note free>}}You need [free ipSpace.net subscription](https://www.ipspace.net/Subscription/Free) to watch the video, or a [paid ipSpace.net subscription](https://www.ipspace.net/Subscription/) to watch the whole webinar.{{</note>}}
 
 {{<jump>}}
 [Watch the video](https://my.ipspace.net/bin/get/Net101/L2.2%20-%20Retransmissions%20and%20Flow%20Control.mp4?doccode=Net101)

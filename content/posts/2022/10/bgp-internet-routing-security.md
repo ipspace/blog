@@ -9,4 +9,4 @@ Even better, that conference would have been my first on-site presentation since
 <!--more-->
 I'll work with the wonderful conference organizers to have an online event for those attendees that might be interested in this topic. I also plan to add tons of details -- the slot in the conference agenda is 45 minutes long, and you know I can always spend an hour or two on any interesting-enough topic -- and have a [live webinar session](https://www.ipspace.net/Internet_Routing_Security) sometime during the winter.
 
-The [slides for the conference talk](https://my.ipspace.net/bin/list?id=BGPSec) are already online (available with [standard subscription](https://www.ipspace.net/Subscription/Individual)) -- you could review the slide deck and tell me which of the topics mentioned in it you find most interesting and what additional details you'd like to see.
+The [slides for the conference talk](https://my.ipspace.net/bin/list?id=BGPSec) are already online -- you could review the slide deck and tell me which of the topics mentioned in it you find most interesting and what additional details you'd like to see.

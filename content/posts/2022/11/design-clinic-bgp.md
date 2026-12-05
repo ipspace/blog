@@ -10,4 +10,4 @@ The [ipSpace.net Design Clinic](https://designclinic.ipspace.net/) has been runn
 * [Secure BGP Configuration on Customer Routers](https://designclinic.ipspace.net/topic/securing-customer-bgp-setup/)
 * [Enterprise WAN Routing Design](https://designclinic.ipspace.net/topic/enterprise-wan-routing/)
 
-All the Design Clinic discussions are available with [Standard or Expert ipSpace.net Subscription](https://www.ipspace.net/Subscription/), and anyone can [submit new design/discussion challenges](https://designclinic.ipspace.net/pages/submit/).
+Anyone can [submit new design/discussion challenges](https://designclinic.ipspace.net/pages/submit/).

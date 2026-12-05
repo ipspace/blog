@@ -27,7 +27,7 @@ The rate of content delivery will slow down after that. Expect one or two live s
 
 However, you might decide not to renew your subscription if it expires in the following months.
 
-On a totally unrelated topic, it's [almost exactly 10 years since I launched the ipSpace.net subscription](/2010/12/yearly-subscription-to-my-webinars/).
+On a totally unrelated topic, it's almost exactly 10 years since I launched the ipSpace.net subscription.
 
 **What will happen to online courses?** There will be no change for existing course attendees. I will keep supporting you in your studies and review hands-on assignments... but it might take a bit longer than usual.
 

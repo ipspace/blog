@@ -42,7 +42,7 @@ As Russ White loves to say, _if you haven’t found the tradeoffs, you haven’t
 
 ### More Information
 
-If you're interested in this topic, you might want to watch these webinars (all of them part of [Standard ipSpace.net subscription](https://www.ipspace.net/Subscription/)):
+If you're interested in this topic, you might want to watch these webinars:
 
 * [Overlay Virtual Networking](https://www.ipspace.net/Overlay_Virtual_Networking)
 * [VXLAN Technical Deep Dive](https://www.ipspace.net/VXLAN_Technical_Deep_Dive)

@@ -5,7 +5,7 @@ date: "2019-04-11T08:15:00.000+02:00"
 tags: [ Ansible ]
 ---
 
-<p>A long while ago I published a sample Ansible/NAPALM/Jinja2 solution that would <a href="https://github.com/ipspace/ansible-examples/tree/master/LLDP-to-Graph">take LLDP information and turn it into a network diagram</a> (<a href="https://my.ipspace.net/bin/list?id=AnsibleOC#SAMPLES">I described its details in a short video</a> that’s accessible to anyone attending our <a href="https://www.ipspace.net/Building_Network_Automation_Solutions">network automation course</a> or having an <a href="https://www.ipspace.net/Subscription/Individual">Expert subscription</a>).</p>
+<p>A long while ago I published a sample Ansible/NAPALM/Jinja2 solution that would <a href="https://github.com/ipspace/ansible-examples/tree/master/LLDP-to-Graph">take LLDP information and turn it into a network diagram</a>.</p>
 <p>The trickiest part of that solution was detection of bidirectional links:<!--more--></p>
 <ul class="ListParagraph"><li>If node A has node B as its LLDP neighbor <strong>and </strong>node B has node A as its LLDP neighbor then there should be only one link in the network diagram, not two of them;</li>
 <li>If node A has node B as its LLDP neighbor but we have no idea what node B is, then we’re dealing with an external link and should add it to the network diagram (together with node B).</li>

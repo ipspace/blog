@@ -12,4 +12,3 @@ In September 2023, [Javier Antich](https://www.ipspace.net/Author:Javier_Antich)
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/AI/L1%20-%20Language%20Models%20in%20AI%20Landscape.mp4?doccode=AI){{</jump>}}
 
-{{<note free>}}You need [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free) to access this webinar.{{</note>}}

@@ -18,4 +18,3 @@ The [next video](https://my.ipspace.net/bin/get/NetTools/N3%20-%20Getting%20Star
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/NetTools/N3%20-%20Getting%20Started%20with%20netlab.mp4?doccode=NetTools){{</jump>}}
 
-{{<note free>}}You need [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free) to watch the video and [Standard ipSpace.net Subscription](https://www.ipspace.net/Subscription) to watch the rest of the webinar.{{</note>}}

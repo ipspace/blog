@@ -31,4 +31,4 @@ IPv6 Prefix Guard is a layer-2 feature. You should use uRPF check on layer-3 int
 
 ### Related Webinars
 
-You'll find more about IPv6 first-hop security requirements and features in the [IPv6 Security](http://www.ipspace.net/IPv6_security) webinar (also available as part of the [yearly subscription](http://www.ipspace.net/Subscription)). In that webinar, Eric Vyncke described individual Cisco IOS security features. The videos of his presentation are freely available.
+You'll find more about IPv6 first-hop security requirements and features in the [IPv6 Security](http://www.ipspace.net/IPv6_security) webinar. In that webinar, Eric Vyncke described individual Cisco IOS security features. The videos of his presentation are freely available.

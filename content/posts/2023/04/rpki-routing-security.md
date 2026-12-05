@@ -36,7 +36,7 @@ There’s no “green day” BGP will suddenly become completely secure, there a
 
 ### Want to Learn More
 
-* I covered [network security fallacies](https://my.ipspace.net/bin/list?id=Net101#NETSEC), including Internet routing security, in [How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work) webinar. Eventually, you'll be able to view those videos with [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free).
+* I covered [network security fallacies](https://my.ipspace.net/bin/list?id=Net101#NETSEC), including Internet routing security, in [How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work) webinar.
 * You'll find more details in the [Internet Routing Security](https://www.ipspace.net/Internet_Routing_Security) webinar.
 
 ### Revision History

@@ -15,4 +15,3 @@ As it was almost a decade since we did the original webinar, Christopher started
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/IPv6Sec/E1%20-%20IPv6%20Security%20Overview.mp4?doccode=IPv6Sec){{</jump>}}
 
-{{<note info >}}You need [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free) to watch the video.{{</note>}}

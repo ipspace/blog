@@ -14,7 +14,6 @@ I'll be talking about Internet routing security at the [Deep conference](https:/
 
 **Note:** you'll find more [Network Security Fallacies videos](https://my.ipspace.net/bin/list?id=Net101#NETSEC) in the [How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work) webinar.
 
-{{<note free>}}You need at least [free ipSpace.net subscription](https://www.ipspace.net/Subscription/Free) to watch videos in this webinar.{{</note>}}
 <!--more-->
 
 [^BOAS]: ... which is a bit of a shame; the weather is lovely, and it would be nice to have a beer.

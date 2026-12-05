@@ -11,4 +11,4 @@ Yesterday I [mentioned](/2022/01/mtu-virtual-devices/) *the giant glob of comple
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/Kubernetes/1.3%20-%20Kubernetes%20Architecture.mp4?doccode=Kubernetes){{</jump>}}
 
-{{<note free>}}Parts of _[Kubernetes Networking Deep Dive](https://www.ipspace.net/Kubernetes_Networking_Deep_Dive)_ webinar (including this video) are available with [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free).{{</note>}}
+{{<note free>}}The video is part of the _[Kubernetes Networking Deep Dive](https://www.ipspace.net/Kubernetes_Networking_Deep_Dive)_ webinar.{{</note>}}

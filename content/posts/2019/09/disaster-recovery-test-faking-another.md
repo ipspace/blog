@@ -55,4 +55,4 @@ I asked Daniel Dib for his opinion on the topic. Here's what he sent me:
 
 ### More Information
 
-The webinars covering the [sane and less-sane ways of building active-active and disaster recovery data centers](https://www.ipspace.net/Designing_Active-Active_and_Disaster_Recovery_Data_Centers) and [all recent variants of data center interconnects](https://www.ipspace.net/Designing_Active-Active_and_Disaster_Recovery_Data_Centers) are available with [standard ipSpace.net subscription](https://www.ipspace.net/Subscription).
+I covered the [sane and less-sane ways of building active-active and disaster recovery data centers](https://www.ipspace.net/Designing_Active-Active_and_Disaster_Recovery_Data_Centers) and [all recent variants of data center interconnects](https://www.ipspace.net/Designing_Active-Active_and_Disaster_Recovery_Data_Centers) in ipSpace.net webinars.

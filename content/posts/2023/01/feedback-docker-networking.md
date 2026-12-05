@@ -7,4 +7,4 @@ While the pundits keeps telling me Docker is dead (looking at its documentation 
 
 > You can scroll over internet pages as long as you can, you will rarely find this kind of specialized knowledge. This is the next level in term of knowledge about Docker.
 
-If you belong to the "_Kubernetes will rule the world_" camp, we have you covered as well: Stuart Charlton created a phenomenal _[Kubernetes Networking Deep Dive](https://www.ipspace.net/Kubernetes_Networking_Deep_Dive)_ webinar (approximately half of it is already accessible with [free subscription](https://www.ipspace.net/Subscription/Free)).
+If you belong to the "_Kubernetes will rule the world_" camp, we have you covered as well: Stuart Charlton created a phenomenal _[Kubernetes Networking Deep Dive](https://www.ipspace.net/Kubernetes_Networking_Deep_Dive)_ webinar.

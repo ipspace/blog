@@ -17,4 +17,4 @@ As always, no good deed goes unpunished - "creative" individuals trying to [forc
 [Watch the video](https://my.ipspace.net/bin/get/Net101/L2.5%20-%20Breaking%20the%20End-to-End%20Principle.mp4?doccode=Net101)
 {{</jump>}}
 
-{{<note free>}}You need [free ipSpace.net subscription](https://www.ipspace.net/Subscription/Free) to watch the video, or a [paid ipSpace.net subscription](https://www.ipspace.net/Subscription/) to watch the whole [How Networks Really Work](https://my.ipspace.net/bin/list?id=Net101) webinar.{{</note>}}
+{{<note free>}}The video is part of the [How Networks Really Work](https://my.ipspace.net/bin/list?id=Net101) webinar.{{</note>}}

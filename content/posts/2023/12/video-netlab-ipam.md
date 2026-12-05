@@ -14,4 +14,3 @@ For an overview of _netlab_ IPAM, watch the [netlab address management](https://
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/NetTools/N5%20-%20netlab%20Address%20Management.mp4?doccode=NetTools){{</jump>}}
 
-{{<note free>}}You need [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free) to watch the video and [Standard ipSpace.net Subscription](https://www.ipspace.net/Subscription) to watch the rest of the webinar.{{</note>}}

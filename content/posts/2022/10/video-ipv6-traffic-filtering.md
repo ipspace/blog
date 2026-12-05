@@ -12,4 +12,3 @@ video_tag: ipv6sec
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/IPv6Sec/E4.1%20-%20Traffic%20Filtering%20in%20the%20Age%20of%20IPv6.mp4?doccode=IPv6Sec){{</jump>}}
 
-{{<note info >}}You need [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free) to watch the video.{{</note>}}

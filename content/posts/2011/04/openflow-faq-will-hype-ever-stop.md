@@ -40,7 +40,7 @@ But wait... OpenFlow has no provision for IPv6 at all[^OFv6]. Maybe Network Worl
 
 ### Prefer Facts over Fiction?
 
-You'll get a hefty dose of real-life facts and skepticism [ipSpace.net SDN webinars](https://www.ipspace.net/SDN) (available with [standard subscription](https://www.ipspace.net/Subscription)).
+You'll get a hefty dose of real-life facts and skepticism [ipSpace.net SDN webinars](https://www.ipspace.net/SDN).
 
 ### Revision History
 

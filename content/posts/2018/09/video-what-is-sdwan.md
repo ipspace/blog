@@ -13,4 +13,3 @@ video_tag: sd-wan
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/SDWAN/1%20-%20What%20Is%20SDWAN.mp4){{</jump>}}
 
-{{<note free>}}You need at least [free ipSpace.net subscription](https://www.ipspace.net/Subscription/Free) to watch his answer.{{</note>}}

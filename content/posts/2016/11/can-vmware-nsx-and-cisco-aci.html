@@ -5,7 +5,7 @@ date: "2016-11-17T09:21:00.000+01:00"
 tags: [ VXLAN,NSX,virtualization ]
 ---
 
-<p>I got a long list of <a href="http://www.ipspace.net/VXLAN_Technical_Deep_Dive">VXLAN-related</a> questions from one of my <a href="http://www.ipspace.net/Subscription">subscribers</a>. It started with an easy one:</p>
+<p>I got a long list of <a href="http://www.ipspace.net/VXLAN_Technical_Deep_Dive">VXLAN-related</a> questions from one of my subscribers. It started with an easy one:</p>
 <blockquote class="cite">Does Cisco ACI use VXLAN inside the fabric or is something else used instead of VXLAN?</blockquote>
 <p>ACI uses VXLAN but not in a way that would be (AFAIK) interoperable with any non-Cisco product. While they do use some proprietary tagging bits, the real challenge is the control plane.<!--more--></p>
 <p class="note">In APIC release 2.0 <a href="http://www.cisco.com/c/en/us/solutions/collateral/data-center-virtualization/application-centric-infrastructure/white-paper-c11-736899.html">you can run EVPN (a standard control plane) from an ACI fabric to a Nexus 7000 or ASR 1000 router</a>.</p>

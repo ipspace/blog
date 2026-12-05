@@ -48,7 +48,7 @@ Numerous solutions to these challenges have been developed in the past, includin
 * I'm positive I missed at least one intricate mechanism hidden deep inside DHCPv6 options. Your comments would be highly appreciated.
 {{</explain>}}
 
-For even more information, watch the [network addressing videos](https://my.ipspace.net/bin/list?id=Net101#ADDR) from _[How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work)_ webinar (available with [free subscription](https://www.ipspace.net/Subscription/Free)).
+For even more information, watch the [network addressing videos](https://my.ipspace.net/bin/list?id=Net101#ADDR) from _[How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work)_ webinar.
 
 ### Back to Best Practices
 

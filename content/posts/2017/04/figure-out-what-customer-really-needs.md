@@ -36,6 +36,6 @@ Want to be like that engineer? Here's one potential path to take:
 -   [vSphere 6 Networking Deep Dive](http://www.ipspace.net/VSphere_6_Networking_Deep_Dive) if you want to figure out the best way to connect VMware hosts to a data center network;
 -   [Leaf-and-Spine Fabrics](http://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) to master the intricacies of modern data center network designs;
 
-You get access to all these webinars (and over 60 more) with the [ipSpace.net subscription](http://www.ipspace.net/Subscription).
+
 
 Finally, when you're ready for the big challenge, take the [Building Next-Generation Data Center online course](http://www.ipspace.net/Building_Next-Generation_Data_Center).

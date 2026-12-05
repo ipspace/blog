@@ -16,4 +16,4 @@ In last week's update session we covered the new features AWS introduced since t
 * VPC Ingress Routing
 * Inter-region VPC peering with Transit Gateways
 
-The videos are already online; you need [Standard or Expert ipSpace.net subscription](https://www.ipspace.net/Subscription/Individual) to watch them.
+

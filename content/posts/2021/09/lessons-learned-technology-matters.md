@@ -15,4 +15,3 @@ Whenever someone is promising a [miracle solution](/2020/02/live-vmotion-into-vm
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/NetBiz/L2%20-%20Fundamentals%20Have%20Not%20Changed.mp4?doccode=NetBiz){{</jump>}}
 
-{{<note free>}}You'll need a Free ipSpace.net Subscription to watch the video.{{</note>}}

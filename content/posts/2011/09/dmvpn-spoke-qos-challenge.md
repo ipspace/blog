@@ -23,4 +23,4 @@ Short answer -- they won't. You have a mission-impossible problem (very similar 
 * DMVPN QoS issues are similar to those faced by DSL users. Read [ADSL QoS Basics](/2009/06/adsl-qos-basics/).
 * You can implement adaptive QoS with EEM, but it [won't be reacting to fast changes](/2008/12/this-is-qos-who-cares-about-real-time/) in line utilization ([here's an update](/2010/01/update-workaround-for-sluggish-cb-qos/)).
 
-DMVPN QoS is also described in the [DMVPN New Features](https://www.ipspace.net/DMVPN150) webinar. You get it as part of the [yearly subscription](https://www.ipspace.net/Subscription).
+DMVPN QoS is also described in the [DMVPN New Features](https://www.ipspace.net/DMVPN150) webinar.
