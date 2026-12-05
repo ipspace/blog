@@ -25,5 +25,3 @@ No NDA. If you're concerned about your confidential data, change the network dia
 No SOW. The service definition is clear & simple -- we'll try to solve your problem in a live  conference call, we'll spend between one and one and a half hour, and we'll refund you (actually, cancel the credit card transaction) if you're not happy with the results.
 
 **Exclusions?** Sure -- don't expect us to read book-size network designs or write extensive follow-up reports.
-
-**Next steps?** Read the [service definition](http://www.ipSpace.net/ExpertExpress), find an interesting challenge, and [get in touch](https://www.ipspace.net/Contact#Consulting).
