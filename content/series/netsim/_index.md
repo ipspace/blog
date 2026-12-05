@@ -1,5 +1,6 @@
 ---
 title: netsim-tools Has Been Renamed
+redirect: /tag/netlab/
 layout: custom
 minimal_sidebar: true
 sidebar_box: skip
