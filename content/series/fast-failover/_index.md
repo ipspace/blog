@@ -1,5 +1,6 @@
 ---
 title: Rapid Convergence After a Failure
+description: "Fast failover after a link or node failure explained, from link-failure detection to routing protocol and forwarding-table convergence."
 sidebar_box: rb
 layout: custom
 ---

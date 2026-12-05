@@ -1,5 +1,6 @@
 ---
 title: Optimizing the Size of the BGP Table
+description: "Redundant Internet connectivity without the full BGP table: accept a subset of BGP routes and generate default routes the right way."
 sidebar_box: rb
 layout: custom
 ---

@@ -1,5 +1,6 @@
 ---
 title: Site and Host Multihoming
+description: "Site and host multihoming: provider-independent addresses and BGP, NAT-based tricks for small sites, and why they don't work well with IPv6."
 layout: custom
 minimal_sidebar: true
 tags: [ high availability ]

@@ -1,5 +1,6 @@
 ---
 title: SRv6
+description: "Segment Routing over IPv6 (SRv6): a solution in search of a problem? Why it makes little sense and how it compares with SR-MPLS."
 page_title: Segment Routing over IPv6 (SRv6)
 minimal_sidebar: true
 layout: custom

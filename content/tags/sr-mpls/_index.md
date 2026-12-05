@@ -1,5 +1,6 @@
 ---
 title: SR-MPLS
+description: "Segment Routing with MPLS labels (SR-MPLS): how it improves on LDP and RSVP-TE, traffic engineering, fast failover, and implementation details."
 page_title: Segment Routing with MPLS Labels (SR-MPLS)
 minimal_sidebar: true
 layout: custom

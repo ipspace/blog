@@ -1,5 +1,6 @@
 ---
 title: BGP in Data Center Fabrics
+description: "Should you run BGP as the underlay routing protocol in your data center fabric, or stick with OSPF or IS-IS? Resources to help you decide."
 layout: custom
 minimal_sidebar: true
 sidebar_box: rb

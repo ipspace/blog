@@ -1,5 +1,6 @@
 ---
 title: Distributed Systems
+description: "Reliable distributed systems aren't simple: fallacies of distributed computing and what they mean for networks and SDN controllers."
 layout: custom
 sidebar_box: HA
 ---

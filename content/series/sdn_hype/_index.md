@@ -1,5 +1,6 @@
 ---
 title: The OpenFlow/SDN Hype
+description: "The rise and fall of the OpenFlow/SDN hype: from the Open Networking Foundation vision to SDN-washed vendor products."
 layout: custom
 minimal_sidebar: true
 sidebar_box: SDN

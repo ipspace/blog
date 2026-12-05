@@ -1,5 +1,6 @@
 ---
 title: High Availability Service Clusters
+description: "Active/standby and active/active server clusters: when they work, how they fail, and how to design network services clusters."
 layout: custom
 minimal_sidebar: true
 sidebar_box: HA

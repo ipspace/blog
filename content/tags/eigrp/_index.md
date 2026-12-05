@@ -1,5 +1,6 @@
 ---
 title: EIGRP
+description: "EIGRP: how it works, where it still makes sense, and why OSPF, IS-IS, or BGP are usually a better choice in new network designs."
 page_title: Enhanced Interior Gateway Routing Protocol (EIGRP)
 minimal_sidebar: true
 layout: custom

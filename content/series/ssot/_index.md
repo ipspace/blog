@@ -1,5 +1,6 @@
 ---
 title: Single Source of Truth (SSoT) in Network Automation
+description: "Single source of truth (SSoT) in network automation: how to build an authoritative data repository and use it to configure your network."
 layout: custom
 minimal_sidebar: true
 sidebar_box: NetOps
