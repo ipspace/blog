@@ -9,9 +9,7 @@ url: /2018/06/what-is-intent-based-networking/
 ---
 Whenever someone mentions *intent-based networking* I try to figure out what exactly they're talking about. Not surprisingly, I get a different answer every single time. Confused by all that, I tried to find a good definition, but all I could find was vendor marketing along the lines of "*Intent-based networking captures and translates business intent so that it can be applied across the network,*" or industry press articles regurgitating vendor white papers.
 <!--more-->
-{{<note info>}}This blog post is a summary of the introductory part of [*Intent-Based Networking*](https://my.ipspace.net/bin/list?id=AutConcepts#INTENT) section of [Network Automation Concepts](https://www.ipspace.net/Network_Automation_Concepts) webinar. That webinar includes other aspects of intent-based networking like layers of abstraction, network-wide intent, intent validation and automated remediation.
-
-The blog post was initially sent to the subscribers of my SDN and Network Automation mailing list. *[*Subscribe here*](http://www.ipspace.net/Subscribe/Five_SDN_Tips)*.{{</note>}}
+{{<note info>}}This blog post is a summary of the introductory part of [*Intent-Based Networking*](https://my.ipspace.net/bin/list?id=AutConcepts#INTENT) section of [Network Automation Concepts](https://www.ipspace.net/Network_Automation_Concepts) webinar. That webinar includes other aspects of intent-based networking like layers of abstraction, network-wide intent, intent validation and automated remediation.{{</note>}}
 
 Next step: if we can't find a good definition of what intent-based networking is, maybe we should define what intent is. Here's what Merriam-Webster has to say on the topic:
 

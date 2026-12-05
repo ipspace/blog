@@ -11,12 +11,12 @@
 {{- else if and .IsPage (not $d) (eq .Section "archy") }}
 {{-   $d = printf "%s posts from %s" site.Title (.Date.Format "2006") }}
 {{- else if and .IsPage (not $d) }}
-{{- /* Summary as plain text, skipping leading 'Update YYYY-MM-DD:' and mailing list boilerplate paragraphs */}}
+{{- /* Summary as plain text, skipping leading 'Update YYYY-MM-DD:' paragraphs */}}
 {{-   $paras := slice }}
 {{-   $summary := replaceRE `(?s)<sup[^>]*>.*?</sup>|<h[1-6][^>]*>.*?</h[1-6]>|<div class=["']update["'][^>]*>.*?</div>` "" (string .Summary) }}   {{- /* footnote references, headings, update notes */}}
 {{-   range split $summary "</p>" }}
 {{-     with . | plainify | htmlUnescape | replaceRE `[\s\x{a0}]+` " " | strings.TrimSpace }}
-{{-       if or $paras (not (findRE `(?i)^(updated?\b|\d{4}-\d\d-\d\d\b|this blog post was (initially|originally|first) sent to)` . 1)) }}
+{{-       if or $paras (not (findRE `(?i)^(updated?\b|\d{4}-\d\d-\d\d\b)` . 1)) }}
 {{-         $paras = $paras | append . }}
 {{-       end }}
 {{-     end }}

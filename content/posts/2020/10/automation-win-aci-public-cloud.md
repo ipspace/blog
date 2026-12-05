@@ -3,8 +3,6 @@ title: "Automation Win: Recreating Cisco ACI Tenants in Public Cloud"
 date: 2020-10-15 06:22:00
 tags: [ automation, cloud ]
 ---
-*This blog post was initially sent to the subscribers of our SDN and Network Automation mailing list. [Subscribe here](http://www.ipspace.net/Subscribe/Five_SDN_Tips).*
-
 Most automation projects are gradual improvements of existing manual processes, but every now and then the stars align and you get a perfect storm, like what Adrian Giacommetti encountered during one of his automation projects.
 
 The customer had well-defined security policies implemented in Cisco ACI environment with tenants, endpoint groups, and contracts. They wanted to recreate those tenants in a public cloud, but it took way too long as the only migration tool they had was an engineer chasing GUI screens on both platforms.

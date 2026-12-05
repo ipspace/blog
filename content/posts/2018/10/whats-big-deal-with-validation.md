@@ -7,8 +7,6 @@ title: What’s the Big Deal with Validation?
 url: /2018/10/whats-big-deal-with-validation/
 intent-based-networking_tag: related
 ---
-*This blog post was initially sent to subscribers of my mailing list. *[*Subscribe here*](http://www.ipspace.net/Subscribe/Five_SDN_Tips)*.*
-
 In his [Intent-Based Networking Taxonomy](https://blogs.juniper.net/en-us/enterprise-cloud-and-transformation/intent-based-networking-automation-taxonomy) blog post Saša Ratković mentioned *real-time change validation* as one of the requirements for a true intent-based networking product.
 
 Old-time networking engineers would instinctively say "_sure, we need that_" while most everyone else might be totally flabbergasted. After all, when you create a VM, the VM is there (or you'd get an error message), and when you write to a file and sync the file system the data is stored, right?

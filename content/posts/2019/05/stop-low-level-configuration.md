@@ -11,8 +11,6 @@ tags:
 title: Stop the Low-Level Configuration Manipulation
 url: /2019/05/stop-low-level-configuration/
 ---
-*This blog post was initially sent to subscribers of my SDN and Network Automation mailing list. *[*Subscribe here*](http://www.ipspace.net/Subscribe/Five_SDN_Tips)*.*
-
 Imagine a small bank deciding in their infinite wisdom (in reality: because their CIO attended a conference organized by a database vendor) to implement their banking software by teaching bank tellers how to type SQL transactions by hand.
 
 For example, to transfer money from one account to another account, a bank teller could simply type:

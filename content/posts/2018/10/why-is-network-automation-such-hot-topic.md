@@ -9,8 +9,6 @@ tags:
 title: Why Is Network Automation such a Hot Topic?
 url: /2018/10/why-is-network-automation-such-hot-topic/
 ---
-*This blog post was initially sent to subscribers of my SDN and Network Automation mailing list. *[*Subscribe here*](http://www.ipspace.net/Subscribe/Five_SDN_Tips)*.*
-
 One of my readers asked a very valid question when reading the [*Why Is Network Automation So Hard*](/2018/05/why-is-network-automation-so-hard/) blog post:
 
 > Why was network automation \'invented\' now? I have been working in the system development engineering for 13+ years and we have always used automation because we wanted to save time & effort for repeatable tasks.

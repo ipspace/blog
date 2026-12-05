@@ -42,4 +42,4 @@ Finally, you might encounter someone rebranding a traditional device-focused net
 
 Your comments (preferably including links to documentation) would be most welcome, including further examples of products in each category.
 
-In case you want to send me a private message, you already have my email address if you have an [ipSpace.net subscription](https://www.ipspace.net/Subscription/), or if you're subscribed to my [SDN/automation mailing list](https://www.ipspace.net/Subscribe/Five_SDN_Tips), and there's the [Contact Us form](https://www.ipspace.net/Contact) for everyone else.
+In case you want to send me a private message, you already have my email address if you have an [ipSpace.net subscription](https://www.ipspace.net/Subscription/), and there's the [Contact Us form](https://www.ipspace.net/Contact) for everyone else.

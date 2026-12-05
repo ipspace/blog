@@ -7,8 +7,6 @@ url: /2019/05/building-automation-device-inventory/
 series: [ ssot ]
 ssot_tag: solution
 ---
-*This blog post was initially sent to subscribers of my SDN and Network Automation mailing list. *[*Subscribe here*](http://www.ipspace.net/Subscribe/Five_SDN_Tips)*.*
-
 One of the common questions we get in the [Building Network Automation Solutions](https://www.ipspace.net/Building_Network_Automation_Solutions) online course is "*how do I create device inventory if I don't know (exactly) what devices are in my network?*"... prompting one of the guest speakers to reply "*could it really be that bad?*" (yes, sometimes it is).
 
 Some of the students tried to solve the challenge with Ansible. While that *might* eventually work (given enough effort), Ansible definitely isn't the right tool for the job.

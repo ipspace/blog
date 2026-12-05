@@ -43,4 +43,3 @@ In those cases, you might think you don't need the big red button... until you c
 
 However, those are the trivial cases. In any system that provides any meaningful level of abstraction you won't be able to control the exact settings on the controlled devices (or there would be no level of abstraction), making the big red button even more important.
 
-*This blog post was initially sent to the subscribers of my SDN and Network Automation mailing list. [Subscribe here](http://www.ipspace.net/Subscribe/Five_SDN_Tips).*

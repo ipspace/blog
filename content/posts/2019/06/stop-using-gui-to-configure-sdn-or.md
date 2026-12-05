@@ -11,8 +11,6 @@ tags:
 title: Stop Using GUI to Configure SDN or Intent-Based Products
 url: /2019/06/stop-using-gui-to-configure-sdn-or/
 ---
-*This blog post was initially sent to subscribers of my SDN and Network Automation mailing list. *[*Subscribe here*](http://www.ipspace.net/Subscribe/Five_SDN_Tips)*.*
-
 At the end of my [vNIC 2018 keynote speech](/2018/10/making-sense-of-software-defined-world/) I made a statement along these lines:
 
 > The moment you start using GUI with an SDN product you're back to square one.

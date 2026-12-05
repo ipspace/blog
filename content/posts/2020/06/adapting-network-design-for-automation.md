@@ -3,8 +3,6 @@ title: Adapting Network Design to Support Automation
 date: 2020-06-24 05:34:00
 tags: [ automation, design ]
 ---
-*This blog post was initially sent to the subscribers of my SDN and Network Automation mailing list. [Subscribe here](http://www.ipspace.net/Subscribe/Five_SDN_Tips).*
-
 Adam left a [thoughtful comment addressing numerous interesting aspects of network design in the era of booming automation hype](/2020/06/network-architects-facing-automation/#73) on my *[How Should Network Architects Deal with Network Automation](/2020/06/network-architects-facing-automation/)* blog post. He started with:
 
 > A question I keep tasking myself with addressing but never finding the best answer, is how appropriate is it to reform a network environment into a flattened design such as spine-and-leaf, if that reform is with the sole intent and purpose to enable automation?

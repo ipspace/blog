@@ -8,8 +8,6 @@ url: /2019/04/text-files-or-relational-database/
 series: [ ssot ]
 ssot_tag: details
 ---
-*This blog post was initially sent to subscribers of my SDN and Network Automation mailing list. *[*Subscribe here*](http://www.ipspace.net/Subscribe/Five_SDN_Tips)*.*
-
 One of the common questions I get once the networking engineers progress from Ansible 101 to large-scale deployments (example: generating configurations for 1000 devices) is "Can Ansible use a relational database? Text files don't scale..."
 
 **TL&DR** **answer**: Not directly, but there are tons of database Ansible plugins or custom Jinja2 filters out there.

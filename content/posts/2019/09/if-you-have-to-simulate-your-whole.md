@@ -6,8 +6,6 @@ tags:
 title: If You Have to Simulate Your Whole Network, You're Doing It Wrong
 url: /2019/09/if-you-have-to-simulate-your-whole/
 ---
-*This blog post was initially sent to subscribers of my SDN and Network Automation mailing list. *[*Subscribe here*](http://www.ipspace.net/Subscribe/Five_SDN_Tips)*.*
-
 Have you ever seen a presentation in which a startup is telling you how awesome their product is because it allows you to simulate your whole network in a virtual environment? Not only that, you can use that capability to build a test suite and a full-blown CI/CD pipeline and test whether your network works every time you make a change to any one box in the network.
 
 Sounds awesome, right? It's also dead wrong. Let me explain why that's the case.
