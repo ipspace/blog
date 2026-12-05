@@ -187,6 +187,6 @@ If you offer a simple VPN service, the *use a single RD and RT value for a simpl
 
 ### More information
 
-* The basics of MPLS/VPN technology are described in the [MPLS Essentials](https://www.ipspace.net/MPLS_Essentials) webinar (available with [free subscription](https://www.ipspace.net/Subscription/Free))
-* MPLS/VPN enterprise use cases are described in the [Enterprise MPLS/VPN Deployments](http://www.ipspace.net/Enterprise_MPLS_VPN_Deployment) webinar (part of [standard subscription](http://www.ipspace.net/Subscription)).
+* The basics of MPLS/VPN technology are described in the [MPLS Essentials](https://www.ipspace.net/MPLS_Essentials) webinar
+* MPLS/VPN enterprise use cases are described in the [Enterprise MPLS/VPN Deployments](http://www.ipspace.net/Enterprise_MPLS_VPN_Deployment) webinar.
 * We discussed the impact of [using this trick with Internet in a VRF](https://my.ipspace.net/bin/get/Design/21.12.02%20-%20Internet%20in%20a%20VRF.mp4?doccode=Design) in [December 2021 Design Clinic](https://my.ipspace.net/bin/list?id=Design#2021_12).

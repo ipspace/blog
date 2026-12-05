@@ -59,4 +59,4 @@ There might be other reasons why you might be asked to implement stretched VLANs
 -   [Multi-site fabrics](https://my.ipspace.net/bin/list?id=Clos#MULTISITE) are covered in the [Leaf-and-Spine Fabric Architectures](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) webinar. The underlying technologies are described in [EVPN](https://www.ipspace.net/EVPN_Technical_Deep_Dive) and [VXLAN](https://www.ipspace.net/VXLAN_Technical_Deep_Dive) webinars;
 -   I described NSX-T multi-site deployment as the last topic in [November 2019 NSX-T update sessions](https://www.ipspace.net/VMware_NSX_Technical_Deep_Dive).
 
-All these webinars are part of [Standard ipSpace.net Subscription](https://www.ipspace.net/Subscription/). For even more goodies check out the [Building Next-Generation Data Center online course](https://www.ipspace.net/Building_Next-Generation_Data_Center) (part of [Expert ipSpace.net Subscription](https://www.ipspace.net/Subscription/Individual)).
+For even more goodies check out the [Building Next-Generation Data Center online course](https://www.ipspace.net/Building_Next-Generation_Data_Center).

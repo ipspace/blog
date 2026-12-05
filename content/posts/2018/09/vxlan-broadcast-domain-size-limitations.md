@@ -17,7 +17,7 @@ There's no difference between the two on the client-facing side. VXLAN is just a
 <!--more-->
 The only difference between VLAN-based fabric and VXLAN-based fabric is the core transport. VLAN-based fabric uses STP/MLAG in the fabric core, TRILL/SPB/... based fabrics use their own routing protocols, and VXLAN uses IP routing. Edge flooding and learning behavior remains the same.
 
-{{<note info>}}I covered the basics of TRILL and SPB (in case anyone is still interested) in [Data Center Infrastructure for Networking Engineers](https://www.ipspace.net/Data_Center_Infrastructure_for_Networking_Engineers) webinar. Roger Lapuh did a [deeper dive into SPB](https://my.ipspace.net/bin/list?id=Clos#L2_FABRIC) during his presentation @ [Leaf-and-Spine Fabrics webinar](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures). His presentation is accessible with [free ipSpace.net subscription](https://www.ipspace.net/Subscription/Free).{{</note>}}
+{{<note info>}}I covered the basics of TRILL and SPB (in case anyone is still interested) in [Data Center Infrastructure for Networking Engineers](https://www.ipspace.net/Data_Center_Infrastructure_for_Networking_Engineers) webinar. Roger Lapuh did a [deeper dive into SPB](https://my.ipspace.net/bin/list?id=Clos#L2_FABRIC) during his presentation @ [Leaf-and-Spine Fabrics webinar](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures). His presentation.{{</note>}}
 
 [EVPN is a different story](https://www.ipspace.net/EVPN_Technical_Deep_Dive) as it's IP aware, but keep in mind that EVPN became SIP of Networking; every implementation supports a different subset of features.
 

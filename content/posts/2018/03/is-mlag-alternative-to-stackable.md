@@ -36,8 +36,6 @@ MLAG is covered in numerous webinars:
 -   Standard way of implementing MLAG with EVPN is described in [EVPN Technical Deep Dive](http://www.ipspace.net/EVPN_Technical_Deep_Dive) webinar.
 -   I think I have the "SDN = stackable switches" pun in the [SDN 101](http://www.ipspace.net/Introduction_to_Software_Defined_Networking_(SDN)) webinar.
 
-All these webinars are available with [standard ipSpace.net webinar subscription](http://www.ipspace.net/Subscription). SDN101 webinar is also available with [free subscription](http://www.ipspace.net/Subscription/Free).
-
 #### Need more than just technology discussion?
 
 -   Want to get fluent with data center fabrics? Check out the [Designing and Building Data Center Fabrics](http://www.ipspace.net/Designing_and_Building_Data_Center_Fabrics) online course.

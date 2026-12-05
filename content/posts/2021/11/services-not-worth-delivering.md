@@ -12,4 +12,3 @@ Here's one of the secrets to AWS's unprecedented scale and financial success: th
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/NetBiz/L4%20-%20Some%20Services%20Are%20Not%20Worth%20Delivering.mp4?doccode=NetBiz){{</jump>}}
 
-{{<note free>}}You'll need a Free ipSpace.net Subscription to watch the video.{{</note>}}

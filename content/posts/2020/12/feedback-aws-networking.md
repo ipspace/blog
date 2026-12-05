@@ -13,4 +13,4 @@ Having that in mind, it's so nice to [hear from people who found our AWS webinar
 
 Other engineers use our webinars to prepare for AWS certifications -- read [this blog post](https://neckercube.com/posts/2020-12-18-how-i-passed-the-aws-advanced-networking-specialty-exam/) by [Jedadiah Casey](https://twitter.com/Wax_Trax) for more details.
  
-[AWS Networking](https://www.ipspace.net/Amazon_Web_Services_Networking) and [Azure Networking](https://www.ipspace.net/Microsoft_Azure_Networking) webinars are available with [Standard ipSpace.net Subscription](https://www.ipspace.net/Subscription/). For even deeper dive into cloud networking check out our [Networking in Public Cloud Deployments](https://www.ipspace.net/PubCloud/) online course.
+[AWS Networking](https://www.ipspace.net/Amazon_Web_Services_Networking) and [Azure Networking](https://www.ipspace.net/Microsoft_Azure_Networking) webinars. For even deeper dive into cloud networking check out our [Networking in Public Cloud Deployments](https://www.ipspace.net/PubCloud/) online course.

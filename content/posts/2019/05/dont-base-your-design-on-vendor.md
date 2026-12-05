@@ -31,7 +31,7 @@ When interconnecting fabrics, you should **connect leaf switches** not spines. I
 
 **Raw VXLAN is not the best DCI technology**. I [explained that in 2012](/2012/11/vxlan-is-not-data-center-interconnect/) and [again in October 2014](/2014/10/vxlan-and-otv-saga-continues/)... obviously with little impact.
 
-Yet again, you can find more details in [Lukas Krattiger's presentation](https://my.ipspace.net/bin/list?id=Clos#MULTISITE) in [Leaf-and-Spine Fabric Architectures](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) webinar (this part of the webinar is available with [free ipSpace.net subscription](https://www.ipspace.net/Subscription/Free)).
+Yet again, you can find more details in [Lukas Krattiger's presentation](https://my.ipspace.net/bin/list?id=Clos#MULTISITE) in [Leaf-and-Spine Fabric Architectures](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) webinar.
 
 **Deep buffers are not a panacea**. When Arista started promoting deep buffer switches (because they were the first vendor deploying Jericho chipset - now you can buy them from Cisco as well) I asked a number of people familiar with real-life data center designs, [ASIC internals](https://www.ipspace.net/Networks,_Buffers,_and_Drops), and [TCP behavior](/2017/03/tcp-in-data-center-and-beyond-on/) whether you really need deep buffer switches in data centers.
 
@@ -52,4 +52,4 @@ The blog post I quoted at the beginning of this article is a few years old, and 
 -   [Data center interconnects](https://www.ipspace.net/Data_Center_Interconnects) are covered in yet another webinar
 -   JR Rivers did a great job [discussing switch buffer sizes and the importance of drops versus delays](https://www.ipspace.net/Networks,_Buffers,_and_Drops)
 
-All ipSpace.net webinars are included with [standard ipSpace.net subscription](https://www.ipspace.net/Subscription). For even more details check out [Building Next Generation Data Centers](https://www.ipspace.net/Building_Next-Generation_Data_Center) online course available with [Expert ipSpace.net Subscription](https://www.ipspace.net/Subscription/Individual).
+ For even more details check out [Building Next Generation Data Centers](https://www.ipspace.net/Building_Next-Generation_Data_Center) online course.

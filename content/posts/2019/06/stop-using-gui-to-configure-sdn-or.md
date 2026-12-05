@@ -45,8 +45,3 @@ Furthermore, if you want to make complex deployments repeatable, you have to use
 **To recap**: Even though an SDN product can control 1000s of devices, using a GUI to configure those devices (or services on them) is plain wrong as soon as the operator has to enter more than a few tightly-controlled and validated parameters to deploy the service, and will not give you any substantial benefits... or as I'm always saying: [technology is not a solution, it's just an enabler that allows you to optimize your processes](/2017/10/are-you-solving-right-problem/).
 
 **Corollary**: If you're running an SDN or next-generation-whatever proof-of-concept without asking the \$vendor engineer demoing the product to [configure everything through an API](/2018/02/anti-automation-from-antimatter-universe/) you're doing it wrong... and if you don't know which automation or infrastructure-as-code tool you'll use to deploy services on top of that platform, you haven't done your homework.
-
-### If You Need More Information
-
--   With [Standard ipSpace.net subscription](https://www.ipspace.net/Subscription/Individual) you get access to more than a dozen SDN and network automation webinars;
--   [Expert subscription](https://www.ipspace.net/Subscription/Individual) gives you access to all those webinars plus an [online course](https://www.ipspace.net/Courses) -- choose [Building Network Automation Solutions](https://www.ipspace.net/Building_Network_Automation_Solutions) course to go with your expert subscription.

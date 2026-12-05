@@ -23,4 +23,3 @@ For more details, watch the _[Challenges of Managed SD-WAN Services](https://my.
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/NetBiz/MS3%20-%20Challenges%20of%20Managed%20SD-WAN%20Services.mp4?doccode=NetBiz){{</jump>}}
 
-{{<note info >}}You need [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free) to watch the video.{{</note>}}

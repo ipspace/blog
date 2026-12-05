@@ -13,7 +13,6 @@ After [discussing the challenges one encounters even in the simplest networking 
 
 Trying to answer that question, we entered the wondrous world of transmission technologies. It's a topic one can spend a whole life exploring and mastering, so we were not able to do more than [cover the fundamentals of modulations and multiplexing technologies](https://my.ipspace.net/bin/get/Net101/L1.2%20-%20Introducing%20Transmission%20Technologies.mp4?doccode=Net101).
 
-{{<note free>}}You need [free ipSpace.net subscription](https://www.ipspace.net/Subscription/Free) to watch the video, or a [paid ipSpace.net subscription](https://www.ipspace.net/Subscription/) to watch the rest of the webinar.{{</note>}}
 
 {{<jump>}}
 [Watch the video](https://my.ipspace.net/bin/get/Net101/L1.2%20-%20Introducing%20Transmission%20Technologies.mp4?doccode=Net101)

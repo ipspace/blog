@@ -12,4 +12,4 @@ Most of the challenges contributed for the [June 2022 session](https://designcli
 * What happened to traditional MPLS/VPN Enterprise core and can we use VXLAN/EVPN instead? (Still there/Maybe)
 * Should we use routers or switches as data center WAN edge devices, and how do we integrate them with VXLAN/EVPN data center fabric? (Yes 😊)
 
-For more details, join us on June 6th. There's just a minor gotcha: you have to be an active [ipSpace.net subscriber](https://www.ipspace.net/Subscription/) to do it.
+For more details, join us on June 6th.

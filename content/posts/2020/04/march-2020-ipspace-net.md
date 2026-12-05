@@ -5,7 +5,7 @@ tags:
 ---
 We started March 2020 with the second part of [Cisco SD-WAN webinar](https://www.ipspace.net/Cisco_SD-WAN_Foundations_and_Design_Aspects) by [David Peñaloza Seijas](https://www.ipspace.net/Author:David_Pe%C3%B1aloza_Seijas), continued with [Upcoming Internet Challenges](https://www.ipspace.net/Upcoming_Internet_Challenges) update, and concluded with [400 GE presentation](https://www.ipspace.net/Data_Center_Fabrics) by [Lukas Krattiger](https://www.ipspace.net/Author:Lukas_Krattiger) and [Mark Nowell](https://www.ipspace.net/Author:Mark_Nowell).
 
-You can access all these webinars with Standard or Expert [ipSpace.net subscription](https://www.ipspace.net/Subscription/). The Cisco SD-WAN presentation is already available with [free ipSpace.net subscription](https://www.ipspace.net/Subscription/Free), which will also include the edited 400 GE videos once we get them back from our video editor.
+
 <!--more-->
 And in case you missed them, here are the most popular blog posts from March 2020:
 

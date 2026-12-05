@@ -16,4 +16,3 @@ For more details watch the video by [Christopher Werny](https://www.ipspace.net/
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/IPv6Sec/E5.3%20-%20Extension%20Headers%20Circumvent%20RA%20Guard.mp4?doccode=IPv6Sec){{</jump>}}
 
-{{<note info >}}You need [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free) to watch the video.{{</note>}}

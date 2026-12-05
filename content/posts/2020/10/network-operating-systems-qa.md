@@ -17,5 +17,5 @@ We got together last week and planned to spend an hour or two discussing the que
 
 For whatever reason we couldn't avoid getting pulled down the  "_virtual machines versus containers_" rabbit hole, but it was definitely an interesting detour that we'll use next week when discussing virtualized network devices.
 
-You'll need [Standard or Expert ipSpace.net subscription](https://www.ipspace.net/Subscription/Individual) to [watch the videos](https://my.ipspace.net/bin/list?id=NOSModels#DDNOS).
+You'll find the videos [here](https://my.ipspace.net/bin/list?id=NOSModels#DDNOS).
 

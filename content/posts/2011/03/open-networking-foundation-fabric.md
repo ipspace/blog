@@ -51,5 +51,3 @@ The main problems we're facing today arise primarily from *non-scalable applicat
 If you want to learn more about [real-life SDN](https://www.ipspace.net/SDN) or [network automation](https://www.ipspace.net/Roadmap/Network_Automation_webinars), check out the [related ipSpace.net webinars](https://www.ipspace.net/Webinar_roadmaps).
 
 For more information on Data Center architectures, watch [Data Center 3.0 for Networking Engineers](https://www.ipspace.net/DC30), [Leaf-and-Spine Fabric Architectures](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures), and [Data Center Fabric Architectures](https://www.ipspace.net/Data_Center_Fabrics) webinars.
-
-All ipSpace.net webinars are available with [standard subscription](https://www.ipspace.net/Subscription).

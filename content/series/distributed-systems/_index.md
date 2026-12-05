@@ -47,7 +47,7 @@ Here are some older blog posts focusing on (now mostly obsolete) OpenFlow and Op
 
 ### More Details
 
-Need even more details? You'll find them in these webinars (available with [Standard ipSpace.net Subscription](https://www.ipspace.net/Subscription)):
+Need even more details? You'll find them in these webinars:
 
 * [SDN Architectures and Deployment Considerations](https://www.ipspace.net/SDN_Architectures_and_Deployment_Considerations)
 * [SDN Use Cases](https://www.ipspace.net/SDN_Use_Cases)

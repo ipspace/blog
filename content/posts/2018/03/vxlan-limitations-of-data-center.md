@@ -33,5 +33,5 @@ You'll probably find that those limitations aren't as bad as they sound.
 
 #### Notes
 
--   All webinars mentioned in this blog post are included in [Standard ipSpace.net Webinar Subscription](http://www.ipspace.net/Subscription);
+
 -   For even more data center goodies check out the [Building Next-Generation Data Center](http://www.ipspace.net/Building_Next-Generation_Data_Center) online course.

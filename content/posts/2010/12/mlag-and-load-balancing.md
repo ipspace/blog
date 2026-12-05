@@ -37,6 +37,6 @@ In this architecture, each switch can use its own load balancing algorithm on th
 
 #### More information
 
--   Multi-chassis Link Aggregation (and numerous other LAN, SAN and virtualization technologies) is described in the [Data Center 3.0 for Networking Engineers](https://www.ipspace.net/DC30) webinar ([buy a recording](https://www.ipspace.net/SingleRecording?code=DC30) or [yearly subscription](https://www.ipspace.net/Subscription)).
+-   Multi-chassis Link Aggregation (and numerous other LAN, SAN and virtualization technologies) is described in the [Data Center 3.0 for Networking Engineers](https://www.ipspace.net/DC30) webinar.
 -   Read my posts about [Multi-chassis Link Aggregation basics](/2010/10/multi-chassis-link-aggregation-basics/), [Stacking on Steroids](/2010/10/multi-chassis-link-aggregation-stacking/) and [External Brains](/2010/11/multi-chassis-link-aggregation-mlag/) architectures.
 -   The load balancing issues described in this article are caused by the [hot potato switching](/2010/12/multi-chassis-link-aggregation-mlag-and/).

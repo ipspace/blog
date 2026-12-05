@@ -80,7 +80,7 @@ No worries, I'm pretty sure one or the other SmartNIC[^DPU] vendor will eventual
 * Server-to-network multihoming is one of many topics covered in  _[Site and Host Multihoming](/series/multihoming/)_ resources.
 * You might want to explore _[Redundant Layer-3-Only Data Center Fabrics](/kb/Layer3Fabrics/)_
 
-[ipSpace.net subscribers](https://www.ipspace.net/Subscription/) can also:
+You might also want to:
 
 * Read the [Redundant Server-to-Network Connectivity](https://www.ipspace.net/Redundant_Server-to-Network_Connectivity) case study.
 * Watch the [dual-homed servers discussion](https://my.ipspace.net/bin/get/Design/21.12.03%20-%20Multi-Homed%20Servers.mp4?doccode=Design) in the [ipSpace.net Design Clinic](https://www.ipspace.net/IpSpace.net_Design_Clinic).

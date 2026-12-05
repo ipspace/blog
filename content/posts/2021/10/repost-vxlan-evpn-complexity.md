@@ -22,4 +22,4 @@ All of these dirty tricks, trying to make pigs fly, trying to scale the unscalab
 
 ---
 
-For more details on network addressing, and layer-2 and layer-3 fundamentals, watch the *[How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work)* webinar. Parts of that webinar are already available with [Free ipSpace.net subscription](https://www.ipspace.net/Subscription/Free). You need [Standard or Expert ipSpace.net Subscription](https://www.ipspace.net/Subscription/Individual) to watch the whole webinar or attend the live sessions.
+For more details on network addressing, and layer-2 and layer-3 fundamentals, watch the *[How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work)* webinar.

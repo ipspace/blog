@@ -14,4 +14,3 @@ Today, we'll focus on the [impact of bugs in BGP implementations](https://my.ips
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/Net101/NS5.3%20-%20Disruptions%20Caused%20by%20BGP%20Bugs.mp4?doccode=Net101){{</jump>}}
 
-{{<note free>}}You need at least [free ipSpace.net subscription](https://www.ipspace.net/Subscription/Free) to watch videos in this webinar.{{</note>}}

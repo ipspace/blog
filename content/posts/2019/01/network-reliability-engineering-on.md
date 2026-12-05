@@ -16,7 +16,7 @@ After listening to the podcast you might want to explore:
 
 -   [Network Reliability Engineering blog](https://networkreliability.engineering/);
 -   [Dunning-Kruger effect](https://en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect) ([original article](https://pdfs.semanticscholar.org/e320/9ca64cbed9a441e55568797cbd3683cf7f8c.pdf) is a must-read);
--   [Real-life network automation solutions](https://my.ipspace.net/bin/list?id=NetAutUC#CS_WINS) built by networking engineers just starting their automation journey (some videos require paid [ipSpace.net subscription](https://www.ipspace.net/Subscription))
+-   [Real-life network automation solutions](https://my.ipspace.net/bin/list?id=NetAutUC#CS_WINS) built by networking engineers just starting their automation journey
 -   [A structured way to start your automation journey](https://www.ipspace.net/Building_Network_Automation_Solutions)
 
 {{<jump>}}[Listen to the podcast](http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_97-Network_Reliability_Engineering.mp3){{</jump>}}

@@ -15,4 +15,3 @@ In the second half of his [Networks, Buffers, and Drops](http://www.ipspace.net/
 [Watch the video](https://my.ipspace.net/bin/get/xBuffers/B3%20-%20Tools%20and%20Knobs.mp4?doccode=xBuffers)
 {{</jump>}}
 
-{{<note free>}}You'll need at least [free ipSpace.net](http://www.ipspace.net/Subscription/Free) subscription to watch the video.{{</note>}}

@@ -15,7 +15,6 @@ The Roman Empire had an answer more than 2000 years ago: divide-and-conquer (aka
 
 In the [Need for Network Layers](https://my.ipspace.net/bin/get/Net101/L2.1%20-%20The%20Need%20for%20Network%20Layers.mp4?doccode=Net101) video, I listed all the challenges we have to address and then described how you could group them in meaningful modules (called *networking layers*).
 
-{{<note free>}}You need [free ipSpace.net subscription](https://www.ipspace.net/Subscription/Free) to watch the video, or a [paid ipSpace.net subscription](https://www.ipspace.net/Subscription/) to watch the whole webinar.{{</note>}}
 
 {{<jump>}}
 [Watch the video](https://my.ipspace.net/bin/get/Net101/L2.1%20-%20The%20Need%20for%20Network%20Layers.mp4?doccode=Net101)

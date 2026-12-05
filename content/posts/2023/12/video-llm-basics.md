@@ -12,4 +12,3 @@ After a brief introduction of how the [language models fit into the AI/ML landsc
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/AI/L2%20-%20Language%20Model%20Basics.mp4?doccode=AI){{</jump>}}
 
-{{<note free>}}You need [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free) to access this webinar.{{</note>}}

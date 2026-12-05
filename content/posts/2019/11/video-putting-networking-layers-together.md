@@ -13,7 +13,6 @@ The [previous videos](https://my.ipspace.net/bin/list?id=Net101) from the [How N
 
 Now it's time to [put it all together](https://my.ipspace.net/bin/get/Net101/L2.4%20-%20Putting%20It%20All%20Together.mp4?doccode=Net101).
 
-{{<note free>}}You need [free ipSpace.net subscription](https://www.ipspace.net/Subscription/Free) to watch the video, or a [paid ipSpace.net subscription](https://www.ipspace.net/Subscription/) to watch the whole webinar.{{</note>}}
 
 {{<jump>}}
 [Watch the video](https://my.ipspace.net/bin/get/Net101/L2.4%20-%20Putting%20It%20All%20Together.mp4?doccode=Net101)

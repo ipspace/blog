@@ -13,7 +13,6 @@ Whenever discussing a complex topic, it's worth adhering to two principles: (A) 
 
 We did precisely that in the [Introducing Networking Challenges](https://my.ipspace.net/bin/get/Net101/L1.1%20-%20Introducing%20Networking%20Challenges.mp4?doccode=Net101) part of [How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work) webinar. We started with the simplest possible case of two computers connected with a cable... and even there identified a plethora of challenges that had to be solved more than half a century ago (and still have to be solved today no matter what magic software-defined technology someone pulls out of their wizard hat).
 
-{{<note free>}}You need [free ipSpace.net subscription](https://www.ipspace.net/Subscription/Free) to watch the video, or a [paid ipSpace.net subscription](https://www.ipspace.net/Subscription/) to watch the rest of the webinar.{{</note>}}
 
 {{<jump>}}
 [Watch the video](https://my.ipspace.net/bin/get/Net101/L1.1%20-%20Introducing%20Networking%20Challenges.mp4?doccode=Net101)

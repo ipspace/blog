@@ -13,7 +13,7 @@ In the introductory videos of [How Networks Really Work](https://www.ipspace.net
 
 It's time for the next bit of complexity: what if we have [more than two nodes connected to the same network segment](https://my.ipspace.net/bin/get/Net101/L1.3%20-%20Beyond%20Two%20Nodes.mp4?doccode=Net101)? Welcome to the world of multi-access networks and data link control.
 
-{{<note free>}}You need [free ipSpace.net subscription](https://www.ipspace.net/Subscription/Free) to watch the videos in [Overview of Networking Challenges](https://my.ipspace.net/bin/list?id=Net101) section, or a [paid ipSpace.net subscriptions](https://www.ipspace.net/Subscription/) to watch the rest of the webinar.{{</note>}}
+{{<note free>}}The video is part of the [Overview of Networking Challenges](https://my.ipspace.net/bin/list?id=Net101) section of the How Networks Really Work webinar.{{</note>}}
 
 {{<jump>}}
 [Watch the video](https://my.ipspace.net/bin/get/Net101/L1.3%20-%20Beyond%20Two%20Nodes.mp4?doccode=Net101)

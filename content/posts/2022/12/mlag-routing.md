@@ -49,4 +49,4 @@ Does that work? Of course. It's also unnecessarily complex.
 
 ### More Information
 
-The Data Center Network Reference Architecture part of [Data Center Networking](https://my.ipspace.net/bin/list?id=DC30#NETWORKING) section of [Data Center Infrastructure for Networking Engineers](https://www.ipspace.net/Data_Center_Infrastructure_for_Networking_Engineers) webinar describes MLAG details and typical MLAG implementations. The webinar is part of [Standard ipSpace.net Subscription](https://www.ipspace.net/Subscription/).
+The Data Center Network Reference Architecture part of [Data Center Networking](https://my.ipspace.net/bin/list?id=DC30#NETWORKING) section of [Data Center Infrastructure for Networking Engineers](https://www.ipspace.net/Data_Center_Infrastructure_for_Networking_Engineers) webinar describes MLAG details and typical MLAG implementations.

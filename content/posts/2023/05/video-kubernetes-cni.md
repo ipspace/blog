@@ -11,6 +11,6 @@ Ready for more Kubernetes details? How about [Container Networking Interface (CN
 
 **Notes:**
 * You REALLY SHOULD watch [Kubernetes SDN architecture](/2023/02/video-kubernetes-sdn-architecture/) and [Sample Kubernetes SDN Implementations](/2023/03/video-kubernetes-sdn-configurations/) videos first
-* The video (and a large portion of [Kubernetes Networking Deep Dive](https://www.ipspace.net/Kubernetes_Networking_Deep_Dive) webinar) is available with [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free).
+* The video is part of the [Kubernetes Networking Deep Dive](https://www.ipspace.net/Kubernetes_Networking_Deep_Dive) webinar.
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/Kubernetes/2.3%20-%20Container%20Networking%20interface.mp4?doccode=Kubernetes){{</jump>}}

@@ -23,6 +23,6 @@ I'm pretty optimistic you can solve it using public documentation. Still, it mig
 
 The hands-on exercises that are part of the online courses are not some secret unicorn stuff (neither are most things marketed by various vendors, but I'm digressing). Once you figure out what someone needs to master to get fluent in automation or cloud networking, it's pretty straightforward to create a set of steps that would gradually get you there.
 
-**Are there any strings attached?** No. You can take the exercises and use them in any way you wish as long as you respect the copyright at the bottom of each page... which also means "*don't use them in your own training materials*" (why do you think I had to point this out?). You will have to register for a [free ipSpace.net subscription](https://www.ipspace.net/Subscription/Free) to access them; while I'm OK working for karma points, I'm not a saint (and I never claimed I was one).
+**Are there any strings attached?** No. You can take the exercises and use them in any way you wish as long as you respect the copyright at the bottom of each page... which also means "*don't use them in your own training materials*" (why do you think I had to point this out?).
 
 **What am I missing?** Oh, tons of things, but I have to charge for them. Related webinars explain the details, course materials are going even deeper, and you'll be missing support and exercise reviews unless you enroll in the corresponding online course.

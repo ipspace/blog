@@ -32,7 +32,7 @@ Robustness, stability, standard-based, multi-vendor (not that [I would focus on 
 
 If your data center design follows the traditional *every VLAN on every leaf switch* approach (lovingly known as "[let's turn our data center into a thick yellow cable](/2015/04/what-is-layer-2-and-why-do-we-need-it/)"), you'll be equally well off having a static VXLAN flood list containing every ToR switch in your fabric. Obviously I'd hope you'd automate the generation of that flood list, but with four to six switches (all you need for \~100 hypervisors) you just might get by configuring it manually.
 
-And now for the ubiquitous list of where you could find way more details. You could go for our [data center course](https://www.ipspace.net/Building_Next-Generation_Data_Center) (available with [Expert Subscription](https://www.ipspace.net/Subscription/Individual)) or these webinars (available with [Standard Subscription](https://www.ipspace.net/Subscription/Individual)):
+And now for the ubiquitous list of where you could find way more details. You could go for our [data center course](https://www.ipspace.net/Building_Next-Generation_Data_Center) or these webinars:
 
 -   [Leaf-and-Spine Fabric Architectures](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures);
 -   [EVPN Technical Deep Dive](https://www.ipspace.net/EVPN_Technical_Deep_Dive);

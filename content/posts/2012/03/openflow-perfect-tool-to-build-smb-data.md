@@ -67,4 +67,4 @@ If you need to know more about data centers, network virtualization, and OpenFlo
 -   To find more about OpenFlow, watch our [OpenFlow Deep Dive](https://www.ipspace.net/OpenFlow_Deep_Dive) webinar
 -   Learn everything there is to know about VMware's vSwitch and other VMware-related networking solutions in [VMware Networking Deep Dive](http://www.ipspace.net/VMware_Networking_Deep_Dive).
 
-And don't forget: you get access to all these webinars (and numerous others) if you buy the [yearly subscription](http://www.ipspace.net/Subscription).
+

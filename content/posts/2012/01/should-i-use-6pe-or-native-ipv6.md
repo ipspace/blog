@@ -38,4 +38,3 @@ Here's a short decision tree that should help you make that decision:
 
 * To get an initial overview of what's needed to deploy IPv6 in your network, watch the [*Service Provider IPv6 Introduction*](http://www.ipspace.net/Service_Provider_IPv6_Introduction) or [*Enterprise IPv6 -- the first steps*](http://www.ipspace.net/Enterprise_IPv6_-_the_First_Steps) webinar. 
 * You'll find IPv6 network design and deployment guidelines in the [*Building Large IPv6 Service Provider Networks*](https://www.ipspace.net/Building_Large_IPv6_Service_Provider_Networks) webinar.
-* All three webinars are included in the [yearly subscription](http://www.ipspace.net/Subscription).

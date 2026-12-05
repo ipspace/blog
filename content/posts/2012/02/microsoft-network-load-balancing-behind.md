@@ -27,4 +27,4 @@ Several webinars available on ipSpace.net cover [data center-specific topics](ht
 -   Learn everything there is to know about VMware's vSwitch and other VMware-related networking solutions in [VMware Networking Deep Dive](http://www.ipspace.net/VMware_Networking_Deep_Dive).
 -   Cloud networking-specific topics are the focus of [Cloud Computing Networking -- Under the Hood](http://www.ipspace.net/Cloud_Computing_Networking:_Under_the_Hood) webinar.
 
-And don't forget: you get access to all these webinars (and numerous others) if you buy the [yearly subscription](http://www.ipspace.net/Subscription).
+

@@ -21,4 +21,4 @@ Interestingly, the second tunnel does not diminish the network performance. In a
 
 ### More Information
 
-You'll find (almost) all you need to know about DMVPN in the [*DMVPN webinars*](http://www.ipspace.net/DMVPN_trilogy), which are (like all other webinars) part of the [yearly subscription](http://www.ipspace.net/Subscription).
+You'll find (almost) all you need to know about DMVPN in the [*DMVPN webinars*](http://www.ipspace.net/DMVPN_trilogy).

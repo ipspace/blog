@@ -14,4 +14,3 @@ Rogue IPv6 RA challenges and the corresponding countermeasures are thus a mandat
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/IPv6Sec/E5.2%20-%20Rogue%20RA%20Challenges.mp4?doccode=IPv6Sec){{</jump>}}
 
-{{<note info >}}You need [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free) to watch the video.{{</note>}}

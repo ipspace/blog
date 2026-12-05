@@ -17,4 +17,3 @@ video_tag: ipv6sec
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/IPv6Sec/E3%20-%20Practical%20Aspects.mp4?doccode=IPv6Sec){{</jump>}}
 
-{{<note info >}}You need [Free ipSpace.net Subscription](https://www.ipspace.net/Subscription/Free) to watch the video.{{</note>}}

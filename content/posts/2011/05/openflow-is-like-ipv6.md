@@ -37,7 +37,7 @@ Repeat this exercise regularly and you’ll probably discover the new emperor’
 
 ### More to Explore
 
-Want to hear the real-life [SDN](https://www.ipspace.net/SDN), [OpenFlow](https://ipspace.net/OpenFlow) or [IPv6](https://www.ipspace.net/IPv6) story? Check out the [ipSpace.net webinars](https://www.ipspace.net/Webinar_roadmaps) available with [standard subscription](https://www.ipspace.net/Subscription).
+Want to hear the real-life [SDN](https://www.ipspace.net/SDN), [OpenFlow](https://ipspace.net/OpenFlow) or [IPv6](https://www.ipspace.net/IPv6) story? Check out the [ipSpace.net webinars](https://www.ipspace.net/Webinar_roadmaps).
 
 ### Revision History
 

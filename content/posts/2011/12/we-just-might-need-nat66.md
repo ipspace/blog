@@ -50,4 +50,4 @@ As much as I hate to admit it, NPT66 seems to be the most flexible solution for 
 -   [*Service Provider IPv6 Introduction*](http://www.ipspace.net/Service_Provider_IPv6_Introduction) is an introductory-level webinar targeting ISP environments.
 -   [*Building Ipv6 Service Provider Core*](http://www.ipspace.net/Building_IPv6_Service_Provider_Core) webinar describes access- and core-layer technologies and designs.
 
-All three webinars (and numerous others) are part of the [yearly subscription](http://www.ipspace.net/Subscription).
+
