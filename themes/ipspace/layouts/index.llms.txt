@@ -1,8 +1,9 @@
 {{- /* /llms.txt -- an index of the site for AI agents (https://llmstxt.org/) */ -}}
 # {{ site.Title }}
 
-> Ivan Pepelnjak's blog (since 2006) about networking technologies, network design, and network automation: routing protocols (BGP, OSPF, IS-IS), EVPN/VXLAN, MPLS, data center fabrics, SD-WAN, netlab, and the realities of vendor marketing.
+{{ with site.Params.description }}> {{ . }}
 
+{{ end -}}
 Pages written in Markdown have a Markdown version at `<page URL>index.md.txt` (for example, {{ range first 1 (where (where site.RegularPages "Section" "posts") "File.Ext" "md").ByDate.Reverse }}{{ partial "markdown/url.txt" . }}{{ end }}). HTML pages advertise it with `<link rel="alternate" type="text/markdown">`. Older blog posts written in HTML have no Markdown version.
 
 All content is copyrighted by ipSpace.net and guest blog post authors.
