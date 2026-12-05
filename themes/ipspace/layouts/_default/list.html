@@ -1,5 +1,6 @@
+{{ $pag := .Paginate .Pages -}}
+{{ .Store.Set "pager" $pag -}}
 {{ partial "header.html" . }}
-{{ $pag := .Paginate .Pages }}
 {{ range $pag.Pages }}
   {{ .Scratch.Set "ArticleContext" 0 }}
   {{ partial "post-content.html" . }}

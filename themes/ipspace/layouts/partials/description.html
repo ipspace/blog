@@ -1,0 +1,37 @@
+{{- /*
+  Page description for <meta name="description"> and og:description
+
+  * Front matter 'description', post summary, or a description generated from the page kind
+  * List templates that paginate store their paginator in .Store "pager" before rendering
+    the header, so later pages of a list get a '(page N)' suffix
+*/ -}}
+{{- $d := .Description }}
+{{- if and .IsPage (not $d) (eq .Section "archm") }}
+{{-   $d = printf "%s posts from %s" site.Title (.Date.Format "January 2006") }}
+{{- else if and .IsPage (not $d) (eq .Section "archy") }}
+{{-   $d = printf "%s posts from %s" site.Title (.Date.Format "2006") }}
+{{- else if .IsPage }}
+{{-   $d = $d | default .Summary }}
+{{- else if not $d }}
+{{-   if .IsHome }}
+{{-     $d = site.Params.description }}
+{{-   else if eq .Kind "term" }}
+{{-     $d = printf "%s posts about %s" site.Title .Title }}
+{{-   else if eq .Section "posts" }}
+{{-     $d = printf "All %s posts, newest first" site.Title }}
+{{-   else if eq .Section "archm" }}
+{{-     $d = printf "%s archive by month" site.Title }}
+{{-   else if eq .Section "archy" }}
+{{-     $d = printf "%s archive by year" site.Title }}
+{{-   else if and (eq .Kind "taxonomy") (eq .Section "tags") }}
+{{-     $d = printf "Tags used on the %s" site.Title }}
+{{-   else }}
+{{-     $d = printf "%s: %s" site.Title .Title }}
+{{-   end }}
+{{- end }}
+{{- with and (not .IsPage) (.Store.Get "pager") }}
+{{-   if gt .PageNumber 1 }}
+{{-     $d = printf "%s (page %d)" $d .PageNumber }}
+{{-   end }}
+{{- end }}
+{{- return $d }}

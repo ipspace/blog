@@ -1,3 +1,5 @@
+{{ $pag := .Paginate .Pages -}}
+{{ .Store.Set "pager" $pag -}}
 {{ partial "header.html" . }}
 {{ if .Content }}
 <div class='post__item post__content' style="margin-top: 0">
@@ -6,7 +8,6 @@
   {{ .Content }}
 </div>
 {{ end }}
-{{ $pag := .Paginate .Pages }}
 {{ range $pag.Pages.Reverse }}
   {{ .Scratch.Set "ArticleContext" 0 }}
   {{ partial "post-content.html" . }}
