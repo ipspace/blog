@@ -2,7 +2,11 @@
 {{- $alt := .Get "alt" | default ($caption | markdownify | plainify | htmlUnescape) | default (.Get "title") -}}
 {{- $img := printf "![%s](%s)" (replace $alt "]" "\\]") (.Get "src") -}}
 {{- with .Get "link" }}[{{ $img }}]({{ . }}){{ else }}{{ $img }}{{ end -}}
-{{- if and $caption (.Get "alt") }}
+{{- with .Get "title" }}
 
-{{ $caption }}
+**{{ . }}**
+{{- end -}}
+{{- if or $caption (.Get "attr") }}
+
+{{ $caption }}{{ with .Get "attr" }}{{ if $caption }} {{ end }}{{ with $.Get "attrlink" }}[{{ $.Get "attr" }}]({{ . }}){{ else }}{{ . }}{{ end }}{{ end }}
 {{- end -}}

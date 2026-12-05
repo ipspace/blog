@@ -1,0 +1,3 @@
+{{- $count := len .Page.Pages -}}
+{{- $round := .Get "round" | int -}}
+{{- if $round }}over {{ mul $round (div $count $round) }}{{ else }}{{ $count }}{{ end -}}
