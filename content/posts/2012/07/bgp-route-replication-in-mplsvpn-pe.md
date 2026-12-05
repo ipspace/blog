@@ -185,7 +185,7 @@ If you offer a simple VPN service, the *use a single RD and RT value for a simpl
 2023-01-18
 : Point out the alternative: BGP Add Paths
 
-### Need Help?
+### More information
 
 * The basics of MPLS/VPN technology are described in the [MPLS Essentials](https://www.ipspace.net/MPLS_Essentials) webinar (available with [free subscription](https://www.ipspace.net/Subscription/Free))
 * MPLS/VPN enterprise use cases are described in the [Enterprise MPLS/VPN Deployments](http://www.ipspace.net/Enterprise_MPLS_VPN_Deployment) webinar (part of [standard subscription](http://www.ipspace.net/Subscription)).

@@ -31,5 +31,7 @@ Anything else? Write a comment!
 
 #### More information
 
-Speaking of leafs and spines -- you’ll find numerous L2/L3 designs in my [Leaf-and-Spine Fabric Architectures](http://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) webinar. Worried about forwarding table sizes of popular data center switches? Check out the [Data Center Fabric Architectures](http://www.ipspace.net/Data_Center_Fabrics) webinar (or get access to both of them and [dozens more](http://www.ipspace.net/Webinars) with the [subscription](http://www.ipspace.net/Subscription)). We can also discuss your design and implementation challenges in an [ExpertExpress session](http://www.ipspace.net/ExpertExpress).
+Speaking of leafs and spines -- you’ll find numerous L2/L3 designs in my [Leaf-and-Spine Fabric Architectures](http://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) webinar. Worried about forwarding table sizes of popular data center switches? Check out the [Data Center Fabric Architectures](http://www.ipspace.net/Data_Center_Fabrics) webinar (or get access to both of them and [dozens more](http://www.ipspace.net/Webinars) with the [subscription](http://www.ipspace.net/Subscription)).
+
+You might find similar topics in the [ExpertExpress case studies](https://www.ipspace.net/ExpertExpress_Case_Studies), in particular in [*Redundant Server-to-Network Connectivity*](https://my.ipspace.net/bin/get/ExpressSample/Redundant%20Server-to-Network%20Connectivity.pdf?doccode=ExpressSample).
 

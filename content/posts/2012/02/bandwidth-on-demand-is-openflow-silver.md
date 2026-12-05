@@ -28,8 +28,6 @@ Similarly, it's not hard to implement bandwidth-on-demand for specific elephant 
 
 So, although I'm the first one to admit OpenFlow is an elegant tool to integrate flow classification (previously done with PBR) with traffic engineering (using MPLS-TE or any of the novel technologies proposed by Juniper) using the [hybrid deployment model](/2011/11/openflow-deployment-models/), being a seasoned skeptic, I just don't believe we'll reach the holy grail of bandwidth-on-demand during this hype cycle. However, being an eternal optimist, I sincerely hope I'm wrong.
 
-#### Need help?
-
-If you need technology-focused consulting, evaluation of emerging technologies, second opinion, or a review of your network, check out the [ExpertExpress service](http://www.ipspace.net/ExpertExpress).
+#### More information
 
 To find more about OpenFlow, watch our [OpenFlow Deep Dive](https://www.ipspace.net/OpenFlow_Deep_Dive) webinar; you might also be interested in *[How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work)* webinar.

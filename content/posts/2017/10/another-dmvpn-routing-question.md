@@ -36,4 +36,4 @@ If you decide to go for *direct* traffic flow, make sure the hub routers don't c
 
 If you decide to go for *reliable* traffic flow, change BGP next hops to *self* on every hop. The traffic will [flow over the same path as BGP path information data](/2014/08/fate-sharing-in-ip-networks/), but you might get suboptimal traffic flow that concerned my reader.
 
-Want to discuss an interesting problem you're facing in your network? I'm usually available for [online consulting](http://www.ipspace.net/ExpertExpress).
+You might find similar topics in the [ExpertExpress case studies](https://www.ipspace.net/ExpertExpress_Case_Studies), in particular in [*BGP Routing in DMVPN Access Network*](https://my.ipspace.net/bin/get/ExpressSample/BGP%20Routing%20in%20DMVPN%20Access%20Network.pdf?doccode=ExpressSample).

@@ -13,7 +13,7 @@ tags:
 title: Stretched ACI Fabric Is Sometimes the Least Horrible Solution
 url: /2016/07/stretched-aci-fabric-is-sometimes-least/
 ---
-One of my readers sent me a lengthy email asking my opinion about his ideas for new data center design (yep, I pointed out [there's a service for that](http://www.ipspace.net/ExpertExpress) while replying to his email ;). He started with:
+One of my readers sent me a lengthy email asking my opinion about his ideas for new data center design. He started with:
 
 > I have to design a DR solution for a large enterprise. They have two data centers connected via Fabric Path.
 
@@ -40,3 +40,5 @@ Finally, as my reader was talking about *disaster recovery* I advised him to go 
 ### Want to Know More?
 
 Watch the [Building Active-Active and Disaster Recovery Data Centers](http://www.ipspace.net/Designing_Active-Active_and_Disaster_Recovery_Data_Centers) webinar or the [Building Next-Generation Data Center](http://www.ipspace.net/Building_Next-Generation_Data_Center) online course.
+
+You might find similar topics in the [ExpertExpress case studies](https://www.ipspace.net/ExpertExpress_Case_Studies), in particular in [*From Disaster Recovery Sites to Active-Active Data Centers*](https://my.ipspace.net/bin/get/ExpressSample/From%20Disaster%20Recovery%20Sites%20to%20Active-Active%20Data%20Centers.pdf?doccode=ExpressSample).
