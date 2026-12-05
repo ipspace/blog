@@ -1,5 +1,6 @@
 ---
 title: Build Virtual Labs with netlab
+redirect: /tag/netlab/
 layout: custom
 minimal_sidebar: true
 sidebar_box: skip

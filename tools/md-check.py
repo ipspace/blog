@@ -158,6 +158,9 @@ def check_file(path: str,listing: bool, post: bool):
       reportError("Title is missing",path)
 
     if listing:                         # No further check on series or tags index pages
+      if re.search(r'(^|/)(tags|series)/([^/]+/)?_index\.md$',path) and \
+         not frontmatter.get('description') and not frontmatter.get('redirect'):
+        print(f"Warning: landing page {path} has no description (used in search results and link previews)")
       return
 
     date = frontmatter.get('date')
