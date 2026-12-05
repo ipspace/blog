@@ -25,7 +25,7 @@ However, before rushing out and writing a Python module or adapting the above-me
 -   What problem am I trying to solve?
 -   What is the best tool for the job?
 
-{{<note info>}}The following section is a very quick summary of the [Data Models and Data Stores](https://my.ipspace.net/bin/list?id=NetAutSol&module=3#M3S1) section from the [Building Network Automation Solutions](https://www.ipspace.net/Building_Network_Automation_Solutions) online course. [Register here](https://www.ipspace.net/Building_Network_Automation_Solutions#register).{{</note>}}
+{{<note info>}}The following section is a very quick summary of the [Data Models and Data Stores](https://my.ipspace.net/bin/list?id=NetAutSol&module=3#M3S1) section from the [Building Network Automation Solutions](https://www.ipspace.net/Building_Network_Automation_Solutions) online course.{{</note>}}
 
 ### Text Files or Relational Databases?
 

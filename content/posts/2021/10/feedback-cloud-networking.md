@@ -11,4 +11,4 @@ For whatever reason, there aren't that many resources helping the infrastructure
 
 There's just one gotcha: AWS and Azure are launching new services every week. Fortunately, Azure uses the typical _big enterprise vendor_ approach and [talks about stuff for a year before it becomes production-ready](/2021/04/azure-exchange/), so I have time to catch up. 
 
-AWS is a different beast. I have to do an [update session](https://my.ipspace.net/bin/get/AWSNET/AWS-Update.md) every few months. The next one is tomorrow ([register here](https://my.ipspace.net/bin/join/50280)) and we'll cover interesting stuff like Transit Gateway Connect, intra-VPC routing, AWS Private Link (an old service, but still missing from webinar materials), and Custom Global Accelerators.
+AWS is a different beast. I have to do an [update session](https://my.ipspace.net/bin/get/AWSNET/AWS-Update.md) every few months.

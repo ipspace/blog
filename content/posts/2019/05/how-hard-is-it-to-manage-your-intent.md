@@ -31,4 +31,4 @@ Now imagine you're evaluating an abstracted intent-based system with a beautiful
 
 {{<note info>}}You might have noticed that the above questions describe *infrastructure-as-code* concepts ;){{</note>}}
 
-Finally, for an overview of intent-based networking fundamentals watch [*Intent-Based Networking*](https://my.ipspace.net/bin/list?id=AutConcepts#INTENT) section of [Network Automation Concepts](https://www.ipspace.net/Network_Automation_Concepts) webinar, and if want to know even more, register for the [Building Network Automation Solutions](http://www.ipspace.net/Building_Network_Automation_Solutions) online course (it has a [whole module dedicated to network infrastructure-as-code](https://my.ipspace.net/bin/list?id=NetAutSol&module=7)).
+Finally, for an overview of intent-based networking fundamentals watch [*Intent-Based Networking*](https://my.ipspace.net/bin/list?id=AutConcepts#INTENT) section of [Network Automation Concepts](https://www.ipspace.net/Network_Automation_Concepts) webinar.

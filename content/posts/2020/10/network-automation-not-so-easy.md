@@ -16,5 +16,3 @@ You’ll find another one along the same lines in the course description:
 Remember the days you were studying for your CCIE (or CCNP or JNCIE or whatever tough certification you were pursuing)? Now imagine doing that in an unfamiliar territory ;)
 
 Remember how satisfying it was to push through a really tough challenge and get it working (see also: [The Deep Benefits of Learning Hard Things](https://www.calnewport.com/blog/2020/03/29/the-deep-benefits-of-learning-hard-things/))? There are a dozen hard challenges waiting for you in the *hands-on exercises* part of the course.
-
-Still not sure? In November 2020 we're organizing a special 2-day event featuring [network automation experts from around the globe](https://www.ipspace.net/Building_Network_Automation_Solutions#Guest_speakers) talking about their production-grade automation solutions or tools they created. [Register for the course](https://www.ipspace.net/Building_Network_Automation_Solutions#register), and you'll get immediate access to course materials, reviewed hands-on exercises, and the [2-day automation event](https://www.ipspace.net/NetAutSol/Live).

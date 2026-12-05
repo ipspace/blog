@@ -41,6 +41,6 @@ If you're big enough to have a team capable of doing their own stuff, Dell OS10 
 
 ### Want even more details?
 
-Why don't you [register for the free *Introduction to SDN webinar*](http://www.ipspace.net/Introduction_to_Software_Defined_Networking_(SDN)), where I'll also talk about software/hardware disaggregation, merchant silicon and whitebox switching?
+
 
 Also, you (RFC 2119) SHOULD read the [fantastic blog post](http://packetpushers.net/industry-needs-open-source-framework-switching-silicon/) by Carlos Cardenas -- it goes in way more details on why truly open-source Linux device driver is a big deal.

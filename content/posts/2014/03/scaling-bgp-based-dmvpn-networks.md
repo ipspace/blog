@@ -28,4 +28,3 @@ Phase 2 DMVPN is trickier; every spoke site should have routes from all other sp
 ### More Information
 
 -   [*BGP routing in DMVPN Access Networks*](http://www.ipspace.net/BGP_Routing_in_DMVPN_Access_Network) case study;
--   DMVPN webinars: [buy them individually](http://www.ipspace.net/Roadmap/VPN_webinars), or [in a bundle](http://www.ipspace.net/DMVPN_trilogy).
