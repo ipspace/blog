@@ -1,5 +1,6 @@
 ---
 title: What Is SDN?
+description: "What is software-defined networking (SDN)? The original ONF definition, whether it makes sense, and what network programmability really means."
 layout: custom
 minimal_sidebar: true
 sidebar_box: SDN

@@ -1,5 +1,6 @@
 ---
 title: Articles on ipSpace.net
+description: "Longer-form ipSpace.net articles on data center fabrics, routing protocols, network automation, cloud networking, and network design."
 index_title: Articles
 crumbs: false
 upcoming_articles: true

@@ -1,5 +1,6 @@
 ---
 title: Multi-Chassis Link Aggregation
+description: "Multi-chassis link aggregation (MLAG) explained: how it works, how it fails, and how to use it for redundant server connections in VXLAN fabrics."
 layout: custom
 minimal_sidebar: true
 sidebar_box: sw

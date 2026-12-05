@@ -1,5 +1,6 @@
 ---
 title: Interfaces and Ports
+description: "Interfaces, ports, subinterfaces, VLAN interfaces: blog posts trying to bring order into the confusing networking vendor terminology."
 sidebar_box: sw
 layout: custom
 ---

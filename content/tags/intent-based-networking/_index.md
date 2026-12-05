@@ -1,5 +1,6 @@
 ---
 title: Intent-Based Networking
+description: "Intent-based networking (IBN) beyond the marketing: what it is, declarative versus imperative APIs, and the drawbacks nobody talks about."
 minimal_sidebar: true
 layout: custom
 sidebar_box: NetOps

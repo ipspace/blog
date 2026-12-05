@@ -1,5 +1,6 @@
 ---
 title: OSPF
+description: "OSPF: areas, LSA types, convergence, configuration tricks, and implementation details of the Open Shortest Path First routing protocol."
 page_title: Open Shortest-Path First (OSPF) Routing Protocol
 minimal_sidebar: true
 layout: custom

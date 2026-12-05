@@ -1,5 +1,6 @@
 ---
 title: netlab
+description: "netlab: build virtual network labs with CLI and infrastructure-as-code principles instead of GUI-based network simulators."
 page_title: Build Virtual Labs with netlab
 layout: custom
 minimal_sidebar: true

@@ -1,5 +1,6 @@
 ---
 title: Network Infrastructure as Code
+description: "Network infrastructure as code (NIAC): describing the desired network state in text files managed with Git, and deploying it with automation tools."
 layout: custom
 minimal_sidebar: true
 sidebar_box: NetOps

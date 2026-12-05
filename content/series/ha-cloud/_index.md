@@ -1,5 +1,6 @@
 ---
 title: High Availability in Private and Public Clouds
+description: "Moving applications into a private or public cloud won't solve their high availability challenges. What you have to do instead."
 layout: custom
 minimal_sidebar: true
 sidebar_box: HA
