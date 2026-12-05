@@ -6,7 +6,11 @@
     the header, so later pages of a list get a '(page N)' suffix
 */ -}}
 {{- $d := .Description }}
-{{- if .IsPage }}
+{{- if and .IsPage (not $d) (eq .Section "archm") }}
+{{-   $d = printf "%s posts from %s" site.Title (.Date.Format "January 2006") }}
+{{- else if and .IsPage (not $d) (eq .Section "archy") }}
+{{-   $d = printf "%s posts from %s" site.Title (.Date.Format "2006") }}
+{{- else if .IsPage }}
 {{-   $d = $d | default .Summary }}
 {{- else if not $d }}
 {{-   if .IsHome }}
