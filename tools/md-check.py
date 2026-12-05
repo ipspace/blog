@@ -80,6 +80,35 @@ def check_tag_spelling(tag: str, path: str) -> None:
   if tag != best:
     reportError(f"Tag {tag!r} should be spelled {best!r} (used in {count} files)",path)
 
+#
+# Markdown shortcode variants
+#
+# Hugo renders a Markdown copy of every Markdown page (index.md.txt). A shortcode
+# without a Markdown variant (<name>.markdown.txt) next to its HTML template would
+# embed its HTML output in that copy.
+#
+SHORTCODE_DIRS = [ 'layouts/shortcodes', 'themes/ipspace/layouts/shortcodes' ]
+SHORTCODE_RE = re.compile(r'\{\{[<%]-?\s*([\w-]+)')  # Skips closing tags and {{</* comments */>}}
+SHORTCODES = None
+
+def read_shortcodes() -> dict:
+  shortcodes = {}                       # name => has a Markdown variant
+  for d in SHORTCODE_DIRS:
+    if not os.path.isdir(d):
+      continue
+    for f in os.listdir(d):
+      name = f.split('.')[0]
+      shortcodes[name] = shortcodes.get(name,False) or f.endswith('.markdown.txt')
+  return shortcodes
+
+def check_shortcodes(text: str, path: str) -> None:
+  global SHORTCODES
+  if SHORTCODES is None:
+    SHORTCODES = read_shortcodes()
+  for name in sorted(set(SHORTCODE_RE.findall(text))):
+    if SHORTCODES.get(name) is False:   # Ignore unknown (Hugo built-in) shortcodes
+      reportError(f"Shortcode {name!r} has no Markdown variant ({name}.markdown.txt)",path)
+
 def check_duplicate_date(path,date):
   prefix = os.path.dirname(path)
 #  if VERBOSE:
@@ -114,6 +143,9 @@ def check_file(path: str,listing: bool, post: bool):
 
   if "()" in lc_text:
     reportError("Potentially empty link",path)
+
+  if path.endswith('.md'):              # Legacy HTML posts have no Markdown copy
+    check_shortcodes(text,path)
 
   if frontmatter is None:
     reportError("Cannot find usable frontmatter",path)

@@ -69,6 +69,7 @@ Pre-commit (`.pre-commit-config.yaml`) runs:
 * `yamllint` (except `styles/`)
 * `tools/md-check.py` -- verifies front matter (title, date, tags as a list, `<tag>_tag` fields), path/date consistency and duplicate publication dates (posts only), links to the local Hugo server or the internal site, potentially empty links; warns about posts scheduled after 10:00
   * Tags must match the spelling used in the rest of the content: tags that map to the same URL (`/tag/<slug>/`, lowercase with spaces replaced by hyphens) but are spelled differently are errors, because Hugo would generate conflicting pages. Brand-new tags trigger a warning.
+  * Every shortcode used in a Markdown file must have a Markdown variant (`<name>.markdown.txt`, see *Markdown versions of pages*).
 * `vale` -- spelling/grammar (Vale, Microsoft, Readability styles; errors only)
 
 Run them manually on changed files, for example:
@@ -110,3 +111,4 @@ Pages written in Markdown get a Markdown copy at `<page URL>index.md.txt` (custo
 * Before changing a shortcode or partial, check how widely it is used across `content/` -- thousands of pages depend on them.
 * Theme files (`themes/ipspace/layouts/`) must never depend on site-level files (`layouts/`); put partials used by theme templates into the theme. Site-level files may use theme files.
 * Put templates for other output formats (like `*.markdown.txt`) next to their HTML counterparts.
+* When you add a shortcode, add its Markdown variant (`<name>.markdown.txt`) in the same change; when you change a shortcode, check whether the Markdown variant needs the same change (see *Markdown versions of pages*).
