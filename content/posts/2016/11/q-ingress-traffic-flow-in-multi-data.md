@@ -37,4 +37,4 @@ I spent a lot of time a while ago describing the [intricacies of redundant Inter
 
 ### Even More Details
 
-On a more real-life front, [Ethan Banks did a great presentation describing real-life lessons learned while operating active/active data centers](http://nextgendc.ipspace.net/Public:5-High-Availability_Concerns#Guest_speaker) during the autumn 2016 session of [Building Next-Generation Data Center course](http://www.ipspace.net/Building_Next-Generation_Data_Center) (you get access to the recording as soon as you [register for the course](http://www.ipspace.net/Building_Next-Generation_Data_Center#register)).
+On a more real-life front, [Ethan Banks did a great presentation describing real-life lessons learned while operating active/active data centers](http://nextgendc.ipspace.net/Public:5-High-Availability_Concerns#Guest_speaker) during the autumn 2016 session of [Building Next-Generation Data Center course](http://www.ipspace.net/Building_Next-Generation_Data_Center).

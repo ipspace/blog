@@ -170,6 +170,6 @@ The **regex\_replace** filter allows you to grab something matched with a regula
 -   The sequence of digits and dots is stored in a regular expression *group* (yes, you will have to read the [Python Regular Expressions](https://docs.python.org/2/library/re.html) page to understand what’s going on).
 -   The whole string (one line of the printout) is replaced by the value of group *ip* – the IP address we extracted with the regular expression.
 
-Got this far? Congratulations. Why don’t you take an extra step and [register for the network automation online course](http://www.ipspace.net/Building_Network_Automation_Solutions)?
+Got this far? Congratulations.
 
 Also, you’ve seen how complex regular expressions can get. Try to use any other method before resorting to this particular [Swiss Army Chainsaw](http://www.catb.org/jargon/html/S/Swiss-Army-chainsaw.html).

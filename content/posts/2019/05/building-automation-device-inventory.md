@@ -30,4 +30,4 @@ Gian Paolo Boarina [documented an interesting toolchain he built](https://www.if
 
 All you have to if you want to use the same toolchain with Ansible is to build a dynamic inventory script to export NetBox information into a JSON/YAML blob that Ansible can use.. oh wait, [here's one](https://pypi.org/project/ansible-netbox-inventory/) ;)
 
-Happy toolchaining... and if you want to learn more about network automation watch our [network automation webinars](https://www.ipspace.net/Roadmap/Network_Automation_webinars) or register for the [Building Network Automation Solutions](https://www.ipspace.net/Building_Network_Automation_Solutions) online course.
+Happy toolchaining... and if you want to learn more about network automation watch our [network automation webinars](https://www.ipspace.net/Roadmap/Network_Automation_webinars).
