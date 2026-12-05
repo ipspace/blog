@@ -1,0 +1,23 @@
+{{- /*
+  Markdown version of a list page (index.md.txt): KB sections, tag and series
+  pages, and their index pages. See partials/markdown/enabled.txt
+*/ -}}
+{{- if partial "markdown/enabled.txt" . -}}
+{{    partial "markdown/page.txt" . }}
+{{    if eq .Layout "top" -}}
+{{      partial "markdown/resources.txt" . }}
+{{    else if and (eq .Kind "term") (ne .Layout "custom") -}}
+{{-     $pages := cond (eq .Data.Plural "series") .Pages.Reverse .Pages }}
+## Blog Posts
+
+{{      range $pages -}}
+* [{{ .Title }}]({{ partial "markdown/url.txt" . }}) ({{ .Date.Format "2006-01-02" }})
+{{      end -}}
+{{-   else if eq .Kind "taxonomy" }}
+## {{ title .Data.Plural }}
+
+{{      range .Data.Terms.Alphabetical -}}
+* [{{ .Page.Title }}]({{ partial "markdown/url.txt" .Page }}) ({{ .Count }} {{ cond (eq .Count 1) "post" "posts" }})
+{{      end -}}
+{{-   end -}}
+{{- end -}}

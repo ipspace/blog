@@ -1,0 +1,26 @@
+{{- /*
+  Returns true if the page has a Markdown version (index.md.txt).
+
+  The Markdown templates render nothing (so Hugo writes no file) when this
+  partial returns false, and the HTML header adds the <link rel="alternate">
+  only when it returns true.
+
+  * Pages written in Markdown in the posts, kb, pages, eigrp and draft sections
+    (legacy HTML content and generated archive stubs are skipped)
+  * ... unless their 'url' front matter specifies a file name (like
+    /p/whatever.html): Hugo would write all output formats into that file
+  * KB section pages
+  * Tag and series pages and their index pages
+*/ -}}
+{{- $ok := false -}}
+{{- if .IsPage -}}
+{{-   with .File -}}
+{{-     $ok = and (eq .Ext "md") (in (slice "posts" "kb" "pages" "eigrp" "draft") $.Section) -}}
+{{-     $ok = and $ok (not (path.Ext ($.Params.url | default ""))) -}}
+{{-   end -}}
+{{- else if eq .Kind "section" -}}
+{{-   $ok = eq .Section "kb" -}}
+{{- else if in (slice "term" "taxonomy") .Kind -}}
+{{-   $ok = in (slice "tags" "series") .Data.Plural -}}
+{{- end -}}
+{{- return $ok -}}

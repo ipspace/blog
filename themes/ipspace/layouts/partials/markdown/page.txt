@@ -1,0 +1,29 @@
+{{- /*
+  Returns the Markdown version of a page: YAML front matter, title, and content.
+  (Returned as a string: Hugo might HTML-escape partials that render output)
+*/ -}}
+{{- $title := or .Params.page_title .Title -}}
+{{- $author := .Params.author -}}
+{{- if reflect.IsMap $author }}{{ $author = $author.name }}{{ end -}}
+{{- if and (not $author) (eq .Section "posts") }}{{ $author = "Ivan Pepelnjak" }}{{ end -}}
+{{- $out := slice "---" (printf "title: %s" ($title | jsonify)) (printf "url: %s" .Permalink) -}}
+{{- if and .IsPage (not .Date.IsZero) -}}
+{{-   $out = $out | append (printf "date: %s" (.Date.Format "2006-01-02")) -}}
+{{- end -}}
+{{- with .Params.lastmod -}}
+{{-   $out = $out | append (printf "lastmod: %s" (time.Format "2006-01-02" .)) -}}
+{{- end -}}
+{{- with $author -}}
+{{-   $out = $out | append (printf "author: %s" (. | jsonify)) -}}
+{{- end -}}
+{{- with .Params.tags -}}
+{{-   $out = $out | append (printf "tags: %s" (. | jsonify)) -}}
+{{- end -}}
+{{- with .Params.series -}}
+{{-   $out = $out | append (printf "series: %s" (. | jsonify)) -}}
+{{- end -}}
+{{- $out = $out | append "---" "" (printf "# %s" $title) -}}
+{{- with partial "markdown/body.txt" . -}}
+{{-   $out = $out | append "" . -}}
+{{- end -}}
+{{- return delimit $out "\n" -}}
