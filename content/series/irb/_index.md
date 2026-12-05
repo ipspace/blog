@@ -1,5 +1,6 @@
 ---
 title: Integrated Routing and Bridging (IRB) Designs
+description: "Integrated routing and bridging (IRB) designs for network fabrics combining layer-2 bridging and layer-3 routing, including EVPN asymmetric and symmetric IRB."
 layout: custom
 minimal_sidebar: true
 sidebar_box: sw

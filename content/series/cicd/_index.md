@@ -1,5 +1,6 @@
 ---
 title: CI/CD in Networking
+description: "CI/CD in networking: blog posts on automated testing, validation, and deployment of network changes, and why testing is the crucial part."
 layout: custom
 minimal_sidebar: true
 sidebar_box: NetOps

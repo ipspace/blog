@@ -1,5 +1,6 @@
 ---
 title: Packet Forwarding Basics
+description: "Packet forwarding basics, including several methods that never worked well but keep getting reinvented every few years."
 sidebar_box: sw
 layout: custom
 ---

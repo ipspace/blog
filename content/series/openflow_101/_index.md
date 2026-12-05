@@ -1,5 +1,6 @@
 ---
 title: OpenFlow Basics
+description: "OpenFlow basics: a very simple technology that allows a controller to program forwarding entries in networking devices, minus the industry hype."
 layout: custom
 minimal_sidebar: true
 sidebar_box: SDN

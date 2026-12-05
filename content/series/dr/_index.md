@@ -1,5 +1,6 @@
 ---
 title: Disaster Recovery
+description: "Disaster recovery done right, and the vendor marketing la-la land claiming that infrastructure tricks will save the day."
 layout: custom
 minimal_sidebar: true
 sidebar_box: HA

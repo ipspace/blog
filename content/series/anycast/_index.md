@@ -1,5 +1,6 @@
 ---
 title: Anycast Resources
+description: "Anycast explained: sharing an IP address across multiple locations for UDP services, multi-site high availability, and anycast gateways in fabrics."
 layout: custom
 minimal_sidebar: true
 sidebar_box: rb

@@ -1,5 +1,6 @@
 ---
 title: Unnumbered IPv4 Interfaces
+description: "Unnumbered IPv4 interfaces: why IPv4 uses interface addresses, how unnumbered interfaces work on Ethernet, and how they interact with routing protocols."
 sidebar_box: rb
 layout: custom
 ---

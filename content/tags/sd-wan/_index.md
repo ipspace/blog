@@ -1,5 +1,6 @@
 ---
 title: SD-WAN
+description: "Software-Defined WAN (SD-WAN): myth-busting blog posts about old technologies dressed in shiny new software-defined clothes."
 page_title: Software-Defined WAN (SD-WAN)
 minimal_sidebar: true
 layout: custom

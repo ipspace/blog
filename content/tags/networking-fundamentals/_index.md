@@ -1,5 +1,6 @@
 ---
 title: Networking Fundamentals
+description: "Networking fundamentals every networking engineer should master: addressing, switching, routing, and how networks really work."
 minimal_sidebar: true
 layout: custom
 ---

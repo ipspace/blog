@@ -1,5 +1,6 @@
 ---
 title: EVPN
+description: "EVPN explained: how it works, EVPN/VXLAN and EVPN/MPLS designs, IBGP versus EBGP, and vendor implementation details and caveats."
 page_title: Ethernet VPN (EVPN)
 minimal_sidebar: true
 layout: custom

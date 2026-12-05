@@ -1,5 +1,6 @@
 ---
 title: DHCP Relaying
+description: "How DHCP relaying works, from the basics to the tricky details of relaying DHCP requests between VRFs in EVPN/VXLAN fabrics."
 sidebar_box: rb
 layout: custom
 minimal_sidebar: true

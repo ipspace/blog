@@ -1,5 +1,6 @@
 ---
 title: LISP
+description: "Locator/ID Separation Protocol (LISP): from cache-based packet forwarding to a topology-driven PUB-SUB protocol, and how it compares with EVPN."
 page_title: Locator/ID Separation Protocol (LISP)
 minimal_sidebar: true
 layout: custom

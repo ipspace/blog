@@ -1,5 +1,6 @@
 ---
 title: DMVPN
+description: "Dynamic Multipoint VPN (DMVPN): the Cisco technology combining NHRP, IPsec, and multipoint GRE tunnels, explained in dozens of blog posts."
 page_title: Dynamic Multipoint VPN (DMVPN)
 minimal_sidebar: true
 layout: custom

@@ -1,5 +1,6 @@
 ---
 title: AI
+description: "AI and machine learning in networking, with a hefty dose of skepticism: what's real, what's hype, and how the most-overhyped products actually work."
 page_title: AI and ML in Networking
 minimal_sidebar: true
 layout: custom
