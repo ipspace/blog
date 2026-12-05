@@ -29,7 +29,11 @@
 {{-     if lt (strings.RuneCount $s) (strings.RuneCount $d) }}
 {{-       $d = $s }}
 {{-     else }}
-{{-       $d = printf "%s…" (replaceRE `^(.{0,158}\S)\s.*$` "$1" $d) }}
+{{-       $w := replaceRE `^(.{0,158}\S)\s.*$` "$1" $d }}
+{{-       if gt (strings.RuneCount $w) 159 }}   {{- /* no word boundary in the first 159 characters (long URL) */}}
+{{-         $w = substr $d 0 159 }}
+{{-       end }}
+{{-       $d = printf "%s…" $w }}
 {{-     end }}
 {{-   end }}
 {{- else if not $d }}
