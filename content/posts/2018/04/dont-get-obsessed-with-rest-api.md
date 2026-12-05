@@ -27,4 +27,3 @@ Looking for analogies beyond networking: do you want your network device to look
 
 For a more in-depth discussion of this topic, watch the [*Intent-Based Networking*](https://my.ipspace.net/bin/list?id=AutConcepts#INTENT) section of [Network Automation Concepts](https://www.ipspace.net/Network_Automation_Concepts) webinar.
 
-*This blog post was initially sent to the subscribers of my SDN and Network Automation mailing list. *[*Subscribe here*](http://www.ipspace.net/Subscribe/Five_SDN_Tips)*.*

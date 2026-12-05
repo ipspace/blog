@@ -63,7 +63,7 @@ Readers of my blog sent me pointers to three publicly-known OpenFlow production 
 
 ### Have I missed something?
 
-Is anyone else actively supporting OpenFlow? I'd love to hear from you -- your comments (preferably including links to documentation) would be most welcome. In case you want to send me a private message, you already have my email address if you have an [ipSpace.net subscription](https://www.ipspace.net/Subscription/), or if you're subscribed to my [SDN/automation mailing list](https://www.ipspace.net/Subscribe/Five_SDN_Tips), and there's the [Contact Us form](https://www.ipspace.net/Contact) for everyone else.
+Is anyone else actively supporting OpenFlow? I'd love to hear from you -- your comments (preferably including links to documentation) would be most welcome. In case you want to send me a private message, you already have my email address if you have an [ipSpace.net subscription](https://www.ipspace.net/Subscription/), and there's the [Contact Us form](https://www.ipspace.net/Contact) for everyone else.
 
 ### Revision History
 

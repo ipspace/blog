@@ -10,8 +10,6 @@ tags:
 title: REST API Is Not Transactional
 url: /2019/04/rest-api-is-not-transactional/
 ---
-*This blog post was initially sent to subscribers of my SDN and Network Automation mailing list. *[*Subscribe here*](http://www.ipspace.net/Subscribe/Five_SDN_Tips)*.*
-
 I was walking down the infinite hallways of Cisco Live Europe chatting with the fellow Tech Field Day Extra delegates when I probably blanked out for a minute as the weirdest of thoughts hit me: "*REST API is not transactional*"
 
 **TL&DR**: Apart from using structured data and having error codes REST API is functionally equivalent to Cisco IOS CLI from 1995
