@@ -26,7 +26,7 @@ Building a full-blown OSPF test network became a simple process (details coming 
 * Describe desired network topology in YAML file.
 * Run **netlab create** script to create Ansible inventory and Vagrantfile.
 * Start the lab with **vagrant up**. Wait... Wait some more...
-* [Deploy device configurations](https://netlab.tools/configs/) with **netlab initial** command. The playbook deploys initial device configurations as well as any configuration modules (OSPF in my example).
+* [Deploy device configurations](https://netlab.tools/netlab/initial/) with **netlab initial** command. The playbook deploys initial device configurations as well as any configuration modules (OSPF in my example).
 * Start doing the real testing instead of wasting time building and configuring a lab.
 
 Finally, no job is finished until the paperwork is done. I probably spent way more time [writing the documentation](https://netlab.tools/) than code, but in the end, it paid off. While "wasting" time on documentation, I figured out (and fixed) a few quirks in the system. I also [made parameter inheritance much more flexible](https://netlab.tools/modules/#merging-default-values) than what Ansible inventory groups could do.

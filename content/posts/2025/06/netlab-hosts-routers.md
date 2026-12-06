@@ -5,14 +5,14 @@ date: 2025-06-11 08:20:00+0200
 tags: [ netlab ]
 netlab_tag: guidelines
 ---
-In a previous blog post, I explained how you can [use *bridges* in a *netlab* topology to create custom LAN segments](/2025/05/netlab-custom-bridges/). Netlab supports two other [node roles](https://netlab.tools/node-roles/) (*host* and *router*), and we'll eventually add *gateways*.
+In a previous blog post, I explained how you can [use *bridges* in a *netlab* topology to create custom LAN segments](/2025/05/netlab-custom-bridges/). Netlab supports two other [node roles](https://netlab.tools/node/roles/) (*host* and *router*), and we'll eventually add *gateways*.
 
 *netlab* assumes that most network devices are *routers* (it considers a *firewall* to be a router in disguise), apart from Linux *hosts*, but you can always change what a node is with the **role** node attribute:
 <!--more-->
-* [**host** nodes](https://netlab.tools/node-roles/#hosts) do not *forward* packets[^IOS]. They usually don't have a loopback interface (but you can request one by setting the **loopback** node attribute to **true**) and use *static routing* toward an adjacent **router** node (or anycast/VRRP gateway) instead of routing protocols. Needless to say, they cannot serve as *default gateways* for other hosts.
-* [**router** nodes](https://netlab.tools/node-roles/#routers-and-layer-3-switches) should do packet forwarding and advertise themselves as routers using IPv6 RA (if you decide to run IPv6 in your lab topology). They usually have a loopback interface, but you can tell _netlab_ not to create it; simply set the **loopback** node attribute to **false**. They are also supposed to run routing protocols, although you can decide to use static routing.
+* [**host** nodes](https://netlab.tools/node/roles/#hosts) do not *forward* packets[^IOS]. They usually don't have a loopback interface (but you can request one by setting the **loopback** node attribute to **true**) and use *static routing* toward an adjacent **router** node (or anycast/VRRP gateway) instead of routing protocols. Needless to say, they cannot serve as *default gateways* for other hosts.
+* [**router** nodes](https://netlab.tools/node/roles/#routers-and-layer-3-switches) should do packet forwarding and advertise themselves as routers using IPv6 RA (if you decide to run IPv6 in your lab topology). They usually have a loopback interface, but you can tell _netlab_ not to create it; simply set the **loopback** node attribute to **false**. They are also supposed to run routing protocols, although you can decide to use static routing.
 * **gateway** nodes will be somewhere between the two. Once I find time to write that bit of code, you'll be able to use gateway nodes for layer-3 firewalls.
-* [**bridge** nodes](https://netlab.tools/node-roles/#bridges) perform layer-2 forwarding in one or more VLANs. They typically don't have IP addresses, except for the management IP address.
+* [**bridge** nodes](https://netlab.tools/node/roles/#bridges) perform layer-2 forwarding in one or more VLANs. They typically don't have IP addresses, except for the management IP address.
 
 [^IOS]: Cisco IOS is a notable exception. All hell breaks loose if you turn off IPv4 packet forwarding with **no ip routing**.
 

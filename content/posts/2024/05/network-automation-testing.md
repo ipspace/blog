@@ -19,7 +19,7 @@ _netlab_ has grown from a tiny Vagrantfile generator into a massive tool support
 
 {{<figure src="https://netlab.tools/_images/up.png" caption="Netlab high-level architecture diagram">}}
 
-The journey starts with **pre-commit** and **pre-push** tests. [These tests](https://github.com/ipspace/netlab/blob/dev/.pre-commit-config.yaml) are implemented with the **[pre-commit](https://pre-commit.com/)** tool and executed as Git actions on the developers' machines. It's impossible to enforce them[^DIP], so we're [repeating them as GitHub actions](https://github.com/ipspace/netlab/blob/dev/.github/workflows/tests.yml) (running them locally just reduces the turnaround time) every time a new commit is pushed to the GitHub repository[^GHPR].
+The journey starts with **pre-commit** and **pre-push** tests. [These tests](https://github.com/ipspace/netlab/blob/dev/.pre-commit-config.yaml) are implemented with the **[pre-commit](https://pre-commit.com/)** tool and executed as Git actions on the developers' machines. It's impossible to enforce them[^DIP], so we're [repeating them as GitHub actions](https://github.com/ipspace/netlab/blob/dev/.github/workflows/t-push.yml) (running them locally just reduces the turnaround time) every time a new commit is pushed to the GitHub repository[^GHPR].
 
 [^DIP]: The developer must install and enable the **pre-commit** tool to make them work.
 

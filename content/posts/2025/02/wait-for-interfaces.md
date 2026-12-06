@@ -16,17 +16,21 @@ I would love to figure out what takes them so long (a minute is an eternity on m
 <!--more-->
 *Vagrant* waits for the virtual machine to have an operational SSH server. Once it logs into the VM with SSH, it declares the VM is ready.
 
-*containerlab* assumes the containers are ready-for-use when they're started. *netlab* has to use *[device readiness scripts](https://github.com/ipspace/netlab/tree/dev/netsim/ansible/tasks/readiness-check)* to [wait for the network device SSH server to become operational](https://github.com/ipspace/netlab/blob/dev/netsim/ansible/tasks/readiness-check/vm-clab-ssh-check.yml).
+*containerlab* assumes the containers are ready-for-use when they're started. *netlab* has to use [wait for the network device SSH server to become operational](https://netlab.tools/netlab/initial/#wait-for-devices-to-become-ready).
 
 Most devices can be configured once their SSH server works. Cisco Nexus OS and Junos disagree with that simple approach. Nexus OS throws an error if you try to configure interfaces it hasn't discovered yet, and Junos silently accepts the configuration and does nothing until the interfaces are ready.
 
-The Nexus OS approach is clearly unacceptable if you try to configure the device immediately after it starts, and the Junos approach leads to further problems once you try to run integration tests (because you have no idea how long you have to wait).
+The Nexus OS approach is clearly unacceptable if you try to configure the device immediately after it starts, and the Junos approach leads to further problems when you run integration tests (because you have no idea how long to wait).
 
 _netlab_ tries to cope with that with an extra "wait for the device to be ready" step: it executes the **show interfaces** command until the printout contains the expected interface name.
 
 ### How Long Is Long
 
 Before writing this blog post, I measured how long the *initial device configuration* Ansible playbook waits for the interfaces. 
+
+{{<note update>}}
+**2026-12-06:** This step no longer requires an Ansible playbook. *netlab* can do the interface checks internally if you installed the Netmiko library.
+{{</note>}}
 
 I enabled the profiling callbacks with `export ANSIBLE_CALLBACKS_ENABLED=ansible.posix.profile_tasks`, started a [simple lab](https://github.com/ipspace/netlab/blob/dev/tests/integration/initial/01-interfaces.yml) with **netlab up --no-config** (to skip the initial configuration of all devices), and configured just the tested device with **netlab initial -l _device_name_** (to reduce the profiling clutter).
 

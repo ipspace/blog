@@ -13,5 +13,5 @@ The first lab exercise is already online and expects you to [extend a single VLA
 
 You can use the labs on your own _netlab_-enabled infrastructure ([more details](https://evpn.bgplabs.net/1-setup/)), but also within a [free GitHub Codespace](https://evpn.bgplabs.net/4-codespaces/) or even on your Apple-silicon Mac ([installation](https://blog.ipspace.net/2024/03/netlab-bgp-apple-silicon/), [using Arista cEOS container](https://blog.ipspace.net/2025/02/arista-ceos-arm-apple-silicon/), [using VXLAN/EVPN labs](https://evpn.bgplabs.net/1-setup/#defaults)).
 
-I also collected [a long list of ideas](https://evpn.bgplabs.net/3-upcoming/) for future lab exercises. Further suggestions are most welcome; leave them in comments or send me an email.
+I also collected a long list of ideas for future lab exercises. Further suggestions are most welcome; leave them in comments or send me an email.
  
