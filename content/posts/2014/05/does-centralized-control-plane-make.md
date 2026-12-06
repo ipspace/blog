@@ -64,7 +64,7 @@ One could argue that we could get an order of magnitude beyond those numbers if 
 
 ### Does Central Control Plane Make Sense?
 
-It does in certain smaller-scale environments (see above)... as long as you can guarantee redundant connectivity between then controller and controlled devices, or don't care what happens after link loss (see also [wireless access points](http://en.wikipedia.org/wiki/Wireless_access_point)). Does it make sense to generate a huge hoopla while reinventing this particular wheel? I would spend my energy doing something else.
+It does in certain smaller-scale environments (see above)... as long as you can guarantee redundant connectivity between then controller and controlled devices, or don't care what happens after link loss (see also [wireless access points](https://en.wikipedia.org/wiki/Wireless_access_point)). Does it make sense to generate a huge hoopla while reinventing this particular wheel? I would spend my energy doing something else.
 
 {{<note>}}I absolutely understand why NEC went down this path -- they did something extraordinary to differentiate themselves in a very crowded market. I also understand why [Google decided to use this approach](/2012/05/openflow-google-brilliant-but-not/), and why they evangelize it as much as they do. I'm just saying that it doesn't make that much sense for the rest of us.{{</note>}}
 

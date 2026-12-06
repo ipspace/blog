@@ -64,7 +64,7 @@ The VM-facing interface appears as a physical interface to Linux running inside 
 
 The switch-inside-a-VM solution has two obvious drawbacks:
 
--   The Open vSwitch VM becomes a single point of failure (but let's [handwave](http://tvtropes.org/pmwiki/pmwiki.php/Main/HandWave) that away -- after all, [every SPOF can be removed with High Availability](/2011/08/high-availability-fallacies/)).
+-   The Open vSwitch VM becomes a single point of failure (but let's [handwave](https://tvtropes.org/pmwiki/pmwiki.php/Main/HandWave) that away -- after all, [every SPOF can be removed with High Availability](/2011/08/high-availability-fallacies/)).
 -   All the inter-VM traffic has to pass through the OVS VM, which [becomes a performance bottleneck](/2011/10/what-is-nicira-really-up-to/) (you can't push more than a few Gbps through [userland](http://en.wikipedia.org/wiki/User_space)).
 
 Does such a kludge make sense? It just might in (at least) three scenarios:

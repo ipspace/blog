@@ -19,7 +19,7 @@ First-hop redundancy protocols (FHRP) solve a simple problem: IPv4 has no standa
 
 {{<note info>}}I'll use the term FHRP throughout this document to indicate a range of protocols, including HSRP, GLBP, VRRP v2 and v3.{{</note>}}
 
-Typical FHRP use case is a large layer-2 domain connecting numerous end hosts to more than one router. The routers are (relatively) close together, and there's some indeterminate layer-2 infrastructure (anything from a [thick coax cable](http://en.wikipedia.org/wiki/10BASE5) to large TRILL or SPB fabric) between the end hosts and the routers.
+Typical FHRP use case is a large layer-2 domain connecting numerous end hosts to more than one router. The routers are (relatively) close together, and there's some indeterminate layer-2 infrastructure (anything from a [thick coax cable](https://en.wikipedia.org/wiki/10BASE5) to large TRILL or SPB fabric) between the end hosts and the routers.
 
 {{<figure src="/2013/06/s320-FHRP_Generic.jpg" caption="Typical FHRP use case">}}
 
@@ -75,7 +75,7 @@ This solution is almost a no-brainer, although the [implementation details must 
 -   Packets to the FHRP MAC address are sent from the ToR switch over one of the LAG member links (not necessarily the link over which the packet from FHRP MAC address arrived), resulting in [somewhat optimal load balancing](http://packetpushers.net/the-scaling-limitations-of-etherchannel-or-why-11-does-not-equal-2/) toward FHRP MAC address.
 -   Whichever core switch receives the inbound packet to FHRP MAC address performs L3 forwarding.
 
-As always, the devil is in the details: L3 switches might send the routed traffic from their hardware MAC address (not FHRP MAC address), thoroughly confusing devices with broken TCP stacks that [prefer to glean incoming packets instead of using standard mechanisms like ARP](http://www.jeremyfilliben.com/2010/08/hsrp-vpc-and-vpc-peer-gateway-command.html).
+As always, the devil is in the details: L3 switches might send the routed traffic from their hardware MAC address (not FHRP MAC address), thoroughly confusing devices with broken TCP stacks that [prefer to glean incoming packets instead of using standard mechanisms like ARP](https://www.jeremyfilliben.com/2010/08/hsrp-vpc-and-vpc-peer-gateway-command.html).
 
 Active/active FHRP behavior is nice-to-have if you're satisfied with L3 forwarding on core switches. Just remember that all inter-subnet east-west traffic traverses the core even when the two VMs sit in the same hypervisor host.
 

@@ -21,7 +21,7 @@ Networking devices working at layer-1 convert zeroes and ones between different 
 **Layer-2** is where things get complex. It was initially defined as the layer that allows *adjacent network devices* to exchange frames. Every layer-2 technology has to define at least these components:
 
 -   How do you group zeroes and ones provided by layer-1 into frames (proper layer-2 terminology for packets);
--   Start-of-frame indication (the receiver has to know a new frame is coming), sometimes also know as [frame synchronization](http://en.wikipedia.org/wiki/Frame_synchronization);
+-   Start-of-frame indication (the receiver has to know a new frame is coming), sometimes also know as [frame synchronization](https://en.wikipedia.org/wiki/Frame_synchronization);
 -   End-of-frame indication, which can be either a special bit sequence or frame length encoded somewhere else in the frame;
 -   Error correction mechanism in case the physical layer cannot guarantee error-free transmission of zeroes and ones (they usually don't);
 

@@ -21,7 +21,7 @@ This (not so very) short video explains what TCP MSS clamping is and why we're a
 
 ### Some configuration tips
 
--   TCP MSS clamping can be configured on [end hosts](http://tldp.org/HOWTO/IP-Masquerade-HOWTO/mtu-issues.html) or on some routers (on Cisco IOS, use **ip tcp adjust-mss** interface configuration command).
+-   TCP MSS clamping can be configured on [end hosts](https://tldp.org/HOWTO/IP-Masquerade-HOWTO/mtu-issues.html) or on some routers (on Cisco IOS, use **ip tcp adjust-mss** interface configuration command).
 -   The **ip tcp adjust-mss** functionality on Cisco IOS is bidirectional -- MSS option is adjusted in inbound and outbound TCP SYN packets traversing the interface on which **ip tcp adjust-mss** is configured.
 -   You should configure **ip tcp adjust-mss** on interfaces with low MTUs. In other words, MSS value configured on an interface should match MTU value of the same interface minus 40 bytes.
 -   [Configuration examples](http://www.cisco.com/en/US/tech/tk175/tk15/technologies_configuration_example09186a008071a6c3.shtml) where **ip tcp adjust-mss** is configured on Ethernet interface have interesting side effects if the router has more than two interfaces.

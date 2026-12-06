@@ -56,7 +56,7 @@ On some operating systems, the client application on a multihomed host can speci
 
 RFC 1122 documents datagram forwarding to local subnets and datagram forwarding to default gateways (it also allows hosts to use static routes), but does not address the interface selection rules when a multihomed host has multiple default gateways or multiple interfaces in the same IP subnet (*Multiple logical hosts*). These decisions are implementation dependent and many IP stacks use the first-match rule, sending majority of the outbound datagrams through a single interface.
 
-Some operating systems (or add-on networking software) allow the administrator to define load sharing or policy routing rules. For example, the Linux **iproute2** package allows you to  [configure a policy where the source IP address selects the outgoing interface](http://www.linuxjournal.com/article/7291)
+Some operating systems (or add-on networking software) allow the administrator to define load sharing or policy routing rules. For example, the Linux **iproute2** package allows you to  [configure a policy where the source IP address selects the outgoing interface](https://www.linuxjournal.com/article/7291)
 
 ### Multiple Logical Hosts Issues
 

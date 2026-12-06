@@ -12,14 +12,14 @@ A while ago I described why [some storage vendors require end-to-end layer-2 con
 
 It turns out even Ethernet checksums fail every now and then.
 <!--more-->
-TCP and IP checksums are simple [ones' complement sums](https://en.wikipedia.org/wiki/IPv4_header_checksum), and we know [they're weak](http://www.evanjones.ca/tcp-checksums.html). As Evan Jones [explained in his blog](http://www.evanjones.ca/tcp-and-ethernet-checksums-fail.html), you might expect that one in ~65000 corrupt packets won't be detected, which combined with pretty low error rates we see on Ethernet these days might be good enough... or not, if you're Twitter and dealing with petabytes of traffic.
+TCP and IP checksums are simple [ones' complement sums](https://en.wikipedia.org/wiki/IPv4_header_checksum), and we know [they're weak](https://www.evanjones.ca/tcp-checksums.html). As Evan Jones [explained in his blog](https://www.evanjones.ca/tcp-and-ethernet-checksums-fail.html), you might expect that one in ~65000 corrupt packets won't be detected, which combined with pretty low error rates we see on Ethernet these days might be good enough... or not, if you're Twitter and dealing with petabytes of traffic.
 
 Ethernet CRC is supposed to save the day. After all, a switch receiving a packet checks the CRC regardless of whether the packet is subsequently bridged or routed. Ethernet CRC should reliably detect transmission errors, and the TCP/IP checksums should detect extremely rare intra-device data corruption errors... or so the theory goes.
 
 In practice:
 
 * Store-and-forward switches drop packet with invalid CRC. Harm avoided.
-* Cut-through switches (becoming yet again ever more popular due to reduced latency) [stomp the CRC](/2020/12/chasing-crc-errors-data-center-fabric/) if the incoming CRC is invalid (see also [the excellent blog post by John Harrington](http://thenetworksherpa.com/cut-through-corruption-and-crc-stomping/))
+* Cut-through switches (becoming yet again ever more popular due to reduced latency) [stomp the CRC](/2020/12/chasing-crc-errors-data-center-fabric/) if the incoming CRC is invalid (see also [the excellent blog post by John Harrington](https://thenetworksherpa.com/cut-through-corruption-and-crc-stomping/))
 * However, **layer-3 switches recalculate the CRC**[^RC], which thus no longer protects the integrity of Ethernet frame between end hosts.
 
 [^RC]: They have to as they decrement TTL and change MAC address.

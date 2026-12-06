@@ -17,7 +17,7 @@ tags: [ switching,virtualization ]
 </ul>
 <p>What’s going on?</p>
 <h4>The Root Cause</h4><p>There’s a reason we get hugely disparate performance report. It’s called <em>TCP Offload</em>.</p>
-<p>Long story short: <a href="http://blog.erratasec.com/2013/02/custom-stack-it-goes-to-11.html">TCP/IP stack in Linux kernel is slow</a>. The last time I looked, kernel-based packet-by-packet processing on a single CPU core resulted in ~3 Gbps throughput at 1500-byte MTU. Disagree? Write a comment!</p>
+<p>Long story short: <a href="https://blog.erratasec.com/2013/02/custom-stack-it-goes-to-11.html">TCP/IP stack in Linux kernel is slow</a>. The last time I looked, kernel-based packet-by-packet processing on a single CPU core resulted in ~3 Gbps throughput at 1500-byte MTU. Disagree? Write a comment!</p>
 <p>An obvious way to increase performance is to bypass the Linux kernel as much as possible. NIC-based TCP offload helps regular TCP-based applications. High-performance solutions use a custom TCP/IP stack (examples: Intel DPDK, 6Wind, A10, Linerate Systems – now F5).</p>
 <p class="info">Want to measure the impact of TCP offload? <a href="http://serverfault.com/questions/421995/disable-tcp-offloading-completely-generically-and-easily">Disable it on a Linux VM</a> and run your favorite TCP performance test (and post the results in a comment ;).</p>
 <p><strong>Summary</strong>: anything that interferes with VM NIC TCP offload capabilities will kill the forwarding performance.</p>

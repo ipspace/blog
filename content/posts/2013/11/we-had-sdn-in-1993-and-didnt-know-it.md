@@ -20,7 +20,7 @@ In 1993 we were (among other things) an Internet Service Provider offering dial-
 
 {{<figure src="/2013/11/s1600-SDN_1993.png" caption="Internet service provisioning architecture from 1993">}}
 
-HTML user interface (written in Perl) gave the operators easy access to user database (probably implemented as a text file -- we were true believers in [NoSQL](http://en.wikipedia.org/wiki/NoSQL) movement in those days), and a back-end Perl script generated router configuration commands from the user definitions and downloaded them (probably through *rcp* -- the details are a bit sketchy) to the dial-up access servers.
+HTML user interface (written in Perl) gave the operators easy access to user database (probably implemented as a text file -- we were true believers in [NoSQL](https://en.wikipedia.org/wiki/NoSQL) movement in those days), and a back-end Perl script generated router configuration commands from the user definitions and downloaded them (probably through *rcp* -- the details are a bit sketchy) to the dial-up access servers.
 
 Next revision of the software included support for leased line users -- the script generated interface configurations and static routes for our core router (it was actually an MGS, but I found no good MGS images on the Internet) or one of the access server (for users using asynchronous modems).
 

@@ -19,7 +19,7 @@ Tassos opened an [interesting can of worms](/2013/08/management-control-and-data
 <!--more-->
 Other control plane protocols (BGP, OSPF, LDP, LACP, BFD \...) are more clear-cut -- they run between individual network devices (usually adjacent, but there's also targeted LDP and multihop BGP) and could be (at least in theory) made to run across a separate control plane network (or VRF).
 
-Control plane protocols usually run over data plane interfaces to ensure [*shared fate*](http://en.wikipedia.org/wiki/Fate-sharing) -- if the packet forwarding fails, the control plane protocol fails as well -- but there are scenarios (example: optical gear) where the data plane interfaces cannot process packets, forcing you to run control plane protocols across a separate set of interfaces.
+Control plane protocols usually run over data plane interfaces to ensure [*shared fate*](https://en.wikipedia.org/wiki/Fate-sharing) -- if the packet forwarding fails, the control plane protocol fails as well -- but there are scenarios (example: optical gear) where the data plane interfaces cannot process packets, forcing you to run control plane protocols across a separate set of interfaces.
 
 Typical control plane protocols aren't data-driven: BGP, LACP or BFD packet is never sent as a direct response to a data plane packet.
 

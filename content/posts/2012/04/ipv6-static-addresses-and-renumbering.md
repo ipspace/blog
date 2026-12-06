@@ -34,7 +34,7 @@ If you have more than one layer-3 device in the network, you'll probably have to
 
 ### Server Renumbering
 
-Automatic IPv6 host renumbering works only if the hosts use SLAAC. Hosts with static IPv6 addresses have to be renumbered manually, but even there you could use [Unique Local Addresses](http://en.wikipedia.org/wiki/Unique_local_address) (ULA -- [RFC4193](http://tools.ietf.org/html/rfc4193)) to avoid most of the renumbering hassle -- assign a global IPv6 prefix and an ULA prefix to every subnet, use static ULA addresses for your inside servers, and use ULA addresses for all internal communications.
+Automatic IPv6 host renumbering works only if the hosts use SLAAC. Hosts with static IPv6 addresses have to be renumbered manually, but even there you could use [Unique Local Addresses](https://en.wikipedia.org/wiki/Unique_local_address) (ULA -- [RFC4193](http://tools.ietf.org/html/rfc4193)) to avoid most of the renumbering hassle -- assign a global IPv6 prefix and an ULA prefix to every subnet, use static ULA addresses for your inside servers, and use ULA addresses for all internal communications.
 
 Servers that are not reachable from the Internet don't have to have static public IPv6 addresses -- they should have a static ULA address that their clients can use, and a dynamic public IPv6 address they use to access the Internet if needed (example: software patches).
 

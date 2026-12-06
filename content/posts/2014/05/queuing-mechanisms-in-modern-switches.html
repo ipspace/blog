@@ -8,7 +8,7 @@ title: Queuing Mechanisms in Modern Switches
 url: /2014/05/queuing-mechanisms-in-modern-switches/
 ---
 
-<p>A long while ago there was an interesting discussion started by Brad Hedlund (then at Dell Force10) <a href="http://bradhedlund.com/2012/05/10/comparing-efficiencies-of-fixed-vs-chassis-switches/">comparing leaf-and-spine (Clos) fabrics built from fixed-configuration pizza box switches with high-end chassis switches</a>. The comments made by other readers were all over the place (addressing pricing, wiring, power consumption) but surprisingly nobody addressed the queuing issues.</p>
+<p>A long while ago there was an interesting discussion started by Brad Hedlund (then at Dell Force10) <a href="https://bradhedlund.com/2012/05/10/comparing-efficiencies-of-fixed-vs-chassis-switches/">comparing leaf-and-spine (Clos) fabrics built from fixed-configuration pizza box switches with high-end chassis switches</a>. The comments made by other readers were all over the place (addressing pricing, wiring, power consumption) but surprisingly nobody addressed the queuing issues.</p>
 <p class="info">This blog post focuses on queuing mechanisms available within a switch; the next one will address end-to-end queuing issues in leaf-and-spine fabrics.<!--more--></p>
 <h4>FIFO Queuing the Simple Way</h4><p>Lower-cost devices usually use simple internal queuing mechanisms. Assuming there’s no QoS configured on the output port, the forwarding and queuing hardware works along these lines:</p>
 <ul class="ListParagraph"><li>Receive packet on input port;</li>
@@ -36,7 +36,7 @@ url: /2014/05/queuing-mechanisms-in-modern-switches/
 <p>Cisco solved the queuing-on-output-interface part of this problem with Weighted Fair Queuing, an intriguing solution that uses a separate FIFO output queue for every flow. The hardware implementation of this solution is quite expensive (remember the cost of the ATM ports?) and is rarely available in switching silicon (Enterasys, now Extreme Networks, might have something along these lines).</p>
 <h4>Virtual Output Queuing</h4><p>High-end switches solve at least some head-of-line blocking scenarios with <em>virtual output queues</em>. Instead of having a single per-class queue on an output port, the hardware implements per-class <em>virtual output queue </em>(VoQ) on input ports.</p>
 <p>The packet forwarding and queuing mechanisms work as before, but the packets stay in the virtual output queue on the input linecard till the output port is ready to accept another packet, at which time the hardware takes a packet <em>from one of the virtual output queues, </em>usually in round-robin fashion.</p>
-<p class="info">Real-life analogy: <a href="http://www.timeaccessinc.com/take-number-systems">take-a-number</a> queuing systems</p>
+<p class="info">Real-life analogy: <a href="https://www.timeaccessinc.com/take-number-systems">take-a-number</a> queuing systems</p>
 <div class="separator"><a href="/2014/05/s1600-QoS_VoQ.jpg" imageanchor="1"><img border="0" src="/2014/05/s550-QoS_VoQ.jpg"/></a></div>
 <p>Virtual output queues solve the head-of-line (HoL) blocking between input ports (traffic received on one port cannot block traffic received on another port), but cannot solve HoL blocking problems between flows of the same traffic class entering the switch through the same input port.</p>
 <h4>Cell-based Fabrics</h4><p>High-bandwidth chassis switches usually use multi-stage forwarding process:</p>

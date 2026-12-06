@@ -10,7 +10,7 @@ url: /2009/06/gre-keepalives-or-eigrp-hellos/
 ---
 It looks like everyone who's not using DMVPN is running IPSec over GRE these days, resulting in interesting questions like »should IP use EIGRP hellos or [GRE keepalives](/2007/10/gre-tunnel-keepalives/) to detect path loss?«
 
-Any dedicated link/path loss detection protocol should be preferred over tweaking routing protocol timers (at least in theory), so the [politically correct](http://en.wikipedia.org/wiki/Political_correctness) answer is »use GRE keepalives and keep EIGRP hellos at their default values«. Even better, use BFD over GRE (if your device supports it) instead of a hodgepodge of point technologies.
+Any dedicated link/path loss detection protocol should be preferred over tweaking routing protocol timers (at least in theory), so the [politically correct](https://en.wikipedia.org/wiki/Political_correctness) answer is »use GRE keepalives and keep EIGRP hellos at their default values«. Even better, use BFD over GRE (if your device supports it) instead of a hodgepodge of point technologies.
 <!--more-->
 Back to EIGRP-or-GRE: although EIGRP hellos and GRE keepalives use small packets that are negligible compared to today's link bandwidths, enabling GRE keepalives introduces yet another overhead activity. On the other hand, the GRE keepalive overhead is local to the router on which you've configured them (the remote end performs simple packet switching), whereas both ends of the tunnel are burdened with frequent EIGRP hello packets.
 

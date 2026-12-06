@@ -34,4 +34,4 @@ For example, you can use REST API to configure an Arista switch. Instead of logg
 
 Obviously there's no need for the [API to mirror the CLI functionality](/2014/02/cli-or-api-wait-do-you-really-have-to/). The features available through the API could be totally different from the CLI commands, or a small subset of them. The API could also work on the control plane, or allow you to plug your code straight into the data plane (like F5 iRules).
 
-{{<note info>}}For a more in-depth discussion of APIs, read [an excellent intro by The API Evangelist](http://apievangelist.com/index.html).{{</note>}}
+{{<note info>}}For a more in-depth discussion of APIs, read [an excellent intro by The API Evangelist](https://apievangelist.com/index.html).{{</note>}}

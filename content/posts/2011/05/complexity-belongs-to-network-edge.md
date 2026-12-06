@@ -14,7 +14,7 @@ Once we have a scalable solution that will be able to stand on its own in a larg
 
 As for disappearing work, we've seen the demise of DECnet, IPX, SNA, DLSw and multi-protocol networks (which are coming back with IPv6) without our jobs getting any simpler, so I'm not worried about the jobless network admin. I am worried, however, about the stability of the networks we are building, and that's the only reason I'm ranting about the emerging flat-earth architectures.
 
-{{<figure src="http://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Universum.jpg/600px-Universum.jpg" caption="Middle Ages view of flat earth. Not much has changed in the meantime (via [Wikimedia Commons](http://commons.wikimedia.org/wiki/File:Universum.jpg))">}}
+{{<figure src="http://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Universum.jpg/600px-Universum.jpg" caption="Middle Ages view of flat earth. Not much has changed in the meantime (via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Universum.jpg))">}}
 
 In 2002 IETF published an interesting RFC: [Some Internet Architectural Guidelines and Philosophy (RFC 3439)](http://tools.ietf.org/html/rfc3439) that should be a mandatory reading for anyone claiming to be an architect of solutions that involve networking (you know who you are). In the *End-to-End Argument and Simplicity* section the RFC clearly states: "In short, the complexity of the Internet belongs at the edges, and the IP layer of the Internet should remain as simple as possible."
 

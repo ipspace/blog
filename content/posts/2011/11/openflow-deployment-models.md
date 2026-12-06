@@ -31,7 +31,7 @@ To make it even more interesting, at least four different models for OpenFlow de
 
 The switches are totally dumb; the controller performs all control-plane functions, including running control-plane protocols with the outside world. For example, the controller has to use *packet-out* messages to send LACP, LLDP and CDP packets to adjacent servers and *packet-in* messages to process inbound control-plane packets from attached devices.
 
-{{<figure src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Two_of_the_Natives_of_New_Holland%2C_Advancing_to_Combat.jpg/406px-Two_of_the_Natives_of_New_Holland%2C_Advancing_to_Combat.jpg" caption="Source: [Wikimedia Commons](http://commons.wikimedia.org/wiki/File:Two_of_the_Natives_of_New_Holland,_Advancing_to_Combat.jpg)">}}
+{{<figure src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Two_of_the_Natives_of_New_Holland%2C_Advancing_to_Combat.jpg/406px-Two_of_the_Natives_of_New_Holland%2C_Advancing_to_Combat.jpg" caption="Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Two_of_the_Natives_of_New_Holland,_Advancing_to_Combat.jpg)">}}
 
 This model has at least two serious drawbacks even if we ignore the load placed on the controller by periodic control-plane protocols:
 
@@ -39,7 +39,7 @@ This model has at least two serious drawbacks even if we ignore the load placed 
 
 **Fast control loops** like BFD are hard to implement with a central controller, more so if you want to have very fast response time.
 
-[NEC was using this approach](http://networkingnerd.net/2011/11/01/nec-network-field-day-2/) (with a few OpenFlow extensions), but quickly encountered inherent scaling limitations: a single controller can control up to \~50 switches and rerouting around failed links takes around 200 msec (depending on the network size). For more details, [watch their Networking Tech Field Day presentation](http://techfieldday.com/2011/nec-presents-networking-tech-field-day-2/).
+[NEC was using this approach](https://networkingnerd.net/2011/11/01/nec-network-field-day-2/) (with a few OpenFlow extensions), but quickly encountered inherent scaling limitations: a single controller can control up to \~50 switches and rerouting around failed links takes around 200 msec (depending on the network size). For more details, [watch their Networking Tech Field Day presentation](http://techfieldday.com/2011/nec-presents-networking-tech-field-day-2/).
 
 ### Native OpenFlow with extensions
 
@@ -55,7 +55,7 @@ Needless to say, the moment you start using OpenFlow extensions or functionality
 
 Switches have traditional control plane; OpenFlow controller manages only certain ports or VLANs on trunked links. The local control plane (or linecards) can perform the tedious periodic tasks like running LACP, LLDP and BFD, passing only the link status to the OpenFlow controller. The controller-to-switch communication problem is also solved: the TCP session between them traverses the non-OpenFlow part of the network.
 
-{{<figure src="http://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Troitsky_bridge_at_night_with_ship.jpg/320px-Troitsky_bridge_at_night_with_ship.jpg" caption="Source: [Wikimedia Commons](http://commons.wikimedia.org/wiki/File:Troitsky_bridge_at_night_with_ship.jpg)">}}
+{{<figure src="http://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Troitsky_bridge_at_night_with_ship.jpg/320px-Troitsky_bridge_at_night_with_ship.jpg" caption="Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Troitsky_bridge_at_night_with_ship.jpg)">}}
 
 This approach was commonly used in academic environments running OpenFlow in parallel with the production network. It's also one of the viable pilot deployment models.
 
@@ -71,6 +71,6 @@ Going a step further, Juniper's OpenFlow model presents routing tables (includin
 
 From my perspective, this approach makes most sense: don't rip-and-replace the existing network with a totally new control plane, but augment the existing well-known mechanisms with functionality that's currently hard (or impossible) to implement. You'll obviously lose the vague promised benefits of Software Defined Networking, but I guess that the ability to retain field-proven mechanisms while adding customized functionality and new SDN applications more than outweighs that.
 
-For more details on Juniper's OpenFlow implementation, watch [Dave Ward's presentation from the OpenFlow symposium](http://techfieldday.com/2011/openflow-presentations-bigswitch-brocade-cisco-nec-juniper/) or a [more detailed presentation he gave during the Network Field Day](http://techfieldday.com/2011/juniper-presents-networking-field-day-2/).
+For more details on Juniper's OpenFlow implementation, watch [Dave Ward's presentation from the OpenFlow symposium](https://techfieldday.com/2011/openflow-presentations-bigswitch-brocade-cisco-nec-juniper/) or a [more detailed presentation he gave during the Network Field Day](http://techfieldday.com/2011/juniper-presents-networking-field-day-2/).
 
 **Disclosure**: vendors mentioned in this post indirectly covered my travel expenses during the OpenFlow Symposium and Networking Tech Field Day, but nobody has ever asked me to write about their products or solutions.

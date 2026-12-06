@@ -17,7 +17,7 @@ Now imagine a core of a simple L2 network built from tens of switches and connec
 
 OpenFlow 1.0 could use flow matching priorities to implement primary/backup forwarding entries and OpenFlow 1.1 provides a *fast failover* mechanism in its *group tables* that could be used for prefix-independent convergence, but it\'s questionable how far you can get with existing hardware devices, and PIC doesn\'t work in all topologies anyway.
 
-It's possible to build [OpenFlow 1.1-compliant switches with existing hardware](/2011/04/openflow-11-in-hardware-i-was-wrong/), but you probably wouldn't be willing to pay for them. As long as [everyone is using merchant silicon](http://nerdtwilight.wordpress.com/2011/07/19/cisco-the-merchant-silicon-question/) from Broadcom, we'll be stuck where we are until Broadcom decides it's time to expand their feature list.
+It's possible to build [OpenFlow 1.1-compliant switches with existing hardware](/2011/04/openflow-11-in-hardware-i-was-wrong/), but you probably wouldn't be willing to pay for them. As long as [everyone is using merchant silicon](https://nerdtwilight.wordpress.com/2011/07/19/cisco-the-merchant-silicon-question/) from Broadcom, we'll be stuck where we are until Broadcom decides it's time to expand their feature list.
 
 Just in case you're wondering how existing L2 networks work at all -- their data plane performs dynamic MAC learning and populates the forwarding table in hardware; the communication between the control and the data plane is limited to the bare minimum (which is another reason why implementing OpenFlow agents on existing switches is like attaching a jetpack to a camel).
 

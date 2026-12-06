@@ -7,7 +7,7 @@ tags:
 title: Spoke-to-Spoke IP Multicast over DMVPN?
 url: /2011/04/spoke-to-spoke-ip-multicast-over-dmvpn/
 ---
-A long-time reader has sent me an intriguing question: "would IP multicast work between DMVPN spokes?" In theory, the answer is "we could make it work", but we all know theory and practice are [not the same thing](http://en.wikiquote.org/wiki/Fact_and_theory).
+A long-time reader has sent me an intriguing question: "would IP multicast work between DMVPN spokes?" In theory, the answer is "we could make it work", but we all know theory and practice are [not the same thing](https://en.wikiquote.org/wiki/Fact_and_theory).
 
 To make IP multicast work between DMVPN spokes, you'd need to configure multicast propagation between them with the **ip nhrp map multicast** ***remote-spoke-NBMA*** command. In a small DMVPN network where you need IP multicast only between a handful of spokes, that might even work; obviously this trick does not scale for a number of reasons:
 <!--more-->

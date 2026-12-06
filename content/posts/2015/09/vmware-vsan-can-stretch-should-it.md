@@ -14,7 +14,7 @@ tags:
 title: VMware VSAN Can Stretch – Should It?
 url: /2015/09/vmware-vsan-can-stretch-should-it/
 ---
-[Pirmin Sidler](https://www.linkedin.com/pub/pirmin-sidler/56/2aa/445) read the stretched VSAN blog posts by Duncan Epping ([intro](http://www.yellow-bricks.com/2015/08/31/what-is-new-for-virtual-san-6-1/), [HA/DRS considerations](http://www.yellow-bricks.com/2015/09/09/hadrs-configuration-with-virtual-san-stretched-cluster-environment/), [demo](http://www.yellow-bricks.com/2015/09/10/virtual-san-stretched-clustering-demo/)) and asked me what I think about stretched VSAN considering my [opinions on long-distance vMotion](/2015/02/before-talking-about-vmotion-across/).
+[Pirmin Sidler](https://www.linkedin.com/pub/pirmin-sidler/56/2aa/445) read the stretched VSAN blog posts by Duncan Epping ([intro](https://www.yellow-bricks.com/2015/08/31/what-is-new-for-virtual-san-6-1/), [HA/DRS considerations](https://www.yellow-bricks.com/2015/09/09/hadrs-configuration-with-virtual-san-stretched-cluster-environment/), [demo](https://www.yellow-bricks.com/2015/09/10/virtual-san-stretched-clustering-demo/)) and asked me what I think about stretched VSAN considering my [opinions on long-distance vMotion](/2015/02/before-talking-about-vmotion-across/).
 
 TL&DR answer: it makes way more sense than long-distance vMotion. However...
 <!--more-->
@@ -32,7 +32,7 @@ VSAN data replication is almost identical (at least conceptually) to ~~asynchron
 
 {{<note>}}Additional explanation by Duncan Epping: VSAN in a stretched configuration is similar to \"sync replication\". It uses an object based model where IOs are split to each of the components of an object tree. Only when each of the components have received the IO will it be acknowledged to the OS/Application. Note that the IO is split before it is written to a device, so this is the purest form of sync IO if you ask me :){{</note>}}
 
-Do keep in mind that VSAN runs on top of vSphere HA cluster, and if you don't want to move VMs between data centers, you MUST use affinity rules to keep them contained (for more details, read [Duncan's blog post](http://www.yellow-bricks.com/2015/09/09/hadrs-configuration-with-virtual-san-stretched-cluster-environment/)).
+Do keep in mind that VSAN runs on top of vSphere HA cluster, and if you don't want to move VMs between data centers, you MUST use affinity rules to keep them contained (for more details, read [Duncan's blog post](https://www.yellow-bricks.com/2015/09/09/hadrs-configuration-with-virtual-san-stretched-cluster-environment/)).
 
 As you'd be relying on vSphere HA mechanisms for disaster recovery, you won't get any of the goodies SRM brings to the table: each VM will be restarted automatically in whatever order, or not (if the remaining part of the cluster doesn't have enough resources). This might be good enough for small independent workloads, but maybe not for complex application stacks.
 

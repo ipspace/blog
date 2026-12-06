@@ -39,6 +39,6 @@ Oh, and before anyone mentions increased testing requirements -- if you don't ha
 
 ### Does This Matter?
 
-You might think that I'm discussing [the maximum number of angels that can dance on a pinhead](http://en.wikipedia.org/wiki/How_many_angels_can_dance_on_the_head_of_a_pin%3F), but do consider that you *might* have to implement programmatic access to the devices you're buying today in a few years (and roadmaps aren't exactly helpful when you have to roll out something tomorrow).
+You might think that I'm discussing [the maximum number of angels that can dance on a pinhead](https://en.wikipedia.org/wiki/How_many_angels_can_dance_on_the_head_of_a_pin%3F), but do consider that you *might* have to implement programmatic access to the devices you're buying today in a few years (and roadmaps aren't exactly helpful when you have to roll out something tomorrow).
 
 Also, lack of CLI-API parity (particularly in the case of CLI being richer than API) might be an indication of vendor's focus or the product's software architecture. Whenever you encounter a recently-designed product with poor API be vary, proceed carefully, and vote with your budget.

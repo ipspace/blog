@@ -9,7 +9,7 @@ url: /2017/09/why-is-cisco-pushing-lisp-in-enterprise/
 ---
 I got several questions along the lines of "*why is Cisco pushing LISP instead of using EVPN in VXLAN-based Enterprise campus solutions?"*
 
-Honestly, I'm wondering that myself (and maybe I'll get the answer in a few days @ [NFD16](http://techfieldday.com/event/nfd16/)). However, let's start at the very beginning...
+Honestly, I'm wondering that myself (and maybe I'll get the answer in a few days @ [NFD16](https://techfieldday.com/event/nfd16/)). However, let's start at the very beginning...
 <!--more-->
 ### What Do You Really Need?
 

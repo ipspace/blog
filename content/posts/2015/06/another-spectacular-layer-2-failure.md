@@ -10,7 +10,7 @@ tags:
 title: Another Spectacular Layer-2 Failure
 url: /2015/06/another-spectacular-layer-2-failure/
 ---
-[Matjaž Straus](https://www.linkedin.com/in/matjaz6) started the [SINOG 2 meeting](http://www.sinog.si) I attended last week with a great story: during the RIPE70 meeting (just as I was flying home), [Amsterdam Internet Exchange](https://ams-ix.net) (AMS-IX) crashed.
+[Matjaž Straus](https://www.linkedin.com/in/matjaz6) started the [SINOG 2 meeting](https://www.sinog.si) I attended last week with a great story: during the RIPE70 meeting (just as I was flying home), [Amsterdam Internet Exchange](https://ams-ix.net) (AMS-IX) crashed.
 
 Here's how the AMS-IX failure impacted ATLAS probes (world-wide monitoring system run by RIPE) -- no wonder, as RIPE uses AMS-IX for their connectivity.
 <!--more-->

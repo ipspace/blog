@@ -35,7 +35,7 @@ The wide range of VLANs configured on all server-facing ports causes indiscrimin
 
 The closest we've ever got to a shipping EVB-like product is [Cisco's VM-FEX](/2011/08/vm-fex-how-convoluted-can-you-get/). The Virtual Ethernet Module (VEM) running within the vSphere kernel uses a protocol similar to VDP to communicate its VLAN/interface needs with the UCS manager.
 
-{{<figure src="/2011/12/s320-Lochnessmonster.jpg" href="http://en.wikipedia.org/wiki/Loch_Ness_Monster" caption="More people have seen Nessie than an EVB-compliant vSwitch">}}
+{{<figure src="/2011/12/s320-Lochnessmonster.jpg" href="https://en.wikipedia.org/wiki/Loch_Ness_Monster" caption="More people have seen Nessie than an EVB-compliant vSwitch">}}
 
 {{<note info>}}In the meantime, Force10 got acquired, HP dropped another data center switching line after acquiring Aruba, and VMware stopped supporting third-party virtual switches. None of that stopped vendor marketers from evangelizing the next big thing.{{</note>}}
 

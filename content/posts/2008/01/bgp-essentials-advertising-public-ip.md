@@ -9,7 +9,7 @@ url: /2008/01/bgp-essentials-advertising-public-ip/
 The routing information you source into the public Internet with BGP should be as accurate and stable as possible. The best way to achieve this goal is to statically configure the IP prefixes you've been allocated on your core routers and advertise them into BGP:
 
 -   BGP will only advertise an IP prefix if a matching entry is found in the IP routing table. To ensure the IP prefix you want to advertise is always present, configure an IP static route to **null** interface, unless you\'re advertising a connected interface (example: Internet edge router on a DMZ segment).
--   Most public IP prefixes advertised today do not fall on the [classful network boundary](http://en.wikipedia.org/wiki/Classful). To advertise a classless prefix, you have to configure the prefix and the mask in the BGP routing process.
+-   Most public IP prefixes advertised today do not fall on the [classful network boundary](https://en.wikipedia.org/wiki/Classful). To advertise a classless prefix, you have to configure the prefix and the mask in the BGP routing process.
 <!--more-->
 **Important:** In large networks you should advertise your IP prefixes from your core routers, not from the edges of your network. If an edge router loses its link to the network core but still advertises your IP address space, all the traffic attracted by it will be blackholed. In enterprise networks using BGP for Internet multihoming, it might be safe to advertise directly connected interfaces on Internet edge routers.
 

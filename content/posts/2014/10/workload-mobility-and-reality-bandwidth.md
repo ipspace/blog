@@ -12,7 +12,7 @@ tags:
 title: 'Workload Mobility and Reality: Bandwidth Constraints'
 url: /2014/10/workload-mobility-and-reality-bandwidth/
 ---
-People talking about long-distance workload mobility and cloudbursting often forget the physical reality documented in the [fallacies of distributed computing](http://en.wikipedia.org/wiki/Fallacies_of_distributed_computing). Today we'll focus on *bandwidth*, in a follow-up blog post we'll deal with its ugly cousin *latency*.
+People talking about long-distance workload mobility and cloudbursting often forget the physical reality documented in the [fallacies of distributed computing](https://en.wikipedia.org/wiki/Fallacies_of_distributed_computing). Today we'll focus on *bandwidth*, in a follow-up blog post we'll deal with its ugly cousin *latency*.
 
 **TL&DR summary:** If you plan to spread application components across the network without understanding their network requirements, you'll get the results you deserve.
 <!--more-->

@@ -7,7 +7,7 @@ tags:
 title: P2P Traffic and the Internet, Part 2
 url: /2010/07/p2p-traffic-and-internet-part-2/
 ---
-As expected, my [*P2P traffic is bad for the network*](/2010/07/p2p-traffic-is-bad-for-network/) post generated lots of comments; from earning me another wonderful title (*shill for Internet monopolies)* that I'll proudly add to my previous awards to numerous technical comments and even a link to a [very creative use of BitTorrent to solve software distribution problems](http://torrentfreak.com/facebook-uses-bittorrent-and-they-love-it-100625/) (thanks again, @[packetlife](http://twitter.com/packetlife)).
+As expected, my [*P2P traffic is bad for the network*](/2010/07/p2p-traffic-is-bad-for-network/) post generated lots of comments; from earning me another wonderful title (*shill for Internet monopolies)* that I'll proudly add to my previous awards to numerous technical comments and even a link to a [very creative use of BitTorrent to solve software distribution problems](https://torrentfreak.com/facebook-uses-bittorrent-and-they-love-it-100625/) (thanks again, @[packetlife](http://twitter.com/packetlife)).
 
 Most of the commentators missed the main point of my post and somehow assumed that since I don't wholeheartedly embrace P2P traffic I want to ban it from the Internet. Far from it, what I was trying to get across was a very simple message:
 <!--more-->

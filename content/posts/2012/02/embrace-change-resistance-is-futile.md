@@ -33,7 +33,7 @@ I'm not saying Nicira's solution is the right one. I'm not saying GRE or VXLAN o
 
 However, I'm positive that the only way to build scalable virtual networks is to:
 
--   [Split hypervisor host addressing (which is visible in the core) from VM addressing](http://networkheresy.wordpress.com/2012/01/15/networking-needs-a-vmware-part-1-address-virtualization/) (which is only visible to hypervisors);
+-   [Split hypervisor host addressing (which is visible in the core) from VM addressing](https://networkheresy.wordpress.com/2012/01/15/networking-needs-a-vmware-part-1-address-virtualization/) (which is only visible to hypervisors);
 -   Use simple routed core transport which allows the edge (hypervisor) addresses to be aggregated for scalability;
 -   Remove all VM-related state from the transport core;
 -   Use [proper control plane](/2011/12/vxlan-ip-multicast-openflow-and-control/) that will minimize the impact of stupidities we have to deal with if we have to build L2 virtual networks.

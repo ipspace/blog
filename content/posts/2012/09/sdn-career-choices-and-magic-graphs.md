@@ -28,9 +28,9 @@ The current explosion of SDN hype (further fueled by recent VMworld announcement
 
 Short answer: the sky is not falling, [CCIE still makes sense](/2012/02/does-ccie-still-make-sense/), and [IT will still need networking people](http://packetpushers.net/does-sdn-mean-it-will-be-able-to-get-rid-of-network-people/).
 <!--more-->
-However, as I recently collected a few magic graphs for a short keynote speech, let me reuse them to illustrate this particular challenge we're all facing. Starting with the obvious, here's the legendary [*Diffusion of Innovations*](http://en.wikipedia.org/wiki/Diffusion_of_innovations): every idea is first adopted by a few early adopters, followed by early and late majority.
+However, as I recently collected a few magic graphs for a short keynote speech, let me reuse them to illustrate this particular challenge we're all facing. Starting with the obvious, here's the legendary [*Diffusion of Innovations*](https://en.wikipedia.org/wiki/Diffusion_of_innovations): every idea is first adopted by a few early adopters, followed by early and late majority.
 
-{{<figure src="http://upload.wikimedia.org/wikipedia/commons/0/0f/Diffusionofideas.PNG" caption="Source: [Wikipedia](http://en.wikipedia.org/wiki/File:Diffusionofideas.PNG)" width="500">}}
+{{<figure src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Diffusionofideas.PNG" caption="Source: [Wikipedia](http://en.wikipedia.org/wiki/File:Diffusionofideas.PNG)" width="500">}}
 
 Networking in general is clearly in the late majority/laggards phase. What's important for our discussion is the destruction of value-add through the diffusion process. Oh my, I sound like a freshly-baked MBA whiz-kid, let's reword it: as a technology gets adopted, more people understand it, the job market competition increases, and thus it's harder to get a well-paying job in that particular technology area. Supporting Windows desktops might be a good example.
 
@@ -47,15 +47,15 @@ Does it make sense to invest into something that's probably in a cash cow stage?
 -   Cisco is doing constant refreshes of its CCIE programs to keep them in the *early adopters* or *early majority* technology space, so the CCIE certification is not getting commoditized.
 -   If you [approach the networking certifications the right way](/2008/09/knowledge-or-recipes/), you'll [learn a lot about the principles and fundamentals](/2008/11/sometimes-path-is-more-important-than/), and you'll need that knowledge regardless of the daily hype.
 
-Now that I've mentioned *experimental* technologies -- don't forget that not all of them get adopted (even by early adopters). Geoffrey Moore made [millions writing a book](http://en.wikipedia.org/wiki/Crossing_the_Chasm) that pointed out that obvious fact. Of course he was smart enough to invent a great-looking wrapper -- he called it *Crossing the Chasm*.
+Now that I've mentioned *experimental* technologies -- don't forget that not all of them get adopted (even by early adopters). Geoffrey Moore made [millions writing a book](https://en.wikipedia.org/wiki/Crossing_the_Chasm) that pointed out that obvious fact. Of course he was smart enough to invent a great-looking wrapper -- he called it *Crossing the Chasm*.
 
 {{<figure src="/2012/09/chasm.gif" caption="Source: [Crossing the Chasm & Inside the Tornado](http://www.exampler.com/testing-com/writings/reviews/moore-chasm.html)">}}
 
 The *crossing the chasm* dilemma is best illustrated with [Gartner Hype Cycles](http://en.wikipedia.org/wiki/Hype_cycle) (oh my, there's a Gartner reference in my blog post). After all the initial hype (that [we've seen with OpenFlow and SDN](/2011/03/open-networking-foundation-fabric/)) resulting in *peak of inflated expectations*, there's the ubiquitous *through of disillusionment*. Some technologies die in that quagmire; in other more successful cases we eventually figure out how to use them (*slope of enlightenment*).
 
-{{<figure src="http://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Gartner_Hype_Cycle.svg/500px-Gartner_Hype_Cycle.svg.png" caption="Source: [Wikipedia](http://en.wikipedia.org/wiki/File:Gartner_Hype_Cycle.svg)">}}
+{{<figure src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Gartner_Hype_Cycle.svg/500px-Gartner_Hype_Cycle.svg.png" caption="Source: [Wikipedia](http://en.wikipedia.org/wiki/File:Gartner_Hype_Cycle.svg)">}}
 
-We still don't know how well SDN will be doing crossing the chasm (according to the latest Gartner's charts, OpenFlow still hasn't reached the hype peak - I dread what\'s still lying ahead of us); we've seen only a few commercial products and none of them has anything close to widespread adoption (not to mention the [reality of three IT geographies](http://it20.info/2012/09/cloud-and-the-three-it-geographies-silicon-valley-us-and-rest-of-the-world/)).
+We still don't know how well SDN will be doing crossing the chasm (according to the latest Gartner's charts, OpenFlow still hasn't reached the hype peak - I dread what\'s still lying ahead of us); we've seen only a few commercial products and none of them has anything close to widespread adoption (not to mention the [reality of three IT geographies](https://it20.info/2012/09/cloud-and-the-three-it-geographies-silicon-valley-us-and-rest-of-the-world/)).
 
 Anyhow, since you've decided you want to work in networking, one thing is certain: technology will change (whatever the change will be), and it will happen with or without you. At every point in your career you [have to invest some of your time into learning something new](http://packetpushers.net/where-the-puck-is-going/). Some of those new things will be duds; others might turn into stars. See also [*Private Clouds Will Change IT Jobs, Not Eliminate Them*](https://web.archive.org/web/20130201081243/http://www.networkcomputing.com/private-cloud-tech-center/private-clouds-will-change-it-jobs-not-e/240007533) by Mike Fratto.
 

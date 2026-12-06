@@ -29,7 +29,7 @@ CLNP's roots are older than that -- host-based addressing goes back to early DEC
 -   A host to find an adjacent router (mission impossible in early IP networks -- does anyone remember the fun of manual configuration);
 -   Automatic failover between multiple first-hop routers (which came to IP way later with introduction of first-hop redundancy protocols);
 -   Host discovery and liveliness detection on first-hop routers (decades later IP implementations hacked ARP/ND to get the same functionality);
--   Anyone in the network to build a network-to-MAC address table (no more [RARP kludges on hypervisor switches](http://www.fragmentationneeded.net/2015/10/musings-on-datanauts-9.html));
+-   Anyone in the network to build a network-to-MAC address table (no more [RARP kludges on hypervisor switches](https://www.fragmentationneeded.net/2015/10/musings-on-datanauts-9.html));
 -   **Unlimited host mobility within the local domain**;
 
 The host-based addressing used by CLNP and the idea that hosts and routers discover each other made it an easy fit to any network topology, whereas the rigid IP subnet model (made worse by fixed classful boundaries) started breaking down the moment we [replaced coaxial cables with bridges](/2010/07/bridges-kludge-that-shouldnt-exist/) (anyone remembers the beauties of [Local Area Mobility](/2012/08/mobile-arp-in-enterprise-networks/)?), resulting in the nightmares we have to deal with in the data center environments to [support VM mobility](/2012/03/video-networking-requirements-for-vm/).

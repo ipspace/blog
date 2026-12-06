@@ -11,7 +11,7 @@ url: /2013/08/routing-protocols-on-nsx-edge-services/
 ---
 
 <p>VMware gave me early access to <a href="/2013/08/what-is-vmware-nsx/">NSX</a> hands-on lab a few days prior to VMworld 2013. The lab was meant to demonstrate the basics of NSX, from VXLAN encapsulation to cross-subnet flooding, but I quickly veered off the beaten path and started playing with routing protocols in NSX Edge appliances.<!--more--></p>
-<p>I won’t bore you with the configuration process. Let’s just say that I got <a href="http://packetpushers.net/wp-content/uploads/2011/06/Clickity-Click-Click.mp3">mightily annoyed with the mandatory mouse chasing skills</a>, confirmed every single <a href="/2013/07/fallacies-of-gui/">CLI-versus-GUI prejudice I ever got</a>, but nonetheless managed to get OSPF and BGP running on an NSX Edge appliance. Here’s what I configured:</p>
+<p>I won’t bore you with the configuration process. Let’s just say that I got <a href="https://packetpushers.net/wp-content/uploads/2011/06/Clickity-Click-Click.mp3">mightily annoyed with the mandatory mouse chasing skills</a>, confirmed every single <a href="/2013/07/fallacies-of-gui/">CLI-versus-GUI prejudice I ever got</a>, but nonetheless managed to get OSPF and BGP running on an NSX Edge appliance. Here’s what I configured:</p>
 <ul class="ListParagraph"><li>OSPF routing process with area 0 on the external interface and route redistribution of connected routes into OSPF;</li>
 <li>BGP routing process with an IBGP neighbor and route redistribution of connected routes into BGP.</li>
 </ul>

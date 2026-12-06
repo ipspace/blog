@@ -78,7 +78,7 @@ Let's assume we want to protect the web servers with an input (server-to-switch)
 |  Anything else                    |   Drop
 {.fmtTable}
 
-By now you've probably realized what happens when you try to combine the input ACL with other forwarding rules. The OpenFlow controller has to generate a [*Cartesian product*](http://en.wikipedia.org/wiki/Cartesian_product) of all three requirements: the switch needs a flow entry for every possible combination of input port, ACL entry and destination MAC address.
+By now you've probably realized what happens when you try to combine the input ACL with other forwarding rules. The OpenFlow controller has to generate a [*Cartesian product*](https://en.wikipedia.org/wiki/Cartesian_product) of all three requirements: the switch needs a flow entry for every possible combination of input port, ACL entry and destination MAC address.
 
 Number of flows needed = sum of (number of tenant MAC addresses \* number of tenant ports \* number of ACL entries)
 
