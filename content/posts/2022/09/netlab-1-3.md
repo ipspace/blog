@@ -14,7 +14,7 @@ title: 'netlab Release 1.3: VXLAN and EVPN'
 Here are some of the other goodies included in this release:
 <!--more-->
 * [MPLS 6PE](https://netlab.tools/module/mpls/) implemented on Arista EOS, Cisco IOS, and Cisco IOS XE
-* [Default route origination on EBGP sessions](https://netlab.tools/plugins/ebgp.utils/)
+* [Default route origination on EBGP sessions](https://netlab.tools/plugins/bgp.session/)
 * [gRPC client installation script](https://netlab.tools/netlab/install/)
 * VLANs and VRFs on Cisco Nexus OS
 * VRFs on Nokia SR Linux

@@ -30,7 +30,7 @@ Next steps after installing Docker, [containerlab](https://containerlab.srlinux.
 
 * [Create the containerlab topology file](https://netlab.tools/netlab/create/) (*clab.yml*), Ansible inventory (*hosts.yml*), *host_vars*, *group_vars*, and *ansible.cfg* with **netlab create** 
 * Start the lab with **sudo containerlab deploy -t clab.yml**
-* [Deploy initial configurations](https://netlab.tools/configs/) with **netlab initial**
+* [Deploy initial configurations](https://netlab.tools/netlab/initial/) with **netlab initial**
 
 Change the **provider** from *clab* to *libvirt* or *virtualbox* and you'll get a Vagrantfile that will set up two VMs with a point-to-point link between them[^1]. Add `module: [ ospf ]` and you'll get OSPF routing configured together with IP addresses. How cool is that? ;)
 

@@ -10,7 +10,7 @@ Every other blue moon I get a question along the lines of "_how could I contribu
 <!--more-->
 * Check the list of [supported device platforms](https://netlab.tools/platforms/) to see if it contains a device that you're familiar with ([adding a new device](https://netlab.tools/dev/devices/) is a totally different can of worms).
 * Check the list of devices for which we [already implemented OSPFv3](https://netlab.tools/module/ospf/).
-* If you don't have a running *netlab* environment, start with the [installation instructions.](https://netlab.tools/install/). You will probably have to build a Vagrant box for your device: follow [VirtualBox](https://netlab.tools/labs/virtualbox/) or [libvirt](https://netlab.tools/labs/libvirt/) box building instructions.
+* If you don't have a running *netlab* environment, start with the [installation instructions.](https://netlab.tools/install/). You will probably have to build a [Vagrant box](https://netlab.tools/labs/libvirt/) or a [container](https://netlab.tools/labs/clab/) for your device.
 * Read the [OSPF developer documentation](https://netlab.tools/dev/config/ospf/) to figure out how to create OSPFv3 configuration template.
 * [Fork the netlab repository](https://netlab.tools/dev/guidelines/).
 * Write a comment in [OSPFv3 support GitHub issue](https://github.com/ipspace/netlab/issues/220) to let everyone know you're working on a new device.
@@ -25,9 +25,12 @@ When testing your implementation, please test:
 * Different network types
 * Multiple OSPF areas and OSPF costs
 
-Finally a word of caution: we follow the _you wrote it, you own it_ principle, so be ready to fix the bugs if needed.
+Finally, a word of caution: we follow the _you wrote it, you own it_ principle, so be ready to fix the bugs if needed.
 
 ### Revision History
+
+2026-12-06
+: netlab no longer supports VirtualBox, added containerlab link
 
 2022-03-12
 : Added a link to a sample commit (OSPFv3 on vSRX)

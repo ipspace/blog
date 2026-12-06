@@ -37,4 +37,4 @@ Isn't it great that an already arcane protocol got even more confusing?
 
 [^RT]: That's what brought me down this rabbit trail.
 
-[^CCT]: Want to know who does what? Check the [configuration templates](https://github.com/ipspace/netlab/tree/dev/netsim/extra/bgp.session) for the **[bgp.session](https://netlab.tools/plugins/bgp.session/)** _netlab_ plugin
+[^CCT]: Want to know who does what? Check the [configuration templates](https://github.com/ipspace/netlab/tree/dev/netsim/extra/bgp/session) for the **[bgp.session](https://netlab.tools/plugins/bgp.session/)** _netlab_ plugin

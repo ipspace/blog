@@ -12,7 +12,7 @@ After explaining [how _netlab_ fits into the _virtual lab orchestration_ picture
 
 The [next video](https://my.ipspace.net/bin/get/NetTools/N3%20-%20Getting%20Started%20with%20netlab.mp4?doccode=NetTools) in the _[Using netlab to Build Networking Labs](https://my.ipspace.net/bin/list?id=NetTools#NETLAB)_ series describes:
 
-* Typical deployment scenarios: [VirtualBox](https://netlab.tools/labs/virtualbox/) on Windows or MacOS, or libvirt/KVM on a [Linux server](https://netlab.tools/install/ubuntu/) or a [virtual machine](https://netlab.tools/install/ubuntu-vm/) (running on Windows or MacOS).
+* Typical deployment scenarios: libvirt/KVM on a [Linux server](https://netlab.tools/install/ubuntu/) or a [virtual machine](https://netlab.tools/install/ubuntu-vm/) (running on Windows or macOS).
 * [Hardware](https://netlab.tools/platforms/) and [software](https://netlab.tools/install/) requirements
 * Behind-the-scene operations performed by **[netlab create](https://netlab.tools/netlab/create/)**, **[netlab initial](https://netlab.tools/netlab/initial/)** and **[netlab up](https://netlab.tools/netlab/up/)** commands.
 

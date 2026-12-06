@@ -18,10 +18,10 @@ To use this functionality, you have to
 
 The **files** plugin creates the specified files during the **netlab create** or **netlab up** process. The **netlab down** command removes them when used it is with the `--cleanup` flag.
 
-I use the **files** plugin to create a *bash* script that can be used to create graphs in the sample [physical topology](https://github.com/ipspace/netlab/blob/master/tests/platform-integration/graph/topo.yml), [BGP](https://github.com/ipspace/netlab/blob/master/tests/platform-integration/graph/bgp.yml), [IS-IS](https://github.com/ipspace/netlab/blob/master/tests/platform-integration/graph/isis.yml) and [VLAN](https://github.com/ipspace/netlab/blob/master/tests/platform-integration/graph/vlan.yml) graphs lab topologies. For example, you could execute...
+I use the **files** plugin to create a *bash* script that can be used to create graphs in the sample [physical topology](https://github.com/ipspace/netlab/blob/master/tests/platform-integration/graph/01-topo.yml), [BGP](https://github.com/ipspace/netlab/blob/master/tests/platform-integration/graph/02-bgp.yml), [IS-IS](https://github.com/ipspace/netlab/blob/master/tests/platform-integration/graph/03-isis.yml) and [VLAN](https://github.com/ipspace/netlab/blob/master/tests/platform-integration/graph/04-vlan.yml) graphs lab topologies. For example, you could execute...
 
 ```
-netlab create https://github.com/ipspace/netlab/blob/master/tests/platform-integration/graph/isis.yml
+netlab create https://github.com/ipspace/netlab/blob/master/tests/platform-integration/graph/03-isis.yml
 ```
 
 ... in an empty directory to:

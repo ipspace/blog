@@ -8,7 +8,7 @@ netlab_tag: archive
 *netlab* [release 1.6.3](https://netlab.tools/release/1.6/#release-1-6-3) added numerous BGP nerd knobs:
 
 - You can create [EBGP multihop sessions](https://netlab.tools/plugins/ebgp.multihop/) in the global routing table when using Arista EOS, Cisco IOSv, Cisco IOS-XE, FRR and Cumulus Linux 4.x.
-- [ebgp.utils plugin](https://netlab.tools/plugins/ebgp.utils/) supports TCP-AO, configurable BGP timers, and Generic TTL Security Mechanism (TTL session protection)
+- [ebgp.utils plugin](https://netlab.tools/plugins/bgp.session/) supports TCP-AO, configurable BGP timers, and Generic TTL Security Mechanism (TTL session protection)
 - [BGP](https://netlab.tools/module/bgp/) neighbor reports hide irrelevant columns.
 
 We also:

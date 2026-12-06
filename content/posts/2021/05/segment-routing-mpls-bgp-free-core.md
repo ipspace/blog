@@ -11,7 +11,7 @@ sr-mpls_tag: lab
 ---
 After I [created the Segment Routing lab](/2021/05/segment-routing-ids-mpls-labels/) to test the relationship between Node Segment ID (SID) and MPLS labels, I was just a minor step away from testing [BGP-free core](/2012/01/bgp-free-service-provider-core-in/) with [SR-MPLS](/2011/11/ldp-igp-synchronization-in-mpls/).
 
-I added two nodes to my lab setup, this time [using IOSv](https://github.com/ipspace/netlab-examples/blob/master/routing/sr-mpls-bgp/sr%2Bbgp.yml) as those nodes need nothing more than EBGP support (and IOSv is tiny compared to IOS XE on CSR):
+I added two nodes to my lab setup, this time [using IOSv](https://github.com/ipspace/netlab-examples/blob/master/routing/sr-mpls-bgp/topology.yml) as those nodes need nothing more than EBGP support (and IOSv is tiny compared to IOS XE on CSR):
 <!--more-->
 {{<figure src="/2021/05/SR-BGP.png" caption="Extending SR/MPLS lab with BGP">}}
 

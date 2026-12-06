@@ -23,7 +23,7 @@ YANG is a *data model description language* -- you can use it to [describe how y
 
 {{<note info>}}I covered data stores, databases, and data model description languages in more details in the [*Data models*](http://automation.ipspace.net/Public:3-Data_Models) section of the [Building Network Automation Solutions online course](http://www.ipspace.net/Building_Network_Automation_Solutions).{{</note>}}
 
-For example, looking at the [data model I used for my fabric](https://github.com/ipspace/ansible-examples/blob/master/Routing-Deployment/fabric.yml):
+For example, looking at the [data model I used for my fabric](https://github.com/ipspace/MPLS-infrastructure/blob/master/fabric.yml):
 
 -   The fabric description has five attributes: *fabric, interas, asn, services* and *nodes.*
 -   *Fabric* and *nodes* attributes are mandatory, *interas, asn* and *services* attributes are optional.
