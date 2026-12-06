@@ -28,7 +28,7 @@ But wait, it gets worse. Contrary to the popular PowerPoint-based wisdom:
 
 A quick detour into the _service insertion_ land:
 
-* You can always [implement service insertion](https://my.ipspace.net/bin/get?doccode=SDNUses&id=4961e898-4de2-11e3-a4ce-005056880254) with VLAN- or VRF stitching (even in [VXLAN/EVPN world](https://my.ipspace.net/bin/list?id=EVPN#L47SVC)).
+* You can always implement service insertion with VLAN- or VRF stitching (even in [VXLAN/EVPN world](https://my.ipspace.net/bin/list?id=EVPN#L47SVC)).
 * Implementing any other type of service insertion requires cooperation between the network and the node providing the service[^EXR]. That's why VMware NSX requires [tight integration with the software providing east-west traffic inspection](https://my.ipspace.net/bin/list?id=NSX#FW), and why NSH never took off.
 * Anything else is PowerPoint-based handwaving (although I would love to be proven wrong).
 

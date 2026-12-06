@@ -17,12 +17,12 @@ The [*Does Centralized Control Plane Make Sense*](/2014/05/does-centralized-cont
 
 Where could you use PBR-like functionality? I'm positive you already have a dozen ideas with [various levels of craziness](/2013/08/temper-your-macgyver-streak/); here are a few more:
 
--   [Network monitoring](http://demo.ipspace.net/get/3%20-%20Network%20Monitoring.mp4) (flow entries have counters);
--   [Intelligent SPAN ports](http://demo.ipspace.net/get/4%20-%20Tap%20Aggregation%20Networks.mp4) that collect only the traffic you're interested in;
--   [Transparent service insertion](http://demo.ipspace.net/get/5%20-%20Service%20Insertion.mp4);
--   [Scale-out stateful network services](http://demo.ipspace.net/get/6%20-%20Scale-out%20Load%20Balancing.mp4);
--   [Distributed DoS prevention](http://demo.ipspace.net/get/7%20-%20Distributed%20DoS%20Prevention.mp4);
--   [Policy enforcement](http://demo.ipspace.net/get/8%20-%20Edge%20Policy%20Enforcement.mp4) (read: ACLs) at the network edge.
+-   Network monitoring (flow entries have counters);
+-   Intelligent SPAN ports that collect only the traffic you're interested in;
+-   Transparent service insertion;
+-   Scale-out stateful network services;
+-   Distributed DoS prevention;
+-   Policy enforcement (read: ACLs) at the network edge.
 
 OpenFlow has another advantage over BGP FlowSpec -- it has the *packet-in* and *packet-out* functionality that allows the controller to communicate with the devices outside of the OpenFlow network. You could use this functionality to implement [new control-plane protocols](/2013/06/implementing-control-plane-protocols/) or (for example) interesting layered authentication scheme that is not available in off-the-shelf switches.
 
