@@ -35,4 +35,4 @@ For an even gloomier picture, read [RFC 7010](https://tools.ietf.org/html/rfc701
 
 #### More IPv6?
 
-Check out [IPv6 resources](http://www.ipspace.net/IPv6) on ipSpace net (including [numerous IPv6 webinars](http://www.ipspace.net/Roadmap/IPv6_webinars)), enjoy the [IPv6 presentations](http://content.ipspace.net/bin/presentations) on [ipSpace.net content site](http://content.ipspace.net/), or watch [IPv6-Only Data Centers](http://content.ipspace.net/get/IPv6DC) webinar (one of many [free webinars available on ipSpace.net](http://content.ipspace.net/bin/publicWebinars)).
+Check out [IPv6 resources](http://www.ipspace.net/IPv6) on ipSpace net (including [numerous IPv6 webinars](https://www.ipspace.net/IPv6)), enjoy the [IPv6 presentations](http://content.ipspace.net/bin/presentations) on [ipSpace.net content site](http://content.ipspace.net/), or watch [IPv6-Only Data Centers](http://content.ipspace.net/get/IPv6DC) webinar (one of many [free webinars available on ipSpace.net](http://content.ipspace.net/bin/publicWebinars)).

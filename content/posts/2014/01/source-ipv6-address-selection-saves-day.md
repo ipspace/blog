@@ -46,4 +46,4 @@ Finally, **do we need global IPv6 addresses on** **internal** **servers**? It de
 
 ### Need More IPv6 Information?
 
-My [IPv6 webinars](http://www.ipspace.net/Roadmap/IPv6_webinars) and [public presentations](http://www.ipspace.net/Presentations#IPv6) will help you plan, design and deploy IPv6 in your network.
+My [IPv6 webinars](https://www.ipspace.net/IPv6) and [public presentations](http://www.ipspace.net/Presentations#IPv6) will help you plan, design and deploy IPv6 in your network.

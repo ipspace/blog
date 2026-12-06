@@ -11,7 +11,7 @@ I got an interesting question after writing the [*Asymmetric MPLS MTU Problem*](
 
 > Why does PHP happen only on directly-connected interfaces but not on other non-MPLS routes?
 
-Obviously it’s time for a deep dive into [Penultimate Hop Popping](/kb/tag/MPLS/Implicit_Explicit_NULL/) (PHP) mysteries (warning label: [read the MPLS books](/2007/07/update-preparing-for-mpls-ccip-exam/) if you plan to get seriously involved with MPLS).
+Obviously it’s time for a deep dive into [Penultimate Hop Popping](/kb/tag/MPLS/Implicit_Explicit_NULL/) (PHP) mysteries (warning label: [read the MPLS books](/2007/06/using-mpls-vpn-books-to-study-for-ccip/) if you plan to get seriously involved with MPLS).
 <!--more-->
 When developing the MPLS architecture, its designers had to consider two fundamental facts:
 
