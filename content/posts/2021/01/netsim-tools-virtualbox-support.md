@@ -11,7 +11,7 @@ When I blogged about release 0.2 of my lab-building tool, [Kristian Larsson](htt
 [Release 0.3](https://netlab.tools/release/0.3/) adds support for multiple virtualization providers. You can run [six different platforms](https://netlab.tools/platforms/) on vagrant-libvirt (assuming you build the boxes), and I added [rudimentary support](https://github.com/ipspace/netlab/blob/release_26.06/docs/labs/virtualbox.md) for Vagrant provider for VirtualBox:
 
 {{<note update>}}
-**2026-12-06**: netlab no longer supports the VirtualBox provider. You can use Libvirt or containerlab as the virtualization platform, and we're focusing our future development work on containerlab and clabernettes.
+**2026-12-06**: netlab no longer supports the VirtualBox provider. You can use Libvirt or containerlab as the virtualization platform, and we're focusing our future development work on containerlab and clabernetes.
 {{</note>}}
 <!--more-->
 * The framework to add new devices is in place if anyone feels like contributing corresponding Vagrantfile snippets.
