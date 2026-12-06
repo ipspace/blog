@@ -54,7 +54,7 @@ If you're an IT geek who wants to be able to hug all his servers, that's perfect
 
 ### More Information
 
-If you've just started considering the impact of IPv6 on your network, my [*Enterprise IPv6 -- The First Steps*](http://www.ipspace.net/Roadmap/IPv6_webinars) webinar will get you started. [*Building Large IPv6 Service Provider Networks*](http://www.ipspace.net/Building_Large_IPv6_Service_Provider_Networks) webinar will give you numerous design guidelines that are also applicable to large enterprise networks ([IPv6 for Enterprise Networks](http://www.amazon.com/gp/product/1587142279/ref=as_li_tf_tl?ie=UTF8&tag=cisioshinandt-20&linkCode=as2&camp=1789&creative=9325&creativeASIN=1587142279) is also a pretty good book).
+If you've just started considering the impact of IPv6 on your network, my [*Enterprise IPv6 -- The First Steps*](https://www.ipspace.net/IPv6) webinar will get you started. [*Building Large IPv6 Service Provider Networks*](http://www.ipspace.net/Building_Large_IPv6_Service_Provider_Networks) webinar will give you numerous design guidelines that are also applicable to large enterprise networks ([IPv6 for Enterprise Networks](http://www.amazon.com/gp/product/1587142279/ref=as_li_tf_tl?ie=UTF8&tag=cisioshinandt-20&linkCode=as2&camp=1789&creative=9325&creativeASIN=1587142279) is also a pretty good book).
 
 
 

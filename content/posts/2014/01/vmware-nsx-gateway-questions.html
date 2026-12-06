@@ -14,7 +14,7 @@ url: /2014/01/vmware-nsx-gateway-questions/
 <li>Can you cluster gateways together (Active/Active) or do you setup them up as Active/Standby?</li>
 </ul>
 </blockquote>
-<p>The answers obviously depend on whether you’re deploying <a href="http://demo.ipspace.net/get/3.1%20-%20NSX%20Architecture.mp4">NSX for multiple hypervisors or NSX for vSphere</a>. Let’s start with the former.<!--more--></p>
+<p>The answers obviously depend on whether you’re deploying <a href="https://my.ipspace.net/bin/get/NSXArch/3.1%20-%20NSX%20Architecture.mp4?doccode=NSXArch">NSX for multiple hypervisors or NSX for vSphere</a>. Let’s start with the former.<!--more--></p>
 <h4>Gateways in NSX for multiple hypervisors release 4.0</h4><p>NSX gateways are implemented on <em>NSX </em><em>gateway transport </em><em>nodes</em> which run on bare-metal servers or in dedicated VMs. NSX also supports third-party L2 gateways (VTEPs) with VXLAN encapsulation.</p>
 <p>Each gateway node can run multiple instances of L2 or L3 gateway services (but not both). Each L2 gateway service can bridge between numerous overlay networks and VLANs (there must be a 1:1 mapping between an overlay network segment and an outside VLAN), each L3 gateway service can route between numerous logical networks and a single uplink.</p>
 <p>Each gateway service can run on two gateway nodes in Active/Standby mode.</p>
@@ -25,8 +25,8 @@ url: /2014/01/vmware-nsx-gateway-questions/
 <p>Each NSX Edge instance can run in Active/Standby HA mode.</p>
 <p class="info">In theory you might have more than one NSX Edge instance connecting a VXLAN segment with the outside world, but even if the NSX Manager software allows you to configure that, I wouldn’t push my luck.</p>
 <h4>More information</h4><p>Have you watched the <a href="http://demo.ipspace.net/get/NSXArch#Videos">free VMware NSX Architecture videos?</a> Try these if you’re interested in NSX gateways:</p>
-<ul class="ListParagraph"><li><a href="http://demo.ipspace.net/get/4.1%20-%20Layer-2%20Gateways.mp4">VMware NSX layer-2 gateways</a>;</li>
-<li><a href="http://demo.ipspace.net/get/4.2%20-%20Layer-3%20Gateways.mp4">VMware NSX layer-3 gateways</a>;</li>
-<li><a href="http://demo.ipspace.net/get/4.3%20-%20Distributed%20Routers.mp4">VMware NSX distributed routers</a>.</li>
+<ul class="ListParagraph"><li><a href="https://my.ipspace.net/bin/get/NSXArch/4.1%20-%20Layer-2%20Gateways.mp4?doccode=NSXArch">VMware NSX layer-2 gateways</a>;</li>
+<li><a href="https://my.ipspace.net/bin/get/NSXArch/4.2%20-%20Layer-3%20Gateways.mp4?doccode=NSXArch">VMware NSX layer-3 gateways</a>;</li>
+<li><a href="https://my.ipspace.net/bin/get/NSXArch/4.3%20-%20Distributed%20Routers.mp4?doccode=NSXArch">VMware NSX distributed routers</a>.</li>
 </ul>
 

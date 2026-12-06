@@ -21,7 +21,7 @@ We're getting close to the point where [content providers ignoring IPv6 will get
 
 ### How Do I Get Started?
 
-I created [numerous IPv6 webinars](http://www.ipspace.net/Roadmap/IPv6_webinars) to help you design and deploy IPv6 in your network, and if you're looking for free resources, you'll find plenty of them on the Internet:
+I created [numerous IPv6 webinars](https://www.ipspace.net/IPv6) to help you design and deploy IPv6 in your network, and if you're looking for free resources, you'll find plenty of them on the Internet:
 
 -   I created [several IPv6-focused presentations](http://www.ipspace.net/Presentations#IPv6) for Slovenian IPv6 summits;
 -   [RIPE](http://www.ripe.net/lir-services/resource-management/allocations-and-assignments/request-ipv6) and [ARIN](https://www.arin.net/knowledge/ipv6_info_center.html) have created numerous IPv6-specific documents;

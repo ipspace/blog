@@ -32,7 +32,7 @@ The worst impact of IP fragmentation is in the router-to-router communication (G
 **Useful tools:**
 
 - [tracepath](https://linux.die.net/man/8/tracepath) on Linux
-- [mturoute utility](https://elifulkerson.com/projects/mturoute.php) on Windows. See also [related blog post](https://blog.ipspace.net/2007/09/mturoute-utility-that-measures-hop-by.html)
+- [mturoute utility](https://elifulkerson.com/projects/mturoute.php) on Windows.
 
 **Related RFCs:**
 

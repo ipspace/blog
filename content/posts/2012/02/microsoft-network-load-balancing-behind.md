@@ -7,7 +7,7 @@ tags:
 title: Microsoft Network Load Balancing Behind the Scenes
 url: /2012/02/microsoft-network-load-balancing-behind/
 ---
-I figured out I [wrote a lot about Microsoft Network Load Balancing (NLB)](http://www.google.com/search?q=nlb+site:ipspace.net) without ever explaining how that marvel of engineering works. To fix that omission, here's a [short video](http://demo.ipspace.net/bin/watch?id=8050da3e-5655-11e1-96be-005056880254) taken from the [Data Center 3.0 webinar](http://www.ipspace.net/Data_Center_3.0_for_Networking_Engineers).
+I figured out I wrote a lot about Microsoft Network Load Balancing (NLB) without ever explaining how that marvel of engineering works. To fix that omission, here's a [short video](http://demo.ipspace.net/bin/watch?id=8050da3e-5655-11e1-96be-005056880254) taken from the [Data Center 3.0 webinar](http://www.ipspace.net/Data_Center_3.0_for_Networking_Engineers).
 
 [![](/2012/02/s400-MSNLB.png)](https://my.ipspace.net/bin/get/DC30/D1%20-%20Microsoft%20Network%20Load%20Balancing.mp4?doccode=DC30)
 <!--more-->
