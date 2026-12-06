@@ -19,4 +19,4 @@ Please note that it doesn't matter whether they had problems with a stretched Et
 
 {{<note>}}On a tangential note, cloud providers that know what they're doing don't support anything else but unicast routing for a really good reason -- check out the details in [AWS Networking](https://www.ipspace.net/Amazon_Web_Services_Networking) webinar.{{</note>}}
 
-Finally, just in case you think failures like this one are a black swan event, check the [list of post-mortems](https://github.com/danluu/post-mortems) and [associated lessons learned](http://danluu.com/postmortem-lessons/) collected by [Dan Luu](https://danluu.com/about/)... keeping in mind that most of the failures are never reported.
+Finally, just in case you think failures like this one are a black swan event, check the [list of post-mortems](https://github.com/danluu/post-mortems) and [associated lessons learned](https://danluu.com/postmortem-lessons/) collected by [Dan Luu](https://danluu.com/about/)... keeping in mind that most of the failures are never reported.

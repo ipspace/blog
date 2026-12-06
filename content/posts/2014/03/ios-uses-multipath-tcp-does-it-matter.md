@@ -10,7 +10,7 @@ tags:
 title: iOS uses Multipath TCP – Does It Matter?
 url: /2014/03/ios-uses-multipath-tcp-does-it-matter/
 ---
-When Apple launched the new release of iOS last autumn, networking gurus realized [the new iOS uses MP-TCP](http://appleinsider.com/articles/13/09/20/apple-found-to-be-using-advanced-multipath-tcp-networking-in-ios-7), a recent development that allows a single TCP socket (as presented to the higher layers of the application stack) to use multiple parallel TCP sessions. Does that mean we're [getting closer to fixing the TCP/IP stack](/2010/07/tcpip-is-like-mainframe-you-cant-change/)?
+When Apple launched the new release of iOS last autumn, networking gurus realized [the new iOS uses MP-TCP](https://appleinsider.com/articles/13/09/20/apple-found-to-be-using-advanced-multipath-tcp-networking-in-ios-7), a recent development that allows a single TCP socket (as presented to the higher layers of the application stack) to use multiple parallel TCP sessions. Does that mean we're [getting closer to fixing the TCP/IP stack](/2010/07/tcpip-is-like-mainframe-you-cant-change/)?
 
 TL&DR summary: Unfortunately not.
 <!--more-->

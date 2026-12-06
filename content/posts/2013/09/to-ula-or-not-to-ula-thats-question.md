@@ -12,7 +12,7 @@ tags:
 title: To ULA or Not to ULA, That’s the Question
 url: /2013/09/to-ula-or-not-to-ula-thats-question/
 ---
-Ed Horley, an awesome IPv6 geek I had the privilege to meet at NFD6, wrote an interesting blog post [arguing against IPv6 ULA usage](http://www.howfunky.com/2013/09/ipv6-unique-local-address-or-ula-what.html) (particularly when combined with NPT66). We would all love to get rid of NAT, however \...
+Ed Horley, an awesome IPv6 geek I had the privilege to meet at NFD6, wrote an interesting blog post [arguing against IPv6 ULA usage](https://www.howfunky.com/2013/09/ipv6-unique-local-address-or-ula-what.html) (particularly when combined with NPT66). We would all love to get rid of NAT, however \...
 <!--more-->
 ### Meanwhile in the SMB world
 
@@ -23,7 +23,7 @@ It makes perfect sense to use public IPv6 addressing in your private network and
 
 \... or if you have a single L3 device (which also acts as a simple firewall) in your network.
 
-In other words, if you're a residential user with a single SOHO router/CPE or a Fortune 500 company, you'll do just fine and you really shouldn't use ULAs. Unfortunately, these are the [only two markets most vendors and ISPs care about](http://telecomoccasionally.wordpress.com/2012/02/20/mid-market-innovators-dilemma/); in most other cases, [you'll end up with a total operational nightmare](/2012/04/ipv6-legends-and-myths-more-opinions/):
+In other words, if you're a residential user with a single SOHO router/CPE or a Fortune 500 company, you'll do just fine and you really shouldn't use ULAs. Unfortunately, these are the [only two markets most vendors and ISPs care about](https://telecomoccasionally.wordpress.com/2012/02/20/mid-market-innovators-dilemma/); in most other cases, [you'll end up with a total operational nightmare](/2012/04/ipv6-legends-and-myths-more-opinions/):
 
 -   Remote sites having IPv6 prefixes (somewhat) randomly assigned by their ISPs (which will do wonders to your VPN routing);
 -   Widespread renumbering every time you change an ISP.

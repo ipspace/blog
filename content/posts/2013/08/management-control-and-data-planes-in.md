@@ -56,7 +56,7 @@ Data plane should be focused on forwarding packets but is commonly burdened by o
 
 Data plane forwarding is hopefully performed in dedicated hardware or in high-speed code (within the interrupt handler on low-end Cisco IOS routers), while the overhead activities usually happen on the device CPU, often in userspace processes – -[the switch from high-speed forwarding to user-mode processing is commonly called punting](/2013/02/process-fast-and-cef-switching-and/).
 
-{{<note warn>}}In [reactive](http://networkstatic.net/openflow-proactive-vs-reactive-flows/) OpenFlow architectures [a punting decision sends a packet all the way to the OpenFlow controller](/2013/03/controller-based-packet-forwarding-in/).{{</note>}}
+{{<note warn>}}In [reactive](https://networkstatic.net/openflow-proactive-vs-reactive-flows/) OpenFlow architectures [a punting decision sends a packet all the way to the OpenFlow controller](/2013/03/controller-based-packet-forwarding-in/).{{</note>}}
 
 ### Typical Architectures
 

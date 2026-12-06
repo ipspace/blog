@@ -13,7 +13,7 @@ That approach clearly works well if you can virtualize (and clone ad infinitum) 
 <!--more-->
 Imagine an organization that needs a large transactional database to run its business, and requires the frontline operators to modify data in that database with SQL statements (INSERT, UPDATE, DELETE). I haven't heard of anyone being even remotely that stupid -- and yet that's how most of us run our networks. Time to take another lesson from application development world.
 
-It's obvious that one should interact with a production database only through well-defined and thoroughly tested transactions (whether you call them [transactions](http://en.wikipedia.org/wiki/CICS), application programs or web scripts is irrelevant). Direct CLI (SQL) access to the database should be either prohibited or limited to the absolute minimum.
+It's obvious that one should interact with a production database only through well-defined and thoroughly tested transactions (whether you call them [transactions](https://en.wikipedia.org/wiki/CICS), application programs or web scripts is irrelevant). Direct CLI (SQL) access to the database should be either prohibited or limited to the absolute minimum.
 
 Likewise, we should make changes to our network devices with well-defined transactions (example: *CREATE VLAN* or *REMOVE VLAN*). These transactions (call them scripts, playbooks or recipes if you wish) should be treated like any application code, and tested in a lab environment before being allowed to touch the production network.
 

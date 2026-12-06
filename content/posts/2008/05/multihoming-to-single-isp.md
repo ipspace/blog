@@ -23,7 +23,7 @@ There are three major decisions to be made when designing multihoming to single 
 
 ## Addressing
 
-A customer multi-homed to a single ISP could use [provider-independent (PI) addresses](http://en.wikipedia.org/wiki/Provider_Independent_Address_Space) and advertise its IP prefix to the Internet, or [provider-aggregatable (PA) addresses](https://www.ripe.net/publications/docs/ripe-127/) assigned by its ISP.
+A customer multi-homed to a single ISP could use [provider-independent (PI) addresses](https://en.wikipedia.org/wiki/Provider_Independent_Address_Space) and advertise its IP prefix to the Internet, or [provider-aggregatable (PA) addresses](https://www.ripe.net/publications/docs/ripe-127/) assigned by its ISP.
 
 Using PA addresses helps reduce the overall size of the Internet routing tables, but it's hard to migrate to another ISP if you use them. If the customer wants to have the options of switching service providers or connecting to multiple ISPs in the future, they should go for PI addresses.
 
@@ -33,7 +33,7 @@ Using PA addresses helps reduce the overall size of the Internet routing tables,
 
 Static routing could be used between the customer and the ISP, but it’s highly recommended to use BGP on the PE-CE links. A dynamic routing protocol is much better than tricks like _reliable static routes_ in detecting link and adjacent router failure, and if one wants to use a routing protocol between a customer and a service provider, BGP is the only reasonable option.
 
-[Full Internet routing](http://en.wikipedia.org/wiki/Default-free_zone) could be sent to the customer’s routers, but this is usually unnecessary. Default route propagated from the ISP via BGP is sufficient to establish correct upstream routing; BGP prefixes of the ISP and its other customers should be advertised to optimize local routing. The IP prefixes assigned to the customer (PI or PA prefixes) should always be advertised from the customer’s (CE) routers via BGP to ensure link/device failure detection.
+[Full Internet routing](https://en.wikipedia.org/wiki/Default-free_zone) could be sent to the customer’s routers, but this is usually unnecessary. Default route propagated from the ISP via BGP is sufficient to establish correct upstream routing; BGP prefixes of the ISP and its other customers should be advertised to optimize local routing. The IP prefixes assigned to the customer (PI or PA prefixes) should always be advertised from the customer’s (CE) routers via BGP to ensure link/device failure detection.
 
 If the customer already owns an Autonomous System (AS) number, it should be used from the start. Otherwise, a private AS number could be configured on the customer site.
 

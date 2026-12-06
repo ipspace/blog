@@ -8,7 +8,7 @@ tags:
 title: Don't Get Obsessed with REST API
 url: /2018/04/dont-get-obsessed-with-rest-api/
 ---
-REST API is the way of the world and all network devices should support it, right? Well, Ken Duda (Arista) [disagreed with this idea during his Networking Field Day presentation](http://techfieldday.com/video/arista-eos-programmability-with-ken-duda/), but unfortunately there wasn't enough time to go into the details that would totally derail the presentation anyway.
+REST API is the way of the world and all network devices should support it, right? Well, Ken Duda (Arista) [disagreed with this idea during his Networking Field Day presentation](https://techfieldday.com/video/arista-eos-programmability-with-ken-duda/), but unfortunately there wasn't enough time to go into the details that would totally derail the presentation anyway.
 
 Fixing that omission: should we have REST API on network devices or not?
 <!--more-->

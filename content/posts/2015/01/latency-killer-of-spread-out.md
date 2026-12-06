@@ -63,4 +63,4 @@ Now imagine you insert extra latency between two components: you pull them apart
 
 Here's the real bummer: measuring the total amount of data exchanged between application stack components is doable (just look at the Netflow data), but it's really hard to measure the number of RTTs needed to fulfill a client request. Wireshark is probably your best bet. Am I missing something? Please write a comment!
 
-Finally, you can always test the application under realistic conditions. Take something like [WANem](http://wanem.sourceforge.net/), insert it between the application stack components, and measure how well the application works when facing limited bandwidth, additional latency, and packet loss.
+Finally, you can always test the application under realistic conditions. Take something like [WANem](https://wanem.sourceforge.net/), insert it between the application stack components, and measure how well the application works when facing limited bandwidth, additional latency, and packet loss.

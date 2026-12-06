@@ -33,7 +33,7 @@ Thinking about beginners trying to find their way around, Julio asked for an opt
 
 Vagrant (libvirt and VirtualBox variants) as well as containerlab use a management network to connect to virtual network devices. Moving that interface into a VRF simplifies everyone's life -- we don't have to exclude it from a routing process, or stop LLDP on it, or...
 
-Nexus OS uses management VRF by default, and I added similar functionality to Cisco IOSv and IOS/XE Vagrant box recipes, prompting [Stefano Sasso](http://stefano.dscnet.org/about/) to submit a PR for similar functionality on Arista vEOS and Juniper vSRX. Thank you!
+Nexus OS uses management VRF by default, and I added similar functionality to Cisco IOSv and IOS/XE Vagrant box recipes, prompting [Stefano Sasso](https://stefano.dscnet.org/about/) to submit a PR for similar functionality on Arista vEOS and Juniper vSRX. Thank you!
 
 > Use netlab_device_type instead of ansible_network_os to select configuration templates
 

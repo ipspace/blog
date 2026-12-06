@@ -133,4 +133,4 @@ PE-A.00-00          * 0x000001C8   0xFE7C        1184              0/0/0
   Metric: 50         IP 10.0.7.52/30
 ```
 
-**Summary**: Unless you have very good reasons to do otherwise, run IS-IS in a single area and configure all routers as L2-only routers (and remember: [using recipes without understanding them can hurt your network](http://networkingnerd.net/2010/10/16/now-put-that-thing-back-where-it-came-from-or-so-help-me/)).
+**Summary**: Unless you have very good reasons to do otherwise, run IS-IS in a single area and configure all routers as L2-only routers (and remember: [using recipes without understanding them can hurt your network](https://networkingnerd.net/2010/10/16/now-put-that-thing-back-where-it-came-from-or-so-help-me/)).

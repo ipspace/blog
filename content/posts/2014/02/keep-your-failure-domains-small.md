@@ -19,7 +19,7 @@ For those of you that never experienced the beauties of multidrop SDLC, here's h
 
 ![](/2014/02/s400-PowerGrid_Failure_Domain.png)
 
-The crucial problem: there's no [disconnector](http://en.wikipedia.org/wiki/Disconnector) at the junctions, making the whole distribution tree a single failure domain. A single tree branch short-circuiting the wires at the remotest point could cut off hundreds of customers.
+The crucial problem: there's no [disconnector](https://en.wikipedia.org/wiki/Disconnector) at the junctions, making the whole distribution tree a single failure domain. A single tree branch short-circuiting the wires at the remotest point could cut off hundreds of customers.
 
 ### Back to Bits and Bytes
 

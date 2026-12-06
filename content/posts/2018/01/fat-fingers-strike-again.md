@@ -15,7 +15,7 @@ Level3 had a pretty bad bad-hair-day just a day before [Pete Lumbis talked about
 
 According to [messages circulating on mailing lists](https://puck.nether.net/pipermail/outages-discussion/2017-November/001375.html) it was all caused by a fumbled configuration attempt. My wild guess: someone deleting the wrong route map, causing routes that should have been tagged with **no-export** escape into the wider Internet.
 <!--more-->
-{{<note>}}Please note I'm not picking on Level3. It [happens to everyone](http://www.bailis.org/papers/partitions-queue2014.pdf), including the [biggest players](https://aws.amazon.com/message/41926/).{{</note>}}
+{{<note>}}Please note I'm not picking on Level3. It [happens to everyone](https://www.bailis.org/papers/partitions-queue2014.pdf), including the [biggest players](https://aws.amazon.com/message/41926/).{{</note>}}
 
 As you probably know by now, there's only one way to minimize the number of fat-finger incidents: deploy tools and implement processes that minimize or reduce time spent typing in a SSH session.
 

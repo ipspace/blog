@@ -11,7 +11,7 @@ tags:
 title: Long-Distance vMotion, Stretched HA Clusters and Business Needs
 url: /2013/01/long-distance-vmotion-stretched-ha/
 ---
-During a recent [vMotion-over-VXLAN](http://www.yellow-bricks.com/2013/01/29/vmotion-over-vxlan-is-it-supported/) discussion Chris Saunders made a very good point: "*Folks should be asking a better question, like: Can I use VXLAN and vMotion together to meet my business requirements.*"
+During a recent [vMotion-over-VXLAN](https://www.yellow-bricks.com/2013/01/29/vmotion-over-vxlan-is-it-supported/) discussion Chris Saunders made a very good point: "*Folks should be asking a better question, like: Can I use VXLAN and vMotion together to meet my business requirements.*"
 
 Yeah, it's always worth exploring the actual business needs.
 

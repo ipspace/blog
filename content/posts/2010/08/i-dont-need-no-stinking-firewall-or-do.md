@@ -27,7 +27,7 @@ Stateful firewall is the only option if you're trying to tightly protect applica
 
 If your applications use only well-known fixed port numbers (let's call them *fixed-port applications*), you don't have to inspect the application data stream and can match the applications with access lists; stateless solutions seem appropriate.
 
-However, some stateful firewalls can add value even in *fixed-port* environments: they can delay the commitment of server resources to TCP sessions with [TCP SYN cookies](http://en.wikipedia.org/wiki/SYN_cookies) (also available in numerous server operating systems) and check the validity of TCP sessions.
+However, some stateful firewalls can add value even in *fixed-port* environments: they can delay the commitment of server resources to TCP sessions with [TCP SYN cookies](https://en.wikipedia.org/wiki/SYN_cookies) (also available in numerous server operating systems) and check the validity of TCP sessions.
 
 {{<note>}}You might think that there are no vulnerabilities left in TCP that could be exploited. A long while ago, everyone thought it was impossible to establish one-way spoofed TCP sessions even though there were known vulnerabilities in TCP sequence number generation... until Kevin Mitnick proved them wrong.{{</note>}}
 

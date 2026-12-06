@@ -40,4 +40,4 @@ To make the long story short (more in a follow-up post): if servers A and B deci
 ### More Information
 
 - Multi-chassis Link Aggregation (and numerous other LAN, SAN and virtualization technologies) is described in the [Data Center 3.0 for Networking Engineers](https://www.ipspace.net/DC30) webinar.
-- The term [*hot potato routing*](http://en.wikipedia.org/wiki/Deflection_routing) is commonly used in Internet to describe a routing strategy where an ISP sends the packets into adjacent autonomous systems as soon as possible.
+- The term [*hot potato routing*](https://en.wikipedia.org/wiki/Deflection_routing) is commonly used in Internet to describe a routing strategy where an ISP sends the packets into adjacent autonomous systems as soon as possible.

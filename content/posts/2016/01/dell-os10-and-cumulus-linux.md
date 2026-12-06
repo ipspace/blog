@@ -7,7 +7,7 @@ tags:
 title: Dell OS10 and Cumulus Linux
 url: /2016/01/dell-os10-and-cumulus-linux/
 ---
-A few days ago Dell [announced their next-generation network OS based on Debian Linux](https://www.dell.com/learn/us/en/uscorp1/press-releases/2016-01-20-dell-raises-the-bar-for-open-networking), and bloggers (like my good friend [Tom Hollingsworth](http://networkingnerd.net/2016/01/20/the-tortoise-and-the-austin-hare/)) started wondering what's going to happen with Cumulus Linux.
+A few days ago Dell [announced their next-generation network OS based on Debian Linux](https://www.dell.com/learn/us/en/uscorp1/press-releases/2016-01-20-dell-raises-the-bar-for-open-networking), and bloggers (like my good friend [Tom Hollingsworth](https://networkingnerd.net/2016/01/20/the-tortoise-and-the-austin-hare/)) started wondering what's going to happen with Cumulus Linux.
 
 Let's get into prognostication mode...
 
@@ -19,7 +19,7 @@ Dell OS10 runs on data center switches. The question should thus be *who cares a
 
 Most enterprises [don't need more than two 1RU or 2RU switches in their data center](/2014/10/all-you-need-are-two-top-of-rack/). Some of them might not want to admit it, but once you do the [consolidation homework](/2015/11/presentation-all-you-need-are-two/), that's what you're left with.
 
-Some larger enterprises might need a bit more, maybe a small leaf-and-spine fabric. For most of those, a single switch is way above the [acceptable unit of loss](http://kontrolissues.net/2015/03/27/sometimes-size-matters-im-sorry-but-youre-just-not-big-enough/). From that perspective it might make more sense to stick to a traditional vendor, preferably one that has full-blown readily-accessible Linux on the box. Some of these customers will try playing with open networking switches, and some of them will get badly burned, but then some people never want to listen to unwanted advice that contradicts their unfounded beliefs.
+Some larger enterprises might need a bit more, maybe a small leaf-and-spine fabric. For most of those, a single switch is way above the [acceptable unit of loss](https://kontrolissues.net/2015/03/27/sometimes-size-matters-im-sorry-but-youre-just-not-big-enough/). From that perspective it might make more sense to stick to a traditional vendor, preferably one that has full-blown readily-accessible Linux on the box. Some of these customers will try playing with open networking switches, and some of them will get badly burned, but then some people never want to listen to unwanted advice that contradicts their unfounded beliefs.
 
 The big guys (Google, Facebook, Microsoft, Amazon) buy enough gear to have direct relationship with Broadcom (or someone else) and use their SDK on customized network OS.
 

@@ -10,7 +10,7 @@ tags:
 title: 'Stretched Clusters: Almost as Good as Heptagonal Wheels'
 url: /2011/06/stretched-clusters-almost-as-good-as/
 ---
-Some people are changing round wheels to heptagonal format because they will roll better. Some other people are building *stretched* [*high-availability clusters*](http://en.wikipedia.org/wiki/Computer_cluster) -- clusters of servers stretched over multiple data centers. Unfortunately only one of these claims is false.
+Some people are changing round wheels to heptagonal format because they will roll better. Some other people are building *stretched* [*high-availability clusters*](https://en.wikipedia.org/wiki/Computer_cluster) -- clusters of servers stretched over multiple data centers. Unfortunately only one of these claims is false.
 
 Similar to the [stretched firewalls](/2011/04/distributed-firewalls-how-badly-do-you/) design, stretched tightly coupled HA clusters are vulnerable -- you lose the inter-DC link for long enough time (depending on how the cluster heartbeat is configured, a few seconds could be enough) and you have a total disaster on your hands.
 <!--more-->

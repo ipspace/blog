@@ -66,7 +66,7 @@ Modern operating systems like Linux can do better. Processes or threads can be i
 
 {{<note info>}}The benefits of being able to jump it at any time and get a small job done are even higher once we start talking about almost-real-time stuff like BFD... and yes, I'm aware that high-end platforms offloaded BFD to linecard CPUs or hardware. Replace BFD with any other time-critical control-plane protocol of your choice.{{</note>}}
 
-Coming back to FRR: according to [process architecture documentation](http://docs.frrouting.org/projects/dev-guide/en/latest/process-architecture.html), they split BGP functionality into three threads: an I/O thread, a keepalive processing thread, and a _rest of the stuff_ thread.
+Coming back to FRR: according to [process architecture documentation](https://docs.frrouting.org/projects/dev-guide/en/latest/process-architecture.html), they split BGP functionality into three threads: an I/O thread, a keepalive processing thread, and a _rest of the stuff_ thread.
 
 Other BGP implementations use even more threads, see for example  [IOS XR BGP threads](http://ciscoiosxr.blogspot.com/2012/02/threads-cisco-ios-xr-kernel.html).
 

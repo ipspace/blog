@@ -61,7 +61,7 @@ Other interesting tools:
 - [Markmap](https://markmap.js.org/): build mind maps from Markdown (HT: [John Capobianco](https://twitter.com/John_Capobianco/status/1327718529018318848))
 - [NetGrph: IP network modeling database](https://github.com/yantisj/netgrph)
 - [Rundeck](http://rundeck.org/index.html): job scheduled and runbook automation
-- [docopt](http://docopt.org/) - command line interface description language (similar: [clint](https://github.com/kennethreitz/clint), [cement](https://github.com/datafolklabs/cement) and [invoke](http://www.pyinvoke.org/))
+- [docopt](http://docopt.org/) - command line interface description language (similar: [clint](https://github.com/kennethreitz/clint), [cement](https://github.com/datafolklabs/cement) and [invoke](https://www.pyinvoke.org/))
 - [Dolt](https://github.com/liquidata-inc/dolt), Git for data (see also [Versionable Database](https://blog.networktocode.com/post/Versionable-Database/) blog post)
 - [Traffic generators](https://github.com/cisco-system-traffic-generator) open-sourced by Cisco Systems
 - [Ostinato](https://userguide.ostinato.org/): a packet crafter, network traffic generator and analyzer with a friendly GUI and powerful Python API for network test automation.

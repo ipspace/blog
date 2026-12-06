@@ -42,7 +42,7 @@ With link costs being equal, OSPF, IS-IS and EIGRP produce the same forwarding t
 
 No surprise there. As long as we stick with the [hop-by-hop destination-only](/2015/11/packet-and-flow-based-forwarding/) forwarding paradigm, there's nothing that a router could do based on knowledge of wider network topology, because it cannot influence the forwarding decisions made by the downstream next-hop router.
 
-{{<note>}}That's why [EIGRP needs *feasible successor*](/2012/08/eigrp-mba-like-perspective/) and why [LFA](/2012/01/loop-free-alternate-ospf-meets-eigrp/) is so limited in what it can do. The proof is left as an exercise for the readers. However, if you need more information search for excellent LFA-related articles by [Russ White](http://packetpushers.net/author/russ-white/).{{</note>}}
+{{<note>}}That's why [EIGRP needs *feasible successor*](/2012/08/eigrp-mba-like-perspective/) and why [LFA](/2012/01/loop-free-alternate-ospf-meets-eigrp/) is so limited in what it can do. The proof is left as an exercise for the readers. However, if you need more information search for excellent LFA-related articles by [Russ White](https://packetpushers.net/author/russ-white/).{{</note>}}
 
 The only difference between link state and distance vector protocols used in traditional IP routing is the method of information dissemination: flooding-and-computing (link-state) or computing-and-propagating (distance vector).
 

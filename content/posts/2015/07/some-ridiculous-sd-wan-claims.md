@@ -31,7 +31,7 @@ Not surprisingly, the above paragraph triggered a severe case of Deja-Moo.
 
 The end result: every network (and sometimes even every site) is a unique snowflake. No wonder it takes forever to carefully craft and deploy another unique snowflake instance.
 
-Also, when we're talking about *new offices in distant regions*, there might be this small problem of physical connectivity (in some countries it's [neigh impossible to get a free copper pair](http://farm4.static.flickr.com/3549/3409369082_4fcfbbbe8b_o.jpg), particularly in old cities) which is equally bad for MPLS and Internet services.
+Also, when we're talking about *new offices in distant regions*, there might be this small problem of physical connectivity (in some countries it's [neigh impossible to get a free copper pair](https://farm4.static.flickr.com/3549/3409369082_4fcfbbbe8b_o.jpg), particularly in old cities) which is equally bad for MPLS and Internet services.
 
 Finally, *immediately connecting a startup* might involve a nasty case of dual NAT, which will probably trip most SD-WAN products (which is what the author of that article is promoting), but of course the software-defined evangelists love to gloss over dirty details like this one.
 
@@ -42,7 +42,7 @@ Things are usually not totally black-and-white. Most SD-WAN products do have adv
 -   They are new, so they haven't accumulated so many configuration knobs (but I'm positive they eventually will -- no vendor can resist the lure of implementing a few per-customer knobs if a big order looms on the horizon);
 -   Their architecture uses a central controller (behind the scenes it's usually a combination of configuration management tool and route reflector), so it's impossible to create truly unique snowflakes.
 
-However, I'm still waiting to see how well the SD-WAN products survive the clash with enterprise reality (you might want to read [Tom Hollingsworth's take on Meraki](http://networkingnerd.net/2015/07/07/meraki-will-never-be-a-large-enterprise-solution/), which is facing a similar problem).
+However, I'm still waiting to see how well the SD-WAN products survive the clash with enterprise reality (you might want to read [Tom Hollingsworth's take on Meraki](https://networkingnerd.net/2015/07/07/meraki-will-never-be-a-large-enterprise-solution/), which is facing a similar problem).
 
 ### But Wait, There's More
 

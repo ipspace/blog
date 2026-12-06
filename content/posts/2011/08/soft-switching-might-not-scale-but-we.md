@@ -8,7 +8,7 @@ tags:
 title: Soft Switching Might not Scale, but We Need It
 url: /2011/08/soft-switching-might-not-scale-but-we/
 ---
-Following a [series of soft switching articles](http://networkheresy.wordpress.com/category/open-vswitch/) written by Nicira engineers (hint: they are using a similar approach as Juniper’s QFabric marketing team), Greg Ferro wrote a scathing [Soft Switching Fails at Scale](https://web.archive.org/web/20110714081702/http://etherealmind.com/soft-switching-fails-at-scale/) (archived) reply. 
+Following a [series of soft switching articles](https://networkheresy.wordpress.com/category/open-vswitch/) written by Nicira engineers (hint: they are using a similar approach as Juniper’s QFabric marketing team), Greg Ferro wrote a scathing [Soft Switching Fails at Scale](https://web.archive.org/web/20110714081702/http://etherealmind.com/soft-switching-fails-at-scale/) (archived) reply. 
 
 While I agree with many of his arguments, the sad truth is that with the current state of server infrastructure virtualization we need soft switching regardless of the hardware vendors’ claims about the benefits of [802.1Qbg](/2011/05/edge-virtual-bridging-evb-8021qbg-eases/) (EVB/VEPA), [802.1Qbh](/2011/06/vn-tag8021qbh-basics/) (port extenders) or [VM-FEX](/2011/08/vm-fex-how-convoluted-can-you-get/).
 <!--more-->

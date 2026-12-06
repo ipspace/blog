@@ -35,7 +35,7 @@ That's what any reasonable software engineer would do:
 -   Execute the commands (or API calls) that bring the current state closer to desired state... in just the right order to make them work;
 -   Save the desired state in your cache as the new system state.
 
-The tools that repeatedly read system state just prove that heaping layers of abstraction of top of one another rarely results in a high-performance system (see also: [software disenchantment](http://tonsky.me/blog/disenchantment/)).
+The tools that repeatedly read system state just prove that heaping layers of abstraction of top of one another rarely results in a high-performance system (see also: [software disenchantment](https://tonsky.me/blog/disenchantment/)).
 
 Obviously some tools know how to do things right. As Dmitri explained in a follow-up email exchange:
 

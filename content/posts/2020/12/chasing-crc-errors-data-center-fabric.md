@@ -32,4 +32,4 @@ Knowing Ethernet fundamentals, one should ask a naive question at this point: "_
 
 They replaced the faulty cable, the errors disappeared, and life was good. As for the original performance problem... maybe it wasn't the network ;)
 
-For more details watch the *[Store-and-Forward versus Cut-Through Switching](https://my.ipspace.net/bin/get/Net101/SW6%20-%20Store-and-Forward%20and%20Cut-Through%20Switching.mp4)* video in *[How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work)* webinar and read [this excellent article](http://thenetworksherpa.com/cut-through-corruption-and-crc-stomping/) by John Harrington.
+For more details watch the *[Store-and-Forward versus Cut-Through Switching](https://my.ipspace.net/bin/get/Net101/SW6%20-%20Store-and-Forward%20and%20Cut-Through%20Switching.mp4)* video in *[How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work)* webinar and read [this excellent article](https://thenetworksherpa.com/cut-through-corruption-and-crc-stomping/) by John Harrington.

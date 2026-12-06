@@ -16,6 +16,6 @@ Apart from huge corporations using IPv6 internally, there are three groups pushi
 
 -   Service providers that are running out of IPv4 address space (which is limiting their growth opportunities);
 -   Developers of new peer-to-peer applications that would like to get rid of NAT;
--   Consumer applications (like smart house) that would like to use globally-valid addresses. For example, [Arch Rock](http://www.archrock.com/) is one of the companies making [IPv6-based wireless sensor networks](http://www.archrock.com/products/) (a Google search for "IPv6 sensors" will also give you numerous sources).
+-   Consumer applications (like smart house) that would like to use globally-valid addresses. For example, [Arch Rock](https://www.archrock.com/) is one of the companies making [IPv6-based wireless sensor networks](http://www.archrock.com/products/) (a Google search for "IPv6 sensors" will also give you numerous sources).
 
 For everyone else, IPv6 is something that you don't want to be involved in (apart from the *new toys* perspective), but you'll be forced to deploy it sooner or later.

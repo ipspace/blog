@@ -12,7 +12,7 @@ During a recent NetOps-focused discussion trying to figure out where Puppet/Chef
 <!--more-->
 ### Declarative versus Procedural Programming
 
-In a nutshell, [*declarative* programming](http://en.wikipedia.org/wiki/Declarative_programming) languages allow you to tell **what** needs to be done, not **how** to do it (which is what [*procedural* programming](http://en.wikipedia.org/wiki/Procedural_programming) languages are all about).
+In a nutshell, [*declarative* programming](https://en.wikipedia.org/wiki/Declarative_programming) languages allow you to tell **what** needs to be done, not **how** to do it (which is what [*procedural* programming](http://en.wikipedia.org/wiki/Procedural_programming) languages are all about).
 
 Unfortunately nothing good just happens to happen (at least not in IT world, or it might have to do with the second law of thermodynamics), you need *something* that will make the transition (or find a path) from where we are now to the final state (the **what**). The *something* might be a language interpreter (in Prolog's case performing an exhaustive search of the solution tree to figure out if it can satisfy the requirements specified in the declarative program) or a Puppet agent that:
 
@@ -28,4 +28,4 @@ The real difference between Puppet manifests and router configurations is the le
 
 Did I say *implementation details*? Isn't that procedural programming? No, we're still in the realm of declarative programming (we never tell the switches **how** to implement VLANs, do we?), but working at a lower level of abstraction and dealing with how individual devices (or vendors) expect things to be declared.
 
-Confusing? Sure it is, but don't worry. It's no more confusing than [other things we have to deal with](http://en.wikipedia.org/wiki/OSI_model). You just need a bit of practice... and don't forget to [focus on principles, not implementation details](/2008/09/knowledge-or-recipes/).
+Confusing? Sure it is, but don't worry. It's no more confusing than [other things we have to deal with](https://en.wikipedia.org/wiki/OSI_model). You just need a bit of practice... and don't forget to [focus on principles, not implementation details](/2008/09/knowledge-or-recipes/).

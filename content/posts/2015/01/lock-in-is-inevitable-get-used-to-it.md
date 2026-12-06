@@ -11,7 +11,7 @@ For whatever reason (subliminal messages from vendor marketing departments?), I'
 <!--more-->
 OpenFlow controllers are just one of the examples that come to mind. Sure, you can use them to control a fabric of cheapest switches you could get at eBay (ignoring for the moment that no two switch vendors offer the same set of OpenFlow capabilities), but you've just replaced hardware lock-in with software lock-in -- try replacing NEC's ProgrammableFlow controller with Big Switch controller or Open Daylight controller.
 
-Umbrella orchestration products like Tail-f (now Cisco) NCS and Anuta Networks NCX are no different (see also the excellent [A-B-C of Lock-In](http://it20.info/2012/02/the-abc-of-lock-in/) post by Massimo Re Ferre).
+Umbrella orchestration products like Tail-f (now Cisco) NCS and Anuta Networks NCX are no different (see also the excellent [A-B-C of Lock-In](https://it20.info/2012/02/the-abc-of-lock-in/) post by Massimo Re Ferre).
 
 Other areas of IT fare no better. Try moving from Ubuntu to CentOS, or from Oracle to MySQL -- the consumers of these products (application developers) rely on subtle discrepancies between the products to make their job easier (example: stored SQL procedures), inevitably locking themselves into a single product.
 

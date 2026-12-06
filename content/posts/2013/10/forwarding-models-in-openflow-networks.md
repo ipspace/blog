@@ -47,7 +47,7 @@ Unfortunately I haven't seen a data center switch that would implement OpenFlow 
 
 **Hop-by-hop forwarding**. Install flow-matching N-tuples in every switch along the path. Results in an architecture that works great in PowerPoint and lab tests, but breaks down in anything remotely similar to a production network due to [scalability problems](http://highscalability.com/blog/2012/6/4/openflowsdn-is-not-a-silver-bullet-for-network-scalability.html), primarily [FIB update challenges](/2012/01/fib-update-challenges-in-openflow/).
 
-If an OpenFlow controller using hop-by-hop forwarding paradigm implements proactive flow installation (install N-tuples based on configuration and topology), it just might work in small deployments. If it uses [reactive flow installation](http://networkstatic.net/openflow-proactive-vs-reactive-flows/) ([punts new flows to the controller](/2013/03/controller-based-packet-forwarding-in/), and installs [microflow entries on every hop for each new flow](/2012/08/openstackquantum-sdn-based-virtual/)), it deserves a nomination for Darwin Award.
+If an OpenFlow controller using hop-by-hop forwarding paradigm implements proactive flow installation (install N-tuples based on configuration and topology), it just might work in small deployments. If it uses [reactive flow installation](https://networkstatic.net/openflow-proactive-vs-reactive-flows/) ([punts new flows to the controller](/2013/03/controller-based-packet-forwarding-in/), and installs [microflow entries on every hop for each new flow](/2012/08/openstackquantum-sdn-based-virtual/)), it deserves a nomination for Darwin Award.
 
 ### Why does it matter?
 

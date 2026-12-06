@@ -24,11 +24,11 @@ Here's an elevator pitch summary of how it all works:
 
 Sounds boring, right? We've been doing all this one way or another. You have to test the product or watch NDF6 videos to grasp the true magic of ThousandEyes. Here are the videos (watch all of them, these guys weren't boring):
 
--   [Introduction](http://www.youtube.com/watch?v=M4TQz5AqkS4&list=PLObjX_zORJMCT_E1iKhvw1FzSr2hQnaY-&index=7)
--   [Product overview](http://www.youtube.com/watch?v=8qteZDYpYpg&list=PLObjX_zORJMCT_E1iKhvw1FzSr2hQnaY-&index=8)
--   [Technology deep dive](http://www.youtube.com/watch?v=3Np_AW_K4Ok&list=PLObjX_zORJMCT_E1iKhvw1FzSr2hQnaY-&index=9) (must-see)
--   [Use cases: SaaS provides and financial institutions](http://www.youtube.com/watch?v=MK8CvrGp7ts&list=PLObjX_zORJMCT_E1iKhvw1FzSr2hQnaY-&index=10) (cool use cases!)
--   [Enterprise use cases](http://www.youtube.com/watch?v=y_XsRuGRCIs&list=PLObjX_zORJMCT_E1iKhvw1FzSr2hQnaY-&index=11)
+-   [Introduction](https://www.youtube.com/watch?v=M4TQz5AqkS4&list=PLObjX_zORJMCT_E1iKhvw1FzSr2hQnaY-&index=7)
+-   [Product overview](https://www.youtube.com/watch?v=8qteZDYpYpg&list=PLObjX_zORJMCT_E1iKhvw1FzSr2hQnaY-&index=8)
+-   [Technology deep dive](https://www.youtube.com/watch?v=3Np_AW_K4Ok&list=PLObjX_zORJMCT_E1iKhvw1FzSr2hQnaY-&index=9) (must-see)
+-   [Use cases: SaaS provides and financial institutions](https://www.youtube.com/watch?v=MK8CvrGp7ts&list=PLObjX_zORJMCT_E1iKhvw1FzSr2hQnaY-&index=10) (cool use cases!)
+-   [Enterprise use cases](https://www.youtube.com/watch?v=y_XsRuGRCIs&list=PLObjX_zORJMCT_E1iKhvw1FzSr2hQnaY-&index=11)
 
 ### And now for the crazy ideas
 

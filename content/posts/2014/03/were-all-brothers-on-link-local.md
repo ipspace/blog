@@ -35,7 +35,7 @@ Obviously, it's not just the vendors' problem. Plenty of customers are buying th
 
 ### Some Got It Right
 
-There's a single company (AFAIK -- I hope you'll prove me wrong in the comments) that handles the layer-2/layer-3 boundary correctly, restoring the original meaning of [data-link layer](http://en.wikipedia.org/wiki/OSI_model#Layer_2:_data_link_layer) (before [bridges were invented](/2010/07/bridges-kludge-that-shouldnt-exist/)): Microsoft's [Hyper-V Network Virtualization connects VMs straight to a layer-3 virtual switch](/2013/12/hyper-v-network-virtualization-packet/) that block all rogue RA messages and terminates all ND exchanges. Amazon VPC and Juniper Contrail do something very similar, but only for IPv4.
+There's a single company (AFAIK -- I hope you'll prove me wrong in the comments) that handles the layer-2/layer-3 boundary correctly, restoring the original meaning of [data-link layer](https://en.wikipedia.org/wiki/OSI_model#Layer_2:_data_link_layer) (before [bridges were invented](/2010/07/bridges-kludge-that-shouldnt-exist/)): Microsoft's [Hyper-V Network Virtualization connects VMs straight to a layer-3 virtual switch](/2013/12/hyper-v-network-virtualization-packet/) that block all rogue RA messages and terminates all ND exchanges. Amazon VPC and Juniper Contrail do something very similar, but only for IPv4.
 
 Finally, there's always the option of putting every single user in its own subnet. Good luck with that -- your ops people and the switch vendors (who will run out of TCAM) will love you.
 

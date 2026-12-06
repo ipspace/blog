@@ -42,7 +42,7 @@ The whole process looked exactly like the TAC engineers telling you to reload th
 
 It's easy to tell an unfortunate user he has to reformat the laptop (and hope the data restore process will work). You can afford to drive around in clunky replacement car for weeks while computer operators (formerly known as mechanics) try out random combinations of old and new components. Can you afford to go through the same experience with your data center?
 
-**Summary:** Sooner or later you'll have to deal with a product that will behave like a black box (regardless of whether it's called *EVO:\*, hyperconverged infrastructure* or *SDN*), and unless I'm missing something, you have only two options: either (A) reduce the black box size to [acceptable unit of loss](http://kontrolissues.net/2015/03/27/sometimes-size-matters-im-sorry-but-youre-just-not-big-enough/) or (B) prepare for an all-out disaster with a good disaster recovery plan.
+**Summary:** Sooner or later you'll have to deal with a product that will behave like a black box (regardless of whether it's called *EVO:\*, hyperconverged infrastructure* or *SDN*), and unless I'm missing something, you have only two options: either (A) reduce the black box size to [acceptable unit of loss](https://kontrolissues.net/2015/03/27/sometimes-size-matters-im-sorry-but-youre-just-not-big-enough/) or (B) prepare for an all-out disaster with a good disaster recovery plan.
 
 ### Did I Mention Disaster Recovery?
 

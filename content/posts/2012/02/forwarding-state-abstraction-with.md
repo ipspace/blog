@@ -46,7 +46,7 @@ All sorts of tunneling mechanisms have been proposed to scale layer-2 broadcast 
 
 {{<figure src="/2012/02/s1600-TRILL_Forwarding.png" caption="TRILL forwarding diagram from the [Data Center 3.0 for Networking Engineers](http://www.ipspace.net/Data_Center_3.0_for_Networking_Engineers) webinar">}}
 
-With ***tagging*** or ***labeling*** a short tag is attached in front of the data (ATM VPI/VCI, MPLS label stack on point-to-point links) or somewhere in the header (VLAN tags) instead of encapsulating the user's data into a full L2/L3 header. The core network devices perform packet/frame forwarding based exclusively on the tags. That's how [SPBV](http://en.wikipedia.org/wiki/Shortest_Path_Bridging#Shortest_Path_Bridging-VID_-_SPBV), MPLS and ATM work.
+With ***tagging*** or ***labeling*** a short tag is attached in front of the data (ATM VPI/VCI, MPLS label stack on point-to-point links) or somewhere in the header (VLAN tags) instead of encapsulating the user's data into a full L2/L3 header. The core network devices perform packet/frame forwarding based exclusively on the tags. That's how [SPBV](https://en.wikipedia.org/wiki/Shortest_Path_Bridging#Shortest_Path_Bridging-VID_-_SPBV), MPLS and ATM work.
 
 {{<figure src="/2012/02/s1600-MPLS_Frame_Format.png" caption="MPLS-over-Ethernet frame format from the [Enterprise MPLS/VPN Deployment webinar](http://www.ipspace.net/Enterprise_MPLS_VPN_Deployment)">}}
 

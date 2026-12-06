@@ -8,13 +8,13 @@ url: /2009/08/what-went-wrong-socket-api/
 networking-fundamentals_tag: history
 series_title: "The Awful Socket API"
 ---
-You might think that the [lack of a decent session layer in the TCP/IP protocol suite](/2009/08/what-went-wrong-tcpip-lacks-session/) is the main culprit for our reliance on IP multihoming and [related explosion of the IP routing tables](/2009/06/internet-anarchy-ill-advertise-whatever/). Unfortunately, we have an even bigger problem: the [Berkeley Socket API](http://en.wikipedia.org/wiki/Berkeley_sockets), which is around 40 years old and used in almost all TCP/IP software implementations  and clients (including high-level scripting languages like PERL or Python).
+You might think that the [lack of a decent session layer in the TCP/IP protocol suite](/2009/08/what-went-wrong-tcpip-lacks-session/) is the main culprit for our reliance on IP multihoming and [related explosion of the IP routing tables](/2009/06/internet-anarchy-ill-advertise-whatever/). Unfortunately, we have an even bigger problem: the [Berkeley Socket API](https://en.wikipedia.org/wiki/Berkeley_sockets), which is around 40 years old and used in almost all TCP/IP software implementations  and clients (including high-level scripting languages like PERL or Python).
 <!--more-->
 To establish a client-to-server connection using Socket API you have to perform these calls:
 
-* Create a socket with the [*socket()*](http://en.wikipedia.org/wiki/Berkeley_sockets) call
-* Convert a hostname into a L3 address (IPv4 or IPv6) with the [*getaddrinfo()*](http://en.wikipedia.org/wiki/Getaddrinfo) or (obsolete) [*gethostbyname()*](http://en.wikipedia.org/wiki/Berkeley_sockets) call.
-* Connect to the remote L3 address with the [*connect()*](http://en.wikipedia.org/wiki/Berkeley_sockets) call.
+* Create a socket with the [*socket()*](https://en.wikipedia.org/wiki/Berkeley_sockets) call
+* Convert a hostname into a L3 address (IPv4 or IPv6) with the [*getaddrinfo()*](https://en.wikipedia.org/wiki/Getaddrinfo) or (obsolete) [*gethostbyname()*](https://en.wikipedia.org/wiki/Berkeley_sockets) call.
+* Connect to the remote L3 address with the [*connect()*](https://en.wikipedia.org/wiki/Berkeley_sockets) call.
 
 The set of calls you have to perform is not surprising; Socket API is older than DNS. However, the reliance on IP addresses passed around inside the application and a total disconnect between name resolution and session establishment is a disaster.
 
@@ -55,7 +55,7 @@ If the DNS lookup returned a temporarily unreachable IP address you're doomed.
 
 Obviously you could reinvent happy eyeballs. You could make DNS calls yourself using the resolver library (or parse the information returned by *getaddrinfo()*), collect all IP addresses and try to connect to more than one of them. Web browsers usually do that quite well, or we would quickly stop using them.
 
-You could even implement a connection-failure cache listing those addresses that were recently unreachable to speed up the future session setup process. But let's be realistic: how many application programmers do you know that really understand the intricacies of TCP/IP (let's lower the bar: how many of them could use the resolver library)? Most of them want to get their job done and end up using recipes from sources like [Network Programming with Perl](http://www.linuxjournal.com/article/3237).
+You could even implement a connection-failure cache listing those addresses that were recently unreachable to speed up the future session setup process. But let's be realistic: how many application programmers do you know that really understand the intricacies of TCP/IP (let's lower the bar: how many of them could use the resolver library)? Most of them want to get their job done and end up using recipes from sources like [Network Programming with Perl](https://www.linuxjournal.com/article/3237).
 
 {{<note>}}It looks like people writing Yahoo Messenger knew what they were doing; otherwise it wouldn't make sense to have numerous A records for their IM servers.{{</note>}}
 
