@@ -55,5 +55,5 @@ Loop Free Alternate Fast Reroute is available in Cisco IOS ([OSPF](http://www.ci
 - [Basic Specification for IP Fast Reroute: Loop-Free Alternates](http://tools.ietf.org/html/rfc5286) (RFC 5286)
 - [Understanding and Deploying Loop-Free Alternate Feature](http://kb.juniper.net/library/CUSTOMERSERVICE/GLOBAL_JTAC/technotes/8010056-001-EN.pdf) (Junos Implementation Guide)
 - [Nice introductory article by Tony Brown](https://web.archive.org/web/20120130020843/http://etherealmind.com/loop-free-alternate-routes/) (archived)
-- [IP Fast Reroute Applicability](http://www.data.proidea.org.pl/euronog/1edycja/materialy/prezentacje/Pierre_Francois_IP_Fast_Reroute_Applicability.pdf) -- EuroNOG presentation by Pierre Francois (with lots and lots of details and topology analysis).
+- [IP Fast Reroute Applicability](https://www.data.proidea.org.pl/euronog/1edycja/materialy/prezentacje/Pierre_Francois_IP_Fast_Reroute_Applicability.pdf) -- EuroNOG presentation by Pierre Francois (with lots and lots of details and topology analysis).
 

@@ -4,9 +4,9 @@ minimal_sidebar: true
 title: Sample Ansible-Based Network Automation Solutions
 url: /kb/Ansible/Sample_Ansible_Solutions/
 ---
-Most networking-focused Ansible examples or blog posts focus on basic proof-of-concept examples. We tried to collect more comprehensive solutions and articles that would help you become proficient in Ansible, and figure out how to best use Ansible in your first production-grade network automation solution:
+Most networking-focused Ansible examples or blog posts focus on basic proof-of-concept examples. We tried to collect more comprehensive solutions and articles that would help you become proficient in Ansible and figure out how to best use Ansible in your first production-grade network automation solution:
 
-### ipSpace.net content
+### ipSpace.net Content
 
 - [Ansible-related blog posts](/tag/ansible/)
 - [Ansible, YAML and Jinja2 examples](https://github.com/ipspace/NetOpsWorkshop/)
@@ -53,8 +53,8 @@ Khelil Sator is a Consulting Engineer working for Juniper Networks. You'll find 
 -   [Create your own Ansible/Jinja2 filter plugins](http://www.dasblinkenlichten.com/creating-ansible-filter-plugins/)
 -   [Ansible lint](https://github.com/willthames/ansible-lint) (checks your playbook for dubious practices)
 -   [Using Python debuggers with Ansible](http://michaeldehaan.net/post/35403909347/tips-on-using-debuggers-with-ansible)
--   [Ansible – Parsing CSV List Of Hosts](http://everythingshouldbevirtual.com/ansible-parsing-csv-list-hosts-ip-hostnames-mac)
--   [Using multiple Ansible inventory files](http://allandenot.com/devops/2015/01/16/ansible-with-multiple-inventory-files.html)
+-   [Ansible – Parsing CSV List Of Hosts](https://everythingshouldbevirtual.com/ansible-parsing-csv-list-hosts-ip-hostnames-mac)
+-   [Using multiple Ansible inventory files](https://allandenot.com/devops/2015/01/16/ansible-with-multiple-inventory-files.html)
 -   [Building Docker network automation container](https://packetpushers.net/building-a-docker-network-automation-container/)
 
 ### Other virtual lab topics

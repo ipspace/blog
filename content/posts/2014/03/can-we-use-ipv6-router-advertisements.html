@@ -8,7 +8,7 @@ title: Can We Use IPv6 Router Advertisements for Fast Failover?
 url: /2014/03/can-we-use-ipv6-router-advertisements/
 ---
 
-<p><a href="http://www.howfunky.com/">Ed Horley</a> opened another <a href="/2014/02/first-hop-load-balancing-in-ipv6/#c3460408601104655638">juicy can of worms</a> in a comment to my <a href="/2014/02/first-hop-load-balancing-in-ipv6/"><em>First-Hop Load Balancing in IPv6</em></a> post: can we use IPv6 RA for fast failover (and high availability)?</p>
+<p><a href="https://www.howfunky.com/">Ed Horley</a> opened another <a href="/2014/02/first-hop-load-balancing-in-ipv6/#c3460408601104655638">juicy can of worms</a> in a comment to my <a href="/2014/02/first-hop-load-balancing-in-ipv6/"><em>First-Hop Load Balancing in IPv6</em></a> post: can we use IPv6 RA for fast failover (and high availability)?</p>
 <p><strong>TL&amp;DR summary</strong>: it depends.<!--more--></p>
 <h4>RA-based fast failure detection</h4><p>IPv6 router advertisements messages contain <em>router lifetime </em>field (measured in seconds). Using a one-second lifetime might be questionable due to host IPv6 stack implementation details, but two seconds should be a very reasonable value. </p>
 <p>Cisco IOS can <a href="http://www.cisco.com/c/en/us/td/docs/ios/ipv6/command/reference/ipv6_book/ipv6_07.html#wp2360551">send RA messages every few milliseconds</a> (300 msec RA interval should be good enough for 1 second lifetime). Problem solved (unless your application needs sub-second failover)… and <a href="https://web.archive.org/web/20121116214848/http://packetlife.net/blog/2011/apr/18/ipv6-neighbor-discovery-high-availability/">it actually works</a> (archived). However…</p>

@@ -16,7 +16,7 @@ url: /2015/02/myths-that-refuse-to-die-scalability-of/
 <p>The scalability aspect of overlay virtual networking we’re discussing here is the scalability of hypervisor data plane – how many <a href="/2014/06/is-openflow-best-tool-for-overlay/">MACs, IPs and remote VTEPs</a> can a hypervisor have and what’s the impact of large-scale environment on forwarding performance.</p>
 <p>Layer-2 forwarding in hardware or software is extremely simple:</p>
 <ul class="ListParagraph"><li>Extract destination MAC address from the packet;</li>
-<li>Look up destination MAC address in a <a href="http://en.wikipedia.org/wiki/Hash_table">hash table</a>. Hash table lookups have almost linear time when the table is sparsely populated, which is easier to achieve in software than in hardware;</li>
+<li>Look up destination MAC address in a <a href="https://en.wikipedia.org/wiki/Hash_table">hash table</a>. Hash table lookups have almost linear time when the table is sparsely populated, which is easier to achieve in software than in hardware;</li>
 <li>Send the packet to output port specified in the hash table entry, potentially adding tunnel encapsulation (VXLAN, PBB, VPLS…)</li>
 </ul>
 <p>With proper implementation, the number of MAC addresses has absolutely no impact on the forwarding performance until the MAC hash table overflows, and the number of VTEPs doesn’t matter at all (VTEP information needed by encapsulation headers is referred to in the MAC address entries).</p>

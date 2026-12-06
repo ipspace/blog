@@ -7,7 +7,7 @@ title: Open vSwitch Performance Revisited
 url: /2014/11/open-vswitch-performance-revisited/
 ---
 
-<p>A while ago I wrote about <a href="/2013/04/open-vswitch-under-hood/">performance bottlenecks of Open vSwitch</a>. In the meantime, the OVS team <a href="http://networkheresy.com/2014/11/13/accelerating-open-vswitch-to-ludicrous-speed/">drastically improved OVS performance</a> resulting in something that Andy Hill called Ludicrous Speed at the latest OpenStack summit (<a href="http://www.slideshare.net/andyhky/open-v-switchfinal">slide deck</a>, <a href="http://www.youtube.com/watch?v=iSpNGwI4bo0">video</a>).</p>
+<p>A while ago I wrote about <a href="/2013/04/open-vswitch-under-hood/">performance bottlenecks of Open vSwitch</a>. In the meantime, the OVS team <a href="http://networkheresy.com/2014/11/13/accelerating-open-vswitch-to-ludicrous-speed/">drastically improved OVS performance</a> resulting in something that Andy Hill called Ludicrous Speed at the latest OpenStack summit (<a href="http://www.slideshare.net/andyhky/open-v-switchfinal">slide deck</a>, <a href="https://www.youtube.com/watch?v=iSpNGwI4bo0">video</a>).</p>
 <p>Let’s look at how impressive the performance improvements are.<!--more--></p>
 <p>The numbers quoted in the presentation were 72K flows (with the new default being 200K flows) and 260K pps.</p>
 <p>200K flows is definitely more than enough to <a href="/2014/06/is-openflow-best-tool-for-overlay/">implement MAC/IP forwarding</a> for 50 VMs (after all, that’s 4000 flows per VM), and probably still just fine even if you start doing reflexive ACLs with OVS (that’s how NSX MH implements <a href="/2013/03/the-spectrum-of-firewall-statefulness/">pretty-stateful</a> packet filters).</p>

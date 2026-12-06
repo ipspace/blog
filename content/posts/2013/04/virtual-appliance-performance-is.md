@@ -15,7 +15,7 @@ A few data points are obvious:
 -   \$0.02 CPU used in SoHo routers is good enough for speeds up to \~10 Mbps (see also: [OpenWrt](http://en.wikipedia.org/wiki/OpenWrt)), and reasonably-sized x86 platforms are good enough for anything between 100 Mbps and 1 Gbps, depending on the functionality you need and the value of *reasonable*.
 -   High-speed packet forwarding (e.g. ToR switch @ 1+Tbps) is way cheaper to implement in hardware;
 -   High-end packet forwarding gear (CRS-1, MX-960) will be hardware-based for a very long time;
--   Hardware encryption is still faster than software encryption, but at least [AES is included in instruction set of recent Intel and AMD processors](http://en.wikipedia.org/wiki/AES_instruction_set) (RSA is still a CPU burner). Is hardware-assisted SSL offload cheaper than throwing more cores at the problem? I don't know; shop around and do the math.
+-   Hardware encryption is still faster than software encryption, but at least [AES is included in instruction set of recent Intel and AMD processors](https://en.wikipedia.org/wiki/AES_instruction_set) (RSA is still a CPU burner). Is hardware-assisted SSL offload cheaper than throwing more cores at the problem? I don't know; shop around and do the math.
 
 ### Vanilla Virtual Appliances
 

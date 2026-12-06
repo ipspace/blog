@@ -37,7 +37,7 @@ I couldn't find any packet forwarding performance figures on Broadcom's web site
 
 Fortunately, Arista believes in sharing their performance figures (although I doubt anyone actually measured forwarding performance of thousands of 10GE ports since [Juniper did their QFabric test](http://www.spirent.com/About-Us/News_Room/Press-Releases/2012/2012_03_07_Juniper_QFabric)) and [hardware architecture](http://go.arista.com/l/12022/2013-11-05/jt883/12022/97342/Arista_7250X_7300_Multichip_Switch_Architecture.pdf).
 
-The specifications for their [7300 series switches](http://www.arista.com/en/products/7300-series) are pretty clear: a switch with four linecards (512 10GE ports) has 10Tbps switching capacity and can forward 7.5 billion packets per second. The minimum packet size at which they can do linerate forwarding is thus \~160 bytes (around \~150 bytes of L2 payload due to FCS and inter-frame gap).
+The specifications for their [7300 series switches](https://www.arista.com/en/products/7300-series) are pretty clear: a switch with four linecards (512 10GE ports) has 10Tbps switching capacity and can forward 7.5 billion packets per second. The minimum packet size at which they can do linerate forwarding is thus \~160 bytes (around \~150 bytes of L2 payload due to FCS and inter-frame gap).
 
 The attendee making the comment was thus technically correct: Arista 7300-series switches cannot perform linerate forwarding of 40-byte TCP SYN packets.
 

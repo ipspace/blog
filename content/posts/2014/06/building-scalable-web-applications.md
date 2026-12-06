@@ -13,7 +13,7 @@ A few things that particularly surprised me:
 -   Support for mobile platforms and dynamic screen resizing (aka fluid or liquid layout) was universal;
 -   Most applications were integrated with Google+, Facebook and Twitter.
 
-As always, it turned out there were a few tricks that got the job done. Everyone used browser frameworks ([Angular](http://en.wikipedia.org/wiki/AngularJS) to build the application and [Twitter Bootstrap](http://getbootstrap.com/2.3.2/) to build the UI) and most applications relied on [Firebase](https://www.firebase.com) backend.
+As always, it turned out there were a few tricks that got the job done. Everyone used browser frameworks ([Angular](https://en.wikipedia.org/wiki/AngularJS) to build the application and [Twitter Bootstrap](https://getbootstrap.com/2.3.2/) to build the UI) and most applications relied on [Firebase](https://www.firebase.com) backend.
 
 These choices significantly reduced the development environment complexity (in the previous years the students used Django/Python backend) and the number of programming languages they had to master (most applications used exclusively JavaScript; some people even used node.js to have the same language on the backend), giving the students more time to focus on solving the application-level problem.
 

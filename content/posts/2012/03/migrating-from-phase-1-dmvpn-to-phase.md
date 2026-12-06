@@ -9,7 +9,7 @@ url: /2012/03/migrating-from-phase-1-dmvpn-to-phase/
 ---
 Chris sent me an interesting question that I haven't covered in any of my DMVPN webinars: "How would you migrate a part of a Phase-1 DMVPN network to a Phase-2 or Phase-3 network if you can only migrate one spoke site at a time? Can I just upgrade the spokes that need spoke-to-spoke connectivity?"
 
-While it might be theoretically possible to have a mixed Phase-1/Phase-2 DMVPN tunnel (and I just might be able to get it to work in a lab), such a solution definitely violates the [KISS principle](http://en.wikipedia.org/wiki/KISS_principle).
+While it might be theoretically possible to have a mixed Phase-1/Phase-2 DMVPN tunnel (and I just might be able to get it to work in a lab), such a solution definitely violates the [KISS principle](https://en.wikipedia.org/wiki/KISS_principle).
 <!--more-->
 I would prefer to create a second Phase-2/3 DMVPN tunnel on the hub router(s) and migrate spoke sites that need any-to-any connectivity to this new Phase-2/3 DMVPN tunnel. The new tunnel would be used in parallel with the old one, and you could keep both of them running in parallel, or shut and remove the old one after all the spokes have been migrated to Phase 2/3 DMVPN.
 

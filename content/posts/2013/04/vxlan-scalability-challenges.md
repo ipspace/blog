@@ -26,7 +26,7 @@ VXLAN is also available in VMware's vDS switch \... but can only be managed thro
 
 ### IP multicast scalability issues
 
-VXLAN floods layer-2 frames using IP multicast (Cisco has [demonstrated unicast-only VXLAN](http://blogs.cisco.com/datacenter/cisco-vxlan-innovations-overcoming-ip-multicast-challenges/) but there's nothing I could touch on their web site yet), and you can either manually associate an IP multicast address with a VXLAN segment, or let vShield Manager do it automatically (using IP multicast addresses from a single configurable pool).
+VXLAN floods layer-2 frames using IP multicast (Cisco has [demonstrated unicast-only VXLAN](https://blogs.cisco.com/datacenter/cisco-vxlan-innovations-overcoming-ip-multicast-challenges/) but there's nothing I could touch on their web site yet), and you can either manually associate an IP multicast address with a VXLAN segment, or let vShield Manager do it automatically (using IP multicast addresses from a single configurable pool).
 
 {{<note update>}}2020-11-19: Most modern VXLAN implementations also support ingress node replication, obviating the need for IP multicast.{{</note>}}
 

@@ -18,6 +18,6 @@ I checked latest configuration guides from Cisco (Nexus 9300), Juniper (QFX5200,
 
 **Moral of the story**: do a thorough check of how well your vendor supports obscure IPv6 features that might become crucial in your IPv6 deployment.
 
-As always, there's an alternative: [disable RA processing on Windows servers](http://www.excaliburtech.net/archives/192), and use static default routing and [IPv6 VRRP](/2012/12/do-we-need-fhrp-hsrp-or-vrrp-for-ipv6/). Welcome back to the 90s.
+As always, there's an alternative: [disable RA processing on Windows servers](https://www.excaliburtech.net/archives/192), and use static default routing and [IPv6 VRRP](/2012/12/do-we-need-fhrp-hsrp-or-vrrp-for-ipv6/). Welcome back to the 90s.
 
 [![](/2016/01/s320-3977613.jpg)](/2016/01/s1600-3977613.jpg)

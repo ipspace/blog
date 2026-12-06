@@ -14,7 +14,7 @@ url: /2013/11/are-your-applications-cloud-friendly/
 ---
 A while ago I had a discussion with someone who wanted to be able to move whole application stacks between different private cloud solutions (VMware, Hyper-V, OpenStack, Cloud Stack) and a variety of public clouds.
 
-Not surprisingly, there are plenty of startups working on the problem -- if you're interested in what they're doing, I'd strongly recommend you add [CloudCast.net](http://www.thecloudcast.net/) to your list of favorite podcasts -- but the only correct way to solve the problem is to design the applications in a cloud-friendly way.
+Not surprisingly, there are plenty of startups working on the problem -- if you're interested in what they're doing, I'd strongly recommend you add [CloudCast.net](https://www.thecloudcast.net/) to your list of favorite podcasts -- but the only correct way to solve the problem is to design the applications in a cloud-friendly way.
 <!--more-->
 Here's a short list of network-related requirements an application designer/developer should consider to ensure the application stack is easy to migrate between different environments (short summary: don't depend on any particular environment- or network behavior).
 

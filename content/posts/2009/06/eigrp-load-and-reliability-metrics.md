@@ -8,7 +8,7 @@ url: /2009/06/eigrp-load-and-reliability-metrics/
 ---
 Everyone studying the EIGRP details knows the ["famous" composite metric formula](https://en.wikipedia.org/wiki/Enhanced_Interior_Gateway_Routing_Protocol#Routing_metric), but the recommendation to keep the K values intact (or at least leaving K2 and K5 at zero) or the inability of EIGRP to adapt to changing load conditions is rarely understood.
 
-[IGRP](http://en.wikipedia.org/wiki/Interior_Gateway_Routing_Protocol), the EIGRP's predecessor, had the same vector metric and very similar composite metric formula, but it was a true distance vector protocol (like RIP), advertising its routing information at regular intervals. The interface load and reliability was thus regularly propagated throughout the network and so it made sense to include them in the composite metric calculation (although this practice could lead to unstable or oscillating networks).
+[IGRP](https://en.wikipedia.org/wiki/Interior_Gateway_Routing_Protocol), the EIGRP's predecessor, had the same vector metric and very similar composite metric formula, but it was a true distance vector protocol (like RIP), advertising its routing information at regular intervals. The interface load and reliability was thus regularly propagated throughout the network and so it made sense to include them in the composite metric calculation (although this practice could lead to unstable or oscillating networks).
 
 EIGRP routing updates are triggered only by a change in network topology (interface up/down event, IP addressing change or configured bandwidth/delay change) and not by change in interface load or reliability. The load/reliability numbers are thus a snapshot taken at the moment of the topology change and should be ignored.
 

@@ -45,7 +45,7 @@ The more I look at what various organizations are doing (and succeeding or faili
 
 -   Set realistic goals based on actual business needs;
 -   Build good enough infrastructure that is easy to operate at reasonable costs;
--   Build the few applications that actually need very high availability (not everything needs five nines) using modern design-for-failure architectural principles. See also [Cloud Native Applications for Dummies](http://it20.info/2014/12/cloud-native-applications-for-dummies/).
+-   Build the few applications that actually need very high availability (not everything needs five nines) using modern design-for-failure architectural principles. See also [Cloud Native Applications for Dummies](https://it20.info/2014/12/cloud-native-applications-for-dummies/).
 
 Numerous large-scale companies have proven that this approach works, but of course it requires a major change in the way your company develops and deploy applications.
 

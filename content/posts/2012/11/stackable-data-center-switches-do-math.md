@@ -26,7 +26,7 @@ Assuming you have [typical 64-port 10GE ToR switches](https://web.archive.org/we
 
 Unless you experience some [nasty load balancing issues](http://packetpushers.net/the-scaling-limitations-of-etherchannel-or-why-11-does-not-equal-2/) where numerous elephant flows hash onto the same physical link, every server gets \~3.33 Gbps of bandwidth toward any other server.
 
-{{<note info>}}The problem of elephant flows hashing onto the same link in a bundle or the same path across the network can be [solved with multipath TCP](http://www.youtube.com/watch?v=02nBaaIoFWU).{{</note>}}
+{{<note info>}}The problem of elephant flows hashing onto the same link in a bundle or the same path across the network can be [solved with multipath TCP](https://www.youtube.com/watch?v=02nBaaIoFWU).{{</note>}}
 
 Now let's connect the top-of-rack switches into a stack. Some vendors (example: Juniper) use special cables to connect them; others (HP, but also Juniper) connect them via regular 10GE links. In most scenarios I've seen so far you connect the switches in a ring or a daisy chain.
 

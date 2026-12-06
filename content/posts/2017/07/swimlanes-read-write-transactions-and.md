@@ -36,7 +36,7 @@ I would probably use an eventually consistent database (MongoDB, for example) to
 
 Long story short:
 
--   Try to make your solution [*as simple as possible, but not simpler*](http://quoteinvestigator.com/2011/05/13/einstein-simple/);
+-   Try to make your solution [*as simple as possible, but not simpler*](https://quoteinvestigator.com/2011/05/13/einstein-simple/);
 -   Solve the complexity on the application layer considering all potential failure scenarios (including *user can see DC-A and DC-B, but they can't see each other*)
 -   Recognize that distributed systems always involve [byzantine failures](https://en.wikipedia.org/wiki/Byzantine_fault_tolerance) (see also [this NASA document](https://c3.nasa.gov/dashlink/static/media/other/ObservedFailures1.html)) and that sometimes the best thing you can do is to admit the failure to the user and ask her to recover instead of failing in obscure and undocumented ways.
 

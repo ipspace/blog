@@ -25,7 +25,7 @@ There's something radically wrong with this picture.
 From my biased perspective, you have exactly two options:
 
 -   You're big enough to afford losing dozens of servers after a ToR switch failure (regardless of whether you're building a scale-out web farm, Hadoop cluster, or public cloud infrastructure);
--   You're not big enough ([acceptable unit of loss](http://kontrolissues.net/2015/03/27/sometimes-size-matters-im-sorry-but-youre-just-not-big-enough/) is less than a ToR switch and all attached servers), in which case you dual-home your servers to two ToR switches, and stop caring about a ToR switch failure.
+-   You're not big enough ([acceptable unit of loss](https://kontrolissues.net/2015/03/27/sometimes-size-matters-im-sorry-but-youre-just-not-big-enough/) is less than a ToR switch and all attached servers), in which case you dual-home your servers to two ToR switches, and stop caring about a ToR switch failure.
 
 There is no middle ground or fifty shades of ToR redundancy -- you either have redundancy, or you don't. Forcing equipment manufacturers to do backflips with a mortar tied to their back because you botched your design is (at least) counterproductive.
 

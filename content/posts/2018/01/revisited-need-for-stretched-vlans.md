@@ -56,7 +56,7 @@ Honorable mentions:
 -   Nutanix distributed storage.
 -   Stretched Cisco Hyperflex clusters
 
-{{<note warn>}}The response I got from the [Hyperflex presenter](http://techfieldday.com/appearance/cisco-hyperflex-presents-at-tech-field-day-extra-at-cisco-live-europe/) @ [Tech Field Day Extra CLEUR 2018](http://techfieldday.com/event/cleur18/): \"*yes, we\'re using pure IP transport without IP multicast, and no, we haven\'t tested and validated our solution for use over routed networks*.\" Now you know.{{</note>}}
+{{<note warn>}}The response I got from the [Hyperflex presenter](https://techfieldday.com/appearance/cisco-hyperflex-presents-at-tech-field-day-extra-at-cisco-live-europe/) @ [Tech Field Day Extra CLEUR 2018](https://techfieldday.com/event/cleur18/): \"*yes, we\'re using pure IP transport without IP multicast, and no, we haven\'t tested and validated our solution for use over routed networks*.\" Now you know.{{</note>}}
 
 Anything else? Write a comment!
 

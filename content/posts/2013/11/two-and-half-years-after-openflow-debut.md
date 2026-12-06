@@ -31,7 +31,7 @@ That nice soundbite contains at least one stupidity per sentence:
 
 **SDN software runs on cheaper hardware**. Ignoring the intricacies of custom ASICs and merchant silicon (and the fact that Cisco produces more custom ASICs than all merchant silicon vendors combined), complexity and economies of scale dictate the hardware costs. It's pretty hard to make cheaper hardware with the same performance and feature set.
 
-However, all networking vendors bundle the software with the hardware devices and expense R&D costs (instead of including them in [COGS](http://en.wikipedia.org/wiki/Cost_of_goods_sold)) to boost their perceived margins.
+However, all networking vendors bundle the software with the hardware devices and expense R&D costs (instead of including them in [COGS](https://en.wikipedia.org/wiki/Cost_of_goods_sold)) to boost their perceived margins.
 
 Does the above paragraph sound like Latin to you? Don't worry -- just keep in mind that software usually costs about as much (or more) as the hardware it runs on, but you don't see that.
 

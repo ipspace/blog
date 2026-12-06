@@ -27,7 +27,7 @@ You could add `StrictHostKeyChecking=no` to `~/.ssh/config` or `/etc/ssh/ssh_con
 
 ### Collect SSH Keys from the Devices
 
-Use this Ansible playbook (based on a [blog post by Larry Smith](http://everythingshouldbevirtual.com/ansible-ssh-known-host-keys)) to collect SSH keys from devices listed in your inventory file and store them in `~/.ssh/known_hosts`
+Use this Ansible playbook (based on a [blog post by Larry Smith](https://everythingshouldbevirtual.com/ansible-ssh-known-host-keys)) to collect SSH keys from devices listed in your inventory file and store them in `~/.ssh/known_hosts`
 
 ```
 - name: Get SSH keys  

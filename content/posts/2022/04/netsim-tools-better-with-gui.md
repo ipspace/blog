@@ -12,7 +12,7 @@ Now imagine adding network topology visualizer and GUI-based device access with 
 <!--more-->
 [^A1]: This would have been an awesome April 1st post; unfortunately Stefano created this functionality a few weeks too late.
 
-On a more serious note, [Stefano Sasso](http://stefano.dscnet.org/about/) figured out the configuration file format of [Graphite](https://github.com/netreplica/graphite) (Web UI/graphing tool used with *containerlab*) and created an output module that [generates a Graphite configuration file from *netlab* lab topology](https://netlab.tools/extool/graphite/).
+On a more serious note, [Stefano Sasso](https://stefano.dscnet.org/about/) figured out the configuration file format of [Graphite](https://github.com/netreplica/graphite) (Web UI/graphing tool used with *containerlab*) and created an output module that [generates a Graphite configuration file from *netlab* lab topology](https://netlab.tools/extool/graphite/).
 
 {{<figure src="/2022/04/Graphite-anycast-lab.png" caption="BGP anycast lab displayed by Graphite">}}
 

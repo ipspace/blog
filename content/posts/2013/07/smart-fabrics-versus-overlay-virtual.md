@@ -8,7 +8,7 @@ tags:
 title: Smart Fabrics Versus Overlay Virtual Networks
 url: /2013/07/smart-fabrics-versus-overlay-virtual/
 ---
-With the recent plethora of overlay networking startups and Cisco Live [Dynamic Fabric Architecture](http://ccie31104.wordpress.com/2013/06/27/cisco-dfa-dynamic-fabic-architecture-aka-vinci/) announcements it's time to revisit a blog post I wrote a bit more than a year ago, [comparing virtual networks and voice technologies](/2012/05/virtual-networks-skype-analogy/).
+With the recent plethora of overlay networking startups and Cisco Live [Dynamic Fabric Architecture](https://ccie31104.wordpress.com/2013/06/27/cisco-dfa-dynamic-fabic-architecture-aka-vinci/) announcements it's time to revisit a blog post I wrote a bit more than a year ago, [comparing virtual networks and voice technologies](/2012/05/virtual-networks-skype-analogy/).
 
 They say a picture is worth a thousand words -- here are a few slides from my Interop 2013 [Overlay Virtual Networking Explained](http://www.interop.com/lasvegas/conference/networking.php?session_id=51) presentation.
 <!--more-->
@@ -24,7 +24,7 @@ With the edge being mostly stupid (and 802.1Qbg playing the role of rotary diali
 
 {{<figure src="/2013/07/s500-Networking+Industry+-+1.jpg" caption="Don't worry, we have a solution for all your problems">}}
 
-The details have changed a bit (Cisco [seems to be embracing L3 forwarding at the ToR switches](http://ccie31104.wordpress.com/2013/06/27/cisco-dfa-dynamic-fabic-architecture-aka-vinci/)), but the architectural options haven't -- you have to have the complex stuff somewhere and it will be either in the end systems (hypervisors) or in the network.
+The details have changed a bit (Cisco [seems to be embracing L3 forwarding at the ToR switches](https://ccie31104.wordpress.com/2013/06/27/cisco-dfa-dynamic-fabic-architecture-aka-vinci/)), but the architectural options haven't -- you have to have the complex stuff somewhere and it will be either in the end systems (hypervisors) or in the network.
 
 {{<figure src="/2013/07/s500-Networking+Industry+-+2.jpg" caption="JBOT: Just a Bunch of Technologies">}}
 

@@ -13,7 +13,7 @@ tags: [ SDN,OpenFlow,cloud,virtualization ]
 <ul class="ListParagraph"><li>OpenStack virtual networks are created with the REST API of the <a href="http://openvswitch.org/openstack/2011/07/25/openstack-quantum-and-open-vswitch-part-1/">Quantum (networking) component of OpenStack</a>;</li>
 <li><a href="http://openvswitch.org/openstack/2011/08/01/openstack-quantum-and-open-vswitch-part-ii/">Quantum uses back-end plug-ins</a> to create the virtual networks in the actual underlying network fabric. Quantum (and the rest of OpenStack) does not care how the virtual networks are implemented as long as they provide isolated L2 domains.</li>
 </ul>
-<p>And a <a href="http://www.youtube.com/watch?v=YWyCCJ6B2WE">quick look behind the scenes</a>:</p>
+<p>And a <a href="https://www.youtube.com/watch?v=YWyCCJ6B2WE">quick look behind the scenes</a>:</p>
 <ul class="ListParagraph"><li>Big Switch decided to implement virtual networks with dynamic OpenFlow-based L2 ACLs instead of using VLAN tags. </li>
 <li>The REST API offered by <a href="http://www.openflowhub.org/display/floodlightcontroller/VirtualNetworkFilter+%28Quantum+Plugin%29">Floodlight’s VirtualNetworkFilter module</a> offers simple methods that create virtual networks and assign MAC addresses to them. </li>
 <li>The VirtualNetworkFilter intercepts all new flow setup requests (PacketIn messages to the Floodlight controller), checks that the source and destination MAC address belong to the same virtual network, and permits or drops the packet.</li>

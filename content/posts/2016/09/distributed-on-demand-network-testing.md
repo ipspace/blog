@@ -16,7 +16,7 @@ In March 2016 my friend Matt Oswalt announced a [distributed network testing fra
 
 The project continues to grow (and already got [its own Github](https://github.com/toddproject) and [documentation](https://todd.readthedocs.io/en/latest/) page) and Matt was kind enough to share the news and future plans in [Episode 63](http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_63-ToDD.mp3) of [Software Gone Wild](http://www.ipspace.net/Podcast/Software_Gone_Wild).
 
-To ask questions about the project, join the [Todd channel on networktocode Slack team](https://networktocode.slack.com/messages/todd/) (self-registration at [slack.networktocode.com](http://slack.networktocode.com/))
+To ask questions about the project, join the [Todd channel on networktocode Slack team](https://networktocode.slack.com/messages/todd/) (self-registration at [slack.networktocode.com](https://slack.networktocode.com/))
 
 {{<jump>}}[Listen to the podcast](http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_63-ToDD.mp3){{</jump>}}
 

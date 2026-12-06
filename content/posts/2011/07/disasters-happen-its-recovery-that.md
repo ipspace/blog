@@ -23,7 +23,7 @@ Years ago I would have started to yell at my travel agent, but fortunately I rec
 
 Sometimes the travel agents work miracles -- ours found an alternate accommodation very close to the original one within two hours. The only gotcha were the dates -- we'd planned to arrive on Thursday, but the new place was only available from Saturday. Obviously not an option when you have a car full of excited kids. Time to get flexible -- we told the travel agent to find anything close to our final accommodation for the extra two days. She must have fantastic contacts: 15 minutes later we were all set and ready to go. Time to fix our vacation disaster: 2 hours (not to mention the alternate solution was significantly cheaper due to last-minute pricing and extra discounts we got).
 
-A hint for ~~both~~[all three]{.underline} Slovenian readers of my blog: [this travel agency](http://www.mokai.si/) rocks!
+A hint for ~~both~~[all three]{.underline} Slovenian readers of my blog: [this travel agency](https://www.mokai.si/) rocks!
 
 **Lesson#4 -- be flexible**. Sometimes it's impossible to recover to the original state. It's important that you understand what the mandatory requirements are and be flexible wherever you could be. Insisting on an immediate perfect restoration of the previous state is often counter-productive.
 

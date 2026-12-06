@@ -31,6 +31,6 @@ url: /2013/10/estimating-number-of-tcp-sessions-per/
 </ul>
 <p class="note">The load balancer was handling user-facing HTTP(S) sessions; sessions between web servers and back-end database/app/caching servers were not included.</p>
 <p>My guestimates weren’t that far off, although I did over-estimate the number of new connections (and consequently the total number of connections).</p>
-<h4>The outliers</h4><p>More frequently visited web sites have a crazy number of connections – I got printouts from a Linux-based load balancer deployed at a web site with mid-tens Alexa rank: over 250.000 active TCP sessions <strong>per Linux system</strong>, half of them facing the end-users, the other half internal web servers. Obviously it’s possible to solve not just the <a href="http://en.wikipedia.org/wiki/C10k_problem">C10K problem</a> but also the C100K problem.</p>
+<h4>The outliers</h4><p>More frequently visited web sites have a crazy number of connections – I got printouts from a Linux-based load balancer deployed at a web site with mid-tens Alexa rank: over 250.000 active TCP sessions <strong>per Linux system</strong>, half of them facing the end-users, the other half internal web servers. Obviously it’s possible to solve not just the <a href="https://en.wikipedia.org/wiki/C10k_problem">C10K problem</a> but also the C100K problem.</p>
 <h4>Huge thank you!</h4><p>I would like to thank Chris Marget, Bob McCouch, Simeon Lisec, Matjaž Straus and Bob Plankers for helping me get some of the numbers mentioned in this article.</p>
 

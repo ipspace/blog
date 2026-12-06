@@ -32,7 +32,7 @@ I know way too little about proper application development processes (please cor
 -   Final tests are run on the new release of the application.
 -   The new version of the application is deployed.
 
-{{<note info>}}[Continuous integration](http://en.wikipedia.org/wiki/Continuous_integration) is an improvement of this process that streamlines application builds. Continuous deployment is the next step after that: automatic deployment.{{</note>}}
+{{<note info>}}[Continuous integration](https://en.wikipedia.org/wiki/Continuous_integration) is an improvement of this process that streamlines application builds. Continuous deployment is the next step after that: automatic deployment.{{</note>}}
 
 ### Infrastructure as Code
 

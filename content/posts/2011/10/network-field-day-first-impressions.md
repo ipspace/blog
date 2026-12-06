@@ -40,4 +40,4 @@ If you were watching the video stream, you probably got sick and tired of my "wo
 
 **Full disclosure**. I visited numerous vendors during the Network Field Day and met a few more during the [OpenFlow symposium](http://techfieldday.com/2011/openflow-symposium/). My travel expenses were indirectly paid by those vendors and I received a few USB sticks and T-shirts from those vendors. Apart from that, I was not paid to write about them.
 
-**Thank you!** Last but definitely not least, a huge thank you to [Stephen Foskett](http://blog.fosketts.net/) and Matt Simmons for organizing the event and inviting me. You guys rock (but you know that ;).
+**Thank you!** Last but definitely not least, a huge thank you to [Stephen Foskett](https://blog.fosketts.net/) and Matt Simmons for organizing the event and inviting me. You guys rock (but you know that ;).

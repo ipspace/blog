@@ -39,7 +39,7 @@ If we accept the analogy of OpenFlow being the x86 instruction set (it's actuall
 
 ### There Is No Standard Northbound API
 
-I have some bad news for you: nobody is working on standardizing such an API (read a [great summary by Brad Casemore](http://nerdtwilight.wordpress.com/2012/09/18/northbound-api-the-standardization-debate/), and make sure to read all the articles he linked to).
+I have some bad news for you: nobody is working on standardizing such an API (read a [great summary by Brad Casemore](https://nerdtwilight.wordpress.com/2012/09/18/northbound-api-the-standardization-debate/), and make sure to read all the articles he linked to).
 
 Are you old enough to remember the video games for early IBM PC? None of them used MS-DOS. They were embedded software solutions that you had to boot off a floppy disk (remember those?) and then they took over all the hardware you had. That's exactly what we have in the SDN land today.
 
@@ -56,8 +56,8 @@ There might be several good reasons for the current state of affairs:
 -   The only people truly interested in OpenFlow are the [Googles of the world](/2012/05/openflow-google-brilliant-but-not/) ([Nicira is using OpenFlow](/2012/02/nicira-bigswitch-nec-openflow-and-sdn/) purely as an information transfer tool to get MAC-to-IP mappings into their vSwitches);
 -   Developers love using standard libraries and APIs other people created, and figure out all sorts of excellent reasons why their dynamic and creative work couldn't possibly be hammered into tight confines of a standard API;
 -   Nobody is [interested in creating a Linux-like solution](http://www.forbes.com/sites/ciocentral/2012/04/03/be-wary-of-geeks-bearing-gifts/); everyone is striving to achieve the maximum possible vendor lock-in;
--   We still [don't know what we're looking for](http://en.wikipedia.org/wiki/Blind_men_and_an_elephant).
+-   We still [don't know what we're looking for](https://en.wikipedia.org/wiki/Blind_men_and_an_elephant).
 
-The reality is probably a random mixture of all four (and a few others), but that doesn't change the basic facts: until there's a somewhat standard and stable API (like SQL-86) that I could use with SDN controllers from multiple vendors, I'm better off using Cisco ONE or Junos XML API, otherwise I'm just [trading lock-ins](http://it20.info/2012/02/the-abc-of-lock-in/) (as ecstatic users of umbrella network management systems would be more than happy to tell you).
+The reality is probably a random mixture of all four (and a few others), but that doesn't change the basic facts: until there's a somewhat standard and stable API (like SQL-86) that I could use with SDN controllers from multiple vendors, I'm better off using Cisco ONE or Junos XML API, otherwise I'm just [trading lock-ins](https://it20.info/2012/02/the-abc-of-lock-in/) (as ecstatic users of umbrella network management systems would be more than happy to tell you).
 
 On the other hand, if I stick with Cisco or Juniper (and implement a simple abstraction layer in my application to work with both APIs) at least I could be pretty positive they'll still be around in a year or two.

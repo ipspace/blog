@@ -15,7 +15,7 @@ The proponents of inter-DC layer-2 connectivity (required by long-distance vMoti
 <!--more-->
 {{<note update>}}This blog post was written in 2011. A decade later we have higher link speeds at lower cost, but also larger virtual machines. Do the math!{{</note>}}
 
-However, before starting this third-grade math exercise, let's define *disaster avoidance*. The idea is simple: an [iRene](http://en.wikipedia.org/wiki/Hurricane_Irene_(2011)) is approaching, you know you'll have to shut down one of the data centers, and want to migrate the workload to another data center. Major obstacle: [maximum round-trip time supported by vMotion with vSphere 4.x is 5 ms](http://www.yellow-bricks.com/2009/09/21/long-distance-vmotion/) (some other documents cite 200 km), extended to [10 ms in vSphere 5.x](http://www.yellow-bricks.com/2011/08/03/vsphere-5-metro-vmotion/). Is that enough to bring you out of harm's way? It depends; you might want to check the disaster avoidance requirements against the distance limits first.
+However, before starting this third-grade math exercise, let's define *disaster avoidance*. The idea is simple: an [iRene](http://en.wikipedia.org/wiki/Hurricane_Irene_(2011)) is approaching, you know you'll have to shut down one of the data centers, and want to migrate the workload to another data center. Major obstacle: [maximum round-trip time supported by vMotion with vSphere 4.x is 5 ms](https://www.yellow-bricks.com/2009/09/21/long-distance-vmotion/) (some other documents cite 200 km), extended to [10 ms in vSphere 5.x](https://www.yellow-bricks.com/2011/08/03/vsphere-5-metro-vmotion/). Is that enough to bring you out of harm's way? It depends; you might want to check the disaster avoidance requirements against the distance limits first.
 
 Now let's focus on the inter-DC bandwidth. To simplify the math, assume you have two 1Gbps links (that seems to be a common inter-DC link speed these days) between your data centers.
 
@@ -35,7 +35,7 @@ From the answers to these questions, you can compute the extra bandwidth needed 
 
 Next, investigate how much spare capacity you have on the inter-DC links during the peak period (unless someone gives you 48 hours to evacuate the data center, you have to assume the worst-case scenario). Subtract that from the required migration bandwidth. Now you know how much extra bandwidth you need to support the disaster avoidance solution.
 
-Last step: ask your service provider for a quote and multiply incremental monthly costs by the expected period between disaster avoidance events (if you want to be extra fancy, compute the [present value of a perpetual expense](http://en.wikipedia.org/wiki/Time_value_of_money#Present_value_of_a_perpetuity)).
+Last step: ask your service provider for a quote and multiply incremental monthly costs by the expected period between disaster avoidance events (if you want to be extra fancy, compute the [present value of a perpetual expense](https://en.wikipedia.org/wiki/Time_value_of_money#Present_value_of_a_perpetuity)).
 
 {{<note info>}}A simplified data point: present value of a \$10,000 perpetual monthly expense is just over one and a quarter million dollars (\$1,254,054 to be precise) assuming 10% discount rate.{{</note>}}
 

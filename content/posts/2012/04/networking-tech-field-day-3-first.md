@@ -10,7 +10,7 @@ tags:
 title: 'Networking Tech Field Day #3: First Impressions'
 url: /2012/04/networking-tech-field-day-3-first/
 ---
-Last week [Stephen Foskett](http://blog.fosketts.net/about/stephen-foskett/) and Greg Ferro brought back their merry crew of geeks (and a [network security princess](http://twitter.com/MrsYisWhy)) for the [third Networking Tech Field Day](http://techfieldday.com/2012/nfd3/). We've met some exciting new vendors (Infineta and Spirent) and a few long-time friends (Arista, Cisco, NEC and Solarwinds).
+Last week [Stephen Foskett](https://blog.fosketts.net/about/stephen-foskett/) and Greg Ferro brought back their merry crew of geeks (and a [network security princess](http://twitter.com/MrsYisWhy)) for the [third Networking Tech Field Day](http://techfieldday.com/2012/nfd3/). We've met some exciting new vendors (Infineta and Spirent) and a few long-time friends (Arista, Cisco, NEC and Solarwinds).
 
 Infineta gave us a fantastic deep-dive into deduplication math, and Spirent blew our socks off with their testing gear. As for the generic state of the networking industry, [William R. Koss](http://about.me/billtrap) nicely summarized my feelings in a [blog post published last Friday](http://siwdt.com/2012/03/31/notebook-03-13-12-datacenter-equities-and-hpc-for-wall-street/):
 <!--more-->
@@ -42,4 +42,4 @@ Don't know about you, but I would always prefer spending my time tweaking a cool
 
 You probably know by now how Tech Field Days work: we're not paid to be there or write about what we've seen, but vendors indirectly pay for our expenses (travel, food, and lodging). Also, we're never asked to write about a vendor or a product (I always skip a vendor or two as they're not up my alley), and the only way vendors can influence what I write about them is through their presentations and (more importantly) answers to my questions.
 
-In case you need something slightly more formal, read what [Tony Bourke](http://datacenteroverlords.com/2011/10/31/brace-yourself-networking-field-day-posts-are-coming/), [Matt Simmons](http://www.standalone-sysadmin.com/blog/2011/10/brocade-ethernet-fabric-races/) and [Tom Hollingsworth](http://networkingnerd.net/2012/02/27/network-field-day-the-third/) wrote.
+In case you need something slightly more formal, read what [Tony Bourke](https://datacenteroverlords.com/2011/10/31/brace-yourself-networking-field-day-posts-are-coming/), [Matt Simmons](http://www.standalone-sysadmin.com/blog/2011/10/brocade-ethernet-fabric-races/) and [Tom Hollingsworth](https://networkingnerd.net/2012/02/27/network-field-day-the-third/) wrote.

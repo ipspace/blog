@@ -36,7 +36,7 @@ I wouldn’t say so. Considering the limitations of hop-by-hop destination-only 
 The real problem of BGP seem to be the implementations. There are so many things running on decades-old code that was written to run well on single core 16- or 32-bit processors with 4MB of RAM. 
 
 <!--
-For example, FRR still can't use more than a single thread (and thus a single CPU core) per daemon. Straight from [FRR documentation](http://docs.frrouting.org/projects/dev-guide/en/latest/process-architecture.html) (as of early November 2021):
+For example, FRR still can't use more than a single thread (and thus a single CPU core) per daemon. Straight from [FRR documentation](https://docs.frrouting.org/projects/dev-guide/en/latest/process-architecture.html) (as of early November 2021):
 
 ---
 

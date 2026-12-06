@@ -13,7 +13,7 @@ tags:
 title: Cisco ACI – a Stretched Fabric That Actually Works
 url: /2015/03/cisco-aci-stretched-fabric-that/
 ---
-In mid-February a blog post on Cisco's web site [announced stretched ACI fabric](http://blogs.cisco.com/datacenter/new-cisco-apic-software-allows-stretched-aci-fabric-across-long-distances) (bonus points for not using [marketing grammar](/2014/05/marketing-grammar/) but talking about a [shipping product](http://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/1-x/release/notes/aci_nxos_rn_1103.html#46677)). Will it work better than [other PowerPoint-based fabrics](/2011/09/long-distance-irf-fabric-works-best-in/)? You bet!
+In mid-February a blog post on Cisco's web site [announced stretched ACI fabric](https://blogs.cisco.com/datacenter/new-cisco-apic-software-allows-stretched-aci-fabric-across-long-distances) (bonus points for not using [marketing grammar](/2014/05/marketing-grammar/) but talking about a [shipping product](http://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/1-x/release/notes/aci_nxos_rn_1103.html#46677)). Will it work better than [other PowerPoint-based fabrics](/2011/09/long-distance-irf-fabric-works-best-in/)? You bet!
 
 ### What's the Big Deal?
 
@@ -37,6 +37,6 @@ True -- and Cisco was quick to admit the problem exists (many vendors try to pre
 
 ### More Information
 
-Start with Cisco ACI videos from [NFD8](http://techfieldday.com/appearance/cisco-presents-at-networking-field-day-8/) and [NFD9](http://techfieldday.com/appearance/cisco-presents-at-networking-field-day-9/), then watch the [Multi-Pod and Multi-Site Fabrics](https://my.ipspace.net/bin/list?id=Clos#MULTISITE) part of the [Leaf-and-Spine Fabric Architectures](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) webinar, and the [Cisco ACI Deep Dive](https://www.ipspace.net/Cisco_ACI_Deep_Dive) webinar.
+Start with Cisco ACI videos from [NFD8](https://techfieldday.com/appearance/cisco-presents-at-networking-field-day-8/) and [NFD9](https://techfieldday.com/appearance/cisco-presents-at-networking-field-day-9/), then watch the [Multi-Pod and Multi-Site Fabrics](https://my.ipspace.net/bin/list?id=Clos#MULTISITE) part of the [Leaf-and-Spine Fabric Architectures](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) webinar, and the [Cisco ACI Deep Dive](https://www.ipspace.net/Cisco_ACI_Deep_Dive) webinar.
 
 **Disclosure**: Cisco Systems was indirectly covering some of the costs of my attendance at the Network Field Day 9 event. 
