@@ -25,7 +25,7 @@ Every time I write about [IPv6 multihoming issues](/2010/12/small-site-multihomi
 
 The commentators are right, you can have multiple IPv6 addresses on the same interface; the problem is: which one do you choose for outgoing sessions.
 
-The source address selection rules are specified in [RFC 3484](http://tools.ietf.org/html/rfc3484) (Greg translated that RFC into an [easy-to-consume format](http://etherealmind.com/ipv6-which-address-multiple-ipv6-address-default-address-selection/) a while ago), but they are not very helpful as they cannot be influenced by the CPE router. Let's look at the details.
+The source address selection rules are specified in [RFC 3484](http://tools.ietf.org/html/rfc3484) (Greg translated that RFC into an [easy-to-consume format](https://web.archive.org/web/20111213044442/http://etherealmind.com/ipv6-which-address-multiple-ipv6-address-default-address-selection/) (archived) a while ago), but they are not very helpful as they cannot be influenced by the CPE router. Let's look at the details.
 <!--more-->
 ### Phase 1 -- Single ISP Connection
 

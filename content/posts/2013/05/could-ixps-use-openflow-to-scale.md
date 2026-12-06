@@ -18,7 +18,7 @@ I presented these ideas at [MENOG 12](/2013/03/the-best-of-menog-12/) in March 2
 
 As always, from the ops perspective proven technologies beat shiny new tools ;)
 
-On a somewhat tangential topic, Dean Pemberton runs [OpenFlow in production in New Zealand Internet Exchange](http://www.apricot2013.net/__data/assets/pdf_file/0011/58934/project-cardigan_1361872406.pdf). His deployment model is totally different: the IXP is a layer-3 fabric (not a layer-2 fabric like most Internet exchanges), and his route server is the only way to exchange BGP routes between members. He's using Quagga and RouteFlow to program Pica8 switches.
+On a somewhat tangential topic, Dean Pemberton runs [OpenFlow in production in New Zealand Internet Exchange](https://web.archive.org/web/20240704051122/http://www.apricot2013.net/__data/assets/pdf_file/0011/58934/project-cardigan_1361872406.pdf) (archived). His deployment model is totally different: the IXP is a layer-3 fabric (not a layer-2 fabric like most Internet exchanges), and his route server is the only way to exchange BGP routes between members. He's using Quagga and RouteFlow to program Pica8 switches.
 
 A note from a grumpy skeptic: his deployment works great because he's carrying a pretty limited number of BGP routes -- the Pica8 switches he's using [support up to 12K routes](http://www.pica8.com/documents/pica8-datasheet-48x1gbe-p3290-p3295.pdf). IPv4 or IPv6? Who knows, the data sheet ignores that nasty detail.
 

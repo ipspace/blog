@@ -31,7 +31,7 @@ Some VPN implementations require additional configuration for every spoke. Other
 
 If you have to configure each VPN tunnel on your firewall and have a significant number of spokes, I'd highly recommend automating the firewall configuration management by creating VPN configurations from a VPN data model and configuration templates. Numerous students of my [Building Network Automation Solutions](http://www.ipspace.net/Building_Network_Automation_Solutions) online course decide to do that as one of their homework assignments.
 
-{{<note>}}Of course it's always possible to use a [single-pane-of-broken-glass](http://etherealmind.com/poster-make-single-pane-glass/) solution from your preferred \$vendor.{{</note>}}
+{{<note>}}Of course it's always possible to use a [single-pane-of-broken-glass](https://web.archive.org/web/20171111041836/http://etherealmind.com/poster-make-single-pane-glass/) (archived) solution from your preferred \$vendor.{{</note>}}
 
 On the other hand, you can make DMVPN configuration almost spoke-neutral -- adding a new spoke does not require any changes on the hub routers.
 

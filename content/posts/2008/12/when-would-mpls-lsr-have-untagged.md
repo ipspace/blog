@@ -11,7 +11,7 @@ This is a nice MPLS question I've received from one of the readers:
 
 Instead of answering the question directly, let\'s walk through a series of simple Q&A pairs that will help you understand the whole process (remember: [knowledge, not recipes](/2008/09/knowledge-or-recipes/)!).
 
-{{<note>}}It\'s highly recommended you read the first few chapters of the *[MPLS and VPN Architectures](http://www.amazon.com/gp/product/1587050021?ie=UTF8&tag=cisioshinandt-20&linkCode=as2&camp=1789&creative=9325&creativeASIN=1587050021)* book before the rest of this post.
+{{<note>}}It\'s highly recommended you read the first few chapters of the *[MPLS and VPN Architectures](http://www.amazon.com/gp/product/1587050021)* book before the rest of this post.
 {{</note>}}
 <!--more-->
 **Where does the _Untagged_ keyword appear?** It only appears as the *output* label in the LFIB (Label Forwarding Information Base) that you can inspect with the **show mpls forwarding-table**.

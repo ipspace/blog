@@ -12,7 +12,7 @@ During the last weeks I tried hard to sort out my thoughts on routing and bridgi
 
 My vague understanding of layer 2 (Data Link layer) of the [OSI model](http://en.wikipedia.org/wiki/OSI_model) was simple: it was supposed to provide frame transport between neighbors (a neighbor is someone who is on the same physical medium as you are); layer 3 (Network layer) was supposed to provide forwarding between distant end nodes. Somehow the bridges did not fit this nice picture.
 
-As I was struggling with this ethereally geeky version of a much older [angels-on-a-pin](http://en.wikipedia.org/wiki/How_many_angels_can_dance_on_the_head_of_a_pin%3F) problem, Greg Ferro of [EtherealMind.com](http://etherealmind.com/) (what a coincidence, isn't it) shared a link to a [GoogleTalk given by Radia Perlman](http://www.youtube.com/watch?v=N-25NoCOnP4), the author of the Spanning Tree Protocol and co-author of TRILL. And guess what -- in her opening minutes she said "*Bridges don't make sense. If you do packet forwarding, you should do it on layer 3*". That's so good to hear; I'm not crazy after all.
+As I was struggling with this ethereally geeky version of a much older [angels-on-a-pin](http://en.wikipedia.org/wiki/How_many_angels_can_dance_on_the_head_of_a_pin%3F) problem, Greg Ferro of EtherealMind.com (what a coincidence, isn't it) shared a link to a [GoogleTalk given by Radia Perlman](http://www.youtube.com/watch?v=N-25NoCOnP4), the author of the Spanning Tree Protocol and co-author of TRILL. And guess what -- in her opening minutes she said "*Bridges don't make sense. If you do packet forwarding, you should do it on layer 3*". That's so good to hear; I'm not crazy after all.
 <!--more-->
 Radia listed several shortcomings of layer-2 forwarding (@ 8:30 in her talk, long explanations are mine; if you think they are wrong, don't blame her):
 
@@ -37,7 +37,7 @@ The answer could be any of these:
 
 -   You need a router and a routable protocol (member of an ISO/OSI standard committee);
 -   You can't route non-routable protocols; I can write a paper proving that (academic researcher with a life-long tenure);
--   Told you so ([Network Zen Master](http://etherealmind.com/network-zen-most-important-technology-infrastructure/));
+-   Told you so ([Network Zen Master](https://web.archive.org/web/20100608152134/http://etherealmind.com/network-zen-most-important-technology-infrastructure/) (archived));
 -   Let's build a workaround (MacGyver answer worthy of a true networking engineer).
 
 The rest is history: they surged ahead, built the bridge, and Radia designed the STP. A masterpiece of engineering, but still a kludge fixing a problem that shouldn't have existed in the first place. The networking landscape was changed forever... and not necessarily for the better.

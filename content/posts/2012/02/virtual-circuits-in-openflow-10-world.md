@@ -21,7 +21,7 @@ Tunneling support within existing OpenFlow-enabled data center switches is virtu
 
 We will probably see [VXLAN](/2011/08/finally-mac-over-ip-based-vcloud/)/NVGRE/GRE [implementations in data center switches](/2011/10/vxlan-termination-on-physical-devices/) in the next few months, but I expect most of those implementations to be software-based and thus useless for anything else but a proof-of-concept.
 
-Cisco already has VXLAN-capable chipset in the M-series linecards; [believers in merchant silicon](http://etherealmind.com/merchant-silicon-vendor-software-rise-lost-opportunity/) will have to wait for the next-generation chipsets.
+Cisco already has VXLAN-capable chipset in the M-series linecards; [believers in merchant silicon](https://web.archive.org/web/20120115214227/http://etherealmind.com/merchant-silicon-vendor-software-rise-lost-opportunity/) (archived) will have to wait for the next-generation chipsets.
 
 {{<note info>}}As of February 2022, most data center switching silicon supports VXLAN, and Nexus 7000 is mostly obsolete.{{</note>}}
 

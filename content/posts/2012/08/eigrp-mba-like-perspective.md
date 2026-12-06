@@ -6,7 +6,7 @@ tags:
 title: 'EIGRP: an MBA-Like Perspective'
 url: /2012/08/eigrp-mba-like-perspective/
 ---
-Ahmed was reading [my EIGRP book](http://www.amazon.com/gp/product/1578701651/ref=as_li_tf_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1578701651&linkCode=as2&tag=cisioshinandt-20) (I know it's hard to get, but fortunately he found a well-marked copy) and wanted to check his understanding of how EIGRP works. The first question was as good a summary as I've ever seen:
+Ahmed was reading [my EIGRP book](http://www.amazon.com/gp/product/1578701651) (I know it's hard to get, but fortunately he found a well-marked copy) and wanted to check his understanding of how EIGRP works. The first question was as good a summary as I've ever seen:
 
 > Does it just simply boil down to the fact that a router will choose not to have anything to do with a reported distance higher than its own cost to that route (feasible distance) for the (paranoid) fear that it could be a loop?
 

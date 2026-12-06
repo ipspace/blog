@@ -27,7 +27,7 @@ We can either accept that fact (and work on hardening the end-systems), [split o
 
 Of course, the networking industry took another approach:
 
--   [Pretending the problem doesn't exist](http://etherealmind.com/poster-eight-levels-vendor-acceptance/) until enough users started screaming;
+-   [Pretending the problem doesn't exist](https://web.archive.org/web/20111023065742/http://etherealmind.com/poster-eight-levels-vendor-acceptance/) (archived) until enough users started screaming;
 -   Explaining how solving the problem breaks existing applications and is thus unreasonable;
 -   Implementing layers of kludges on top of broken architecture (large-scale Ethernet subnets), resulting in overly complex solutions like [SAVI](http://demo.ipspace.net/get/D4%20-%20Source%20Address%20Validation%20Improvement.mp4).
 

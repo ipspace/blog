@@ -8,7 +8,7 @@ tags:
 title: QoS over MPLS/VPN Networks
 url: /2010/10/qos-over-mplsvpn-networks/
 ---
-A while ago John McManus wrote a great [*DSCP QoS Over MPLS Thoughts*](http://etherealmind.com/dscp-qos-over-mpls-thoughts/) article at [Etherealmind blog](http://etherealmind.com/) explaining how 6-bit IP DSCP value gets mapped into 3-bit MPLS EXP bits (now [renamed to *Traffic Class* field](http://tools.ietf.org/html/rfc5462)). The most important lesson from his post should be "there is no direct DSCP-to-EXP mapping and you have to coordinate your ideas with the SP". Let's dig deeper into the SP architecture to truly understand the complexities of this topic.
+A while ago John McManus wrote a great [*DSCP QoS Over MPLS Thoughts*](https://web.archive.org/web/20101003120835/http://etherealmind.com/dscp-qos-over-mpls-thoughts/) (archived) article at Etherealmind blog explaining how 6-bit IP DSCP value gets mapped into 3-bit MPLS EXP bits (now [renamed to *Traffic Class* field](http://tools.ietf.org/html/rfc5462)). The most important lesson from his post should be "there is no direct DSCP-to-EXP mapping and you have to coordinate your ideas with the SP". Let's dig deeper into the SP architecture to truly understand the complexities of this topic.
 
 We'll start with a reference diagram: user traffic is flowing from Site-A to Site-B and the Service Provider is offering MPLS/VPN service between PE-A and PE-B. Traffic from multiple customer sites (including Site-A) is concentrated at SW-A and passed in individual VLANs to PE-A.
 <!--more-->

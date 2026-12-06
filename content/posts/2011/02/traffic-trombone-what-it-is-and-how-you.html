@@ -9,7 +9,7 @@ url: /2011/02/traffic-trombone-what-it-is-and-how-you/
 ---
 
 <p>Every so often I get a question “<em>what exactly is a traffic trombone/tromboning</em>”. Here’s my attempt at a semi-formal definition.</p>
-<p><em>Traffic trombone </em>is a term (probably <a href="http://etherealmind.com/vmware-vfabric-data-centre-network-design/">invented by Greg Ferro</a>) that colorfully describes inter-VLAN traffic flows in a network with stretched (usually overlapping) L2 domains. </p>
+<p><em>Traffic trombone </em>is a term (probably <a href="https://web.archive.org/web/20100827050317/http://etherealmind.com/vmware-vfabric-data-centre-network-design/">invented by Greg Ferro</a> (archived)) that colorfully describes inter-VLAN traffic flows in a network with stretched (usually overlapping) L2 domains. </p>
 <p>In a traditional L2/L3 data center architecture with small L2 domains in the access layer and L3 forwarding across the core network, the inter-subnet traffic flows were close to optimal: a host would send a packet toward the first-hop (ingress) router (across a bridged L2 subnet), the ingress router would forward the packet across an optimal path toward the egress router, and the egress router would deliver the packet (yet again, across a bridged L2 subnet) to the destination host.</p>
 <!--more--><figure><img src="/2011/02/s1600-TT_OptimalL3.png"></figure>
 <p>If you draw your network diagrams with core layer at the top and access layer at the bottom, the north-south traffic would be bridged (or you could already introduce routing in access or aggregation layer) and the east-west traffic would be routed. The traffic across the network core and the end-to-end latency would be minimal (the same packet would traverse the core only once).</p>

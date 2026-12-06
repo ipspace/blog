@@ -33,7 +33,7 @@ Here are a few things to keep in mind:
 -   Insert as much failure isolation as you can. [Overlay virtual networks](/2011/12/decouple-virtual-networking-from/) nicely isolate the single failure domain of a layer-2 virtual network from the robust layer-3 transport infrastructure;
 -   Use technologies that reduce the size of a failure domain. [Layer-3 hypervisor switching](/2013/12/hyper-v-network-virtualization-packet/) eliminates layer-2 failure domains altogether (other failure domains like single cluster of managements systems are obviously still an issue);
 -   Build a hierarchy of failure domains. Availability zones in your private cloud are the necessary first step.
--   Analyze the structure of mission-critical applications (covered in more details in the fantastic [Scalability Rules](http://www.amazon.com/gp/product/0321753887?ie=UTF8&camp=1789&creativeASIN=0321753887&linkCode=xm2&tag=cisioshinandt-20) book).
+-   Analyze the structure of mission-critical applications (covered in more details in the fantastic [Scalability Rules](http://www.amazon.com/gp/product/0321753887) book).
 
 ### More Information
 

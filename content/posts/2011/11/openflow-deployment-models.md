@@ -63,7 +63,7 @@ This approach was commonly used in academic environments running OpenFlow in par
 
 OpenFlow classifiers and forwarding entries are integrated with the traditional control plane. Juniper planned to implement OpenFlow to inserts compatible flow entries (those that contain only destination IP address matching) as ephemeral static routes into RIB (Routing Information Base). Those static routes could be then redistributed into other routing protocols.
 
-{{<figure src="/2011/11/s320-Juniper_OpenFlow.png" caption="Source: [Juniper\'s presentation @ OpenFlow Symposium](http://static.techfieldday.com/wp-content/uploads/2011/10/jnpr-dward.pdf)">}}
+{{<figure src="/2011/11/s320-Juniper_OpenFlow.png" caption="Source: [Juniper\'s presentation @ OpenFlow Symposium](https://web.archive.org/web/20150331035836/http://static.techfieldday.com/wp-content/uploads/2011/10/jnpr-dward.pdf) (archived)">}}
 
 {{<note warn>}}Junos [OpenFlow User Guide](https://www.juniper.net/documentation/us/en/software/junos/sdn-openflow/index.html) describes a traditional ships-in-the-night or hybrid deployment models. It looks like the ideas presented by Dave Ward in 2011 never took hold.{{</note>}}
 

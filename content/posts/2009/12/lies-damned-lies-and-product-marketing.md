@@ -8,7 +8,7 @@ networking-fundamentals_tag: rant
 title: Lies, damned lies and product marketing
 url: /2009/12/lies-damned-lies-and-product-marketing/
 ---
-Greg Ferro's "[Layer-3 routing](http://etherealmind.com/network-dictionary-layer-3-routing/)" post successfully kicked my huge sore spot: the numerous ways technical terminology is abused by product marketing gurus.
+Greg Ferro's "[Layer-3 routing](https://web.archive.org/web/20091203182505/http://etherealmind.com/network-dictionary-layer-3-routing/) (archived)" post successfully kicked my huge sore spot: the numerous ways technical terminology is abused by product marketing gurus.
 
 Twenty years ago, before networking became a multi-billion dollar industry, things were clear, simple and consistent: layer-2 ([data-link layer](http://en.wikipedia.org/wiki/Data_Link_Layer)) frame forwarding was bridging and layer-3 ([network layer](http://en.wikipedia.org/wiki/Network_Layer)) packet forwarding was routing. Everything was crystal clear until some overly smart people tried to turn bridges into something they were not: WAN extension devices. A few large WAN networks were built with bridges ... and failed spectacularly. Router vendors quickly used the opportunity to push the "routing is good, bridging is bad" mantra.
 <!--more-->

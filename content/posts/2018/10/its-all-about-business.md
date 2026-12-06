@@ -11,7 +11,7 @@ url: /2018/10/its-all-about-business/
 ---
 A few years ago I got cornered by an enthusiastic academic praising the beauties of his cryptography-based system that would (after replacing the whole Internet) solve all the supposed woes we're facing with BGP today.
 
-His ideas were technically sound, but probably won't ever see widespread adoption -- it doesn't matter if you have great ideas if there's not enough motivation to implementing them ([The Myths of Innovation](https://www.amazon.com/gp/product/1449389627/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=cisioshinandt-20&creative=9325&linkCode=as2&creativeASIN=1449389627&linkId=c9a976737625d7da43044086479fad50) is a mandatory reading if you're interested in these topics).
+His ideas were technically sound, but probably won't ever see widespread adoption -- it doesn't matter if you have great ideas if there's not enough motivation to implementing them ([The Myths of Innovation](https://www.amazon.com/gp/product/1449389627) is a mandatory reading if you're interested in these topics).
 <!--more-->
 Here's a pretty useful filter you can use when someone tries to tell you he solved a really hard problem:
 

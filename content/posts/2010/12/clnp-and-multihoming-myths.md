@@ -10,7 +10,7 @@ tags:
 title: CLNP and the Multihoming Myths
 url: /2010/12/clnp-and-multihoming-myths/
 ---
-When IESG decided to adopt SIP, not TUBA (TCP/UDP over CLNP) as IPv6, a lot of people were mightily disappointed and some of them still propagate the myths how CLNP with its per-node addresses would fare better than IPv6 with its per-interface addresses (you might find the [writings of John Day on this topic](http://pouzin.pnanetworks.com/images/LocIDSplit090309.pdf) interesting and [Petr Lapukhov is also advocating this view in his comments](#comments)).
+When IESG decided to adopt SIP, not TUBA (TCP/UDP over CLNP) as IPv6, a lot of people were mightily disappointed and some of them still propagate the myths how CLNP with its per-node addresses would fare better than IPv6 with its per-interface addresses (you might find the [writings of John Day on this topic](https://web.archive.org/web/20110715100655/http://pouzin.pnanetworks.com/images/LocIDSplit090309.pdf) (archived) interesting and [Petr Lapukhov is also advocating this view in his comments](#comments)).
 
 These views are correct when considering small-scale (intra-network) multihoming, but unfortunately wrong when it comes to Internet-scale multihoming, [where CLNP with TCP on top of it would be as bad as IPv4 or IPv6 is](/2022/11/multihoming-within-network/) (routing table explosion due to multihoming is also one of the topics of my *Upcoming Internet Challenges* webinar).
 <!--more-->

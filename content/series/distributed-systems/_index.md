@@ -9,7 +9,7 @@ Regardless of what anyone is telling you, reliable distributed systems aren't si
 * [Fallacies of Distributed Computing](https://en.wikipedia.org/wiki/Fallacies_of_distributed_computing)
 * [Fallacies of Distributed Computing Explained](http://www.rgoarchitects.com/Files/fallacies.pdf)
 * [Notes on Distributed Systems for Young Bloods](https://www.somethingsimilar.com/2013/01/14/notes-on-distributed-systems-for-young-bloods/)
-* [CAP Theorem](https://codahale.com/you-cant-sacrifice-partition-tolerance/)
+* [CAP Theorem](https://web.archive.org/web/20141218205200/https://codahale.com/you-cant-sacrifice-partition-tolerance/) (archived)
 * [Byzantine Fault Tolerance](https://en.wikipedia.org/wiki/Byzantine_fault)
 * [Scaling Distributed Systems is Hard](https://queue.acm.org/detail.cfm?ref=rss&id=2693195)
 * [Consensus is Harder Than It Looks](http://brooker.co.za/blog/2020/10/05/consensus.html)

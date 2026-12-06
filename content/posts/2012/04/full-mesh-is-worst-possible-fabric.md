@@ -11,7 +11,7 @@ One of the answers you get from some of the vendors selling you *data center fab
 
 {{<note info>}}Before reading the rest of this post, you might want to visit [*Derick Winkworth's The Sad State of Data Center Networking*](http://packetpushers.net/the-sad-state-of-data-center-networking/) to get in the proper mood.{{</note>}}
 <!--more-->
-Imagine you just bought a bunch (let's say eight, to keep the math simple) of typical data center switches. Most of them [use the same chipset today](http://etherealmind.com/merchant-silicon-vendor-software-rise-lost-opportunity/), so you probably got 48x10GE ports and 4x40GE ports[^2020] that you can split into 16x10GE ports. Using the pretty standard 1:3 oversubscription, you dedicate 48 ports for server connections and 16 ports for intra-fabric connectivity ... and you wire them in a full mesh (next diagram), giving you 20 Gbps of bandwidth between any two switches.
+Imagine you just bought a bunch (let's say eight, to keep the math simple) of typical data center switches. Most of them [use the same chipset today](https://web.archive.org/web/20120115214227/http://etherealmind.com/merchant-silicon-vendor-software-rise-lost-opportunity/) (archived), so you probably got 48x10GE ports and 4x40GE ports[^2020] that you can split into 16x10GE ports. Using the pretty standard 1:3 oversubscription, you dedicate 48 ports for server connections and 16 ports for intra-fabric connectivity ... and you wire them in a full mesh (next diagram), giving you 20 Gbps of bandwidth between any two switches.
 
 [^2020]: ... or 48 x 25GE ports and 4 x 100GE ports if you're reading this is 2020s
 

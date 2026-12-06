@@ -11,7 +11,7 @@ url: /2019/01/not-so-fast-ansible-cisco-ios-cant-keep/
 ---
 Remember how earlier releases of Nexus-OS [started dropping configuration commands if you were typing them too quickly](/2017/04/lets-drop-some-random-commands-shall-we/) (and how it was declared a feature ;)?
 
-[Mark Fergusson](https://nexthop.global/) had a similar experience on Cisco IOS. All he wanted to do was to use Ansible to configure a VRF, an interface in the VRF, and OSPF routing process on Cisco CSR 1000v running software release 15.5(3).
+Mark Fergusson had a similar experience on Cisco IOS. All he wanted to do was to use Ansible to configure a VRF, an interface in the VRF, and OSPF routing process on Cisco CSR 1000v running software release 15.5(3).
 
 Here's what he was trying to deploy. Looks like a configuration straight out of an MPLS book, right?
 <!--more-->

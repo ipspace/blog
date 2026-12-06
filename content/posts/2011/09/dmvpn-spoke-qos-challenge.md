@@ -14,7 +14,7 @@ Short answer -- they won't. You have a mission-impossible problem (very similar 
 <!--more-->
 -   TCP traffic adapts to congestion. If most of your traffic is TCP, you'll do fine. If you have voice in the mix, you have a real problem. Even though TCP will eventually back off, congestion on the Internet-to-site link causes increased latency making VoIP users unhappy.
 -   To keep voice latency within reasonable bounds, you have to shape TCP traffic to approximately two thirds of your access bandwidth. Jared Valentine wrote a great article describing his [adaptive ADSL QoS solution](http://www.xmission.com/~hidden/aatqos/). You could do something similar on your DMVPN spoke routers.
--   You can always use appliances like [PacketShaper](http://www.bluecoat.com/products/packetshaper)/Packeteer or [Ipanema](http://www.ipanematech.com/) -- but make sure you understand what they do and don't buy the snake oil. If your problem involves a combination of inbound traffic streams from multiple sites, you need on-site appliance, not something like emulated [tele\|engine](http://www.ipanematech.com/en/tele-engine).
+-   You can always use appliances like [PacketShaper](http://www.bluecoat.com/products/packetshaper)/Packeteer or Ipanema -- but make sure you understand what they do and don't buy the snake oil. If your problem involves a combination of inbound traffic streams from multiple sites, you need on-site appliance, not something like emulated [tele\|engine](https://web.archive.org/web/20111010084700/http://www.ipanematech.com/en/tele-engine) (archived).
 -   Worst case, buy two Internet access links for each spoke -- one for data, one for voice. At \$50/month, this solution just might be cheaper than an on-site appliance.
 
 ### More Information

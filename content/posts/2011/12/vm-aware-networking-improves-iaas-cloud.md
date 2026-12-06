@@ -31,7 +31,7 @@ The wide range of VLANs configured on all server-facing ports causes indiscrimin
 
 ### The "Standard" Solution
 
-[VSI Discovery Protocol (VDP)](/2011/05/edge-virtual-bridging-evb-8021qbg-eases/), part of Edge Virtual Bridging (EVB, 802.1Qbg) would solve that problem, but it's not implemented in any virtual switch. Consequently, there's no support in the physical switches, although [HP](http://h30499.www3.hp.com/hpeb/attachments/hpeb/bladesblog00/130/1/VEPA-EVB%20Industry%20Whitepaper.pdf) and [Force10](/2011/04/new-data-center-switches-from-force10/) keep promising EVB support; HP for more than a year.
+[VSI Discovery Protocol (VDP)](/2011/05/edge-virtual-bridging-evb-8021qbg-eases/), part of Edge Virtual Bridging (EVB, 802.1Qbg) would solve that problem, but it's not implemented in any virtual switch. Consequently, there's no support in the physical switches, although HP and [Force10](/2011/04/new-data-center-switches-from-force10/) keep promising EVB support; HP for more than a year.
 
 The closest we've ever got to a shipping EVB-like product is [Cisco's VM-FEX](/2011/08/vm-fex-how-convoluted-can-you-get/). The Virtual Ethernet Module (VEM) running within the vSphere kernel uses a protocol similar to VDP to communicate its VLAN/interface needs with the UCS manager.
 

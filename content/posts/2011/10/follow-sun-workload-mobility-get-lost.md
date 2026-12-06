@@ -31,4 +31,4 @@ In short, if would be nice if some of the high-level consultants took some time 
 
 ---
 
-As described in the [Data Center Interconnects](https://www.ipspace.net/Data_Center_Interconnects) and [Designing Active-Active and Disaster Recovery Data Centers](https://www.ipspace.net/Designing_Active-Active_and_Disaster_Recovery_Data_Centers) webinars, and the [Scalability Rules](http://www.amazon.com/gp/product/0321753887/ref=as_li_tf_tl) book, the only solution that really works is a scale-out application architecture combined with load balancers.
+As described in the [Data Center Interconnects](https://www.ipspace.net/Data_Center_Interconnects) and [Designing Active-Active and Disaster Recovery Data Centers](https://www.ipspace.net/Designing_Active-Active_and_Disaster_Recovery_Data_Centers) webinars, and the [Scalability Rules](http://www.amazon.com/gp/product/0321753887) book, the only solution that really works is a scale-out application architecture combined with load balancers.

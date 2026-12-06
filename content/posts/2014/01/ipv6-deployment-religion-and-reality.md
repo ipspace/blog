@@ -14,7 +14,7 @@ Meanwhile on planet Earth (in 2014):
 -   More than [2.5% of Internet users use IPv6 to reach Google](http://www.google.com/ipv6/statistics.html) and the growth seems to be exponential;
 -   6.15% of US customers (and 11% of Swiss customers) use IPv6 to reach Google. [APNIC reports](http://www.potaroo.net/stats/1x1/) a bit higher number ([more than 7%](http://www.potaroo.net/stats/1x1/6v6dspref.png))
 -   60% of US transit autonomous systems run IPv6, and 40% of the US content (weighted based on Alexa index) is reachable over IPv6 (source: [Cisco's IPv6 statistics](http://6lab.cisco.com/stats/));
--   Almost 20% of autonomous systems in RIPE region, and 13% of AS in ARIN region [advertise IPv6 prefixes](http://v6asns.ripe.net/v/6);
+-   Almost 20% of autonomous systems in RIPE region, and 13% of AS in ARIN region [advertise IPv6 prefixes](https://web.archive.org/web/20140115013758/http://v6asns.ripe.net/v/6) (archived);
 -   [464XLAT](/2013/04/464xlat-explained/) is included in Android 4.4 and [T-Mobile uses IPv6-only connectivity](http://www.dslreports.com/shownews/TMobile-Goes-IPv6-Only-on-Android-44-Devices-126506) for mobile users with the new phones (464XLAT makes [Skype work over IPv6-only networks](http://www.internetsociety.org/deploy360/blog/2013/11/skype-on-android-works-over-ipv6-on-mobile-networks-using-464xlat/)).
 
 We're getting close to the point where [content providers ignoring IPv6 will get penalized](/2011/03/you-cant-ignore-ipv6-any-longer-in/), and some engineers are bound to face the five stages of IPv6 grief. Do keep in mind that a [proper IPv6 deployment takes anywhere from 6 months to 3 years](http://www.youtube.com/watch?v=QbiB4teNT0c).

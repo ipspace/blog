@@ -11,7 +11,7 @@ tags:
 title: Dissecting IBGP+EBGP Junos Configuration
 url: /2018/05/dissecting-ibgpebgp-junos-configuration/
 ---
-Networking engineers familiar with Junos love to tell me how easy it is to configure and operate IBGP EVPN overlay on top of EBGP IP underlay. Krzysztof Szarkowicz was kind enough to send me the (probably) simplest possible configuration (here's [another one by Alexander Grigorenko](http://jncie.tech/2018/01/28/bgp-design-options-for-evpn-in-data-center-fabrics/))
+Networking engineers familiar with Junos love to tell me how easy it is to configure and operate IBGP EVPN overlay on top of EBGP IP underlay. Krzysztof Szarkowicz was kind enough to send me the (probably) simplest possible configuration (here's [another one by Alexander Grigorenko](https://web.archive.org/web/20180330082842/http://jncie.tech/2018/01/28/bgp-design-options-for-evpn-in-data-center-fabrics/) (archived))
 
 {{<note info>}}To learn more about EVPN technology and its use in data center fabrics, watch the [EVPN Technical Deep Dive](http://www.ipspace.net/EVPN_Technical_Deep_Dive) webinar.{{</note>}}
 <!--more-->
@@ -53,7 +53,7 @@ Most BGP implementations (including Junos) have a single BGP routing process wit
 
 * The overlay group of BGP neighbors is easy to understand: we're running IBGP with them (assuming their AS number matches our AS number). All leaf switches use the same AS number configuring in the **routing-options** section. Currently you cannot use different AS numbers for leaf switches with Junos if you want to use automatic route targets.
 
-{{<note>}}See [Alexander's example](http://jncie.tech/2018/01/28/bgp-design-options-for-evpn-in-data-center-fabrics/) for more details on what needs to happen on the spine switches.{{</note>}}
+{{<note>}}See [Alexander's example](https://web.archive.org/web/20180330082842/http://jncie.tech/2018/01/28/bgp-design-options-for-evpn-in-data-center-fabrics/) (archived) for more details on what needs to happen on the spine switches.{{</note>}}
 
 * Underlay sessions use EBGP -- the remote AS number is supposed to be different from local AS number. Somewhat hard to do when you want all switches to be in the same autonomous system (for EVPN reasons).
 

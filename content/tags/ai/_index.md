@@ -64,8 +64,8 @@ Finally, a few real-life uses of large language models I mentioned:
 And the use cases I stumbled upon:
 
 * [An Exploration of Embeddings and Vector Databases](http://toonk.io/diving-into-ai-an-exploration-of-embeddings-and-vector-databases/)
-* [How GPT and LLMs will affect documentation](https://built.fm/p/how-gpt-and-llms-will-affect-documentation)
-* [I Built an AWS Well-Architected Chatbot with ChatGPT](https://www.buildon.aws/posts/well-arch-chatbot)
+* [How GPT and LLMs will affect documentation](https://web.archive.org/web/20230417131757/https://built.fm/p/how-gpt-and-llms-will-affect-documentation) (archived)
+* [I Built an AWS Well-Architected Chatbot with ChatGPT](https://web.archive.org/web/20230607224203/https://www.buildon.aws/posts/well-arch-chatbot) (archived)
 * [Building Boba AI](https://martinfowler.com/articles/building-boba.html) -- how to build a custom user interface in front of a large language model.
 * [Using Langchain](http://networkstatic.net/chatgpt-project-docs/) to interact with ChatGPT
 

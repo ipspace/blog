@@ -9,7 +9,7 @@ tags:
 title: CLI and API Myths
 url: /2013/06/cli-and-api-myths/
 ---
-Greg Ferro published a great blog post explaining why he [decided to use node.js to build his cloud automation platform](http://etherealmind.com/thoughts-on-choosing-node-js-for-automation/). While I agree with most things he wrote, this one prickled me the wrong way:
+Greg Ferro published a great blog post explaining why he [decided to use node.js to build his cloud automation platform](https://web.archive.org/web/20130601154955/http://etherealmind.com/thoughts-on-choosing-node-js-for-automation/) (archived). While I agree with most things he wrote, this one prickled me the wrong way:
 
 > In my view, an Application Programmable Interface(API) is the fundamental change that makes Software Defined Networking (SDN) a "thing". We need to realise that the CLI is a "power tools" for specialist tradespeople and not a "knife and fork" for everyday use.
 

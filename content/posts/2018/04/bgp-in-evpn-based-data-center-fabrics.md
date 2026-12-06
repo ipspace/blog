@@ -16,7 +16,7 @@ My [BGP in EVPN-Based Data Center Fabrics](/2018/01/bgp-in-evpn-based-data-cente
 
 As usual, there were three kinds of comments:
 <!--more-->
--   People like [Alexander Grigorenko](https://www.linkedin.com/in/grigorenkoae/) arguing with the technical merits of what I wrote (Alex published a [blog post describing his perspective](http://jncie.tech/2018/01/28/bgp-design-options-for-evpn-in-data-center-fabrics/)). They were right -- I should have spent more time on the details;
+-   People like [Alexander Grigorenko](https://www.linkedin.com/in/grigorenkoae/) arguing with the technical merits of what I wrote (Alex published a [blog post describing his perspective](https://web.archive.org/web/20180330082842/http://jncie.tech/2018/01/28/bgp-design-options-for-evpn-in-data-center-fabrics/) (archived)). They were right -- I should have spent more time on the details;
 -   People like Paul [saying](/2018/01/bgp-in-evpn-based-data-center-fabrics/#c5055854090187969717) "while I understand your discussion, nothing else would work for my fabric". Fair point -- if you have to carry 1M prefixes around you cannot use generic design guidelines found on the Internet;
 -   Anonymous commenters being annoyed because I called their baby ugly (more about this in another blog post).
 
