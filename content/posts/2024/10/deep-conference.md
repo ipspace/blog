@@ -3,7 +3,7 @@ title: "DEEP: a Boutique Security Conference"
 date: 2024-10-30 11:54:00+0100
 tags: [  ]
 ---
-Last week, I had the privilege of discussing [Disaster Recovery Myths](https://blog.ipspace.net/2024/10/disaster-recovery-videos/) at the [DEEP Conference](https://deep-conference.com/). I also took the opportunity to attend several other presentations covering topics such as eBPF, open-source supply pipelines, tips for bug bounty hunters, and SSE.
+Last week, I had the privilege of discussing [Disaster Recovery Myths](https://my.ipspace.net/bin/get/AADesign/Disaster%20Recovery%20Myths.pdf?doccode=AADesign) at the [DEEP Conference](https://deep-conference.com/). I also took the opportunity to attend several other presentations covering topics such as eBPF, open-source supply pipelines, tips for bug bounty hunters, and SSE.
 
 **TL&DR:** I loved the experience ;)
 <!--more-->

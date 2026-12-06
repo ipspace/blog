@@ -52,7 +52,7 @@ Losing one of two core switches is a major disaster -- half the core switching b
 
 {{<note warn>}}I've seen data center network designs with a single core switch ("we don't need two because we bought a fully redundant box"). Don't ever do that, you'll end up with a redundantly engineered single point of failure.{{</note>}}
 
-Now imagine you replace two humongous core switches with a [spine layer having 4 or 8 fixed](/2012/11/building-leaf-and-spine-fabrics-with/) or [modular switches](/2012/05/are-fixed-switches-more-efficient-than/). All of a sudden losing a spine switch doesn't hurt that much. Welcome to the wonderful world of proper network design ;)
+Now imagine you replace two humongous core switches with a spine layer having 4 or 8 fixed or [modular switches](/2012/05/are-fixed-switches-more-efficient-than/). All of a sudden losing a spine switch doesn't hurt that much. Welcome to the wonderful world of proper network design ;)
 
 ### More Details
 

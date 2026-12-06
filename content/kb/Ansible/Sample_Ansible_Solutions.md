@@ -8,7 +8,7 @@ Most networking-focused Ansible examples or blog posts focus on basic proof-of-c
 
 ### ipSpace.net content
 
-- [Ansible-related blog posts](https://blog.ipspace.net/search/label/Ansible)
+- [Ansible-related blog posts](/tag/ansible/)
 - [Ansible, YAML and Jinja2 examples](https://github.com/ipspace/NetOpsWorkshop/)
 - [Simple Ansible-based solutions](https://github.com/ipspace/ansible-examples)
 - [MPLS infrastructure and services solution](https://github.com/ipspace/MPLS-infrastructure)

@@ -46,7 +46,7 @@ A multihomed host could use any one of its IP addresses as the source IP address
 -   All segments in the same TCP session **must** use the same IP address (section 4.2.3.7, TCP multihoming).
 -   A reply to an incoming UDP packet **should** use the same IP address to which the incoming UDP packet has been sent (section 4.1.3.5, UDP multihoming).
 -   Application can specify the IP address of the first packet in a session if the session is initiated from the multihomed host.
--   If the application does not specify the IP address of the first packet in a TCP or UDP session, the TCP/UDP stack **must** ask IP layer to select the source IP address for the outgoing datagram. The source IP address is usually the IP address of the outgoing interface (section 3.3.4.3, Choosing a Source Address</a>).
+-   If the application does not specify the IP address of the first packet in a TCP or UDP session, the TCP/UDP stack **must** ask IP layer to select the source IP address for the outgoing datagram. The source IP address is usually the IP address of the outgoing interface (section 3.3.4.3, Choosing a Source Address).
 
 A server running on a multihomed host should therefore use the destination IP address of the request packet as the source IP address of the reply packet. The IP address selection is automatic for TCP-based services (where the TCP stack enforces the correct IP address) and a UDP server should ensure the correct IP address is used in the reply packets.
 

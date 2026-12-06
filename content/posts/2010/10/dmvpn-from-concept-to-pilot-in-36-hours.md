@@ -14,7 +14,7 @@ The agenda of these workshops is usually pretty simple:
 -   Day 2: work on proposed new network design.
 -   Day 3: tying up loose ends and preparations for pilot/migration.
 
-We agreed on a tentative agenda along these lines and I prepared the material for the technology overview using parts of my [*Choose the Optimal VPN Service*](https://www.ipspace.net/Choose_the_optimal_VPN_service) webinar (to compare DMVPN with other VPN solutions) and the [DMVPN](https://www.ipspace.net/DMVPN:_Advanced_and_Crazy_Scenarios) webinar. Oh boy, was I in for a surprise.
+We agreed on a tentative agenda along these lines and I prepared the material for the technology overview using parts of my [*Choose the Optimal VPN Service*](https://www.ipspace.net/Choose_the_optimal_VPN_service) webinar (to compare DMVPN with other VPN solutions) and the DMVPN webinar. Oh boy, was I in for a surprise.
 <!--more-->
 The workshop started innocently enough with the introductions till we reached their network architect who "briefly" introduced the network. Their WAN network is very close to my dream design (BGP between major sites and IGP in the access layer), so we needed less than 30 minutes to walk through the relevant parts. It also turned out that they'd already attended my DMVPN webinar and knew a lot about IPSec and GRE. Obviously it was time for plan B.
 
