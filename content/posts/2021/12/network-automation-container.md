@@ -37,7 +37,7 @@ A long while ago I put together a build recipe for a [network automation contain
 
 [^SMALLER]: [Another recipe](https://packetpushers.net/building-a-docker-network-automation-container/) published by Jaap de Vos builds a minimalistic container with Ansible, napalm, and nornir.
   
-I created a [Ubuntu-based](https://github.com/ipspace/NetOpsWorkshop/tree/master/Docker/Ubuntu) and a [Centos-based](https://github.com/ipspace/NetOpsWorkshop/tree/master/Docker/Centos) version. You can [download the containers from Docker Hub](https://hub.docker.com/r/ipspace/automation); select **ipspace/automation:ubuntu** or **ipspace/automation:centos** You can also build them yourself:
+I created a [Ubuntu-based](https://github.com/ipspace/NetOpsWorkshop/tree/master/Docker/Ubuntu) and a Centos-based version. You can [download the containers from Docker Hub](https://hub.docker.com/r/ipspace/automation); select **ipspace/automation:ubuntu** or **ipspace/automation:centos** You can also build them yourself:
 
 * Download the desired directory from GitHub
 * Modify the *requirements\*.txt* files to select the packages you want to install

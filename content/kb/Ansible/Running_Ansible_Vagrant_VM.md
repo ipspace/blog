@@ -21,7 +21,7 @@ When you’re using VMware Fusion or Workstation as your virtualization environm
 
 ### Sample VMware Fusion Environment
 
-In the [Ansible for Networking Engineers](https://www.ipspace.net/Ansible_for_Networking_Engineers) webinar I demonstrated scripts that work on Cisco IOS, Nexus OS and Junos. Cisco IOS and Nexus OS were running in a VIRL VM, Ansible and Junos vSRX were running in Vagrant-controlled VMs. The [Vagrantfile I used](https://github.com/ipspace/NetOpsWorkshop/blob/master/install/Vagrantfile-SRX) is in my [Network Automation Workshop](https://github.com/ipspace/NetOpsWorkshop) GitHub repository.
+In the [Ansible for Networking Engineers](https://www.ipspace.net/Ansible_for_Networking_Engineers) webinar I demonstrated scripts that work on Cisco IOS, Nexus OS and Junos. Cisco IOS and Nexus OS were running in a VIRL VM, Ansible and Junos vSRX were running in Vagrant-controlled VMs. The Vagrantfile I used was in my [Network Automation Workshop](https://github.com/ipspace/NetOpsWorkshop) GitHub repository.
 
 **vagrant ssh-config** shows both Vagrant-controlled VMs connected to **vmnet** network (IP prefix 192.168.178.0/24 on my laptop) and reachable on port 22:
 

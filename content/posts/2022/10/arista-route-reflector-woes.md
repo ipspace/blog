@@ -23,7 +23,7 @@ One might argue that these parameters belong to the address family configuration
 
 As I [described in April 2022](/2022/04/eos-route-reflector-next-hop-self/), Arista EOS takes **next-hop-self** a bit too literally. That option also changes the next hops on reflected routes. No problem; one can also use the **bgp route-reflector preserve-attributes** command to fix it. The "only" remaining problem is that this command does not work on all address families, and there's no way to fix that.
 
-Here are the relevant parts of the global BGP configuration *netlab* created when I started testing the [leaf-and-spine EVPN topology](https://github.com/ipspace/netlab/blob/dev/tests/integration/evpn/vxlan-bridging-leaf-spine.yml) with Arista EOS:
+Here are the relevant parts of the global BGP configuration *netlab* created when I started testing the [leaf-and-spine EVPN topology](https://github.com/ipspace/netlab/blob/release_1.8.2/tests/integration/evpn/vxlan-bridging-leaf-spine.yml) with Arista EOS:
 
 {{<figure src="/2022/10/vxlan-evpn-eos-topology.png" caption="BGP session topology">}}
 
@@ -72,7 +72,7 @@ It looks like EVPN BGP AF processing ignores the **bgp route-reflector preserve-
 
 Interestingly, you can configure **neighbor next-hop-unchanged**  within the EVPN address family. Still, it only applies to EBGP neighbors (you need that when you believe in building EBGP-only data centers). It does not affect the **neighbor next-hop-self** global setting.
 
-OK, so I gave up and removed all the **neighbor next-hop-self** commands from the global configuration. All of a sudden, EVPN worked like a charm, but of course, the [test IBGP+EBGP topology](https://github.com/ipspace/netlab/blob/dev/tests/integration/bgp/ibgp-ebgp.yml) wouldn't work because the next hops of some routes (EBGP neighbors) wouldn't be reachable.
+OK, so I gave up and removed all the **neighbor next-hop-self** commands from the global configuration. All of a sudden, EVPN worked like a charm, but of course, the [test IBGP+EBGP topology](https://github.com/ipspace/netlab/blob/dev/tests/integration/bgp/02-ibgp-ebgp-session.yml) wouldn't work because the next hops of some routes (EBGP neighbors) wouldn't be reachable.
 
 In the end, I was forced to use the BGP equivalent of the Swiss Army knife: a route map that sets the next hop ([netlab commit](https://github.com/ipspace/netlab/commit/be1c546aeb029960f231f3382ccf0768c918656a)), resulting in the following configuration:
 
