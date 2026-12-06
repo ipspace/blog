@@ -32,7 +32,7 @@ The flooding across the physical layer-2 network is also reduced to a minimum. U
 
 Project Calico uses a single microsegmented network, resulting in the [obvious drawbacks of microsegmentation](/2015/06/do-we-still-need-subnets-in-virtualized/):
 
--   **Single forwarding domain**, which makes [service insertion](/2014/02/service-insertion-with-openflow/) way harder to implement than multiple forwarding domains. You could (in theory) use *iptables* on Linux hosts to implement service insertion with PBR, but I'm positive I don't want to see the results or be involved in a troubleshooting session;
+-   **Single forwarding domain**, which makes service insertion way harder to implement than multiple forwarding domains. You could (in theory) use *iptables* on Linux hosts to implement service insertion with PBR, but I'm positive I don't want to see the results or be involved in a troubleshooting session;
 -   **Provider-coordinated IP addresses**. When multiple tenants share the same IP address space, someone has to coordinate the addresses, which means that you cannot simply migrate your existing workload into such a cloud (unless you're running new-age applications that rely exclusively on DNS and mechanisms like service registration and discovery);
 -   **No overlapping IP addresses**. The creators of Project Calico recognized the problem and [proposed a "solution" using 464XLAT](http://docs.projectcalico.org/en/latest/overlap-ips.html) (emulating end-to-end IPv4 with a sequence of NAT46 and NAT64). I definitely wouldn't want to be anywhere nearby a cloud that uses this approach (see also RFC 1925, section 2.3);
 
