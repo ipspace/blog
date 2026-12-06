@@ -26,11 +26,11 @@ Each time a single remote office becomes unreachable, the central site router st
 
 As the remote offices have no connectivity apart from their upstream link, these queries are obviously a waste of bandwidth and processing power. Even worse, in larger networks they might cause a Stuck-in-Active (SIA) event, potentially bringing down an EIGRP adjacency between core routers, thus resulting in a massive network blackout (SIA events are a major cause of network outages in poorly designed EIGRP networks).
 
-{{<note info>}}You can get an in-depth description of the DUAL process and its scalability limitations in the [EIGRP Network Design Solutions](http://www.amazon.com/EIGRP-Network-Design-Solutions-Definitive/dp/1578701651) book. The book is out-of-print for years, but you can still [read it on-line with a Safari subscription](http://safari.ciscopress.com/1578701651).{{</note>}}
+{{<note info>}}You can get an in-depth description of the DUAL process and its scalability limitations in the [EIGRP Network Design Solutions](http://www.amazon.com/EIGRP-Network-Design-Solutions-Definitive/dp/1578701651) book, which has been out of print for years, but you might still be able to get an online version.{{</note>}}
 
 The EIGRP stub router functionality, introduced in IOS release 12.0(7)T, gives you exactly what its name implies – the ability to declare a remote office router as a stub router (a router with no further connectivity):
 
-* A stub router is a non-transit router: will not advertise routes received from an EIGRP neighbor to another EIGRP neighbor.
+* A stub router is a non-transit router: it will not advertise routes received from an EIGRP neighbor to another EIGRP neighbor.
 * Other EIGRP routers will not query stub routers during the DUAL process
 
 You configure a stub router with the **eigrp stub \[ connected | static | redistributed | summary | receive-only \]** router configuration command. Apart from the **receive-only** option, which prevents the stub router from announcing any routes (not really useful), the other keywords define which routes inserted into the EIGRP routing process from other sources the router should announce to its neighbors.

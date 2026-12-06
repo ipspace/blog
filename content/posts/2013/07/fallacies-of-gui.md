@@ -17,7 +17,7 @@ tags:
 title: Fallacies of GUI
 url: /2013/07/fallacies-of-gui/
 ---
-I love [Greg Ferro's characterization of CLI](http://etherealmind.com/thoughts-on-choosing-node-js-for-automation/):
+I love [Greg Ferro's characterization of CLI](https://web.archive.org/web/20130601154955/http://etherealmind.com/thoughts-on-choosing-node-js-for-automation/) (archived):
 
 > We need to realise that the CLI is a "power tools" for specialist tradespeople and not a "knife and fork" for everyday use.
 

@@ -25,7 +25,7 @@ Let's assume someone is actually brave enough to deploy a network using the desi
 
 {{<figure src="/2011/09/s320-IRF_DC_Stupid.png" caption="Stretched IRF fabric design">}}
 
-The [IRF documentation for the A7500 switches](http://bizsupport1.austin.hp.com/bc/docs/support/SupportManual/c02985993/c02985993.pdf) ([published in August 2011](http://h20000.www2.hp.com/bizsupport/TechSupport/DocumentIndex.jsp?contentType=SupportManual&lang=en&cc=us&docIndexId=64179&taskId=101&prodTypeId=12883&prodSeriesId=4177519))[^NLOL] contains the following facts about IRF partitions (split IRF fabric) and Multi-Active Detection (MAD) collisions (more commonly known as *split brain* problems):
+The [IRF documentation for the A7500 switches](https://web.archive.org/web/20111129130943/http://bizsupport1.austin.hp.com/bc/docs/support/SupportManual/c02985993/c02985993.pdf) (archived) (published in August 2011)[^NLOL] contains the following facts about IRF partitions (split IRF fabric) and Multi-Active Detection (MAD) collisions (more commonly known as *split brain* problems):
 
 [^NLOL]: HP managed to break all links to their product documentation links I had in this blog post. I have better things to do than chasing them across Internet Archive; I left the links intact in case you want to do that.
 

@@ -47,7 +47,7 @@ The only mechanisms we can use today to meet all these requirements are:
 You might also want to keep in mind that:
 
 -   Stretched layer-2 domains are [not the best idea ever invented](/2011/06/stretched-clusters-almost-as-good-as/) (server/OS engineers that understand networking [usually agree with that](/2012/03/stretched-layer-2-subnets-server/)).
--   Layer-2 subnet with [BUM](http://etherealmind.com/network-dictionary-bum/) flooding represents a [single failure domain](/2012/05/layer-2-network-is-single-failure/) and a [scalability roadblock](/2012/05/transparent-bridging-aka-l2-switching/).
+-   Layer-2 subnet with [BUM](https://web.archive.org/web/20130116040128/http://etherealmind.com/network-dictionary-bum/) (archived) flooding represents a [single failure domain](/2012/05/layer-2-network-is-single-failure/) and a [scalability roadblock](/2012/05/transparent-bridging-aka-l2-switching/).
 
 **Corollary:** Keep the hot VM mobility domain small.
 

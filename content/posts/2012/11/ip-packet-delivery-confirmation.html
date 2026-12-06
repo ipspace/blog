@@ -6,7 +6,7 @@ tags: [ Internet,IP routing ]
 ---
 
 <p>Thomas wanted to check whether the IP traffic is actually delivered to a remote site and sent me the following question:</p>
-<blockquote class="cite">I would like to know whether the packets I sent from site A to site B have been received. I don't want to create test traffic using <strong>ip sla</strong>, I would like to know that the production traffic has been delivered. I could use ACL counters but I'm running a full mesh of tens of sites. <a href="http://www.ipanematech.com/">Ipanema</a> does this very well, but I'm surprised that this doesn’t exist on Cisco IOS.</blockquote>
+<blockquote class="cite">I would like to know whether the packets I sent from site A to site B have been received. I don't want to create test traffic using <strong>ip sla</strong>, I would like to know that the production traffic has been delivered. I could use ACL counters but I'm running a full mesh of tens of sites. Ipanema does this very well, but I'm surprised that this doesn’t exist on Cisco IOS.</blockquote>
 <p>Short answer: that’s not how Internet works.<!--more--></p>
 <p>One of the fundamental architectural principles of Internet is <em>smart hosts with simple core</em>. As stated in <a href="http://tools.ietf.org/html/rfc1958">RFC 1958</a> (section 2.3): </p>
 <blockquote class="cite">[...] any network, however carefully designed, will be subject to failures of transmission at some statistically determined rate. The best way to cope with this is to accept it, and give responsibility for the integrity of communication to the end systems.</blockquote>

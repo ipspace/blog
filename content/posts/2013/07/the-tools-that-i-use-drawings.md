@@ -13,7 +13,7 @@ Continuing from the previous [*Tools That I Use*](/2013/06/the-tools-that-i-use-
 
 SketchBook Pro is an overkill for low-resolution blog post drawings … and it forces me to sit down with my computer, so I prefer to draw all other diagrams on an iPad. My fingers are way too clumsy and fat (supposedly rock climbing helps to make them oversized), so I’m relying on Apple Pencil to get some reasonable precision.
 
-[Paper 53](http://www.fiftythree.com) was my favorite drawing program, particularly due to its interesting brush-resembling strokes, but they stopped enhancing it years ago (or so it seems), so I switched to Procreate.
+Paper 53 was my favorite drawing program, particularly due to its interesting brush-resembling strokes, but they stopped enhancing it years ago (or so it seems), so I switched to Procreate.
 
 {{<figure src="/2013/07/s500-VARP_Spine_SomeLeaf.png" caption="Typical Paper 53 drawing">}}
 

@@ -9,7 +9,7 @@ tags:
 title: How Did We Ever Get Into This Switching Mess?
 url: /2011/02/how-did-we-ever-get-into-this-switching/
 ---
-If you're confused about the numerous meanings of a *switch*, you're not the only one. If you wonder how the whole mess started, here's the full story (from the biased perspective of a [grumpy GONER](http://etherealmind.com/network-dictionary-goners/)):
+If you're confused about the numerous meanings of a *switch*, you're not the only one. If you wonder how the whole mess started, here's the full story (from the biased perspective of a [grumpy GONER](https://web.archive.org/web/20100124055617/http://etherealmind.com/network-dictionary-goners/) (archived)):
 
 In the early 1980s, there were no bridges or routers. Hosts communicated directly with each other or used intermediate nodes (usually hosts, sometimes dedicated devices called *gateways*) to pass traffic. Networking engineers' lives would have remained simple were it not for a few overly bright engineers at DEC who decided their application ([LAT](http://en.wikipedia.org/wiki/Local_Area_Transport)) would run directly on layer 2 to make it faster.
 

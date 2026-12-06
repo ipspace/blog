@@ -17,8 +17,6 @@ Unfortunately, it's hard to get useful Lego bricks in networking land. What we u
 
 With the advent of SDN, the situation got worse -- most SDN vendors are selling you prefab solutions that [use proprietary protocols](/2015/06/software-defined-wanwell-orchestrated/) and work only if [all components run their software](/2015/06/vertically-integrated-musings/) - if anything, the networking is becoming even more monolithic than it has been before. It's like getting a Lego Death Star after Lord Business glued all the bricks together -- it looks awesome from the outside, but it's impossible to use the components to build anything else.
 
-{{<figure src="http://images.amazon.com/images/G/01/toys/detail-page/B000FTXNRI-1-lg.jpg">}}
-
 {{<note>}}Oh, do I have to mention that Death Star looks even cooler from the inside? You can never enjoy that view if you bought a glued-together version. Yeah, I know I\'m digressing ;){{</note>}}
 
 Obviously the business people paying the engineers can't understand why they should pay people playing with Lego bricks (and even send them to training to understand the next-generation bricks coming out). All they want is a great toy, and I totally support that sentiment -- if all you want to do is look at the Death Star, there's no need to get involved with the individual bricks.

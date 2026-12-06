@@ -7,7 +7,7 @@ tags: [ OpenFlow,cloud,virtualization ]
 
 <p>A few days ago I described how <a href="/2013/12/control-plane-in-openflow-networks/">most OpenFlow data center fabric solutions use out-of-band control plane</a> (separate control-plane network). Can we do something similar when running OpenFlow switch (example: Open vSwitch) in a hypervisor host?</p>
 <p><strong>TL&amp;DR answer</strong>: Sure we can. Does it make sense? It depends.<!--more--></p>
-<p class="note">Open vSwitch supports <a href="http://git.openvswitch.org/cgi-bin/gitweb.cgi?p=openvswitch;a=blob;f=DESIGN;h=4d654d01d7b140a32e5974f7d0c7a08f6b5aa800;hb=HEAD#l599">in-band control plane</a>, but that’s not the focus of this post.</p>
+<p class="note">Open vSwitch supports <a href="https://web.archive.org/web/20140113204107/http://git.openvswitch.org/cgi-bin/gitweb.cgi?p=openvswitch;a=blob;f=DESIGN;h=4d654d01d7b140a32e5974f7d0c7a08f6b5aa800;hb=HEAD#l599">in-band control plane</a> (archived), but that’s not the focus of this post.</p>
 <p>If you buy servers with a half dozen interfaces (I wouldn't), then it makes perfect sense to follow the usual design best practices published by hypervisor vendors, and allocate a pair of interfaces to user traffic, another pair to management/control plane/vMotion traffic, and a third pair to storage traffic. Problem solved.</p>
 <div class="separator"><a href="/2014/01/s1600-OVS_Multi_Interfaces.png" imageanchor="1"><img border="0" src="/2014/01/s400-OVS_Multi_Interfaces.png"/></a></div>
 <p>Buying servers with two 10GE uplinks (what I would do) definitely makes your cabling friend happy, and reduces the overall networking costs, but does result in slightly more interesting hypervisor configuration.</p>

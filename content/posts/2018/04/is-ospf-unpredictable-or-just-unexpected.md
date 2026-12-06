@@ -15,7 +15,7 @@ Here's what I understood he said around 35:17
 <!--more-->
 > The problem with the dynamic or distributed algorithms is that they quite often do unexpected things.
 
-You might think it was a Freudian slip-of-tongue, but it seems to be a persistent mantra. Recently it [became](http://etherealmind.com/networking-complex-hard/) "*a fallacy that a network will ever be reliable or predictable*."
+You might think it was a Freudian slip-of-tongue, but it seems to be a persistent mantra. Recently it [became](https://web.archive.org/web/20180421084440/http://etherealmind.com/networking-complex-hard/) (archived) "*a fallacy that a network will ever be reliable or predictable*."
 
 Well, I totally believe that routing algorithms like OSPF would surprise Greg [or myself](/2017/01/ospf-forwarding-address-yet-another/) (as I often admit during my [network automation workshops](http://www.ipspace.net/Hands-On_Network_Automation)), but that only means that with all the nerd knobs we added they became too complex for mere mortals to intuitively grasp their behavior.
 

@@ -11,7 +11,7 @@ sd-wan_tag: security
 ---
 A while ago we published a guest blog post by [Christoph Jaggi](https://www.ipspace.net/Author:Christoph_Jaggi) explaining the [high-level security challenges of most SD-WAN solutions](/2018/08/security-aspects-of-sd-wan-solutions/)... but what about the low-level details?
 
-[Sergey Gordeychik](http://www.scada.sl/) dived deep into implementation details of SD-WAN security in his 35C3 talk ([slides](https://fahrplan.events.ccc.de/congress/2018/Fahrplan/system/event_attachments/attachments/000/003/661/original/SD-WAN_-_35C3_-_publish.pdf), [video](https://www.youtube.com/watch?v=tfn2Q0sDqOY)).
+Sergey Gordeychik dived deep into implementation details of SD-WAN security in his 35C3 talk ([slides](https://fahrplan.events.ccc.de/congress/2018/Fahrplan/system/event_attachments/attachments/000/003/661/original/SD-WAN_-_35C3_-_publish.pdf), [video](https://www.youtube.com/watch?v=tfn2Q0sDqOY)).
 
 TL&DW: some of the SD-WAN boxes are as secure as \$19.99 Chinese webcam you bought on eBay.
 <!--more-->

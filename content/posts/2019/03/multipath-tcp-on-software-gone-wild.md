@@ -20,7 +20,7 @@ If you want to know even more, explore these links:
 -   [Multipath TCP IETF working group documents](https://datatracker.ietf.org/wg/mptcp/documents/)
 -   [Linux Kernel Multipath TCP Project](https://multipath-tcp.org/)
 -   [Linux MPTCP Upstreaming Wiki](https://github.com/multipath-tcp/mptcp_net-next/wiki)
--   [Mailing list](https://listes-2.sipr.ucl.ac.be/sympa/info/mptcp-dev)
+-   [Mailing list](https://web.archive.org/web/20180831155358/https://listes-2.sipr.ucl.ac.be/sympa/info/mptcp-dev) (archived)
 
 {{<jump>}}
 [Listen to the podcast](http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_100-Multipath_TCP.mp3)

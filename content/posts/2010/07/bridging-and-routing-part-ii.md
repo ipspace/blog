@@ -41,7 +41,7 @@ You can implement seamless host mobility in a routed network, but the delay is m
 
 TRILL uses a routing protocol (IS-IS); a network built with TRILL RBridges behaves like a routed network.
 
-**Impact of** **physical errors.** Most layer-3 routing protocols detect unidirectional links and wiring errors (which usually result in subnet mismatch errors). The same conditions can easily result in a forwarding loop in a bridged network, unless you use [UDLD and bridge assurance](http://www.netcordia.com/community/blogs/terrys_blog/archive/2010/01/06/what-is-bridge-assurance.aspx).
+**Impact of** **physical errors.** Most layer-3 routing protocols detect unidirectional links and wiring errors (which usually result in subnet mismatch errors). The same conditions can easily result in a forwarding loop in a bridged network, unless you use [UDLD and bridge assurance](https://web.archive.org/web/20100429162908/http://www.netcordia.com/community/blogs/terrys_blog/archive/2010/01/06/what-is-bridge-assurance.aspx) (archived).
 
 TRILL and other similar technologies no longer have this problem, as they use a routing protocol inside the network.
 
