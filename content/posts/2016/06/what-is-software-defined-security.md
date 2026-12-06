@@ -19,7 +19,7 @@ You're absolutely right, and from this perspective the Software-Defined Security
 Changing the Software-Defined terminology to something that makes sense is a lost battle, but at least we can hope to find a useful definition. The one focusing on "*managing services through* [*abstraction*](https://my.ipspace.net/bin/get?doc=14cb35a0-d02e-11e5-a2b0-005056880254) *of* *lower-lever functionality*" works reasonably well. I would also ask for:
 
 -   [Well-documented API](/2014/02/cli-or-api-wait-do-you-really-have-to/) that can be used to extract operational state from the device and change device configuration or soft state;
--   Capability to create security services on demand and [insert them in the forwarding path](/2014/02/service-insertion-with-openflow/) on as-needed basis.
+-   Capability to create security services on demand and insert them in the forwarding path on as-needed basis.
 
 > Security is a process and not a single function. The objective of the process is to have data and network security. Encryption, intrusion detection, intrusion prevention, DDoS mitigation and data loss prevention are just some of the functions that support the process. Where does Software Defined Security (SDS) fit in?
 
