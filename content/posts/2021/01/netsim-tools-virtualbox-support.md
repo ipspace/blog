@@ -29,5 +29,5 @@ Want to know more? [Documentation is online](https://netlab.tools/), and the [so
 ### Revision History
 
 2026-12-06
-: netlab no longer supports Virtualbox
+: netlab no longer supports VirtualBox
 
