@@ -23,7 +23,7 @@ There are three major decisions to be made when designing multihoming to single 
 
 ## Addressing
 
-A customer multi-homed to a single ISP could use [provider-independent (PI) addresses](http://en.wikipedia.org/wiki/Provider_Independent_Address_Space) and advertise its IP prefix to the Internet, or [provider-aggregatable (PA) addresses](http://www.ripn.net:8080/nic/ripe-docs/ripe-127.txt) assigned by its ISP.
+A customer multi-homed to a single ISP could use [provider-independent (PI) addresses](http://en.wikipedia.org/wiki/Provider_Independent_Address_Space) and advertise its IP prefix to the Internet, or [provider-aggregatable (PA) addresses](https://www.ripe.net/publications/docs/ripe-127/) assigned by its ISP.
 
 Using PA addresses helps reduce the overall size of the Internet routing tables, but it's hard to migrate to another ISP if you use them. If the customer wants to have the options of switching service providers or connecting to multiple ISPs in the future, they should go for PI addresses.
 

@@ -27,5 +27,5 @@ Last but definitely not least, ASR1K (IOS XE release 3.1S and above) or Cisco 76
 
 The only hurdle you have to overcome to start using these design is the subconscious fear of the unknown (and the complexity FUD spread around MPLS/VPN technology). My webinars might be a good starting point:
 
-* I'm describing all the designs mentioned here in the [*Data Center Interconnects*](http://www.ipSpace.net.info/DCI) webinar
+* I'm describing all the designs mentioned here in the [*Data Center Interconnects*](http://www.ipspace.net/DCI) webinar
 * In the [*Enterprise MPLS/VPN Deployment*](http://www.ipspace.net/EnterpriseMPLS) webinar you'll get exposed to typical MPLS use cases in enterprise networks, the underlying technology and high-level design and implementation guidelines. 

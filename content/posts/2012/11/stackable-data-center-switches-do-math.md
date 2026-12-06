@@ -22,7 +22,7 @@ This blog post was written in the days when the data center switching vendors lo
 
 {{<figure src="/2012/11/s400-MLAG_Leaf_Spine.png" caption="Typical layer-2 leaf-and-spine design">}}
 
-Assuming you have [typical 64-port 10GE ToR switches](http://etherealmind.com/merchant-silicon-vendor-software-rise-lost-opportunity/) and use pretty safe 3:1 oversubscription ratios, you have 48 10GE server-facing ports and 16 10GE (or 4 40GE) uplinks. If the core switch is non-blocking (please kick yourself if you bought an oversubscribed core switch in the last year or two), every server has *equidistant bandwidth* to every other server (servers connected to the same ToR switch are an obvious exception).
+Assuming you have [typical 64-port 10GE ToR switches](https://web.archive.org/web/20120115214227/http://etherealmind.com/merchant-silicon-vendor-software-rise-lost-opportunity/) (archived) and use pretty safe 3:1 oversubscription ratios, you have 48 10GE server-facing ports and 16 10GE (or 4 40GE) uplinks. If the core switch is non-blocking (please kick yourself if you bought an oversubscribed core switch in the last year or two), every server has *equidistant bandwidth* to every other server (servers connected to the same ToR switch are an obvious exception).
 
 Unless you experience some [nasty load balancing issues](http://packetpushers.net/the-scaling-limitations-of-etherchannel-or-why-11-does-not-equal-2/) where numerous elephant flows hash onto the same physical link, every server gets \~3.33 Gbps of bandwidth toward any other server.
 
@@ -38,7 +38,7 @@ The moment you merge the ToR switches into a stack (regardless of whether it's c
 
 {{<note warn>}}Remember that we're usually talking about a ring/daisy chain here -- a packet might have to traverse multiple hops across the ring to get to the destination ToR switch.{{</note>}}
 
-Now do the math. Let's assume we have four HP 5900 ToR switches in a stack, each switch with 48 server-facing 10GE ports and 4 40GE uplinks. The total uplink bandwidth is 640 Gbps (160 Gbps per switch times four ToR switches) and if half of your traffic is server-to-server traffic (it could be more, particularly if you use Ethernet for storage or backup connectivity), the total amount of server-to-server bandwidth in your network is 320 Gbps (which means you can push 640 Gbps between the servers using [marketing math](http://etherealmind.com/network-dictionary-marketing-math/)).
+Now do the math. Let's assume we have four HP 5900 ToR switches in a stack, each switch with 48 server-facing 10GE ports and 4 40GE uplinks. The total uplink bandwidth is 640 Gbps (160 Gbps per switch times four ToR switches) and if half of your traffic is server-to-server traffic (it could be more, particularly if you use Ethernet for storage or backup connectivity), the total amount of server-to-server bandwidth in your network is 320 Gbps (which means you can push 640 Gbps between the servers using [marketing math](https://web.archive.org/web/20121226054840/http://etherealmind.com/network-dictionary-marketing-math/) (archived)).
 
 Figuring out the available bandwidth between ToR switches is a bit trickier. Juniper's stacking cables work @ 128 Gbps. HP's 5900s can use up to four physical ports in an IRF link; that would be 40Gbps if you use 10GE ports and 80Gbps if you use all four 40GE ports on an HP5900 for two IRF links.
 

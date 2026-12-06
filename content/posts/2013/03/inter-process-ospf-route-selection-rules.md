@@ -22,7 +22,7 @@ While the information about OSPF cost and route type gets copied to the routing 
 
 If multiple routing protocols offer the same IP prefix (with potentially different next hops) to the IP routing table, *the entry with the lowest administrative distance* *(AD)* *always wins*, regardless of its other attributes.
 
-What happens when two entries have the same AD (for example, they're coming from two OSPF routing protocols using default AD values) is under-documented. Based on [information from a Cisco Live presentation](http://d2zmdbbm9feqrf.cloudfront.net/2010/usa/pdf/BRKARC-2350.pdf), the routing protocol that provided the currently-installed route decides what to do with the new route. It seems EIGRP yields to an EIGRP route with better metric, and OSPF prefers older (more stable) route regardless of its OSPF cost.
+What happens when two entries have the same AD (for example, they're coming from two OSPF routing protocols using default AD values) is under-documented. Based on [information from a Cisco Live presentation](https://web.archive.org/web/20160404222148/http://d2zmdbbm9feqrf.cloudfront.net/2010/usa/pdf/BRKARC-2350.pdf) (archived), the routing protocol that provided the currently-installed route decides what to do with the new route. It seems EIGRP yields to an EIGRP route with better metric, and OSPF prefers older (more stable) route regardless of its OSPF cost.
 
 You might easily reverse-engineer the behavior of your current IOS release, but there's no guarantee the behavior won't change in the future. In short -- *don't rely on whatever happens when two routing protocols have the same AD value*.
 

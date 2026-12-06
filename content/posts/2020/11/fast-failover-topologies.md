@@ -34,7 +34,7 @@ Parallel links offer link-failure protection, but not node-failure protection. T
 
 {{<note>}}*Downstream node* is a node closer to the destination. Just to confuse everyone, we call a link from an access (edge) node to a downstream core node an *uplink*.{{</note>}}
 
-In a routed network, you SHOULD run independent routing adjacencies over links connected to different nodes. Multi-chassis link aggregation (MLAG) and routing adjacencies over MLAG are monstrosities best forgotten. It's late 2020 -- you should use IP routing in your network core, and VXLAN to provide layer-2 services to [VLAN huggers](https://etherealmind.com/network-dictionary-server-hugger/).
+In a routed network, you SHOULD run independent routing adjacencies over links connected to different nodes. Multi-chassis link aggregation (MLAG) and routing adjacencies over MLAG are monstrosities best forgotten. It's late 2020 -- you should use IP routing in your network core, and VXLAN to provide layer-2 services to [VLAN huggers](https://web.archive.org/web/20201119165737/https://etherealmind.com/network-dictionary-server-hugger/) (archived).
 
 ### Loop-Free Alternates
 

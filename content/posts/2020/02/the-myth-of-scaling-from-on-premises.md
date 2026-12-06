@@ -24,7 +24,7 @@ To be honest, that statement is too harsh. You can easily scale your application
 Turning the replicated data that already reside in a public cloud into yet another swimlane is a piece of cake (assuming you also figured out infrastructure-as-code-based deployments). Add another entry to your DNS-based load balancing and you're done.
 
 {{<note info>}}
-You'll find more information on the above concepts in [Designing Active-Active and Disaster Recovery Data Centers](https://www.ipspace.net/Designing_Active-Active_and_Disaster_Recovery_Data_Centers) webinar and the fantastic [Scalability Rules](https://www.amazon.com/gp/product/013443160X/ref=as_li_tl) book.
+You'll find more information on the above concepts in [Designing Active-Active and Disaster Recovery Data Centers](https://www.ipspace.net/Designing_Active-Active_and_Disaster_Recovery_Data_Centers) webinar and the fantastic [Scalability Rules](https://www.amazon.com/gp/product/013443160X) book.
 {{</note>}}
 
 However, that's not what the enterprise-focused \$vendor evangelists have in mind. Here's a typical explanation, [courtesy of Piotr Jablonski](/2020/02/live-vmotion-into-vmware-on-aws-cloud/#c6431086606253857338):

@@ -22,7 +22,7 @@ With the advent of layer-3 leaf-and-spine data center fabrics, it became (almost
 A few more blog posts you want to read to understand what we were talking about include:
 
 -   [Introducing Redistribute Neighbor](http://cumulusnetworks.com/blog/introducing-rdnbr/) (Cumulus Networks blog)
--   [Redistribute Neighbor](https://support.cumulusnetworks.com/hc/en-us/articles/204339077-Redistribute-Neighbor) (Cumulus Networks knowledge base article)
+-   [Redistribute Neighbor](https://web.archive.org/web/20150910004817/https://support.cumulusnetworks.com/hc/en-us/articles/204339077-Redistribute-Neighbor) (archived) (Cumulus Networks knowledge base article)
 -   [Re-architecting layer-3-only networks](/2015/04/rearchitecting-l3-only-networks/)
 -   [ARP processing in layer-3-only networks](/2015/05/arp-processing-in-layer-3-only-networks/)
 -   [Reinventing CLNS with layer-3-only forwarding](/2015/05/reinventing-clns-with-l3-only-forwarding/)

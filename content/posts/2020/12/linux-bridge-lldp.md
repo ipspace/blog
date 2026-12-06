@@ -23,7 +23,7 @@ Alas, none of the routers saw any neighbors on the target interface.
 <!--more-->
 Fortunately, I wasn't the [first one experiencing this problem](https://xkcd.com/979/). It turns out Linux bridge blocks packets sent to IEEE-reserved MAC addresses (MAC addresses used by LLDP, LACP, STP, 802.1X, PBB control plane), but you can change that behavior by modifying the **group_fwd_mask** system parameter.
 
-You can find all the gory details in a [blog post by Robin Gilijamse](https://interestingtraffic.nl/2017/11/21/an-oddly-specific-post-about-group_fwd_mask/), what we need to do is to [set group_fwd_mask to 0x4000](https://the-bitmask.com/2017/08/04/fwd-lldp-frames-on-linuxbridge/). To do that we need to write the desired value into **‌/sys/class/net/*device*/bridge/group_fwd_mask**. The device name is the Linux bridge name (not *libvirt* network name) and to find it, we need to use **virsh net-info** command.
+You can find all the gory details in a [blog post by Robin Gilijamse](https://interestingtraffic.nl/2017/11/21/an-oddly-specific-post-about-group_fwd_mask/), what we need to do is to [set group_fwd_mask to 0x4000](https://web.archive.org/web/20210121195010/https://the-bitmask.com/2017/08/04/fwd-lldp-frames-on-linuxbridge/) (archived). To do that we need to write the desired value into **‌/sys/class/net/*device*/bridge/group_fwd_mask**. The device name is the Linux bridge name (not *libvirt* network name) and to find it, we need to use **virsh net-info** command.
 
 Another boring task worth automating. Here's the Bash script doing it (invoke it with *libvirt* network name).
 

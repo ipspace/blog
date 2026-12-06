@@ -54,7 +54,7 @@ As you might expect, the rest of that article fares no better than it's beginnin
 
 **Ability to deploy in minutes** -- assuming you already got physical connectivity, but then I can as easily deploy another DMVPN spoke router at that same location.
 
-**The elimination of vendor lock-in** -- ah, that's why Greg Ferro [wrote](http://etherealmind.com/concerns-about-sd-wan-standards-and-interoperability/) "*\[While standards are important\], I don't believe they are practical in the current situation around the WAN*"
+**The elimination of vendor lock-in** -- ah, that's why Greg Ferro [wrote](https://web.archive.org/web/20150712213729/http://etherealmind.com/concerns-about-sd-wan-standards-and-interoperability/) (archived) "*\[While standards are important\], I don't believe they are practical in the current situation around the WAN*"
 
 While [some lock-in is usually inevitable](/2015/01/lock-in-is-inevitable-get-used-to-it/), at the moment, [every single SD-WAN solution is a total lock-in](/2015/06/software-defined-wanwell-orchestrated/), and anyone who claims otherwise is either clueless or trying to mislead you.
 

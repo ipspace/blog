@@ -10,7 +10,7 @@ tags:
 title: 'Networking Tech Field Day #3: First Impressions'
 url: /2012/04/networking-tech-field-day-3-first/
 ---
-Last week [Stephen Foskett](http://blog.fosketts.net/about/stephen-foskett/) and [Greg Ferro](http://etherealmind.com/) brought back their merry crew of geeks (and a [network security princess](http://twitter.com/MrsYisWhy)) for the [third Networking Tech Field Day](http://techfieldday.com/2012/nfd3/). We've met some exciting new vendors (Infineta and Spirent) and a few long-time friends (Arista, Cisco, NEC and Solarwinds).
+Last week [Stephen Foskett](http://blog.fosketts.net/about/stephen-foskett/) and Greg Ferro brought back their merry crew of geeks (and a [network security princess](http://twitter.com/MrsYisWhy)) for the [third Networking Tech Field Day](http://techfieldday.com/2012/nfd3/). We've met some exciting new vendors (Infineta and Spirent) and a few long-time friends (Arista, Cisco, NEC and Solarwinds).
 
 Infineta gave us a fantastic deep-dive into deduplication math, and Spirent blew our socks off with their testing gear. As for the generic state of the networking industry, [William R. Koss](http://about.me/billtrap) nicely summarized my feelings in a [blog post published last Friday](http://siwdt.com/2012/03/31/notebook-03-13-12-datacenter-equities-and-hpc-for-wall-street/):
 <!--more-->

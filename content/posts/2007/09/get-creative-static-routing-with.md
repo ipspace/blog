@@ -13,6 +13,6 @@ The setup is summarized in this diagram:
 <!--more-->
 {{<figure src="/2007/09/StaticCatalyst.jpg" caption="Network diagram">}}
 
-My initial reaction was a polite answer explaining that the dynamic routing protocols were invented to handle scenarios like this one, but the poor guy responded that *"[his boss](http://www.dilbert.com/comics/dilbert/the_characters/index.html#boss) does not want to hear about a dynamic routing protocol."* 
+My initial reaction was a polite answer explaining that the dynamic routing protocols were invented to handle scenarios like this one, but the poor guy responded that *"his boss does not want to hear about a dynamic routing protocol."* 
 
 I\'ve got a few other ideas in the meantime (at least one of them working perfectly), but let\'s hear it from you first... what would be your solution to this problem?

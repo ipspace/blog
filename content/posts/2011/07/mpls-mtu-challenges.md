@@ -11,7 +11,7 @@ url: /2011/07/mpls-mtu-challenges/
 
 > Finished \@packetpushers Podcast show 7 with \@ioshints \... I Want to learn more about Mpls+Mtu problem
 
-You probably know I have to mention that a [great MPLS/VPN book](http://www.amazon.com/gp/product/1587050021/ref=as_li_tf_tl?ie=UTF8&tag=cisioshinandt-20&linkCode=as2&camp=217145&creative=399353&creativeASIN=1587050021) and [a fantastic webinar](http://www.ipspace.net/EntMPLS) describe numerous MPLS/VPN-related challenges and solutions (including MTU issues), but if MTU-related problems are the only thing standing between you and an awesome MPLS/VPN network, here are the details.
+You probably know I have to mention that a [great MPLS/VPN book](http://www.amazon.com/gp/product/1587050021) and [a fantastic webinar](http://www.ipspace.net/EntMPLS) describe numerous MPLS/VPN-related challenges and solutions (including MTU issues), but if MTU-related problems are the only thing standing between you and an awesome MPLS/VPN network, here are the details.
 <!--more-->
 The moment you configure **mpls ip** on an interface, several things happen in the background (assuming MPLS hasn't been configured on the router before and you haven't changed default settings):
 

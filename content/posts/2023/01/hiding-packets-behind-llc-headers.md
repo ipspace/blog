@@ -13,7 +13,7 @@ A random tweet[^DT] pointed me to [Vulnerability Note VU#855201](https://kb.cert
 
 The security researcher who found the vulnerability also [provided an excellent in-depth description](https://blog.champtar.fr/VLAN0_LLC_SNAP/) focused on the way operating systems like Linux and Windows handle LLC-encapsulated IP packets. Here's the CliffNotes version focused more on the hardware switches. Even though I tried to keep it simple, you might want to read the [History of Ethernet Encapsulation](/2022/10/ethernet-encapsulations/) before moving on.
 <!--more-->
-[^DT]: ... making fun of Deutsche Telekom responding to the vulnerability with "_We have no Switches produced by any vendors for us_". It's really hard to [top Scott Adams](https://dilbert.com/strip/2010-04-24), but DT is doing their best.
+[^DT]: ... making fun of Deutsche Telekom responding to the vulnerability with "_We have no Switches produced by any vendors for us_". It's really hard to top Scott Adams, but DT is doing their best.
 
 This is how an Ethernet frame using a VLAN tag (802.1q) or frame priority (802.1p -- VLAN field is set to zero) should look like:
 

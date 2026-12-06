@@ -36,7 +36,7 @@ BFD is perfectly positioned to solve the network path element failure detection 
 
 **What's the worst thing that could happen if I use BFD?** Aggressive BFD timers might trigger false positives due to packet loss and bring down perfectly good links.
 
-**Why would twiddling BFD timers break things?** Some platforms might implement BFD in hardware at the line rate. I'm probably not rich enough to be able to afford them (or [this car](http://auto.ferrari.com/en_US/sports-cars-models/car-range/laferrari-aperta/)).
+**Why would twiddling BFD timers break things?** Some platforms might implement BFD in hardware at the line rate. I'm probably not rich enough to be able to afford them (or [this car](https://web.archive.org/web/20171022130447/http://auto.ferrari.com/en_US/sports-cars-models/car-range/laferrari-aperta/) (archived)).
 
 Most other platforms implement BFD in software -- a major consideration on platforms that use the same general-purpose CPU for packet forwarding. If higher-priority processes use all the CPU, BFD starves and might be unable to send packets or process them fast enough.
 

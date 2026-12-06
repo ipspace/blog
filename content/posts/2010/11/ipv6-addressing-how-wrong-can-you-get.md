@@ -12,7 +12,7 @@ Mike was wondering whether his ISP is giving him what he needs to start an IPv6 
 
 {{<note>}}Believe it or not, I'm not making this up. I was as amazed as you probably are.{{</note>}}
 
-Dear Mike's ISP: where were you when the rest of the world was preparing to deploy IPv6? Did you read [*IPv6 Unicast Address Assignment Considerations*](http://tools.ietf.org/html/rfc5375) (RFC 5375) or [*IPv6 Address Allocation and Assignment Policy*](http://www.ripe.net/docs/ipv6policy.html) from RIPE or your regional registry?
+Dear Mike's ISP: where were you when the rest of the world was preparing to deploy IPv6? Did you read [*IPv6 Unicast Address Assignment Considerations*](http://tools.ietf.org/html/rfc5375) (RFC 5375) or [*IPv6 Address Allocation and Assignment Policy*](https://www.ripe.net/publications/docs/ipv6-policy/) from RIPE or your regional registry?
 <!--more-->
 Let's start with prefix lengths. RFC 5375 is very explicit (section 3):
 

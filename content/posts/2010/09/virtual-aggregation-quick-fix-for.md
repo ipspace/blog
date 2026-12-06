@@ -10,7 +10,7 @@ vagg_tag: vagg
 ---
 **Quick summary for the [differently-attentive](/2010/03/qppb-in-mpls-vpn/#comments)**: virtual aggregation solves TCAM overflow problems ([high-level description of how it works](http://searchtelecom.techtarget.com/tip/0,289483,sid103_gci1517081,00.html)).
 
-During the [Big Hot and Heavy Switches podcast](http://packetpushers.net/show-16-big-hot-heavy-part-1/), [Dan Hughes](http://blog.olorin.co.uk/) complained that the Nexus 7000 switch cannot take the full BGP table. The reason is simple: it's TCAM (FIB) has only 56.000 entries and the [BGP table has almost 350.000 routes](http://bgp.potaroo.net/).
+During the [Big Hot and Heavy Switches podcast](http://packetpushers.net/show-16-big-hot-heavy-part-1/), Dan Hughes complained that the Nexus 7000 switch cannot take the full BGP table. The reason is simple: it's TCAM (FIB) has only 56.000 entries and the [BGP table has almost 350.000 routes](http://bgp.potaroo.net/).
 
 Nexus 7000 is a Data Center switch, so the TCAM size is not really a limitation (it would usually have a default route toward the WAN core), but the same problem is experienced by Service Providers all over the world -- the TCAM/FIB size of their high-speed routers is limited.
 <!--more-->

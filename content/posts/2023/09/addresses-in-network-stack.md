@@ -20,7 +20,7 @@ To reach that service, the client's node has to establish connections with the s
 
 Everything else is optional. Do we need data-link addresses? Maybe we do, maybe we don't. There is no need for data-link addresses on a point-to-point link. Do we need network addresses? Most probably we do, unless our "network" has just two isolated nodes[^KM], in which case even the network addresses are optional.
 
-[^KM]: Fellow [GONERs](https://etherealmind.com/network-dictionary-goners/) might remember transferring files between two computers with [Kermit](https://en.wikipedia.org/wiki/Kermit_(protocol)) or [ZMODEM](https://en.wikipedia.org/wiki/ZMODEM).
+[^KM]: Fellow [GONERs](https://web.archive.org/web/20180705205214/https://etherealmind.com/network-dictionary-goners/) (archived) might remember transferring files between two computers with [Kermit](https://en.wikipedia.org/wiki/Kermit_(protocol)) or [ZMODEM](https://en.wikipedia.org/wiki/ZMODEM).
 
 Interestingly, even though we might not need data-link or network-layer addresses, we always need service identifiers[^SS]. Even if you are working on an isolated laptop with no internet connectivity and all you have is the loopback address, you still need TCP port 80 associated with a web server and TCP port 22 associated with a SSH server. 
 

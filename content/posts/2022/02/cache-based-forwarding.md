@@ -72,7 +72,7 @@ I would say that the evolution of LISP proves (A) the point of this blog post as
 
 ### More Details
 
-* *Inside Cisco IOS Software Architecture* book has an excellent overview of *process switching*, *fast switching*, *optimum switching* and *autonomous switching*. It was published in 2000 and hasn't been updated since, but you could still browse it for a few days with a trial Safari subscription.
+* *Inside Cisco IOS Software Architecture* book has an excellent overview of *process switching*, *fast switching*, *optimum switching* and *autonomous switching*. It was published in 2000 and hasn't been updated since.
 * You'll find an extensive discussion of various packet forwarding mechanisms in the [Switching, Routing and Bridging](https://my.ipspace.net/bin/list?id=Net101#SWITCH) part of _[How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work)_ webinar.
 
 [^MEM]: Limited amount of router memory is the only reason I can think of that made Cisco go down the cache-based forwarding rabbit trail. Many routers didn't have enough memory to store two or three copies of routing information from the Internet default-free zone (BGP table, IP routing table, CEF table). Henk Smit disagrees with me (see comments), but I still remember routers that would get kicked out of CEF switching due to memory shortage and subsequently blackhole all MPLS services which relied on CEF switching.

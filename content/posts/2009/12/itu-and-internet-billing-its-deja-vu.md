@@ -5,7 +5,7 @@ tags:
 title: 'ITU and Internet Billing: It’s a Déjà-Vu All Over Again'
 url: /2009/12/itu-and-internet-billing-its-deja-vu/
 ---
-My friend [Stretch](http://packetlife.net/blog/) alerted me to an [article published by BBC News](http://news.bbc.co.uk/2/hi/uk_news/politics/8417680.stm), which reports that "an EU cyber security expert" told "a House of Lords committee" (wow, that's the perfect body to deal with Internet issues) that the proposal submitted by Chinese to an ITU-T study group required "modifications to BGP" which would "threaten the stability of the entire Internet."
+My friend [Stretch](https://web.archive.org/web/20100119034341/http://packetlife.net/blog/) (archived) alerted me to an [article published by BBC News](http://news.bbc.co.uk/2/hi/uk_news/politics/8417680.stm), which reports that "an EU cyber security expert" told "a House of Lords committee" (wow, that's the perfect body to deal with Internet issues) that the proposal submitted by Chinese to an ITU-T study group required "modifications to BGP" which would "threaten the stability of the entire Internet."
 
 Regardless of whatever the original proposal has been, the information has been distorted, twisted, adapted, abstracted, and misunderstood so many times before being published that it's impossible to figure out what exactly has been going on. The [account of an eyewitness](http://seclists.org/nanog/2009/Dec/621) (sitting in the Kampala talks in September) doesn't tell much more.
 <!--more-->

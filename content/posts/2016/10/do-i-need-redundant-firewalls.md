@@ -39,7 +39,7 @@ Last but definitely not least, there's the divide-and-conquer approach. Don't pu
 
 ### Want to Know More?
 
--   You MUST read [Scalability Rules: Principles for Scaling Web Sites](https://www.amazon.com/gp/product/013443160X/ref=as_li_tl)
--   I haven't read the whole [Site Reliability Engineering: How Google Runs Production Systems](https://www.amazon.com/gp/product/149192912X/ref=as_li_tl) book yet, but even the first chapters are good.
+-   You MUST read [Scalability Rules: Principles for Scaling Web Sites](https://www.amazon.com/gp/product/013443160X)
+-   I haven't read the whole [Site Reliability Engineering: How Google Runs Production Systems](https://www.amazon.com/gp/product/149192912X) book yet, but even the first chapters are good.
 -   I've discussed networking aspects of multi-data-center designs in [Designing Active-Active and Disaster Recovery Data Centers](http://www.ipspace.net/Designing_Active-Active_and_Disaster_Recovery_Data_Centers) webinar.
 -   The same topic is also [one of the sections](http://nextgendc.ipspace.net/Public:Description) of my [Building Next-Generation Data Center](http://www.ipspace.net/Building_Next-Generation_Data_Center) online course.

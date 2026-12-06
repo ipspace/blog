@@ -25,7 +25,7 @@ While the snapshots built in Cumulus Linux 3.2 are definitely a life-saver from 
 
 ### Things got better with NCLU
 
-Dinesh Dutt sent me a kind reminder that [some of the things I mentioned got simpler with NCLU](https://cumulusnetworks.com/blog/cumulus-linux-network-command-line-utlility/) (I should have known as I introduced NCLU at the [last week\'s webinar](http://go.cumulusnetworks.com/l/32472/2017-01-04/8v3fbr), but unfortunately couldn\'t stay to watch the good stuff)
+Dinesh Dutt sent me a kind reminder that [some of the things I mentioned got simpler with NCLU](https://cumulusnetworks.com/blog/cumulus-linux-network-command-line-utlility/) (I should have known as I introduced NCLU at the [last week\'s webinar](https://web.archive.org/web/20170213095348/http://go.cumulusnetworks.com/l/32472/2017-01-04/8v3fbr) (archived), but unfortunately couldn\'t stay to watch the good stuff)
 
 > With NCLU, the story is a little different. You don\'t have to restart the box to rollback, the commit history in the btfs is presented in a much nicer way, rollback is better defined etc. Having said that, NCLU doesn\'t roll back everything, only the files it manages: /etc/network/interfaces, /etc/hosts, the ACLs and quagga.conf.
 

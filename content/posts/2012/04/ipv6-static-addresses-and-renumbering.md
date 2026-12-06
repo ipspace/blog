@@ -13,7 +13,7 @@ url: /2012/04/ipv6-static-addresses-and-renumbering/
 ---
 The proponents of [Network Prefix Translation for IPv6 (NPT66)](/2011/12/we-just-might-need-nat66/) usually claim it's required for one of the two reasons: to implement [multihoming without BGP](/2010/12/small-site-multihoming-in-ipv6-mission/) ([valid](/2009/05/lack-of-ipv6-multihoming-elephant-in/)) and to avoid renumbering inside network(s) when the ISP assigns you a new IPv6 prefix. Let's focus on the renumbering claim today.
 <!--more-->
-A lot of IPv6-focused enterprise engineers have long advised medium-to-large networks to get their own IPv6 address space. Greg Ferro [compiled a long list of good reasons](http://etherealmind.com/importance-provider-independent-ipv6-addresses/) to do that, and having your own PI space is not overly expensive anyway -- [50€ per year in RIPE region](http://www.ripe.net/lir-services/member-support/info/billing/billing-procedure-and-fee-schedule-for-lirs-2011).
+A lot of IPv6-focused enterprise engineers have long advised medium-to-large networks to get their own IPv6 address space. Greg Ferro [compiled a long list of good reasons](https://web.archive.org/web/20110202003520/http://etherealmind.com/importance-provider-independent-ipv6-addresses/) (archived) to do that, and having your own PI space is not overly expensive anyway -- [50€ per year in RIPE region](http://www.ripe.net/lir-services/member-support/info/billing/billing-procedure-and-fee-schedule-for-lirs-2011).
 
 ### Network Renumbering
 
@@ -54,7 +54,7 @@ If you're an IT geek who wants to be able to hug all his servers, that's perfect
 
 ### More Information
 
-If you've just started considering the impact of IPv6 on your network, my [*Enterprise IPv6 -- The First Steps*](https://www.ipspace.net/IPv6) webinar will get you started. [*Building Large IPv6 Service Provider Networks*](http://www.ipspace.net/Building_Large_IPv6_Service_Provider_Networks) webinar will give you numerous design guidelines that are also applicable to large enterprise networks ([IPv6 for Enterprise Networks](http://www.amazon.com/gp/product/1587142279/ref=as_li_tf_tl?ie=UTF8&tag=cisioshinandt-20&linkCode=as2&camp=1789&creative=9325&creativeASIN=1587142279) is also a pretty good book).
+If you've just started considering the impact of IPv6 on your network, my [*Enterprise IPv6 -- The First Steps*](https://www.ipspace.net/IPv6) webinar will get you started. [*Building Large IPv6 Service Provider Networks*](http://www.ipspace.net/Building_Large_IPv6_Service_Provider_Networks) webinar will give you numerous design guidelines that are also applicable to large enterprise networks ([IPv6 for Enterprise Networks](http://www.amazon.com/gp/product/1587142279) is also a pretty good book).
 
 
 

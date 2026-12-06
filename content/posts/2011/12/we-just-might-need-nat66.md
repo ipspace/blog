@@ -36,7 +36,7 @@ There are a number of other solutions we could use, but they all require changes
 
 [SCTP](http://en.wikipedia.org/wiki/Stream_Control_Transmission_Protocol) and [Shim6](http://en.wikipedia.org/wiki/Shim6) are pretty old and well-known. SCTP requires application-level changes (due to broken socket API), Shim6 requires changes in the IPv6 stack.
 
-[IPv6 multihoming without IPv6 NAT](http://ietfreport.isoc.org/idref/draft-ietf-v6ops-ipv6-multihoming-without-ipv6nat/) is one of the emerging IETF drafts that try to address the problem (you should read at least the first few sections, where they admit you need NPT66) \... but yet again requires changes to the host IPv6 stack to work properly (but only in the source IP address selection policy code).
+[IPv6 multihoming without IPv6 NAT](https://web.archive.org/web/20120203123931/http://ietfreport.isoc.org/idref/draft-ietf-v6ops-ipv6-multihoming-without-ipv6nat/) (archived) is one of the emerging IETF drafts that try to address the problem (you should read at least the first few sections, where they admit you need NPT66) \... but yet again requires changes to the host IPv6 stack to work properly (but only in the source IP address selection policy code).
 
 [LISP](http://en.wikipedia.org/wiki/Locator/Identifier_Separation_Protocol) would replace BGP-based multihoming with LISP-based multihoming (moving the customer prefixes into the LISP+ALT topology, which yet again uses BGP). This approach will probably work well once everyone deploys LISP (like: never?). In the meantime, you'll need proxy-ITR/ETR routers (6to4 relays anyone?), resulting in suboptimal traffic flows and central choke points.
 

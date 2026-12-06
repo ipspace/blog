@@ -25,7 +25,7 @@ Features covered in updated videos include:
 -   PMTUD discovery for L2VPN
 -   Stateful VPN failover on NSX Edge node failure
 
-{{<note>}}I'm positive there was a huge amount of effort behind some of these features, it's just that there's not much to say about them. Take NSX-T on VDS 7.0 as an example. I could go into the [nitty gritty details](https://nsx.techzone.vmware.com/resource/nsx-t-vds-7-guide) (which I could cynically summarize as "_too much third-party **** was borked, so we gave up_"), but from a bit further away it boils down to "_it works, use it, but only with vSphere 7_".{{</note>}}
+{{<note>}}I'm positive there was a huge amount of effort behind some of these features, it's just that there's not much to say about them. Take NSX-T on VDS 7.0 as an example. I could go into the [nitty gritty details](https://web.archive.org/web/20201203225309/https://nsx.techzone.vmware.com/resource/nsx-t-vds-7-guide) (archived) (which I could cynically summarize as "_too much third-party **** was borked, so we gave up_"), but from a bit further away it boils down to "_it works, use it, but only with vSphere 7_".{{</note>}}
 
 That left what I considered to be *major* features: VRF-Lite and EVPN, IP Multicast, Distributed IDS, and NSX-T Federation. Some of these features were a bit under-documented, so I decided to wait until after VMworld 2020 to develop the update materials. 
 
