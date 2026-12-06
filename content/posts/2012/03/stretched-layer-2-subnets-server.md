@@ -20,7 +20,7 @@ A long while ago I got a very interesting e-mail from [Dmitriy Samovskiy](http:/
 That's exactly what most networking engineers are trying to do every time they have an opportunity to get asked about sensible design options before the project is less than a week away from its completion deadline. However, quite often the need for stretched layer-2 segments comes to us in form of a "mandatory requirement" from apps/server teams.
 
 ::: separator
-![](https://web.archive.org/web/20160617001703/http://www.ancientlight.info/products/images_robes/unicorn_rainbow_fabric.jpg) (archived){width="500"}\
+![](https://web.archive.org/web/20160617001703/http://www.ancientlight.info/products/images_robes/unicorn_rainbow_fabric.jpg){width="500"} (archived)\
 [Unicorn and rainbow fabric](https://web.archive.org/web/20120209072847/http://www.ancientlight.info/products/robes-children.html) (archived) - an ideal material to use in your stretched fabric designs
 :::
 
