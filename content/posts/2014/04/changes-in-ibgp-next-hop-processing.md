@@ -6,6 +6,8 @@ tags:
 - BGP
 title: Changes in IBGP Next Hop Processing Drastically Improve BGP-based DMVPN Designs
 url: /2014/04/changes-in-ibgp-next-hop-processing/
+series: bgp_nh
+bgp_nh_tag: process
 ---
 I always [recommended EBGP-based designs for DMVPN networks](/2014/03/scaling-bgp-based-dmvpn-networks/) due to the significant complexity of running IBGP without an underlying IGP. The **neighbor next-hop-self all** feature introduced in recent Cisco IOS releases has totally changed my perspective -- it makes IBGP-over-DMVPN the best design option unless you want to [use DMVPN network as a backup for MPLS/VPN network](http://www.ipspace.net/Integrating_Internet_VPN_with_MPLS_VPN_WAN).
 <!--more-->

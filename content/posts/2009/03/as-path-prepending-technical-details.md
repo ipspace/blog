@@ -6,6 +6,7 @@ title: 'BGP AS-Path Prepending: Technical Details'
 series: bgp-essentials
 url: /2009/03/as-path-prepending-technical-details/
 Lastmod: 2020-12-07 11:12:00
+bgp-essentials_tag: policy
 ---
 I thought I knew all there is to know about the AS-path prepending before the [February 2009 incident](/2009/02/root-cause-analysis-oversized-as-paths/), which prompted me to focus on this particular Cisco IOS feature.
 

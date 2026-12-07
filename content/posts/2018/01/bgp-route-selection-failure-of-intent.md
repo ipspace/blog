@@ -8,6 +8,8 @@ tags:
 title: 'BGP Route Selection: a Failure of Intent-Based Networking'
 url: /2018/01/bgp-route-selection-failure-of-intent/
 intent-based-networking_tag: drawback
+series: bgp-essentials
+bgp-essentials_tag: attr
 ---
 It's interesting how the same pundits who loudly complain about the complexities of BGP (and how it will be dead any time soon and replaced by an SDN miracle) also praise the beauties of [intent-based networking](/2017/09/intent-based-hype/)... without realizing that the hated BGP route selection process represents one of the first failures of intent-based approach to networking.
 

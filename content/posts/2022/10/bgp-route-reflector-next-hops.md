@@ -2,6 +2,8 @@
 title: "Leave BGP Next Hops Unchanged on Reflected Routes"
 date: 2022-10-27 06:38:00
 tags: [ BGP ]
+series: bgp_nh
+bgp_nh_tag: rr
 ---
 Here's the last question I'll answer from that [long list Daniel Dib posted weeks ago](https://twitter.com/danieldibswe/status/1579674196833366017) ([answer to Q1](/2022/10/ospf-external-routes/), [answer to Q2](/2022/10/ibgp-full-mesh/)).
 

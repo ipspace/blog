@@ -2,6 +2,8 @@
 title: "iBGP Local-AS Next Hop Requirements"
 date: 2025-04-08 08:08:00+0200
 tags: [ BGP ]
+series: bgp_nh
+bgp_nh_tag: process
 ---
 Did you know you could use the **neighbor local-as** BGP functionality to fake an iBGP session between different autonomous systems? I knew Cisco IOS supported that monstrosity for ages (supposedly "_to merge two ISPs that have different AS numbers_") and added the appropriate tweaks[^HNUI] into _[netlab](https://netlab.tools/)_ when I added the [BGP **local-as** support](https://github.com/ipspace/netlab/commit/0943d5fe5686adf1766fc1062313ef2ed55f50e3) in release 1.3.1. Someone couldn't resist [pushing us down that slippery slope](https://github.com/ipspace/netlab/issues/368), and we ended with IBGP local-as implemented on [18 platforms](https://netlab.tools/module/bgp/#platform-support) (almost a dozen network operating systems).
 

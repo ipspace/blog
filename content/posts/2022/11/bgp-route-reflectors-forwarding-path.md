@@ -2,6 +2,8 @@
 title: "BGP Route Reflectors in the Forwarding Path"
 date: 2022-11-10 07:31:00
 tags: [ BGP ]
+series: bgp_nh
+bgp_nh_tag: rr
 ---
 Bela Varkonyi left [two intriguing comments](/2022/10/bgp-route-reflector-next-hops/#1481) on my _[Leave BGP Next Hops Unchanged on Reflected Routes](/2022/10/bgp-route-reflector-next-hops/)_ blog post. Let's start with:
 

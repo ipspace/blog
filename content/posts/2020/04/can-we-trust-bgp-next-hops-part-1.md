@@ -8,6 +8,7 @@ tags:
 - BGP
 - IP routing
 title: Can We Trust BGP Next Hops (Part 1)?
+bgp_nh_tag: trust
 ---
 [Aldrin](https://www.linkedin.com/in/aldrin-isaac-387864/) sent me an interesting question as a comment to one of my [EVPN blog posts](/2020/02/the-evpnbgp-saga-continues/):
 

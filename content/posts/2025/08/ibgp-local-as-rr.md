@@ -2,6 +2,8 @@
 title: "iBGP Local-AS Route Propagation"
 date: 2025-08-29 07:52:00+0200
 tags: [ BGP ]
+series: bgp_nh
+bgp_nh_tag: process
 ---
 In the [previous blog post on this topic](/2025/04/ibgp-local-as-details/), I described the iBGP local-as functionality and explained why we MUST change the BGP next hop on the routes sent over the fake iBGP session (TL&DR: because we're not running IGP across that link).
 

@@ -7,6 +7,8 @@ tags:
 - BGP
 title: Real Life BGP Route Origination and BGP Next Hop Intricacies
 url: /2014/04/real-life-bgp-route-origination-and-bgp/
+series: bgp_nh
+bgp_nh_tag: process
 ---
 During one of the [ExpertExpress engagements](http://www.ipspace.net/ExpertExpress) I helped a company implement the [BGP Everywhere](http://www.ipspace.net/Integrating_Internet_VPN_with_MPLS_VPN_WAN) concept, significantly simplifying their routing by replacing unstable route redistribution between BGP and IGP with a single BGP domain running across MPLS/VPN and [DMVPN](http://www.ipspace.net/DMVPN_trilogy) networks.
 
