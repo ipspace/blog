@@ -10,7 +10,7 @@
 **{{ .Key }}**
 
 {{      range .Pages -}}
-* [{{ or .Params.series_title .Title }}]({{ partial "markdown/url.txt" . }})
+* [{{ or .Params.series_title .Title }}]({{ partial "markdown/url.code" . }})
 {{-       if and $showseries .Params.series }} - {{ .Params.series }}{{ end }}
 {{      end -}}
 {{-   end -}}

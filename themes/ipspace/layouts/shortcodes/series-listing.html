@@ -2,7 +2,7 @@
 {{ $term = replace $term " " "-" }}
 {{ $show_weight := .Get "showweight" }}
 {{ $show_tag    := .Get "showtag" }}
-{{ $pages := partial "series-listing-pages.txt" . }}
+{{ $pages := partial "series-listing-pages.code" . }}
 {{ if (.Get "title") }}
 {{   if (len $pages) }}
 {{     if (.Get "tag") }}
