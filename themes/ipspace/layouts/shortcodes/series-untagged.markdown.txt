@@ -1,11 +1,11 @@
-{{- $term := replace .Page.Data.Term " " "-" -}}
 {{- $format := or (.Get "format") "2006-01" -}}
-{{- $pages := where .Page.Pages (printf "Params.%s_tag" $term) "eq" nil -}}
-{{- if .Get "noseries" }}{{ $pages = where $pages "Params.series" "eq" nil }}{{ end -}}
+{{- $pages := partial "series-untagged-pages.code" . -}}
 {{- $showseries := .Get "showseries" -}}
 {{- if len $pages }}
+{{-   if not (.Get "notitle") }}
 
 ### {{ or (.Get "title") "Other Blog Posts in This Category" }}
+{{-   end }}
 {{    range $pages.GroupByDate $format }}
 **{{ .Key }}**
 

@@ -1,0 +1,13 @@
+{{- /*
+  Returns the pages selected by the series-untagged shortcode: pages of the
+  current taxonomy term without the '<term>_tag' front matter field.
+  Context: shortcode. Shared by series-untagged.html and series-untagged.markdown.txt
+
+  * noseries: skip pages that belong to a series
+*/ -}}
+{{- $term := replace .Page.Data.Term " " "-" -}}
+{{- $pages := where .Page.Pages (printf "Params.%s_tag" $term) "eq" nil -}}
+{{- if .Get "noseries" -}}
+{{-   $pages = where $pages "Params.series" "eq" nil -}}
+{{- end -}}
+{{- return $pages -}}
