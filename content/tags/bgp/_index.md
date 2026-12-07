@@ -15,4 +15,4 @@ I wrote hundreds of blog posts on BGP. You might want to start with these topics
 
 Other blog posts I wrote include:
 
-{{<series-untagged year="sure" format="2006" notitle="yes">}}
+{{<series-untagged year="sure" format="2006" notitle="yes" no_related="yes">}}

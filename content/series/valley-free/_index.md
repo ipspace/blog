@@ -2,5 +2,5 @@
 title: Valley-Free Routing
 description: "Valley-free routing explained, and its implications in data center fabrics."
 sidebar_box: rb
-tags: [ bgp ]
+tags: [ BGP ]
 ---

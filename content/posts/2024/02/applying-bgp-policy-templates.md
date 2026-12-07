@@ -2,6 +2,8 @@
 title: "Applying BGP Policy Templates"
 date: 2024-02-20 07:25:00+0100
 tags: [ BGP ]
+series: bgp-essentials
+bgp-essentials_tag: config
 ---
 I got this question after publishing the [BGP Session Templates](/2024/02/bgp-labs-session-templates/) lab exercise:
 

@@ -3,6 +3,8 @@ title: "Next Hops of BGP Routes Reflected by Arista EOS"
 date: 2022-04-07 06:09:00
 tags: [ BGP ]
 pre_scroll: True
+series: bgp_nh
+bgp_nh_tag: quirks
 ---
 Imagine a suboptimal design in which: 
 

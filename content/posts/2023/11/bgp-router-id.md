@@ -2,6 +2,8 @@
 title: "Why Do We Need BGP Identifiers?"
 date: 2023-11-22 07:29:00
 tags: [ BGP ]
+series: bgp-essentials
+bgp-essentials_tag: attr
 ---
 A friend of mine sent me an interesting question along these lines:
 

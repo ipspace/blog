@@ -3,6 +3,8 @@ title: "FRRouting Claims IBGP Loopbacks Are Inaccessible"
 date: 2024-03-27 08:10:00+0100
 tags: [ BGP ]
 pre_scroll: True
+series: bgp_nh
+bgp_nh_tag: quirks
 ---
 Last week, I explained the differences between FRRouting and more traditional networking operating systems in scenarios where [OSPF and IBGP advertise the same prefix](/2024/03/frr-rib-fib/):
 

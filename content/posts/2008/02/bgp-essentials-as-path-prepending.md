@@ -4,6 +4,8 @@ tags:
 - BGP
 title: 'BGP Essentials: AS-path Prepending'
 url: /2008/02/bgp-essentials-as-path-prepending/
+series: bgp-essentials
+bgp-essentials_tag: policy
 ---
 Enterprise networks primarily use BGP with their Internet Service Providers if they want to be multi-homed (connected to more than one ISP). A very common requirement in a multi-homed design is the primary/backup setup where the lower speed (or sometimes lower quality) link should only be used when the primary link fails.
 

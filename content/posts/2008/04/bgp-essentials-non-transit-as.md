@@ -4,6 +4,8 @@ tags:
 - BGP
 title: 'BGP Essentials: Non-transit AS'
 url: /2008/04/bgp-essentials-non-transit-as/
+series: bgp-essentials
+bgp-essentials_tag: policy
 ---
 One of the first things you have to do when configuring BGP with your ISP is to ensure you won't become a transit AS. Decent ISPs filter out things that don't belong to you from your updates, but not everyone cares ([including some really big names](/2019/07/rant-some-internet-service-providers/)), and so small organizations manage to bring down large parts of the Internet just with a few fat fingers.
 
