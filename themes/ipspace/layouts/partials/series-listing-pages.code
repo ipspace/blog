@@ -1,11 +1,45 @@
 {{- /*
   Returns the pages selected by the series-listing shortcode parameters.
-  Context: shortcode. Shared by series-listing.html and series-listing.markdown
+  Context: shortcode. Shared by series-listing.html and series-listing.markdown.txt
+
+  Source pages:
+  * source_tag: pages tagged with the specified tag
+  * source_series: pages belonging to the specified series ('series' front
+    matter field can be a string or a list)
+  * Otherwise: pages belonging to the current taxonomy term (tag or series page)
+
+  * include_all: select pages by matching their front matter across all site
+    pages instead of using Hugo taxonomy membership
+  * section_only: select only pages that are not in one of the sections listed
+    in site.Params.regular_sections (matched on .Section, not on .Kind)
+
+  Filters and ordering: tag, notag, bytitle, reverse, weight
 */ -}}
-{{- $term := replace (or (.Get "series") .Page.Data.Term) " " "-" -}}
+{{- $term := partial "series-listing-term.code" . -}}
+{{- if and (.Get "source_tag") (.Get "source_series") -}}
+{{-   errorf "%s: series-listing accepts either source_tag or source_series, not both" .Position -}}
+{{- end -}}
+{{- $plural := .Page.Data.Plural -}}
+{{- $value := .Page.Data.Term -}}
+{{- with .Get "source_tag" }}{{ $plural = "tags" }}{{ $value = . }}{{ end -}}
+{{- with .Get "source_series" }}{{ $plural = "series" }}{{ $value = . }}{{ end -}}
+{{- $termPage := site.GetPage (printf "/%s/%s" $plural (urlize $value)) -}}
+{{- with $termPage }}{{ $value = .Data.Term }}{{ end -}}   {{- /* use the front matter spelling of the term */}}
 {{- $pages := .Page.Pages -}}
-{{- if .Get "site_tag" -}}
-{{-   $pages = where site.Pages ".Params.tags" "intersect" (slice .Page.Title) -}}
+{{- if .Get "include_all" -}}
+{{-   $key := printf "Params.%s" $plural -}}
+{{-   $pages = where site.Pages $key "intersect" (slice $value) -}}   {{- /* front matter value is a list */}}
+{{-   with where site.Pages $key $value -}}                          {{- /* front matter value is a string */}}
+{{-     $pages = ($pages | union .).ByWeight -}}
+{{-   end -}}
+{{- else if or (.Get "source_tag") (.Get "source_series") -}}
+{{-   $pages = first 0 site.Pages -}}   {{- /* empty page collection if the term doesn't exist */}}
+{{-   with $termPage -}}
+{{-     $pages = .Pages -}}
+{{-   end -}}
+{{- end -}}
+{{- if .Get "section_only" -}}
+{{-   $pages = where $pages "Section" "not in" site.Params.regular_sections -}}
 {{- end -}}
 {{- if .Get "tag" -}}
 {{-   $pages = where $pages (printf "Params.%s_tag" $term) (.Get "tag") -}}

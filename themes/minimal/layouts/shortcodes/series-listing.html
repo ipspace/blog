@@ -2,7 +2,7 @@
 {{ $show_weight := .Get "showweight" }}
 {{ $show_tag    := .Get "showtag" }}
 {{ $title := .Page.Title }}
-{{ if (.Get "site_tag") }}
+{{ if (.Get "include_all") }}
 {{   .Page.Scratch.Set "pages" (where .Site.Pages ".Params.tags" "intersect" (slice $title)) }}
 {{ else }}
 {{   .Page.Scratch.Set "pages" .Page.Pages }}

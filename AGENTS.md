@@ -96,7 +96,7 @@ Pages written in Markdown get a Markdown copy at `<page URL>index.md.txt` (custo
 * `themes/ipspace/layouts/partials/markdown/enabled.code` decides which pages get a Markdown copy: Markdown posts, KB, pages and EIGRP pages, KB sections, and tag/series pages. Legacy HTML posts, archive stubs, and pages whose `url:` names a file (like `/p/foo.html`) are skipped -- the Markdown templates render nothing and Hugo doesn't write an empty file.
 * Page templates: `themes/ipspace/layouts/_default/{single,list}.markdown.txt`; front matter, title, and body come from `themes/ipspace/layouts/partials/markdown/page.code` and `body.code`.
 * Every shortcode used in content needs a Markdown variant (`<name>.markdown.txt`) next to the HTML one (in `themes/ipspace/layouts/shortcodes/` or `layouts/shortcodes/`); without it, the HTML output is embedded in the Markdown copy. When you add or change a shortcode, update both.
-* `series-listing.html` and `series-listing.markdown.txt` share the page selection logic in `themes/ipspace/layouts/partials/series-listing-pages.code`.
+* `series-listing.html` and `series-listing.markdown.txt` share the page selection logic in `themes/ipspace/layouts/partials/series-listing-pages.code` (parameters are documented there) and `series-listing-term.code`.
 * Partials used by the Markdown templates must *return* strings instead of rendering output (and use the `.code` extension, see *Agent guidelines*). Hugo may HTML-escape rendered partial output, and string functions like `replace` or `truncate` escape `template.HTML` values.
 
 ## Publishing workflow (author-only)

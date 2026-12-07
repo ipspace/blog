@@ -1,5 +1,4 @@
-{{ $term := or (.Get "series") .Page.Data.Term }}
-{{ $term = replace $term " " "-" }}
+{{ $term := partial "series-listing-term.code" . }}
 {{ $show_weight := .Get "showweight" }}
 {{ $show_tag    := .Get "showtag" }}
 {{ $pages := partial "series-listing-pages.code" . }}

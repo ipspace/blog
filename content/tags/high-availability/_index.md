@@ -35,7 +35,7 @@ I wrote {{<page-count round="10">}} blog posts on these topics. It would be impo
 
 One of the prerequisites for highly available services is also redundant networking infrastructure:
 
-{{<series-listing tag="infra" year="yes" site_tag="true" weight="yeah">}}
+{{<series-listing tag="infra" year="yes" include_all="true" weight="yeah">}}
 
 Regardless of your approach, the only sustainable way to get highly available services is the correct design of the application stack. For more details, watch the [Designing Active-Active and Disaster Recovery Data Centers](https://www.ipspace.net/Designing_Active-Active_and_Disaster_Recovery_Data_Centers) webinar; I also wrote a few blog posts on the topic:
 
