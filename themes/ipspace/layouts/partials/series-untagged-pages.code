@@ -3,13 +3,20 @@
   current taxonomy term without the '<term>_tag' front matter field.
   Context: shortcode. Shared by series-untagged.html and series-untagged.markdown.txt
 
+  By default, the list contains only pages from the sections listed in
+  site.Params.regular_sections (blog posts, KB articles...)
+
+  * include_all: list pages from all sections (including series landing pages)
   * noseries: skip pages that belong to a series
   * no_related: skip pages that belong to a series whose landing page itself
     belongs to the current term (for example, a series tagged with the
-    current tag). The series landing page is still listed
+    current tag). The series landing page is still listed with include_all
 */ -}}
 {{- $term := replace .Page.Data.Term " " "-" -}}
 {{- $pages := where .Page.Pages (printf "Params.%s_tag" $term) "eq" nil -}}
+{{- if not (.Get "include_all") -}}
+{{-   $pages = where $pages "Section" "in" site.Params.regular_sections -}}
+{{- end -}}
 {{- if .Get "noseries" -}}
 {{-   $pages = where $pages "Params.series" "eq" nil -}}
 {{- else if .Get "no_related" -}}
