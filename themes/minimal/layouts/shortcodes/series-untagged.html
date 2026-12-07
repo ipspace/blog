@@ -1,15 +1,12 @@
-{{ $term := .Page.Data.Term }}
 {{ $showseries := .Get "showseries" }}
 {{ $format := or (.Get "format") "2006-01" }}
-{{ .Page.Scratch.Set "pages" (where .Page.Pages (printf "Params.%s_tag" $term) "eq" nil) }}
-{{ if (.Page.Scratch.Get "pages")|len }}
-{{   if (.Get "title") }}
-<h3>{{ .Get "title" }}</h3>
-{{   else }}
-<h3>Other Blog Posts in This Category</h3>
+{{ $pages := partial "series-untagged-pages.code" . }}
+{{ if len $pages }}
+{{   if not (.Get "notitle") }}
+<h3>{{ or (.Get "title") "Other Blog Posts in This Category" }}</h3>
 {{   end }}
 <dl>
-{{   range (.Page.Scratch.Get "pages").GroupByDate $format }}
+{{   range $pages.GroupByDate $format }}
 <dt>{{ .Key }}</dt>
 <dd>
   <ul>
@@ -24,4 +21,5 @@
   </ul>
 </dd>
 {{   end }}
+</dl>
 {{ end }}
