@@ -4,6 +4,7 @@ description: "Active/standby and active/active server clusters: when they work, 
 layout: custom
 minimal_sidebar: true
 sidebar_box: HA
+tags: [ bgp ]
 ---
 Clusters of servers offering the same service in active/standby or active/active setup are a common high availability solution. They work very well as long as:
 

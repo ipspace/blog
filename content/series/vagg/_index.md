@@ -3,6 +3,8 @@ title: Optimizing the Size of the BGP Table
 description: "Redundant Internet connectivity without the full BGP table: accept a subset of BGP routes and generate default routes the right way."
 sidebar_box: rb
 layout: custom
+tags: [ bgp ]
+series_weight: 200
 ---
 If you want to implement redundant Internet connectivity with multiple upstream Internet Service Providers, you don't have to accept the entire global (Default-Free) BGP table. You could select a subset of (locally important) BGP routes and use default routes to reach the rest of the Internet.
 
