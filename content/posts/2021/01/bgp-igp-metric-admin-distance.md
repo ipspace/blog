@@ -7,6 +7,8 @@ tags:
 - EIGRP
 - networking fundamentals
 title: IBGP, IGP Metrics, and Administrative Distances
+series: bgp_nh
+bgp_nh_tag: rr
 ---
 **TL&DR**: If you run multiple IGP protocols in your network, and add BGP on top of that, you might get the results you deserve. Even better, the results are platform-dependent.
 

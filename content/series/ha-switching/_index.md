@@ -3,7 +3,7 @@ title: High Availability Switching
 description: "High-availability switching (forwarding packets during a control plane failure): how it works and why good network design is often a better answer."
 layout: custom
 minimal_sidebar: true
-tags: [ high availability, bgp ]
+tags: [ high availability, BGP ]
 high-availability_tag: infra
 sidebar_box: HA
 ---

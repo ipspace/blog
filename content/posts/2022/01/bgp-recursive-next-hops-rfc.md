@@ -2,6 +2,8 @@
 title: "Recursive BGP Next Hops: an RFC 4271 Quirk"
 date: 2022-01-05 07:41:00
 tags: [ BGP ]
+series: bgp_nh
+bgp_nh_tag: trust
 ---
 All BGP implementations I've seen so far use *recursive next hop lookup*:
 

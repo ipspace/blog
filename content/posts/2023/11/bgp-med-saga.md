@@ -2,6 +2,8 @@
 title: "The BGP Multi-Exit Discriminator (MED) Saga"
 date: 2023-11-30 07:54:00
 tags: [ BGP ]
+series: bgp-essentials
+bgp-essentials_tag: attr
 ---
 
 [Martijn Van Overbeek](https://www.linkedin.com/in/martijnvanoverbeek-ccie38666/) left this comment on my [LinkedIn post](https://www.linkedin.com/posts/ivanpepelnjak_bgp-labs-using-multi-exit-discriminator-activity-7130543496884555776-uqIQ) announcing the [BGP MED lab](/2023/11/bgp-labs-multi-exit-discriminator/):

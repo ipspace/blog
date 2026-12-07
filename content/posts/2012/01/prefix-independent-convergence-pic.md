@@ -9,6 +9,9 @@ tags:
 - BGP
 title: 'Prefix-Independent Convergence (PIC): Fixing the FIB Bottleneck'
 url: /2012/01/prefix-independent-convergence-pic/
+series: ha-switching
+ha-switching_tag: mechanism
+ha-switching_title: Prefix-Independent Convergence (PIC)
 ---
 Did you rush to try OSPF Loop-Free Alternate on a Cisco 7200 after reading my [LFA blog post](/2012/01/loop-free-alternate-ospf-meets-eigrp/)... and disappointedly discovered that it only works on Cisco 7600? The reason is simple: while LFA does add feasible-successor-like behavior to OSPF, its primary mission is to improve RIB-to-FIB convergence time.
 <!--more-->

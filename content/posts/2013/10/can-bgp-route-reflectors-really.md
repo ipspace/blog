@@ -6,6 +6,8 @@ tags:
 - IP routing
 title: Can BGP Route Reflectors Really Generate Forwarding Loops?
 url: /2013/10/can-bgp-route-reflectors-really/
+series: bgp_nh
+bgp_nh_tag: rr
 ---
 TL&DR Summary: Yes (if you're clumsy enough).
 

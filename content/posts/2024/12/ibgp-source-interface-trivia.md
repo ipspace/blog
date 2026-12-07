@@ -2,6 +2,8 @@
 title: "IBGP Source Interface Selection Still Requires Configuration"
 date: 2024-12-10 08:32:00+0100
 tags: [ BGP ]
+series: bgp-essentials
+bgp-essentials_tag: config
 ---
 A fellow networking engineer recently remarked, "_FRRouting automatically selects the correct [IBGP] source interface even when not configured explicitly._"
 

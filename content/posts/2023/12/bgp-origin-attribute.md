@@ -2,6 +2,8 @@
 title: "The BGP Origin Attribute"
 date: 2023-12-04 07:02:00
 tags: [ BGP ]
+series: bgp-essentials
+bgp-essentials_tag: attr
 ---
 [Kristijan Taskovski](https://www.linkedin.com/in/kristijan-taskovski/) asked an interesting question related to my [BGP AS-prepending lab](https://bgplabs.net/policy/7-prepend/): 
 

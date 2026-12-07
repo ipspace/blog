@@ -2,6 +2,8 @@
 title: "Routing Table and BGP RIB on SR Linux"
 date: 2024-09-04 07:24:00+0200
 tags: [ BGP ]
+series: bgp-essentials
+bgp-essentials_tag: quirks
 ---
 Ages ago, I described how "traditional" network operating systems [used the BGP Routing Information Base (BGP RIB), the system routing table (RIB), and the forwarding table (FIB)](/2010/09/ribs-and-fibs/). Here's the TL&DR:
 

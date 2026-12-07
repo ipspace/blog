@@ -9,6 +9,7 @@ tags:
 - BGP
 title: BGP-Free Service Provider Core in Pictures
 url: /2012/01/bgp-free-service-provider-core-in/
+bgp-essentials_tag: design
 ---
 I got a follow-up question to the [*Should I use 6PE or native IPv6*](/2012/01/should-i-use-6pe-or-native-ipv6/) post: 
 

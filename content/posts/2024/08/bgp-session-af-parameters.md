@@ -2,6 +2,8 @@
 title: "BGP Session and Address Family Parameters"
 date: 2024-08-19 06:45:00+0200
 tags: [ BGP ]
+series: bgp-essentials
+bgp-essentials_tag: config
 ---
 As I was doing the [final integration tests](https://blog.ipspace.net/2024/05/netlab-integration-tests/) for [netlab release 1.9.0](https://netlab.tools/release/1.9/#release-1-9-0), I stumbled upon a fascinating BGP configuration quirk: where do you configure the **allowas-in** parameter and why?
 
