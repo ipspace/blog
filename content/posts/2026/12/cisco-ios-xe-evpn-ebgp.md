@@ -1,6 +1,6 @@
 ---
 title: "Why Is EVPN-over-EBGP Slow to Converge on Cisco IOS/XE?"
-date: 2026-12-07 07:49:00+0100
+date: 2026-12-09 07:49:00+0100
 tags: [ EVPN ]
 evpn_tag: tshoot
 ---
