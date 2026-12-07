@@ -1,5 +1,5 @@
 {{- $pages := where .Page.Parent.Pages "Params.kb_section" "==" .Page.Params.kb_section -}}
 {{- $pages = where $pages "Params.index" "==" nil }}
 {{ range $pages -}}
-* [{{ or .Params.index_title .Params.title }}]({{ partial "markdown/url.txt" . }})
+* [{{ or .Params.index_title .Params.title }}]({{ partial "markdown/url.code" . }})
 {{ end -}}

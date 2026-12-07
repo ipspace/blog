@@ -2,7 +2,7 @@
 {{- with $data }}
 {{   range . -}}
 {{     with site.GetPage . -}}
-* [{{ or .Params.index_title .Params.title }}]({{ partial "markdown/url.txt" . }})
+* [{{ or .Params.index_title .Params.title }}]({{ partial "markdown/url.code" . }})
 {{     end -}}
 {{   end -}}
 {{ end -}}

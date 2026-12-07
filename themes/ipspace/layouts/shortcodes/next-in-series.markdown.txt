@@ -3,7 +3,7 @@
 {{- $next = cond (strings.HasPrefix $next "/posts") $next (print "/posts" $next) -}}
 {{- with site.GetPage $next }}
 
-**Next:** [{{ default .Title .Params.series_title }}]({{ partial "markdown/url.txt" . }})
+**Next:** [{{ default .Title .Params.series_title }}]({{ partial "markdown/url.code" . }})
 {{ else }}
 {{ $.Inner }}
 {{ end -}}

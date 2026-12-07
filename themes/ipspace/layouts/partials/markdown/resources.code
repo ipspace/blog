@@ -10,7 +10,7 @@
 {{-   if len $pg -}}
 {{-     $out = $out | append "" (printf "## %s" (index hugo.Data.sidebar_lookup . | default .)) "" -}}
 {{-     range $pg.ByTitle -}}
-{{-       $out = $out | append (printf "* [%s](%s)" (or .Params.page_title .Title) (partial "markdown/url.txt" .)) -}}
+{{-       $out = $out | append (printf "* [%s](%s)" (or .Params.page_title .Title) (partial "markdown/url.code" .)) -}}
 {{-     end -}}
 {{-   end -}}
 {{- end -}}
