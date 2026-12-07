@@ -1,30 +1,9 @@
-{{ $term := or (.Get "series") .Page.Data.Term }}
+{{ $term := partial "series-listing-term.code" . }}
 {{ $show_weight := .Get "showweight" }}
 {{ $show_tag    := .Get "showtag" }}
-{{ $title := .Page.Title }}
-{{ if (.Get "include_all") }}
-{{   .Page.Scratch.Set "pages" (where .Site.Pages ".Params.tags" "intersect" (slice $title)) }}
-{{ else }}
-{{   .Page.Scratch.Set "pages" .Page.Pages }}
-{{ end }}
-{{ if (.Get "tag") }}
-{{   .Page.Scratch.Set "pages" (where (.Page.Scratch.Get "pages") (printf "Params.%s_tag" $term) (.Get "tag")) }}
-{{ else }}
-{{   if (.Get "notag") }}
-{{     .Page.Scratch.Set "pages" (where (.Page.Scratch.Get "pages") (printf "Params.%s_tag" $term) "eq" nil) }}
-{{   end }}
-{{ end }}
-{{ if (.Get "bytitle") }}
-{{   .Page.Scratch.Set "pages" ((.Page.Scratch.Get "pages").ByTitle) }}
-{{ end }}
-{{ if not (.Get "reverse") }}
-{{   .Page.Scratch.Set "pages" ((.Page.Scratch.Get "pages").Reverse) }}
-{{ end }}
-{{ if (.Get "weight") }}
-{{   .Page.Scratch.Set "pages" (sort (.Page.Scratch.Get "pages") "Params.series_weight" "desc") }}
-{{ end }}
+{{ $pages := partial "series-listing-pages.code" . }}
 {{ if (.Get "title") }}
-{{   if (len (.Page.Scratch.Get "pages")) }}
+{{   if (len $pages) }}
 {{     if (.Get "tag") }}
 <h3 id='{{ .Get "tag" }}'>
 {{     else }}
@@ -36,7 +15,7 @@
 {{ end }}
 {{ $show_year := .Get "year" }}
 <ul>
-  {{ range (.Page.Scratch.Get "pages") }}
+  {{ range $pages }}
     <li>
       <a href="{{ .Permalink }}">{{ with .Params.series_title }}{{ . }}{{ else }}{{ .Title }}{{ end }}</a>
       {{ if $show_year }}({{ .Date.Format "2006" }}){{ end }}
