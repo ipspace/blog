@@ -4,10 +4,23 @@
   Context: shortcode. Shared by series-untagged.html and series-untagged.markdown.txt
 
   * noseries: skip pages that belong to a series
+  * no_related: skip pages that belong to a series whose landing page itself
+    belongs to the current term (for example, a series tagged with the
+    current tag). The series landing page is still listed
 */ -}}
 {{- $term := replace .Page.Data.Term " " "-" -}}
 {{- $pages := where .Page.Pages (printf "Params.%s_tag" $term) "eq" nil -}}
 {{- if .Get "noseries" -}}
 {{-   $pages = where $pages "Params.series" "eq" nil -}}
+{{- else if .Get "no_related" -}}
+{{-   $related := slice -}}
+{{-   range where .Page.Pages "Section" "series" -}}
+{{-     $related = $related | append .Data.Term -}}
+{{-   end -}}
+{{-   with $related -}}
+{{-     $skip := where $pages "Params.series" "in" . -}}                  {{- /* front matter value is a string */}}
+{{-     $skip = $skip | union (where $pages "Params.series" "intersect" .) -}}  {{- /* ... or a list */}}
+{{-     $pages = complement $skip $pages -}}
+{{-   end -}}
 {{- end -}}
 {{- return $pages -}}
