@@ -1,5 +1,5 @@
 {{- $term := replace (or (.Get "series") .Page.Data.Term) " " "-" -}}
-{{- $pages := partial "series-listing-pages.txt" . -}}
+{{- $pages := partial "series-listing-pages.code" . -}}
 {{- $show_year := .Get "year" -}}
 {{- if and (.Get "title") (len $pages) }}
 
@@ -7,7 +7,7 @@
 {{- end }}
 
 {{ range $pages -}}
-* [{{ or (index .Params (printf "%s_title" $term)) .Params.series_title .Title }}]({{ partial "markdown/url.txt" . }})
+* [{{ or (index .Params (printf "%s_title" $term)) .Params.series_title .Title }}]({{ partial "markdown/url.code" . }})
 {{- if $show_year }} ({{ .Date.Format "2006" }}){{ end }}
 {{- with .Params.author }} by {{ if .link }}[{{ .name }}]({{ .link }}){{ else }}{{ .name }}{{ end }}{{ end }}
 {{ end -}}

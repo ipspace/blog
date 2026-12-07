@@ -4,34 +4,34 @@
 {{ with site.Params.description }}> {{ . }}
 
 {{ end -}}
-Pages written in Markdown have a Markdown version at `<page URL>index.md.txt` (for example, {{ range first 1 (where (where site.RegularPages "Section" "posts") "File.Ext" "md").ByDate.Reverse }}{{ partial "markdown/url.txt" . }}{{ end }}). HTML pages advertise it with `<link rel="alternate" type="text/markdown">`. Older blog posts written in HTML have no Markdown version.
+Pages written in Markdown have a Markdown version at `<page URL>index.md.txt` (for example, {{ range first 1 (where (where site.RegularPages "Section" "posts") "File.Ext" "md").ByDate.Reverse }}{{ partial "markdown/url.code" . }}{{ end }}). HTML pages advertise it with `<link rel="alternate" type="text/markdown">`. Older blog posts written in HTML have no Markdown version.
 
 All content is copyrighted by ipSpace.net and guest blog post authors.
 {{ with site.GetPage "/series" }}
-{{-  partial "markdown/resources.txt" . }}
+{{-  partial "markdown/resources.code" . }}
 {{ end }}
 ## Articles
 
 {{ with site.GetPage "/kb" -}}
-* [{{ .Title }}]({{ partial "markdown/url.txt" . }})
+* [{{ .Title }}]({{ partial "markdown/url.code" . }})
 {{ end -}}
 {{ range (where (where site.Pages "Section" "kb") "Params.index" true).ByTitle -}}
-* [{{ or .Params.index_title .Title }}]({{ partial "markdown/url.txt" . }})
+* [{{ or .Params.index_title .Title }}]({{ partial "markdown/url.code" . }})
 {{ end }}
 ## Popular Blog Posts
 
 {{ range hugo.Data.popular -}}
 {{   $url := .url -}}
 {{   with index (where site.Pages "RelPermalink" $url) 0 -}}
-* [{{ .Title }}]({{ partial "markdown/url.txt" . }})
+* [{{ .Title }}]({{ partial "markdown/url.code" . }})
 {{   end -}}
 {{ end }}
 ## Recent Blog Posts
 
 {{ range first 30 (where site.RegularPages "Section" "posts").ByDate.Reverse -}}
-* [{{ .Title }}]({{ partial "markdown/url.txt" . }}) ({{ .Date.Format "2006-01-02" }})
+* [{{ .Title }}]({{ partial "markdown/url.code" . }}) ({{ .Date.Format "2006-01-02" }})
 {{ end }}
 ## Optional
 
 * [Atom feed]({{ "atom.xml" | absURL }})
-* [All tags]({{ with site.GetPage "/tags" }}{{ partial "markdown/url.txt" . }}{{ end }})
+* [All tags]({{ with site.GetPage "/tags" }}{{ partial "markdown/url.code" . }}{{ end }})

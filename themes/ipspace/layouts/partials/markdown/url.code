@@ -1,6 +1,6 @@
 {{- /* Returns the URL of the page's Markdown version, or the HTML permalink if there's none */ -}}
 {{- $url := .Permalink -}}
-{{- if partial "markdown/enabled.txt" . -}}
+{{- if partial "markdown/enabled.code" . -}}
 {{-   with .OutputFormats.Get "markdown" -}}
 {{-     $url = .Permalink -}}
 {{-   end -}}

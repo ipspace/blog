@@ -23,7 +23,7 @@
 {{-   $out = $out | append (printf "series: %s" (. | jsonify)) -}}
 {{- end -}}
 {{- $out = $out | append "---" "" (printf "# %s" $title) -}}
-{{- with partial "markdown/body.txt" . -}}
+{{- with partial "markdown/body.code" . -}}
 {{-   $out = $out | append "" . -}}
 {{- end -}}
 {{- return delimit $out "\n" -}}
