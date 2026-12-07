@@ -1,0 +1,9 @@
+{{- /*
+  Returns the term used in the '<term>_tag' and '<term>_title' front matter
+  fields of pages listed by the series-listing shortcode: the 'series'
+  parameter, the 'source_series' or 'source_tag' parameter, or the current
+  taxonomy term, with spaces replaced by hyphens.
+  Context: shortcode
+*/ -}}
+{{- $term := or (.Get "series") (.Get "source_series") (.Get "source_tag") .Page.Data.Term -}}
+{{- return replace $term " " "-" -}}

@@ -1,4 +1,4 @@
-{{- $term := replace (or (.Get "series") .Page.Data.Term) " " "-" -}}
+{{- $term := partial "series-listing-term.code" . -}}
 {{- $pages := partial "series-listing-pages.code" . -}}
 {{- $show_year := .Get "year" -}}
 {{- if and (.Get "title") (len $pages) }}
