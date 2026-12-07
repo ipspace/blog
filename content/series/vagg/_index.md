@@ -10,7 +10,11 @@ I described that idea in several blog posts:
 
 {{<series-listing year="sure" tag="basics">}}
 
-One of the most important details in that concept is the default route generation. You should not accept an unconditional default route advertised by your ISP; the ISP might keep advertising it even if their network is broken. For more details, read these blog posts:
+Years later (in late 2026), I did a recap of the concepts as an answer to a reader's question:
+
+{{<series-listing tag="recap">}}
+
+One of the most important details in that concept is generating the default route. You should not accept an unconditional default route advertised by your ISP; the ISP might keep advertising it even if their network is broken. For more details, read these blog posts:
 
 {{<series-listing year="sure" tag="default">}}
 
