@@ -3,6 +3,8 @@ title: "MANRS for Enterprise Customers"
 date: 2026-03-17 08:13:00+0100
 lastmod: 2026-03-26 19:36:00+0100
 tags: [ Internet, security ]
+series: bgp-security
+bgp-security_tag: rpki
 ---
 In October 2023, I was [talking](https://blog.ipspace.net/2023/11/rapid-progress-rpki-route-origin-validation/) about [Internet routing security](https://my.ipspace.net/bin/list?id=BGPSec) at the DEEP conference in Zadar, Croatia. After explaining the (obvious) challenges and the initiatives aimed at making Internet routing more secure ([MANRS](https://manrs.org/)), I made my usual recommendation: vote with your wallet. However, if you're a company in Croatia (or Slovenia, or a number of other countries), you're stuck.
 

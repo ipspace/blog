@@ -4,6 +4,8 @@ tags:
 - BGP
 title: 'Oversized AS Paths: Cisco IOS Bug Details'
 url: /2009/02/oversized-as-paths-cisco-ios-bug/
+series: bgp-security
+bgp-security_tag: incidents
 ---
 Numerous articles describing the widespread routing instabilities caused by [sloppy parser of a small router vendor](/2009/02/root-cause-analysis-oversized-as-paths/) (including posts at [BGPmon](http://bgpmon.net/blog/?p=125), [Renesys](https://web.archive.org/web/20090220101634/http://www.renesys.com/blog/2009/02/the-flap-heard-around-the-worl.shtml) (archived), [Arbor Security](https://web.archive.org/web/20090220103636/http://asert.arbornetworks.com/2009/02/ahh-the-ease-of-introducing-global-routing-instability/) (archived) and [my blog](/2009/02/protect-your-network-with-bgp-maxas/)) hinted that the unusual BGP update caused so many problems because the ISPs were using outdated Cisco IOS releases. This is definitely not the case; all classic IOS releases were affected.
 

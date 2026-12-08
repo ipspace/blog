@@ -4,9 +4,11 @@ dcbgp_tag: relevant
 pre_scroll: true
 series:
 - dcbgp
+- bgp-rr
 tags:
 - BGP
 title: Mixed Feelings about BGP Route Reflector Cluster ID
+bgp-rr_tag: basics
 ---
 Here's another BGP Route Reflector myth:
 

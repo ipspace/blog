@@ -6,6 +6,8 @@ tags: [ EVPN, design, netlab, VXLAN ]
 netlab_tag: evpn_dg
 evpn_tag: designs
 pre_scroll: True
+series: bgp-rr
+bgp-rr_tag: design
 ---
 In the [previous blog post](/2024/04/evpn-designs-vxlan-leaf-spine-fabric/) in the EVPN Designs series, we explored the simplest possible VXLAN-based fabric design: static ingress replication without any L2VPN control plane. This time, we'll add the simplest possible EVPN control plane: a full mesh of IBGP sessions between the leaf switches.
 

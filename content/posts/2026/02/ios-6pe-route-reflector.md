@@ -4,6 +4,8 @@ subtitle: Or How Ansible Did It Again
 date: 2026-02-26 08:19:00+0100
 tags: [ netlab ]
 netlab_tag: quirks
+series: bgp-rr
+bgp-rr_tag: quirks
 ---
 Imagine you want to deploy a BGP route reflector for MPLS 6PE or L3VPN service. Both services run over MPLS LSPs, use IPv4 BGP sessions, and use IPv4 next hops for BGP routes. There's absolutely no reason to need IPv6 routing on a node that handles solely the control-plane activity (it never appears as a BGP next hop anywhere), right? Cisco IOS disagrees, as I discovered when running [route reflector integration tests](https://tests.netlab.tools/_html/coverage.mpls) for _netlab_ [6PE and (MPLS) L3VPN functionality](https://netlab.tools/module/mpls/).
 

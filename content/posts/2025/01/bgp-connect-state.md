@@ -2,6 +2,8 @@
 title: "The Curious Case of the BGP Connect State"
 date: 2025-01-30 07:55:00+0100
 tags: [ BGP ]
+series: bgp-security
+bgp-security_tag: quirks
 ---
 I got this question from Paul:
 

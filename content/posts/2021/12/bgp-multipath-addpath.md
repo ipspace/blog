@@ -4,10 +4,12 @@ dcbgp_tag: interesting
 netlab_tag: use
 series:
 - dcbgp
+- bgp-rr
 tags:
 - BGP
 - netlab
 title: Optimal BGP Path Selection with BGP Additional Paths
+bgp-rr_tag: paths
 ---
 A month ago I explained how [using a BGP route reflector in a large-enough non-symmetrical network could result in suboptimal routing](/2021/11/bgp-multipath-netsim-tools/) (or loss of path diversity or multipathing). I also promised to explain how *Advertisement of Multiple Paths in BGP*  functionality[^AP] solves that problem. Here we go...
 

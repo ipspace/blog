@@ -2,8 +2,9 @@
 title: "Why Do We Need IBGP Full Mesh?"
 date: 2022-10-19 07:45:00
 tags: [ BGP ]
-series: bgp-essentials
+series: [ bgp-essentials, bgp-rr ]
 bgp-essentials_tag: ibgp
+bgp-rr_tag: basics
 ---
 Here's another question from the [excellent list posted by Daniel Dib on Twitter](https://twitter.com/danieldibswe/status/1579674196833366017):
 

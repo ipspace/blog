@@ -4,6 +4,8 @@ tags:
 - BGP
 title: 'Root Cause Analysis: Oversized AS Paths'
 url: /2009/02/root-cause-analysis-oversized-as-paths/
+series: bgp-security
+bgp-security_tag: incidents
 ---
 The "BGP experiment" a small European ISP performed in February 2009 has generated quite a splash: [Cisco has discovered a new BGP bug](http://mailman.nanog.org/pipermail/nanog/2009-February/008195.html) that can be triggered only if you have a long enough AS-path and do outbound AS-path prepending (and a few of us learned more BGP intricacies we never wanted to know), lots of people have (hopefully) discovered the [importance of the **bgp maxas-limit** configuration command](/2009/02/protect-your-network-with-bgp-maxas/) and at least [some ISPs](http://mailman.nanog.org/pipermail/nanog/2009-February/008213.html) have implemented [inbound prepending filters](/2008/02/as-path-based-filter-of-customer-bgp/) that I wrote about almost a year ago. However, most of us thought that the original problem arose due to inexperienced operators of a leaf AS.
 

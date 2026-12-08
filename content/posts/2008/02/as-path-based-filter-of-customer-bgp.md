@@ -4,6 +4,8 @@ tags:
 - BGP
 title: AS-path Based Filter of Customer BGP Routes
 url: /2008/02/as-path-based-filter-of-customer-bgp/
+series: bgp-security
+bgp-security_tag: policy
 ---
 Any serious (or at least security-aware) ISP should not blindly accept BGP routes from its customers but at the very minimum do some sanity checks on them. For example, if a multi-homed customer is clumsy enough to advertise BGP routes between service providers, it's nice if you still stop him from turning into a transit AS. The required filter is conceptually quite simple: all the BGP routes from the customer should contain only his AS number in the AS-path.
 

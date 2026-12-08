@@ -1,12 +1,13 @@
 ---
 date: 2020-04-02 07:37:00+00:00
 series:
-- RPKI
+- bgp-security
 tags:
 - BGP
 - security
 - Internet
 title: 'MUST READ: Using BGP RPKI for a Safer Internet'
+bgp-security_tag: rpki
 ---
 As I explained in [How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work) and [Upcoming Internet Challenges](https://www.ipspace.net/Upcoming_Internet_Challenges) webinars, routing security, and [BGP security in particular](/2019/07/rant-some-internet-service-providers/) remain one of the unsolved challenges we've been facing for decades (see also: [what makes BGP a hot mess](/2019/11/facts-and-fiction-bgp-is-hot-mess/)).
 

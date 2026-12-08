@@ -6,8 +6,9 @@ tags:
 - BGP
 - EVPN
 title: More Arista EOS BGP Route Reflector Woes
-series: bgp_nh
+series: [ bgp_nh, bgp-rr ]
 bgp_nh_tag: quirks
+bgp-rr_tag: quirks
 ---
 Most BGP implementations I've worked with split the neighbor BGP configuration into two parts:
 
