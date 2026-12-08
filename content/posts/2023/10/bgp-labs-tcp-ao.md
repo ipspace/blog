@@ -6,6 +6,8 @@ tags: [ BGP, netlab ]
 netlab_tag: ignore
 BGP_tag: lab
 redirect: https://bgplabs.net/basic/9-ao/
+series: bgp-security
+bgp-security_tag: labs
 ---
 A few days after I published the [EBGP session protection](https://bgplabs.net/basic/6-protect/) lab, [Jeroen van Bemmel](https://www.linkedin.com/in/jeroenvbemmel/) submitted a pull request that [added TCP-AO support to _netlab_](https://netlab.tools/plugins/bgp.session/). Now that the [release 1.6.3 is out](https://netlab.tools/release/1.6/#release-1-6-3), I could use it to build the [Protect BGP Sessions with TCP Authentication Option (TCP-AO)](https://bgplabs.net/basic/9-ao/) lab exercise.
 <!--more-->

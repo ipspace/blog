@@ -2,6 +2,8 @@
 title: "Should I Care About RPKI and Internet Routing Security?"
 date: 2023-04-12 06:46:00
 tags: [ BGP, security ]
+series: bgp-security
+bgp-security_tag: rpki
 ---
 One of my subscribers sent me this question:
 

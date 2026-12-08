@@ -3,6 +3,8 @@ title: "BGP Route Reflectors Considered Harmful"
 date: 2024-05-28 08:23:00+0200
 tags: [ BGP, EVPN ]
 evpn_tag: designs
+series: bgp-rr
+bgp-rr_tag: design
 ---
 The recent [IBGP Full Mesh Between EVPN Leaf Switches](/2024/05/evpn-designs-ibgp-full-mesh/) blog post generated an [interesting discussion on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7199351613428236288/) focused on whether we need route reflectors (in small fabrics) and whether they do more harm than good. Here are some of the highlights of that discussion, together with a running commentary.
 

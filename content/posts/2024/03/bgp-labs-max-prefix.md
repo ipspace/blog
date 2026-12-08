@@ -6,6 +6,8 @@ tags: [ BGP, netlab ]
 netlab_tag: ignore
 BGP_tag: lab
 redirect: https://bgplabs.net/basic/b-max-prefix/
+series: bgp-security
+bgp-security_tag: labs
 ---
 Here's an easy way to stop fat-finger incidents in which an end-user autonomous system redistributes IGP into BGP or advertises the whole DFZ routing table from affecting the entire Internet: limit the number of BGP prefixes your routers accept from your customers. You can practice this nifty feature in the [next BGP lab exercise](https://bgplabs.net/basic/b-max-prefix/).
 

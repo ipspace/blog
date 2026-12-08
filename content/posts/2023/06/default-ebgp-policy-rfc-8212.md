@@ -5,8 +5,9 @@ lastmod: 2023-06-07 05:04:00
 tags: [ BGP, netlab ]
 netlab_tag: use
 pre_scroll: True
-series: bgp-essentials
+series: [ bgp-essentials, bgp-security ]
 bgp-essentials_tag: policy
+bgp-security_tag: policy
 ---
 One of the most common causes of Internet routing leaks is an undereducated end-customer configuring EBGP sessions with two (or more) upstream ISPs.
 

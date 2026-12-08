@@ -4,8 +4,10 @@ date: 2023-11-21 07:38:00
 tags: [ BGP, security, netlab ]
 pre_scroll: True
 netlab_tag: use
+series: bgp-security
+bgp-security_tag: quirks
 ---
-After checking what routers do when they [receive a TCP SYN packet from an unknown source](/2023/10/reject-unknown-bgp-session/), I couldn't resist checking how they cope with TCP SYN packets with too-low TTL when using TTL security, formally known as The Generalized TTL Security Mechanism (GTSM) defined in [RFC 5082](https://datatracker.ietf.org/doc/html/rfc5082).
+After checking what routers do when they [receive a TCP SYN packet from an unknown source](/2023/10/reject-unknown-bgp-session/), I couldn't resist checking how they cope with TCP SYN packets with too-low TTL when using TTL security, formally known as the Generalized TTL Security Mechanism (GTSM) defined in [RFC 5082](https://datatracker.ietf.org/doc/html/rfc5082).
 
 **TL&DR:** Not bad: most devices I managed to test did a decent job.
 <!--more-->

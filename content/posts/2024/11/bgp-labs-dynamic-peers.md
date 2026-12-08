@@ -5,6 +5,8 @@ tags: [ BGP, netlab ]
 netlab_tag: ignore
 BGP_tag: lab
 redirect: https://bgplabs.net/session/9-dynamic/
+series: bgp-rr
+bgp-rr_tag: labs
 ---
 You might have an environment where a [route reflector](https://bgplabs.net/ibgp/3-rr/) (or a [route server](https://bgplabs.net/session/5-routeserver/)) has dozens or hundreds of BGP peers. Configuring them by hand is a nightmare; you should either build a decent automation platform or use dynamic BGP neighbors -- a feature you can practice in the [next lab exercise](https://bgplabs.net/session/9-dynamic/).
 

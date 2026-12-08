@@ -5,6 +5,8 @@ lastmod: 2023-11-02 10:36:00
 tags: [ BGP, security, netlab ]
 pre_scroll: True
 netlab_tag: use
+series: bgp-security
+bgp-security_tag: quirks
 ---
 TL&DR: Violating the [Betteridge's Law of Headlines](https://en.wikipedia.org/wiki/Betteridge%27s_law_of_headlines), the answer is "_Yes, but the devil is in the details._"
 

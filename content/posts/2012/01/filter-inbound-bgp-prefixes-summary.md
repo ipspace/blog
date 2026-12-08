@@ -4,6 +4,8 @@ title: "Filter Inbound BGP Prefixes: Summary"
 date: "2012-01-16T07:32:00.000+01:00"
 tags: [ Internet,BGP ]
 lastmod: 2020-11-18 06:44:00
+series: bgp-security
+bgp-security_tag: policy
 ---
 I got plenty of responses to the [*How could we filter extraneous BGP prefixes*](/2012/01/how-could-we-filter-extraneous-bgp/) post, some of them referring to emerging technologies and clean-slate ideas, others describing down-to-earth approaches. Thank you all, you’re fantastic!
 

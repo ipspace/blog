@@ -2,6 +2,8 @@
 title: "Worth Reading: Misconceptions about Route Origin Validation"
 date: 2022-03-06 08:44:00
 tags: [ worth reading, security ]
+series: bgp-security
+bgp-security_tag: rpki
 ---
 Use the [email sent by Randy Bush to RIPE routing WG mailing list](https://www.ripe.net/ripe/mail/archives/routing-wg/2022-February/004542.html) every time a security researcher claims a technology with no built-in security mechanism is insecure (slightly reworded to make it more generic).
 

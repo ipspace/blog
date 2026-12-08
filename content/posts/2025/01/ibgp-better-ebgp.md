@@ -2,6 +2,8 @@
 title: "IBGP Is the Better EBGP"
 date: 2025-01-21 08:33:00+0100
 tags: [ BGP, design ]
+series: bgp-rr
+bgp-rr_tag: design
 ---
 Whenever I was explaining how one could build EBGP-only data center fabrics, someone would inevitably ask, "But could you do that with IBGP?"
 

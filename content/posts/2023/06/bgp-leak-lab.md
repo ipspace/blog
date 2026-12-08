@@ -3,6 +3,8 @@ title: "Exercise: Fix BGP Route Leaks"
 date: 2023-06-19 06:33:00
 tags: [ netlab, BGP ]
 netlab_tag: use
+series: bgp-security
+bgp-security_tag: labs
 ---
 I created a [*netlab* topology](https://github.com/ipspace/netlab-examples/tree/master/BGP/Route-Leaks) you can use to practice BGP security tools I described in the [Internet Routing Security](https://www.ipspace.net/Internet_Routing_Security) webinar:
 
