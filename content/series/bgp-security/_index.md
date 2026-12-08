@@ -6,7 +6,7 @@ layout: custom
 tags: [ BGP, security ]
 series_weight: 550
 ---
-BGP was designed in an era when everyone trusted everyone else. Unfortunately, that didn't last long. Internet was severely hampered by fat-finger incidents several times, and bad actors started exploiting the implicit web of trust between the players.
+BGP was designed in an era when everyone trusted everyone else. Unfortunately, that didn't last long. The Internet was severely hampered by fat-finger incidents several times, and bad actors started exploiting the implicit web of trust between the players.
 
 To counter those threats, Internet Service Providers should question everything they receive from their neighbors and use information like Internet routing registries and RPKI certificates to validate it. One should also ensure their BGP sessions are secured, as BGP session establishment can be used to trigger remote denial-of-service attacks on some platforms.
 
