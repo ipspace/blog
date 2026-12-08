@@ -2,6 +2,8 @@
 title: "History of IP TTL in EBGP Sessions"
 date: 2023-03-02 07:16:00
 tags: [ BGP ]
+series: bgp-security
+bgp-security_tag: session
 ---
 [Chris Parker](https://www.networkfuntimes.com/about/) wrote a [wonderful blog post](https://www.networkfuntimes.com/your-multihop-bgp-session-probably-isnt-multi-hop/) going deep into the weeds on how EBGP sessions use IP TTL and why we need multihop EBGP sessions between adjacent devices. However, he couldn't find a source explaining why early BGP implementations decided to use IP TTL set to one on EBGP sessions:
 

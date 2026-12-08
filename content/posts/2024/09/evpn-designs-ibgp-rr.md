@@ -6,6 +6,8 @@ tags: [ EVPN, design, netlab, VXLAN ]
 netlab_tag: evpn_dg
 evpn_tag: designs
 pre_scroll: True
+series: bgp-rr
+bgp-rr_tag: design
 ---
 In the previous blog posts, we explored the [simplest possible IBGP-based EVPN design](/2024/05/evpn-designs-ibgp-full-mesh/) and tried to figure out whether [BGP route reflectors do more harm than good](/2024/05/bgp-rr-considered-harmful/). Ignoring that tiny detail for the moment, let's see how we could add route reflectors to our leaf-and-spine fabric.
 

@@ -2,6 +2,8 @@
 title: "Advantages of Using Generalized TTL Security Mechanism (GTSM) with EBGP"
 date: 2023-03-16 07:56:00
 tags: [ BGP, security ]
+series: bgp-security
+bgp-security_tag: session
 ---
 A few weeks ago I [described why EBGP TCP packets have TTL set to one](/2023/03/ebgp-ttl-history/) (unless you configured EBGP multihop). Although some people claim that ([like NAT](/2011/12/is-nat-security-feature/)) it could be a security feature, it's not a good one. Generalized TTL Security Mechanism (GTSM, described in [RFC 5082](https://datatracker.ietf.org/doc/html/rfc5082)) is much better.
 

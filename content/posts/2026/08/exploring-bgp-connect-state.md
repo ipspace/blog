@@ -2,6 +2,8 @@
 title: "Exploring the BGP Neighbor CONNECT State"
 date: 2026-08-18 07:16:00+0200
 tags: [ BGP ]
+series: bgp-security
+bgp-security_tag: quirks
 ---
 Sakar left an [interesting comment](https://blog.ipspace.net/2025/01/bgp-connect-state/#3020) on my [The Curious Case of the BGP Connect State](/2025/01/bgp-connect-state/) blog post, claiming that Cisco IOS/XE goes through a CONNECT state when opening an incoming BGP session.
 
