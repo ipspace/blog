@@ -11,7 +11,10 @@ Those capabilities made it a perfect fit for VPN services (first MPLS/VPN, later
 
 I wrote hundreds of blog posts on BGP. You might want to start with these topics; they will make it easier to find the relevant blog posts:
 
-{{<series-listing include_all="yes" section_only="yes" weight="sure">}}
+{{<link-boxes>}}
+{{<series-listing title="BGP Essentials" tag="tech_series" include_all="yes" section_only="yes" weight="sure">}}
+{{<series-listing title="Using BGP" tag="using_series" include_all="yes" section_only="yes" weight="sure">}}
+{{</link-boxes>}}
 
 Other blog posts I wrote include:
 

@@ -4,6 +4,7 @@ description: "Redundant Internet connectivity without the full BGP table: accept
 sidebar_box: rb
 layout: custom
 tags: [ BGP ]
+bgp_tag: using_series
 series_weight: 200
 ---
 If you want to implement redundant Internet connectivity with multiple upstream Internet Service Providers, you don't have to accept the entire global (Default-Free) BGP table. You could select a subset of (locally important) BGP routes and use default routes to reach the rest of the Internet.

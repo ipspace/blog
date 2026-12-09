@@ -1,9 +1,10 @@
 ---
-title: BGP Essentials
+title: BGP Attributes, Mechanisms, and Device Configurations
 description: "BGP essentials: IBGP sessions, route reflectors, next-hop processing, AS-path prepending, route maps, and advertising prefixes into the Internet."
 sidebar_box: rb
 layout: custom
 tags: [ BGP ]
+bgp_tag: tech_series
 series_weight: 1000
 ---
 BGP is a simple protocol with a long list of features, configuration knobs, and implementation details. The blog posts on this page cover the basics you need to know before diving into more complex designs.

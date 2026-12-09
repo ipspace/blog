@@ -4,6 +4,7 @@ description: "Why do we need next hops on BGP routes? How does BGP handle them? 
 sidebar_box: rb
 layout: custom
 tags: [ BGP ]
+bgp_tag: tech_series
 series_weight: 600
 ---
 The BGP next hop is the most important (and often the most misunderstood) attribute of a BGP route: it tells the router where to send the traffic, but BGP has no idea whether the next hop is actually reachable.
