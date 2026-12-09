@@ -4,6 +4,7 @@ description: "BGP route reflectors: why we need them, how they work, how they im
 sidebar_box: rb
 layout: custom
 tags: [ BGP ]
+bgp_tag: tech_series
 series_weight: 800
 ---
 Originally, IBGP needed a full mesh of BGP sessions (details [below](#basics)). Route reflectors relax that requirement at the cost of reduced path visibility, potential suboptimal routing, and a few interesting gotchas.
