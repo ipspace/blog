@@ -1,4 +1,4 @@
-{{ $full := .Scratch.Get "ArticleContext" }}
+{{ $full := partial "article-context.code" . }}
 {{ if $full }}
 {{   if .Params.comment }}
 <div class='post__content' itemprop='articleComment' style='font-style: italic;'>

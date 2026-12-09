@@ -1,4 +1,4 @@
-{{ $full := .Scratch.Get "ArticleContext" }}
+{{ $full := partial "article-context.code" . }}
 <div class='post__item'>
   <article class='post' itemscope='' itemtype='http://schema.org/BlogPosting'>
     {{ partial "post-header.html" . }}

@@ -1,0 +1,13 @@
+{{- /*
+  Returns true when the page passed as the context is the page being
+  rendered (full article), false when it's rendered as an entry in a list
+  of pages (home page, tag/series/archive lists).
+
+  Replaces the ArticleContext Scratch flag: Scratch is shared between
+  concurrent renders of the same page, so the flag set by a list template
+  could leak into the single-page render (and vice versa).
+
+  Don't use it in cached partials or shortcodes: 'page' returns the
+  top-level page being rendered, and that might not be what you expect there.
+*/ -}}
+{{- return eq page . -}}
