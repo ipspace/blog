@@ -9,7 +9,6 @@
 </div>
 {{ end }}
 {{ range $pag.Pages.Reverse }}
-  {{ .Scratch.Set "ArticleContext" 0 }}
   {{ partial "post-content.html" . }}
 {{ end }}
 {{ partial "post-pagination.html" . }}
