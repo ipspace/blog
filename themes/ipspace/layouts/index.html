@@ -4,10 +4,8 @@
 {{ $pag := .Paginate $pages -}}
 {{ .Store.Set "pager" $pag -}}
 {{ partial "header.html" . }}
-{{ $full := .Scratch.Get "ArticleContext" }}
 <style>a.footnote-ref { display: none; }</style>
 {{ range $index,$page := $pag.Pages }}
-  {{ .Scratch.Set "ArticleContext" 0 }}
   {{ partial "post-content.html" $page }}
 {{ end }}
 {{ partial "post-pagination.html" . }}
