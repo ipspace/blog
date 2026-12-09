@@ -1,8 +1,14 @@
 ---
-title: "BGP Community Propagation on Cisco IOS/XE: The 90's Called"
-date: 2025-08-11 08:09:00+0200
-tags: [ netlab,BGP ]
+bgp-essentials_tag: quirks
+date: 2025-08-11 08:09:00+02:00
 netlab_tag: quirks
+series:
+- bgp-essentials
+series_title: "BGP Community Propagation on Cisco IOS/XE: The 90's Called"
+tags:
+- netlab
+- BGP
+title: 'BGP Community Propagation on Cisco IOS/XE: The 90''s Called'
 ---
 Just when I thought no vendor ~~stupidity~~ [peculiarity](https://blog.ipspace.net/tag/netlab/#quirks) could surprise me,  Cisco IOS/XE proved me wrong.
 
