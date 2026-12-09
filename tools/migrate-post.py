@@ -55,7 +55,7 @@ def convertToMarkdown(html):
   print("# of parts: %d" % len(parts))
   return (moreText + '\n').join(parts)
 
-def migrateToMarkdown(fname):
+def migrateToMarkdown(fname,series=None,s_tag=None):
   if not(os.path.isfile(fname)):
     raise RuntimeError('File does not exist: %s' % fname)
 
@@ -70,7 +70,7 @@ def migrateToMarkdown(fname):
 
   md = convertToMarkdown(html)
 
-  common.set_series_tag(post)
+  common.set_series_tag(post,series,s_tag)
   if 'title' in post:
     post['title'] = titlecase.titlecase(post['title'])
 
@@ -83,9 +83,13 @@ def migrateToMarkdown(fname):
     output.close()
     return ofile
 
-args = parseCLI()
-for fname in args.files:
-  ofile = migrateToMarkdown(fname)
-  if ofile:
-    print("Migrated to %s" % ofile)
-    os.remove(fname)
+def main():
+  args = parseCLI()
+  for fname in args.files:
+    ofile = migrateToMarkdown(fname)
+    if ofile:
+      print("Migrated to %s" % ofile)
+      os.remove(fname)
+
+if __name__ == "__main__":
+  main()

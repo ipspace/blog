@@ -65,7 +65,11 @@ def series_tag_file(fname,args):
     output.close()
     return fname
 
-args = parseCLI()
-for fname in args.files:
-  if series_tag_file(fname,args):
-    print(f"... tagged {fname}")
+def main():
+  args = parseCLI()
+  for fname in args.files:
+    if series_tag_file(fname,args):
+      print(f"... tagged {fname}")
+
+if __name__ == "__main__":
+  main()

@@ -78,47 +78,8 @@ case "$1" in
     fi
     ;;
   sertag)
-    HUGO_CHANGE=
-    if [ -z "BLOG_SERIES" ]; then
-      if [ -z "BLOG_CATEGORY" ]; then
-        echo "Set BLOG_SERIES or BLOG_CATEGORY environment variable first"
-        exit 1
-      fi
-    fi
-    if [ -z "BLOG_SERIES_TAG" ]; then
-      echo "Set BLOG_SERIES_TAG environment variable first"
-      exit 1
-    fi
     shift
-    SERTAG_EDIT=True
-    if [ "$1" == "--noedit" ]; then
-      SERTAG_EDIT=
-      shift
-    fi
-    if [[ "$BLOG_SERTAG_CLI" ]]; then
-      SERTAG_EDIT=
-    fi
-    set -e
-    for name in "$@"; do
-      echo "Applying ${BLOG_SERIES:-$BLOG_CATEGORY} tag $BLOG_SERIES_TAG to $name"
-      name=$(blog_skip_url $name)
-      name=$(blog_find_file $name)
-      echo "... final file name $name"
-      if [[ "$name" == *".html" ]]; then
-        open "https://blog.ipspace.net/$name"
-        MDFILE=$(blog_html_to_md $name)
-        echo "Migrating $name to $MDFILE"
-        $SCRIPT_DIR/migrate-post.py $name
-        SERTAG_EDIT=True
-        name="$MDFILE"
-      else
-        $SCRIPT_DIR/series-tag-post.py $name
-      fi
-      if [[ $SERTAG_EDIT ]]; then
-        blog_edit_post $name
-        blog_view_post $name
-      fi
-    done
+    $SCRIPT_DIR/blog-sertag.py "$@"
     ;;
   open)
     HUGO_CHANGE=
