@@ -5,6 +5,7 @@ layout: custom
 minimal_sidebar: true
 sidebar_box: HA
 tags: [ BGP ]
+bgp_tag: using_series
 ---
 Clusters of servers offering the same service in active/standby or active/active setup are a common high availability solution. They work very well as long as:
 

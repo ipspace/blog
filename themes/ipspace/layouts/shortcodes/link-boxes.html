@@ -1,0 +1,15 @@
+{{- /*
+  Wraps nested series-listing shortcodes in a "link-boxes" div. Each
+  series-listing inside it renders as a box (a div with an optional H3 title
+  and a list of links); CSS arranges the boxes side by side when there's
+  enough space.
+
+  Usage:
+  {{<link-boxes>}}
+  {{<series-listing title="..." tag="...">}}
+  {{<series-listing title="..." tag="...">}}
+  {{</link-boxes>}}
+*/ -}}
+<div class="link-boxes">
+{{ .Inner }}
+</div>

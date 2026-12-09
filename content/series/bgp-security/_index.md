@@ -4,6 +4,7 @@ description: "BGP security: Internet routing security and RPKI, route hijacks an
 sidebar_box: rb
 layout: custom
 tags: [ BGP, security ]
+bgp_tag: tech_series
 series_weight: 550
 ---
 BGP was designed in an era when everyone trusted everyone else. Unfortunately, that didn't last long. The Internet was severely hampered by fat-finger incidents several times, and bad actors started exploiting the implicit web of trust between the players.
