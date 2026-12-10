@@ -1,8 +1,10 @@
 ---
 title: "Cisco IOS/XE Hates Redistributed Static IPv6 Routes"
 date: 2025-07-18 07:41:00+0200
-tags: [ netlab ]
+tags: [ netlab, BGP ]
 netlab_tag: quirks
+series: bgp-quirks
+bgp-quirks_tag: ios
 ---
 Writing tests that check the correctness of network device configurations is hard ([overview](/2024/05/netlab-integration-tests/), [more details](/2025/06/testing-ospf-configurations/)). It's also an interesting exercise in getting the timing just right:
 

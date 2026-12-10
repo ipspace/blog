@@ -1,8 +1,10 @@
 ---
 title: "ArubaCX Decides When You're Done Changing a BGP Routing Policy"
 date: 2025-08-22 08:16:00+0200
-tags: [ netlab ]
+tags: [ netlab, BGP ]
 netlab_tag: quirks
+series: bgp-quirks
+bgp-quirks_tag: other
 ---
 When I was cleaning the "[set BGP MED](https://github.com/ipspace/netlab/blob/5aae878dff0da1ffb256a33532e0748d9ba7df56/tests/integration/bgp.policy/31-med.yml)" integration test, I decided that once a BGP prefix is in the BGP table of the BGP peer, there's no need for a further wait before checking its MED value. After all:
 

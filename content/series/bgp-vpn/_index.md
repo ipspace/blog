@@ -15,6 +15,8 @@ MPLS/VPN uses MP-BGP to carry customer routes (VPNv4 and VPNv6 prefixes) between
 
 {{<series-listing tag="mplsvpn" year="sure">}}
 
+You'll find more MPLS/VPN details (including troubleshooting, transport options, and Carrier's Carrier designs) in the [MPLS VPN](/tag/mpls-vpn/) blog posts. MPLS/VPN also works over [SR-MPLS](/tag/sr-mpls/) and [SRv6](/tag/srv6/) transport, and you can use it (or EVPN) to build [hub-and-spoke VPN topologies](/2024/09/hub-spoke-vpn-topology/).
+
 ### BGP in DMVPN Networks
 
 These blog posts describe how you can use BGP to build large, scalable DMVPN networks. You'll find more DMVPN details on the [DMVPN](/tag/dmvpn/) page.
