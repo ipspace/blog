@@ -3,6 +3,8 @@ title: "Testing bgpipe with netlab"
 date: 2024-08-21 06:46:00+0200
 tags: [ netlab, BGP ]
 netlab_tag: use
+series: bgp-os
+bgp-os_tag: other
 ---
 Ever since [Pawel Foremski](https://ripe88.ripe.net/speakers/pawel-foremski/) talked about [BGP Pipe @ RIPE88 meeting](https://ripe88.ripe.net/archives/video/1365/), I wanted to kick its tires in _[netlab](https://netlab.tools/)_. [BGP Pipe](https://github.com/bgpfix/bgpipe/?tab=readme-ov-file) is a Go executable that runs under Linux (but also FreeBSD or MacOS), so I could add a Linux VM (or container) to a _netlab_ topology and install the software after the lab has been started. However, I wanted to have the BGP neighbor configured on the other side of the link (on the device talking with the BGP Pipe daemon).
 

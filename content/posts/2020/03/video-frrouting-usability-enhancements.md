@@ -7,6 +7,8 @@ tags:
 title: 'Video: FRRouting Usability Enhancements'
 url: /2020/03/video-frrouting-usability-enhancements/
 video_tag: frr
+series: bgp-os
+bgp-os_tag: frr
 ---
 After covering [configuration and performance optimizations introduced in recent FRRouting releases](/2020/02/video-frrouting-configuration-and/), [Donald Sharp](https://www.ipspace.net/Author:Donald_Sharp) focused on some of the recent [usability enhancements](https://my.ipspace.net/bin/get/FRR/4%20-%20Usability%20Enhancements.mp4?doccode=FRR), including BGP BestPath explanations, BGP Hostname, BGP Failed Neighbors, and improved debugging.
 

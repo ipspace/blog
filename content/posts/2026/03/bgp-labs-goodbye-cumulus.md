@@ -6,8 +6,9 @@ netlab_tag: bgplab
 netlab_title: Goodbye, Cumulus Linux
 series_title: Goodbye, Cumulus Linux
 BGP_tag: lab
-series: bgp-labs
+series: [ bgp-labs, bgp-os ]
 bgp-labs_tag: project
+bgp-os_tag: cumulus
 ---
 When I [started the Online BGP Labs project](https://bgplabs.net/99-about/) in mid-2023, Cumulus Linux still seemed like a good platform to use. You could run devices as virtual machines (we were still supporting VirtualBox) or in containers (containerlab was improving with every release), and it looked more polished than bare-bones FRRouting.
 

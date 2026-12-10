@@ -9,6 +9,8 @@ url: /2015/02/bgp-configuration-made-simple-with/
 dcbgp_tag: cl
 series:
 - dcbgp
+- bgp-os
+bgp-os_tag: cumulus
 ---
 BGP is without doubt the most scalable routing protocol, which made it a popular choice for large-scale deployments from service provider networks to [enterprise WAN/VPN](/2014/03/scaling-bgp-based-dmvpn-networks/) networks and even [data centers](/2013/10/exception-routing-with-bgp-sdn-done/). Its only significant drawback is the tedious configuration process (which almost reminds me of writing COBOL programs decades ago).
 <!--more-->
