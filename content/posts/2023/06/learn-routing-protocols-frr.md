@@ -4,6 +4,8 @@ date: 2023-06-21 06:42:00
 lastmod: 2024-07-08 07:34:00
 tags: [ BGP, netlab ]
 netlab_tag: use
+series: bgp-os
+bgp-os_tag: frr
 ---
 An anonymous commenter [asked this highly relevant question](/2023/06/bgp-leak-lab/#1859) about my [Internet routing security lab](/2023/06/bgp-leak-lab/):
 

@@ -3,6 +3,8 @@ title: "Why Does Internet Keep Breaking?"
 date: 2021-11-04 06:58:00
 lastmod: 2021-11-06 13:31:00
 tags: [ Internet, BGP ]
+series: bgp-os
+bgp-os_tag: general
 ---
 James Miles sent me a long list of really good questions along the lines of "_why do we see so many Internet-related outages lately and is it due to BGP and DNS creaking of old age_". He started with:
 

@@ -8,6 +8,8 @@ tags:
 title: 'Video: FRRouting Architecture'
 url: /2020/01/video-frrouting-architecture/
 video_tag: frr
+series: bgp-os
+bgp-os_tag: frr
 ---
 After a [brief overview of FRRouting suite](/2019/12/video-frrouting-overview/) [Donald Sharp](https://www.ipspace.net/Author:Donald_Sharp) continued with a [deep dive into FRR architecture](https://my.ipspace.net/bin/get/FRR/2%20-%20FRRouting%20Architecture.mp4?doccode=FRR), including the various routing daemons, role of Zebra and ZAPI, interface between RIB (Zebra) and FIB (Linux Kernel), sample data flow for route installation, and multi-threading in Zebra and BGP daemons.
 

@@ -3,6 +3,8 @@ title: "On AI Agents Speaking BGP"
 date: 2026-02-25 07:39:00+0100
 tags: [ AI, BGP ]
 ai_tag: rant
+series: bgp-os
+bgp-os_tag: general
 ---
 I guess your LinkedIn feed is as full of AI nonsense as mine is, so I usually just skip all that posturing. However, every now and then, I stumble upon an idea that makes sense... until you start to dig deeper into it.
 

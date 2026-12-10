@@ -6,6 +6,7 @@ multihoming_tag: server
 series:
 - dcbgp
 - multihoming
+- bgp-os
 series_weight: 900
 tags:
 - data center
@@ -14,6 +15,7 @@ tags:
 - Cumulus Linux
 title: Running BGP on Servers
 url: /2016/02/running-bgp-on-servers/
+bgp-os_tag: general
 ---
 Mr. A. Anonymous left this comment on my [BGP in the data centers](/2016/02/using-bgp-in-data-center-fabrics/) blog post:
 

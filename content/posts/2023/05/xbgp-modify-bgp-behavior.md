@@ -2,6 +2,8 @@
 title: "Modifying BGP Behavior with xBGP API"
 date: 2023-05-09 06:49:00
 tags: [ BGP ]
+series: bgp-os
+bgp-os_tag: other
 ---
 When I reposted a link to *[xBGP: Faster Innovation in Routing Protocols](https://nsg.ee.ethz.ch/fileadmin/user_upload/publications/xbgp_nsdi23spring-final.pdf)* paper, someone immediately replied
 

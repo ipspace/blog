@@ -4,11 +4,12 @@ tags:
 - bridging
 - BGP
 - Cumulus Linux
-series: [ mlag, dcbgp ]
+series: [ mlag, dcbgp, bgp-os ]
 mlag_tag: implement
 dcbgp_tag: cl
 title: Auto-MLAG and Auto-BGP in Cumulus Linux
 url: /2019/10/auto-mlag-and-auto-bgp-in-cumulus-linux/
+bgp-os_tag: cumulus
 ---
 When I first met Cumulus Networks engineers ([during NFD9](/2015/02/networking-field-day-9-brief-recap/)) their focus on simplifying switch configurations [totally delighted me](/2015/02/bgp-configuration-made-simple-with/) ([video](/2015/10/video-simplify-network-configurations/)).
 

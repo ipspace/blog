@@ -4,9 +4,10 @@ date: 2025-10-03 07:51:00+02:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
 BGP_tag: lab
-series: [ bgp-rr, bgp-labs ]
+series: [ bgp-rr, bgp-labs, bgp-os ]
 bgp-rr_tag: labs
 bgp-labs_tag: challenge
+bgp-os_tag: other
 ---
 In this challenge lab, you'll configure a BIRD daemon running in a container as a BGP route reflector in a transit autonomous system. You should be familiar with the configuration concepts if you completed the [IBGP lab exercises](https://bgplabs.net/basic/#ibgp), but will probably struggle with BIRD configuration if you're not familiar with it.
 
