@@ -5,7 +5,8 @@ date: 2023-10-18 06:14:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
 BGP_tag: lab
-redirect: https://bgplabs.net/ibgp/1-edge/
+series: bgp-labs
+bgp-labs_tag: ibgp
 ---
 After [going through the BGP basics](https://bgplabs.net/#setting-up-bgp), it's time to [build a network that has more than one BGP router in it](https://bgplabs.net/ibgp/1-edge/), starting with the simplest possible topology: a site with two WAN edge routers.
 

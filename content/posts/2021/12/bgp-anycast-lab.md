@@ -1,5 +1,6 @@
 ---
 anycast_tag: lab
+bgp-labs_tag: diy
 date: 2021-12-06 07:30:00+00:00
 dcbgp_tag: interesting
 lastmod: 2022-01-16 07:58:00
@@ -8,6 +9,7 @@ pre_scroll: true
 series:
 - anycast
 - dcbgp
+- bgp-labs
 tags:
 - BGP
 - netlab

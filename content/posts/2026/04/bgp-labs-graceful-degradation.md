@@ -1,10 +1,15 @@
 ---
-title: "BGP Labs: Graceful Degradation for Unsupported Devices"
-series_title: "Graceful Degradation for Unsupported Devices"
-date: 2026-04-15 07:59:00+02:00
-tags: [ BGP, netlab ]
-netlab_tag: bgplab
 BGP_tag: lab
+bgp-labs_tag: hints
+date: 2026-04-15 07:59:00+02:00
+netlab_tag: bgplab
+series:
+- bgp-labs
+series_title: Graceful Degradation for Unsupported Devices
+tags:
+- BGP
+- netlab
+title: 'BGP Labs: Graceful Degradation for Unsupported Devices'
 ---
 A few weeks ago, I [described the changes](/2026/03/bgp-labs-device-flexibility/) in the [online BGP labs](https://bgplabs.net/) that allow you to use most of the common network operating systems as "external" routers[^XR]. However, while we keep improving it, _netlab_ still can't configure all BGP features on all supported devices (PRs from Nokia and Mikrotik fans would be highly appreciated 😎), which means that it's possible to configure your environment in a way where some of the more complex labs would simply fail to start.
 

@@ -5,7 +5,8 @@ date: 2023-11-15 06:42:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
 BGP_tag: lab
-redirect: https://bgplabs.net/policy/6-med/
+series: bgp-labs
+bgp-labs_tag: policy
 ---
 In the previous labs, we used [BGP weights](https://bgplabs.net/policy/1-weights/) and [Local Preference](https://bgplabs.net/policy/5-local-preference/) to select the best link out of an autonomous system and thus change the outgoing traffic flow.
 

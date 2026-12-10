@@ -4,7 +4,8 @@ date: 2024-10-14 07:25:00+02:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
 BGP_tag: lab
-redirect: https://bgplabs.net/policy/d-no-export/
+series: bgp-labs
+bgp-labs_tag: policy
 ---
 In [previous BGP policy lab exercises](https://bgplabs.net/policy/), we covered several mechanisms you can use to ensure your autonomous system is not leaking transit routes (because [bad things happen when you do](https://blog.ipspace.net/2021/11/internet-keeps-breaking/), particularly when [your upstream ISP is clueless](https://blog.ipspace.net/2019/07/rant-some-internet-service-providers/)). 
 

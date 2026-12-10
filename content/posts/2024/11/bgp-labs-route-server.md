@@ -4,7 +4,8 @@ date: 2024-11-06 07:25:00+02:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
 BGP_tag: lab
-redirect: https://bgplabs.net/session/5-routeserver/
+series: bgp-labs
+bgp-labs_tag: session
 ---
 A BGP route server is like a BGP route reflector but for EBGP sessions. In its simplest implementation, it receives BGP updates over EBGP sessions and propagates them over other EBGP sessions *without inserting its own AS number in the AS path* ([more details](https://datatracker.ietf.org/doc/html/rfc7947)).
 

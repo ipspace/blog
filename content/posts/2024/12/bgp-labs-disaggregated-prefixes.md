@@ -4,7 +4,8 @@ date: 2024-12-13 08:14:00+01:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
 BGP_tag: lab
-redirect: https://bgplabs.net/policy/b-disaggregate/
+series: bgp-labs
+bgp-labs_tag: policy
 ---
 As much as I love explaining how to use BGP in an optimal way, sometimes we have to do what we know is bad to get the job done. For example, if you have to deal with clueless ISPs who cannot figure out how to use BGP communities, you might be forced to use the Big Hammer of disaggregated prefixes. You can practice how that works in the [next BGP lab exercise](https://bgplabs.net/policy/b-disaggregate/).
 

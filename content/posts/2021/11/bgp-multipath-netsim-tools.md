@@ -7,6 +7,8 @@ tags:
 - BGP
 - netlab
 title: Creating BGP Multipath Lab with netlab
+series: bgp-labs
+bgp-labs_tag: diy
 ---
 I was editing the *[BGP Multipathing](https://my.ipspace.net/bin/get/Net101/AR4.3%20-%20BGP%20Multipath%20Basics.mp4?download=yes)* video in the *[Advanced Routing Protocols](https://my.ipspace.net/bin/list?id=Net101#ADV_ROUTING)* section of *[How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work)* webinar, got to the diagram I used to explain the intricacies of IBGP multipathing and said to myself "*that should be easy (and fun) to set up with netlab*".
 

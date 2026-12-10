@@ -5,7 +5,8 @@ date: 2024-05-10 08:22:00+02:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
 BGP_tag: lab
-redirect: https://bgplabs.net/challenge/30-reduce-fib/
+series: bgp-labs
+bgp-labs_tag: challenge
 ---
 Here's another BGP lab challenge to start your weekend: use RIB-to-FIB filters to reduce the forwarding table size on access routers in a large Service Provider network.
 
