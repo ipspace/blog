@@ -8,6 +8,8 @@ tags:
 - virtualization
 title: 'Project Calico: Is It Any Good?'
 url: /2015/06/project-calico-is-it-any-good/
+series: bgp-os
+bgp-os_tag: other
 ---
 At least a dozen engineers sent me emails or tweets mentioning [Project Calico](http://www.projectcalico.org) in the last few weeks -- obviously the project is getting some real traction, so it was high time to look at what it's all about.
 
