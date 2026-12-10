@@ -7,7 +7,7 @@ netlab_tag: bgplab
 series: bgp-labs
 bgp-labs_tag: project
 ---
-The first [BGP labs](/2023/08/bgp-hands-on-labs/) are online. They cover the basic stuff (one has to [start with the basics](/2015/03/you-must-understand-fundamentals-to-be/), right?):
+The first [BGP labs](https://bgplabs.net/99-about/) are online. They cover the basic stuff (one has to [start with the basics](/2015/03/you-must-understand-fundamentals-to-be/), right?):
 
 * [Configuring an EBGP session](https://bgplabs.net/basic/1-session/)
 * [Connecting to multiple upstream ISPs](https://bgplabs.net/basic/2-multihomed/)
