@@ -1,8 +1,6 @@
 ---
 date: 2010-09-03 06:53:00.001000+02:00
-tags:
-- switching
-- IP routing
+tags: [ switching, IP routing, BGP ]
 title: 'Virtual Aggregation: A Quick Fix for FIB/TCAM Overflow'
 url: /2010/09/virtual-aggregation-quick-fix-for/
 series: vagg

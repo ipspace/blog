@@ -2,7 +2,7 @@
 title: "Configuring 6PE Route Reflector on Cisco IOS"
 subtitle: Or How Ansible Did It Again
 date: 2026-02-26 08:19:00+0100
-tags: [ netlab ]
+tags: [ netlab, BGP ]
 netlab_tag: quirks
 series: bgp-rr
 bgp-rr_tag: quirks

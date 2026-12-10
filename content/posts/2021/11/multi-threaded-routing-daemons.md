@@ -2,7 +2,9 @@
 title: "Multi-Threaded Routing Daemons"
 date: 2021-11-23 07:46:00
 lastmod: 2021-11-26 15:35:00
-tags: [ IP routing ]
+tags: [ IP routing, BGP ]
+series: bgp-os
+bgp-os_tag: general
 ---
 When I wrote the _[Why Does Internet Keep Breaking?](/2021/11/internet-keeps-breaking/)_ blog post a few weeks ago, I claimed that FRR still uses single-threaded routing daemons (after a too-cursory read of their documentation).
 
