@@ -6,6 +6,8 @@ tags:
 - BGP
 title: Using BGP in Phase 1 DMVPN network
 url: /2011/01/using-bgp-in-phase-1-dmvpn-network/
+series: bgp-vpn
+bgp-vpn_tag: dmvpn
 ---
 If you're building a DMVPN network with large spoke-to-hub ratio, BGP is one of the better options -- it has no scalability limitations associated with multicast flooding; the only parameter you have to consider is the number of BGP sessions the hub router can handle (and [according to this presentation](http://www.cisco.com/web/strategy/docs/gov/IntegNet_Feb17_915_Lynn.pdf), ASR can handle 2000+ spokes).
 <!--more-->

@@ -8,6 +8,8 @@ tags:
 - MPLS VPN
 title: Multihomed EIGRP Sites in MPLS VPN Network
 url: /2008/07/multihomed-eigrp-sites-in-mpls-vpn/
+series: bgp-vpn
+bgp-vpn_tag: mplsvpn
 ---
 Deploying EIGRP as the PE-CE routing protocol in MPLS VPN networks is easy if [all sites have a single PE-CE link and there are no backdoor links between the sites](/2008/06/simple-eigrp-in-mpls-vpn-networks/). Real life is never as simple as that; you have to cope with various (sometimes undocumented) network topologies. Even that would be manageable if the customer networks would have a clean addressing scheme that would allow good summarization (that happens once in a blue moon) or if the MPLS VPN core could announce the default route into the EIGRP sites (wishful thinking; the customer probably has one or more Internet exit points).
 <!--more-->

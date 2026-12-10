@@ -7,6 +7,8 @@ tags:
 - EVPN
 title: EVPN Route Targets, Route Distinguishers, and VXLAN Network IDs
 url: /2019/12/evpn-route-targets-route-distinguishers/
+series: bgp-vpn
+bgp-vpn_tag: evpn
 ---
 Got this interesting question from one of my readers:
 

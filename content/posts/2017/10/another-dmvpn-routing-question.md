@@ -7,6 +7,8 @@ tags:
 - IP routing
 title: Another DMVPN Routing Question
 url: /2017/10/another-dmvpn-routing-question/
+series: bgp-vpn
+bgp-vpn_tag: dmvpn
 ---
 One of my readers sent me an interesting DMVPN routing question. He has a design with a single DMVPN tunnel with two hubs (a primary and a backup hub), running BGP between hubs and spokes and IBGP session between hubs over a dedicated inter-hub link (he doesn't want the hub-to-hub traffic to go over DMVPN).
 

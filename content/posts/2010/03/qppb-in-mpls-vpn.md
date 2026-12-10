@@ -6,8 +6,9 @@ tags:
 - QoS
 title: QPPB in MPLS VPN
 url: /2010/03/qppb-in-mpls-vpn/
-series: bgp-quirks
+series: [ bgp-quirks, bgp-vpn ]
 bgp-quirks_tag: ios
+bgp-vpn_tag: mplsvpn
 ---
 **TL&DR**: [QPPB](https://en.wikipedia.org/wiki/QPPB) works in MPLS VPNs... with a few limitations (at least in Cisco IOS implementation).
 

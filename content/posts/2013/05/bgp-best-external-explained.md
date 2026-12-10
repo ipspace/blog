@@ -5,6 +5,8 @@ tags:
 - MPLS VPN
 title: BGP Best External Explained
 url: /2013/05/bgp-best-external-explained/
+series: bgp-vpn
+bgp-vpn_tag: mplsvpn
 ---
 Loads of niche features got crammed into (MP)BGP and MPLS since I wrote my [MPLS books](/2007/06/using-mpls-vpn-books-to-study-for-ccip/), most of them trying to tweak BGP (a scalable and reasonably slow routing protocol dealing with behemoth tables) to behave more like an IGP would.
 

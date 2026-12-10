@@ -6,6 +6,8 @@ tags:
 - BGP
 title: Scaling BGP-Based DMVPN Networks
 url: /2014/03/scaling-bgp-based-dmvpn-networks/
+series: bgp-vpn
+bgp-vpn_tag: dmvpn
 ---
 Cristiano sent me an interesting question:
 
