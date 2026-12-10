@@ -1,7 +1,10 @@
 ---
 title: "Worth Exploring: bgpstuff.net"
+series_title: "bgpstuff.net"
 date: 2020-10-20 06:31:00
 tags: [ BGP, Internet ]
+series: bgp-read
+bgp-read_tag: impl
 ---
 [Darren O'Connor](https://www.linkedin.com/in/darren-o-connor-33b393b/) put together a [BGP looking glass with web GUI](https://bgpstuff.net/). Nothing fancy so far... but he also offers REST API interface (because REST API sounds so much better than HTTP).
 

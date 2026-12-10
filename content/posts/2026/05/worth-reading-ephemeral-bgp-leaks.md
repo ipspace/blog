@@ -1,9 +1,10 @@
 ---
 title: "Worth Reading: Ephemeral BGP Leaks"
+series_title: "Ephemeral BGP Leaks"
 date: 2026-05-28 07:22:00+0200
 tags: [ worth reading, BGP, security ]
-series: bgp-security
-bgp-security_tag: incidents
+series: bgp-read
+bgp-read_tag: security
 ---
 Doug Madory wrote an interesting article (published on APNIC blog) arguing that [we shouldn't worry about ephemeral BGP leaks](https://blog.apnic.net/2026/05/25/ephemeral-leaks-and-automated-bgp-route-leak-detection/) that can be observed only during the [BGP path hunting process](https://lostintransit.se/2023/10/09/path-hunting-in-bgp/) that follows a route withdrawal.
 

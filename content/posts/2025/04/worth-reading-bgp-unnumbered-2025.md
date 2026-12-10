@@ -3,6 +3,8 @@ title: "Worth Reading: BGP Unnumbered in 2025"
 series_title: "BGP Unnumbered in 2025"
 date: 2025-04-24 08:06:00+0200
 tags: [ BGP, worth reading ]
+series: bgp-read
+bgp-read_tag: dc
 ---
 Gabriel sent me a pointer to a blog post by [Rudolph Bott](https://blog.bott.im/about/) describing the [details of BGP Unnumbered implementations on Nokia, Juniper, and Bird](https://blog.bott.im/bgp-unnumbered-in-2025-same-idea-different-implementations/).
 

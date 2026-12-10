@@ -1,7 +1,9 @@
 ---
 title: "Case Study: BGP Routing Policy"
 date: 2023-09-07 06:31:00
-tags: [ BGP, worth reading]
+tags: [ BGP, worth reading ]
+series: bgp-read
+bgp-read_tag: design
 ---
 Talking about BGP routing policy mechanisms is nice, but it's even better to see how real Internet Service Providers use those tools to implement real-life BGP routing policy.
 

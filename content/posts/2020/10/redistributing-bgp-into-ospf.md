@@ -2,12 +2,10 @@
 date: 2020-10-14 07:42:00+00:00
 ospf_tag: read
 series_title: Redistributing Full BGP Feed into OSPF
-tags:
-- BGP
-- OSPF
+tags: [ BGP, OSPF ]
 title: 'Must Read: Redistributing Full BGP Feed into OSPF'
-series: bgp-sp
-bgp-sp_tag: core
+series: bgp-read
+bgp-read_tag: design
 ---
 The idea of redistributing the full Internet routing table (840.000 routes at this moment) into OSPF sounds as ridiculous as it is, but when fat fingers strike, it should be relatively easy to recover, right? Just turn off redistribution (assuming you can still log into the offending device) and move on.
 

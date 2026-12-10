@@ -1,9 +1,10 @@
 ---
 title: "Worth Reading: Another BGP Session Reset Bug"
+series_title: "Another BGP Session Reset Bug"
 date: 2023-07-02 06:24:00
 tags: [ worth reading, BGP ]
-series: bgp-quirks
-bgp-quirks_tag: bugs
+series: bgp-read
+bgp-read_tag: impl
 ---
 [Emile Aben](https://labs.ripe.net/author/emileaben/) is [describing an interesting behavior](https://labs.ripe.net/author/emileaben/unknown-attribute-28-a-source-of-entropy-in-interdomain-routing/) observed in the Wild West of the global Internet: someone started announcing BGP paths with an unknown attribute, which (regardless of [RFC 7606](https://www.rfc-editor.org/rfc/rfc7606)) triggered some BGP session resets. 
 
