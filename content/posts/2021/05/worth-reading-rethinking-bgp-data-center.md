@@ -1,7 +1,10 @@
 ---
 title: "Worth Watching: Rethinking BGP in the Data Center"
+series_title: "Rethinking BGP in the Data Center"
 date: 2021-05-23 06:16:00
 tags: [ data center, design, BGP ]
+series: bgp-read
+bgp-read_tag: dc
 ---
 Ever since [draft-lapukhov](https://datatracker.ietf.org/doc/html/draft-lapukhov-bgp-routing-large-dc-00) was first published almost a decade ago, we all knew BGP was the only routing protocol suitable for data center networking... or at least Thought Leaders and vendor marketers seem to be of that persuasion.
 <!--more-->

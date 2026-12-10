@@ -1,7 +1,10 @@
 ---
 title: "Worth Reading: Taming the BGP Reconfiguration Transients"
+series_title: "Taming the BGP Reconfiguration Transients"
 date: 2023-11-01 07:41:00
 tags: [ BGP, worth reading ]
+series: bgp-read
+bgp-read_tag: design
 ---
 Almost exactly a decade ago I [wrote about a paper](/2013/10/ibgp-migrations-can-generate-forwarding/) describing how IBGP migrations can cause forwarding loops and how one could [reorder BGP reconfiguration steps to avoid them](https://inl.info.ucl.ac.be/system/files/bgpmig_final.pdf).
 

@@ -20,6 +20,8 @@ I wrote hundreds of blog posts on BGP. I grouped them into these topics[^CAI]; t
 {{<series-listing title="Advanced Scenarios" tag="advanced_series" include_all="yes" section_only="yes" weight="sure">}}
 {{</link-boxes>}}
 
-Other blog posts I wrote include:
+You might also want to read the [third-party content I found interesting](/series/bgp-read/).
+
+Finally, I didn't classify these blog posts yet:
 
 {{<series-untagged year="sure" format="2006" notitle="yes" no_related="yes">}}

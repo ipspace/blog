@@ -1,10 +1,10 @@
 ---
 title: "Worth Reading: Visualizing BGP-LS Tables"
+series_title: "Visualizing BGP-LS Tables"
 date: 2021-02-07 08:04:00
 tags: [ BGP, SDN ]
-series: [ bgp-os, bgp-sp ]
-bgp-os_tag: other
-bgp-sp_tag: te
+series: bgp-read
+bgp-read_tag: impl
 ---
 When I'd first seen BGP-LS I immediately thought: "_it would be cool to use this to fetch link state topology data from the network and build a graph out of it_". In those days the only open-source way I could find to do it involved Open DayLight controller's BGP-LS-to-REST-API converter, and that felt like deploying an aircraft carrier to fly a kite.
 
