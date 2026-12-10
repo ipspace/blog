@@ -1,8 +1,10 @@
 ---
 title: "BGP-Free Network Core with SRv6"
 date: 2026-10-07 07:27:00+0200
-tags: [ SRv6 ]
+tags: [ SRv6, BGP ]
 srv6_tag: intro
+series: bgp-sp
+bgp-sp_tag: core
 ---
 The concept of a [BGP-free core](https://blog.ipspace.net/2012/01/bgp-free-service-provider-core-in/) is decades old:
 

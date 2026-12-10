@@ -10,6 +10,8 @@ tags:
 - SR-MPLS
 title: Synchronizing BGP and OSPF (or OSPF and LDP)
 url: /2017/08/synchronizing-bgp-and-ospf-or-ospf-and/
+series: bgp-sp
+bgp-sp_tag: core
 ---
 Rich sent me a question about temporary traffic blackholing in networks where every router is running IGP (OSPF or IS-IS) and iBGP.
 

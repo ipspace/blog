@@ -6,6 +6,8 @@ tags:
 - BGP
 title: Predicting the IPv6 BGP Table Size
 url: /2013/03/predicting-ipv6-bgp-table-size/
+series: bgp-sp
+bgp-sp_tag: internet
 ---
 One of my readers sent me an interesting question:
 

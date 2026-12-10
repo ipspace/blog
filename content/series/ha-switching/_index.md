@@ -4,7 +4,7 @@ description: "High-availability switching (forwarding packets during a control p
 layout: custom
 minimal_sidebar: true
 tags: [ high availability, BGP ]
-bgp_tag: using_series
+bgp_tag: advanced_series
 high-availability_tag: infra
 sidebar_box: HA
 ---
