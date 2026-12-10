@@ -13,3 +13,5 @@ In this challenge lab, you'll configure a BIRD daemon running in a container as 
 {{<figure src="https://bgplabs.net/challenge/topology-bird-rr.png" width="300">}}
 
 [Click here](https://github.com/codespaces/new/bgplab/bgplab) to start the lab in your browser [using GitHub Codespaces](https://bgplabs.net/4-codespaces/) (or [set up your own lab infrastructure](https://bgplabs.net/1-setup/)). After starting the lab environment, change the directory to `challenge/01-bird-rr`, build the BIRD container with **netlab clab build bird** if needed, and execute **netlab up**.
+
+{{<jump>}}[Explore the lab exercise](https://bgplabs.net/challenge/01-bird-rr/){{</jump>}}
