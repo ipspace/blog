@@ -4,9 +4,9 @@ tags:
 - BGP
 title: BGP Route Reflector Update Groups (technical details)
 url: /2009/04/bgp-route-reflector-update-groups/
-series: [ bgp-essentials, bgp-rr ]
-bgp-essentials_tag: quirks
+series: [ bgp-rr, bgp-quirks ]
 bgp-rr_tag: quirks
+bgp-quirks_tag: ios
 ---
 One of the readers of my [BGP Route Reflectors](/2008/08/bgp-route-reflector-details/) article spotted an "_obvious deviation from how we always though the route reflectors work_":
 

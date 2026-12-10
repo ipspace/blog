@@ -3,6 +3,8 @@ title: "BGP Labeled Unicast on Arista EOS"
 date: 2022-03-29 07:50:00
 tags: [ BGP, MPLS ]
 pre_scroll: True
+series: bgp-config
+bgp-config_tag: other
 ---
 A week ago I described how [Cisco IOS implemented BGP Labeled Unicast](/2022/03/bgp-labeled-unicast-cisco-ios/). In this blog post we'll focus on Arista EOS using [the same lab as before](https://github.com/ipspace/netlab-examples/tree/master/MPLS/ldp-bgp-lu):
 

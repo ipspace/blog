@@ -2,6 +2,8 @@
 title: "Interface EBGP Sessions on Arista EOS"
 date: 2024-03-19 07:48:00+0100
 tags: [ BGP ]
+series: bgp-config
+bgp-config_tag: session
 ---
 Arista EOS and Cisco Nexus OS got *interface EBGP sessions* years after [Cumulus Linux](/2015/02/bgp-configuration-made-simple-with/). While they're trivially easy to configure on FRRouting (the routing daemon used by Cumulus Linux), getting them to work on Arista EOS is a bit tricky.
 

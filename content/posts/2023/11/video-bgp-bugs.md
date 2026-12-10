@@ -7,6 +7,8 @@ tags:
 - video
 title: 'Video: Outages Caused by Bugs in BGP Implementations'
 video_tag: bgp
+series: bgp-quirks
+bgp-quirks_tag: bugs
 ---
 The previous BGP-related videos described how [fat fingers](/2023/10/video-history-bgp-route-leaks/) and [malicious actors](/2023/11/video-bgp-hijacks-fun-profit/) cause Internet outages. 
 

@@ -6,6 +6,8 @@ tags:
 - OSPF
 - BGP
 title: Unexpected Interactions Between OSPF and BGP
+series: bgp-quirks
+bgp-quirks_tag: other
 ---
 It started with an interesting question [tweeted by @pilgrimdave81](https://twitter.com/pilgrimdave81/status/1400718236409380864)
 

@@ -5,6 +5,8 @@ tags:
 - IP routing
 title: Redistributing Customer Routes into BGP
 url: /2008/01/redistributing-customer-routes-into-bgp/
+series: bgp-config
+bgp-config_tag: origin
 ---
 I\'m often [promoting the idea of separating customer routing from core routing](http://searchtelecom.techtarget.com/tip/0,289483,sid103_gci1289458,00.html) in the design articles I write. The only viable solution (unless you want to implement MPLS VPN and migrate customer routing into VPNv4) is to carry customer routes in BGP, redistributing them into BGP from other routing sources. On the other hand, I'm telling you that [you should advertise only static IP prefixes into the public Internet](/2008/01/bgp-essentials-advertising-public-ip/). Obviously there's a seeming disconnect between the two advices.
 

@@ -5,6 +5,8 @@ tags:
 - EEM
 title: Shut Down BGP Session Based on Tracked Object
 url: /2011/09/shut-down-bgp-session-based-on-tracked/
+series: bgp-config
+bgp-config_tag: session
 ---
 In responses to my [*The Road to Complex Designs is Paved With Great Recipes*](/2011/08/road-to-complex-designs-is-paved-with/) post Daniel suggested shutting down EBGP session if your BGP router cannot reach the DMZ firewall and Cristoph guessed that it might be done without changing the router configuration with the **neighbor fall-over route-map** BGP configuration command. He was sort-of right, but the solution is slightly more convoluted than he imagined.
 <!--more-->

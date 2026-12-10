@@ -6,6 +6,8 @@ tags:
 - load balancing
 title: EBGP Multipath Load Sharing and CEF
 url: /2009/01/ebgp-multipath-load-sharing-and-cef/
+series: bgp-quirks
+bgp-quirks_tag: ios
 ---
 When I was discussing the details of the BGP troubleshooting video with one of my readers, he pointed out that I should mention the need for CEF switching in EBGP multipath scenario. My initial response was "*Why would you need CEF? EBGP multipath is older than CEF*" and his answer told me I should turn on my gray cells before responding to emails: "*Your video as well as Cisco's web site recommends CEF for EBGP multipath design... but interestingly, it does work without CEF*".
 

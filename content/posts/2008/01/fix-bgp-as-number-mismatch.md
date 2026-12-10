@@ -4,6 +4,8 @@ tags:
 - BGP
 title: Fix a BGP AS Number Mismatch
 url: /2008/01/fix-bgp-as-number-mismatch/
+series: bgp-config
+bgp-config_tag: asn
 ---
 Sometimes you end up having wrong BGP AS number throughout your network. It could be a result of an unexpected merger or split or you could have started using a private BGP AS number and realized you have to connect to the Internet using a real AS number. The proper solution would be a total reconfiguration of the whole network, but of course not many engineers have the time and courage to do it ;), so it\'s time to introduce another kludge: the **neighbor local-as** configuration command.
 <!--more-->

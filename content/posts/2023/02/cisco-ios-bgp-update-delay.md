@@ -2,6 +2,8 @@
 title: "Improve BGP Startup Time on Cisco IOS"
 date: 2023-02-07 07:09:00
 tags: [ BGP ]
+series: bgp-config
+bgp-config_tag: session
 ---
 I like using Cisco IOS for my routing protocol virtual labs[^EOS]. It uses a trivial amount of memory[^RH] and boots relatively fast. There was just one thing that kept annoying me: Cisco IOS release 15.x takes forever to install local routes in the BGP table and even longer to select the best routes and propagate them[^WIR].
 
