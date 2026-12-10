@@ -5,8 +5,9 @@ date: 2024-04-04 08:22:00+02:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
 BGP_tag: lab
-series: bgp-labs
+series: [ bgp-labs, bgp-sp ]
 bgp-labs_tag: challenge
+bgp-sp_tag: core
 ---
 Here's another challenge for BGP aficionados: [build an MPLS-based transit network without BGP running on core routers](https://bgplabs.net/challenge/40-mpls-core/).
 

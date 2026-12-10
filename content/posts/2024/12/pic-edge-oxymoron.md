@@ -1,8 +1,10 @@
 ---
 title: "Is BGP PIC Edge an Oxymoron?"
 date: 2024-12-04 09:09:00+0100
-tags: [ IP routing, MPLS ]
+tags: [ IP routing, MPLS, BGP ]
 lastmod: 2025-01-10 11:57:00+01:00
+series: bgp-sp
+bgp-sp_tag: core
 ---
 _This blog post discusses an old arcane question that has been nagging me from the bottom of my Inbox for almost exactly four years. Please skip it if it sounds like Latin to you, but if you happen to be one of those readers who know what I'm talking about, I'd appreciate your comments._
 
