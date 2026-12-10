@@ -5,6 +5,8 @@ tags:
 title: 'Network Migration with BGP Local-AS Feature'
 url: /2009/03/bgp-local-as-feature-basics/
 lastmod: 2025-04-13 09:05:00+02:00
+series: bgp-config
+bgp-config_tag: asn
 ---
 The Cisco IOS *BGP Local-AS* feature allows a BGP-speaking router to impersonate an autonomous system different from the one configured with the **router bgp** global configuration command. Its primary use facilitated seamless AS mergers; later additions made it applicable to AS renumbering scenarios. In the meantime, most other network operating systems implemented equivalent features ([_netlab_](https://netlab.tools/) can configure *local AS* functionality on [over a dozen platforms](https://netlab.tools/module/bgp/#platform-support))
 

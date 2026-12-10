@@ -2,6 +2,8 @@
 title: "Configuring BGP Community Propagation is Confusing"
 date: 2025-08-21 08:02:00+0200
 tags: [ BGP ]
+series: bgp-config
+bgp-config_tag: policy
 ---
 A large number of vendors claim to use *industry-standard CLI*, which means "*something that looks like Cisco IOS, but we can't say that in public*." The implementations of that "standard" are full of quirks; as I was [making fun of Cisco IOS last week](/2025/08/cisco-ios-community-propagation/), it's only fair to look at how others deal with BGP community propagation.
 

@@ -4,7 +4,7 @@ description: "BGP in open-source routing software: FRRouting, Cumulus Linux, BIR
 sidebar_box: rb
 layout: custom
 tags: [ BGP ]
-bgp_tag: tech_series
+bgp_tag: config_series
 series_weight: 450
 ---
 You don't have to buy a router to run BGP. Several high-quality open-source BGP implementations run on any Linux server, virtual machine, or container. Internet exchange points use them as route servers, data center operators run them on servers, and smaller networking vendors build products around them.

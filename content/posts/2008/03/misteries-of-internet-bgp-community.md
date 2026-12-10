@@ -4,6 +4,8 @@ tags:
 - BGP
 title: The Mysteries of the “Internet” BGP Community
 url: /2008/03/misteries-of-internet-bgp-community/
+series: bgp-quirks
+bgp-quirks_tag: ios
 ---
 [Cisco documentation has always claimed there were four well-known communities](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/iproute_bgp/command/irg-cr-book/bgp-n1.html#wp2607806244) (the *Internet* community being one of them), while the [RFC 1997 lists three well-known values](http://tools.ietf.org/html/rfc1997). Unfortunately, many people blindly copy the IOS documentation without asking themselves "what the heck is the *Internet* community".
 

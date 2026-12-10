@@ -4,6 +4,8 @@ tags:
 - BGP
 title: Local-AS Has to Be Matched by Incoming Filter-List
 url: /2008/03/local-as-has-to-be-matched-by-incoming/
+series: bgp-quirks
+bgp-quirks_tag: ios
 ---
 In a previous post I\'ve described how you can use **neighbor local-as** feature to [fix AS-number mismatch](/2008/01/fix-bgp-as-number-mismatch/) between adjacent autonomous systems. However, without additional options, the **local-as** is inserted in the AS-path of incoming BGP updates *before any inbound filters*. Your inbound filters thus have to match the **local-as** as well.
 <!--more-->

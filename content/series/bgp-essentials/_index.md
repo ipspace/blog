@@ -1,5 +1,5 @@
 ---
-title: BGP Attributes, Mechanisms, and Device Configurations
+title: BGP Attributes and Mechanisms
 description: "BGP essentials: IBGP sessions, route reflectors, next-hop processing, AS-path prepending, route maps, and advertising prefixes into the Internet."
 sidebar_box: rb
 layout: custom
@@ -11,7 +11,7 @@ BGP is a simple protocol with a long list of features, configuration knobs, and 
 <!--more-->
 ### Configuring BGP Sessions
 
-Start with the BGP session configuration: internal and external BGP sessions, advertising your IP prefixes, and using templates to keep the configuration manageable:
+Let's start with a few hints on configuring BGP sessions, advertising your IP prefixes, and using templates to keep the configuration manageable:
 
 {{<series-listing tag="config" year="sure">}}
 
@@ -41,8 +41,6 @@ Should you run IBGP or EBGP within your network, and how do you combine BGP with
 
 ### Implementation Details
 
-Every BGP implementation has its own quirks. These blog posts describe the behavior of individual platforms:
-
-{{<series-listing tag="quirks" year="sure">}}
+Every BGP implementation has its own quirks. You'll find blog posts describing the odd behavior of individual platforms in the [BGP Implementation Quirks](/series/bgp-quirks/) series.
 
 {{<series-listing notag="sure" title="Posts I Forgot to Classify">}}

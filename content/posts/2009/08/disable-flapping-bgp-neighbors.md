@@ -5,6 +5,8 @@ tags:
 title: Disable Flapping BGP Neighbors
 url: /2009/08/disable-flapping-bgp-neighbors/
 lastmod: 2020-12-29 09:51:00
+series: bgp-config
+bgp-config_tag: session
 ---
 It looks like we're bound to experience a widespread BGP failure once every few months. They all follow the same pattern:
 
