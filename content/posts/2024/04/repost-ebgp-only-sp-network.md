@@ -2,6 +2,8 @@
 title: "Repost: EBGP-Mostly Service Provider Network"
 date: 2024-04-01 08:08:00+0200
 tags: [ BGP, design ]
+series: bgp-sp
+bgp-sp_tag: core
 ---
 Daryll Swer [left a long comment](/2024/03/arista-interface-ebgp/#2157) describing how he designed a Service Provider network running in numerous private autonomous systems. While I might not agree with everything he wrote, it's an interesting idea and conceptually pretty similar to what we did 25 years ago (IBGP without IGP, running across physical interfaces, with every router being a route-reflector client of every other router), or how some very large networks were using BGP confederations.
 

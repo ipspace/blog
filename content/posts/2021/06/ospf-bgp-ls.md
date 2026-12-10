@@ -6,6 +6,8 @@ tags:
 - OSPF
 - BGP
 title: Why Do We Need BGP-LS?
+series: bgp-sp
+bgp-sp_tag: te
 ---
 One of my readers sent me this interesting question:
 

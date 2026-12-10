@@ -2,6 +2,8 @@
 title: "Service Insertion with BGP FlowSpec"
 date: 2023-05-13 07:23:00
 tags: [ worth reading, BGP ]
+series: bgp-sp
+bgp-sp_tag: internet
 ---
 [Nicola Modena](https://www.ipspace.net/Expert:Nicola_Modena) had an interesting presentation describing [how you can use BGP FlowSpec for traffic steering and service insertion](http://blog.modena.to/2023/05/bgp-is-answer-what-is-question.html) during the recent [ITNOG 7](https://www.itnog.it/itnog7/) event (more about the event in a few days).
 

@@ -5,8 +5,11 @@ tags:
 - switching
 - OpenFlow
 - Internet
+- BGP
 title: Could IXPs Use OpenFlow to Scale?
 url: /2013/05/could-ixps-use-openflow-to-scale/
+series: bgp-sp
+bgp-sp_tag: ixp
 ---
 The SDN industry probably considers me an old and grumpy naysayer (and I'm positive Mrs Y has a special place in their hearts after [her recent blog post](http://packetpushers.net/sdn-savior-or-grifter/)), so I tried really hard to find a real-life example where OpenFlow could be used to solve [mid-market innovator's dilemma](https://telecomoccasionally.wordpress.com/2012/02/20/mid-market-innovators-dilemma/) to balance my usual [OpenFlow and SDN](http://demo.ipspace.net/get/OpenFlow%20SDN.pdf) presentation.
 <!--more-->
