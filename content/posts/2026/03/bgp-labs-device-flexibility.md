@@ -1,10 +1,15 @@
 ---
-title: "BGP Labs: Use Your Preferred Device for External Routers"
-series_title: "Use Your Preferred Device for External Routers"
-date: 2026-03-31 07:34:00+02:00
-tags: [ BGP, netlab ]
-netlab_tag: bgplab
 BGP_tag: lab
+bgp-labs_tag: hints
+date: 2026-03-31 07:34:00+02:00
+netlab_tag: bgplab
+series:
+- bgp-labs
+series_title: Use Your Preferred Device for External Routers
+tags:
+- BGP
+- netlab
+title: 'BGP Labs: Use Your Preferred Device for External Routers'
 ---
 **TL&DR:** With the recent changes to [online BGP labs](https://bgplabs.net/), you can also use Aruba CX, Cisco IOS, Cisco IOS XE, Cisco IOS XR, Dell OS10, Junos, or VyOS as external lab devices in most lab exercises (you could always use these devices for the routers you worked on). Previously, you could choose between Arista EOS and FRRouting, both of which are (obviously) still supported.
 

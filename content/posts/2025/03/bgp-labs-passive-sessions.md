@@ -4,7 +4,8 @@ date: 2025-03-28 07:40:00+02:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
 BGP_tag: lab
-redirect: https://bgplabs.net/session/8-passive/
+series: bgp-labs
+bgp-labs_tag: session
 ---
 The [Dynamic BGP Peers](https://bgplabs.net/session/9-dynamic/) lab exercise gave you the opportunity to build a large-scale environment in which routers having an approved source IP addresses (usually matching an ACL/prefix list) can connect to a BGP [route reflector](https://bgplabs.net/ibgp/3-rr/) or [route server](https://bgplabs.net/session/5-routeserver/).
 

@@ -5,7 +5,8 @@ date: 2024-03-28 08:44:00+01:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
 BGP_tag: lab
-redirect: https://bgplabs.net/basic/c-default-route/
+series: bgp-labs
+bgp-labs_tag: basic
 ---
 If you're an Internet Service Provider running BGP with your customers, you might not want to send them the whole Internet routing table. Sending the regional prefixes *and the default route* is usually good enough.
 

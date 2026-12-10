@@ -1,9 +1,12 @@
 ---
 title: "BGP Labs: Improvements (September 2024)"
+series_title: "Autumn 2024 Improvements"
 date: 2024-10-04 07:59:00+02:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
 BGP_tag: lab
+series: bgp-labs
+bgp-labs_tag: project
 ---
 I spent a few days in a beautiful place with suboptimal Internet connectivity. The only thing I could do whenever I got bored (without waiting for the Internet gnomes to hand-carry the packets across the mountain passes) was to fix the [BGP labs](https://bgplabs.net/) on a [Ubuntu VM running on my MacBook Air](https://blog.ipspace.net/2024/03/netlab-bgp-apple-silicon/) (hint: it all works).
 

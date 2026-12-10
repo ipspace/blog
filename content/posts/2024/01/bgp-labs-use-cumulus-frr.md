@@ -4,6 +4,8 @@ series_title: "Work with FRR and Cumulus Linux"
 date: 2024-01-19 09:45:00+01:00
 tags: [ BGP, netlab ]
 netlab_tag: bgplab
+series: bgp-labs
+bgp-labs_tag: project
 ---
 FRR or (pre-NVUE) Cumulus Linux are the [best bets](/2023/06/learn-routing-protocols-frr/) if you want to run BGP labs in a resource-constrained environment like your laptop or a small public cloud instance. However, they both behave a bit differently from what one might expect from a networking device, including:
 

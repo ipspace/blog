@@ -5,7 +5,8 @@ date: 2024-02-22 07:49:00+01:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
 BGP_tag: lab
-redirect: https://bgplabs.net/session/4-removeprivate/
+series: bgp-labs
+bgp-labs_tag: session
 ---
 In a [previous BGP lab exercise](https://bgplabs.net/session/3-localas/), I described how an Internet Service Provider could run BGP with a customer without the customer having a public BGP AS number. The only drawback of that approach: the private BGP AS number gets into the AS path, and everyone else on the Internet starts giving you dirty looks (or drops your prefixes). 
 

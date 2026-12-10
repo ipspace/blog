@@ -3,6 +3,8 @@ title: "BGP Labs: a Year Later"
 date: 2024-07-08 06:57:00+0200
 tags: [ BGP, netlab ]
 netlab_tag: bgplab
+series: bgp-labs
+bgp-labs_tag: project
 ---
 Last summer, I started a long-term project to [revive the BGP labs I created in the mid-1990s](https://bgplabs.net/99-about/).  I completed the original lab exercises (BGP sessions, IBGP, local preference, MED, communities) in late 2023 but then kept going. This is how far I got in a year:
 

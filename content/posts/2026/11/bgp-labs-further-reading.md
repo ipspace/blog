@@ -2,6 +2,8 @@
 title: "Help Me Make the BGP Labs Even Better"
 date: 2026-11-03 08:24:00+0100
 tags: [ BGP ]
+series: bgp-labs
+bgp-labs_tag: project
 ---
 I decided to add "Further Reading" sections to BGP lab exercises, containing links to vendor documentation and useful related blog posts. I naively expected to offload the job to Claude, commit the results, and move on. The "related blog posts" were a piece of cake; precise links to relevant vendor documentation turned out to be more of a challenge.
 

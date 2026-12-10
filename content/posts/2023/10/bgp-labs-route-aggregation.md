@@ -5,7 +5,8 @@ date: 2023-10-04 09:32:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
 BGP_tag: lab
-redirect: https://bgplabs.net/basic/8-aggregate/
+series: bgp-labs
+bgp-labs_tag: basic
 ---
 In the [BGP Route Aggregation lab](https://bgplabs.net/basic/8-aggregate/) you can practice:
 

@@ -4,6 +4,8 @@ series_title: "The Basics"
 date: 2023-08-24 06:40:00
 tags: [ BGP, netlab ]
 netlab_tag: bgplab
+series: bgp-labs
+bgp-labs_tag: project
 ---
 The first [BGP labs](/2023/08/bgp-hands-on-labs/) are online. They cover the basic stuff (one has to [start with the basics](/2015/03/you-must-understand-fundamentals-to-be/), right?):
 
