@@ -8,6 +8,8 @@ tags:
 - MPLS VPN
 title: Using EIGRP in MPLS VPN Networks
 url: /2008/06/simple-eigrp-in-mpls-vpn-networks/
+series: bgp-vpn
+bgp-vpn_tag: mplsvpn
 ---
 We described EIGRP-in-VRF in [MPLS and VPN Architectures, Volume II](http://www.amazon.com/gp/product/1587051125). A few details have changed in the meantime; you have to configure the following features to get EIGRP running within MPLS/VPN environment:
 

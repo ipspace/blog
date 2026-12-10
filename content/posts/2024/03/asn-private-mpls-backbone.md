@@ -2,6 +2,8 @@
 title: "BGP AS Numbers for a Private MPLS/VPN Backbone"
 date: 2024-03-13 08:30:00+0100
 tags: [ MPLS VPN, BGP, design ]
+series: bgp-vpn
+bgp-vpn_tag: mplsvpn
 ---
 One of my readers was building a private MPLS/VPN backbone and wondered whether they should use their public AS number or a private AS number for the backbone. Usually, it doesn't matter; the deciding point was the way they want to connect to the public Internet:
 

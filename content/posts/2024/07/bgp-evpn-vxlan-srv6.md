@@ -5,6 +5,8 @@ tags: [ BGP, EVPN, VXLAN, SRv6 ]
 evpn_tag: intro
 srv6_tag: intro
 series_weight: 460
+series: bgp-vpn
+bgp-vpn_tag: evpn
 ---
 Daniel Dib [asked an interesting question](https://www.linkedin.com/feed/update/urn:li:activity:7221449552220823552?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7221449552220823552%2C7221746944149180416%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287221746944149180416%2Curn%3Ali%3Aactivity%3A7221449552220823552%29) on LinkedIn when considering an RT5-only EVPN design:
 

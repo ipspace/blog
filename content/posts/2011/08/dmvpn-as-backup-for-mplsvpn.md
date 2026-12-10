@@ -9,6 +9,8 @@ tags:
 - MPLS VPN
 title: DMVPN as a Backup for MPLS/VPN
 url: /2011/08/dmvpn-as-backup-for-mplsvpn/
+series: bgp-vpn
+bgp-vpn_tag: dmvpn
 ---
 *SK* left a long comment to my [*More OSPF-over-DMVPN Questions*](/2011/08/more-ospf-over-dmvpn-questions/) post describing a scenario I find quite often in enterprise networks:
 
