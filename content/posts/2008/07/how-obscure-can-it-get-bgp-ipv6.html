@@ -4,6 +4,8 @@ title: "How obscure can it get?: BGP IPv6 printouts"
 date: "2008-07-11T07:09:00.001+02:00"
 tags: [ IPv6,BGP ]
 more_blurb: True
+series: bgp-quirks
+bgp-quirks_tag: ios
 ---
 
 <p>If you want to display any IPV6-related BGP objects (neighbors, routes …) you can use the familiar BGP commands, but have to prefix them with <strong>show ip bgp ipv6 unicast</strong>. For example, to display the BGP neighbors active in the IPv6 address family, you would use <strong>show ip bgp ipv6 unicast summary</strong> command. I doubt you like so much typing (I don't, just entering the IPv6 addresses is enough for me); luckily Cisco IOS has aliases - just configure <strong>alias exec bgpv6 show ip bgp ipv6 unicast</strong> and (for consistency) <strong>alias exec bgpv4 show ip bgp ipv4 unicast</strong>.</p>

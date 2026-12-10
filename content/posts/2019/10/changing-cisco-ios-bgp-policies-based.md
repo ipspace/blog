@@ -7,6 +7,8 @@ tags:
 title: Changing Cisco IOS BGP Policies Based on IP SLA Measurements
 url: /2019/10/changing-cisco-ios-bgp-policies-based/
 sd-wan_tag: weird
+series: bgp-config
+bgp-config_tag: policy
 ---
 This is a guest blog post by [Philippe Jounin](https://www.linkedin.com/in/phjounin/), Senior Network Architect at Orange Business Services.
 

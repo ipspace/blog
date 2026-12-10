@@ -3,6 +3,8 @@ url: /2008/06/use-explicit-address-family-ipv4-in-bgp/
 title: "Use the explicit \"address-family ipv4\" in BGP configurations"
 date: "2008-06-05T07:10:00.000+02:00"
 tags: [ BGP,MPLS VPN ]
+series: bgp-config
+bgp-config_tag: session
 ---
 <p>If you use multiprotocol BGP (MP-BGP) in your network to support MPLS VPN, IPv6 or IP Multicast over BGP, it's best if you go all the way and configure an explicit ipv4 address family; the resulting BGP configuration is significantly easier to read and understand as the session-specific parameters are clearly separated from the routing-specific parameters and the IPv4 settings are nicely grouped in an explicit section.</p>
 <p>To change the format of the BGP configuration, configure the IPv4 address family with the address-family ipv4 unicast router configuration command (the neighbor statements and other configuration settings pertinent to IPv4 configuration are automatically moved into the new address family) or manually activate a BGP neighbor for IPv4 route exchange with the neighbor activate router configuration command.</p>

@@ -4,7 +4,7 @@ description: "Hands-on BGP labs: free open-source lab exercises covering BGP ses
 sidebar_box: rb
 layout: custom
 tags: [ BGP ]
-bgp_tag: tech_series
+bgp_tag: config_series
 series_weight: 900
 ---
 You can't master complex technologies (including BGP) in theory; you have to touch them, configure them, break them, and fix them. Fortunately, that's easy in the brave new world of virtual routers and open-source routing software, but a bit of scaffolding and guidance never hurts.

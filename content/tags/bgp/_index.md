@@ -9,11 +9,15 @@ layout: custom
 
 Those capabilities made it a perfect fit for VPN services (first MPLS/VPN, later EVPN), and its policy mechanisms enticed very large data center operators to use it instead of an IGP routing protocol in large data center fabrics.
 
-I wrote hundreds of blog posts on BGP. You might want to start with these topics; they will make it easier to find the relevant blog posts:
+I wrote hundreds of blog posts on BGP. I grouped them into these topics[^CAI]; they will make it easier to find the relevant blog posts:
+
+[^CAI]: With copious help from Claude Code. I've wanted to do this for years, but there was no way I would manually classify/tag hundreds of blog posts.
 
 {{<link-boxes>}}
 {{<series-listing title="BGP Essentials" tag="tech_series" include_all="yes" section_only="yes" weight="sure">}}
 {{<series-listing title="Using BGP" tag="using_series" include_all="yes" section_only="yes" weight="sure">}}
+{{<series-listing title="Hands-On BGP" tag="config_series" include_all="yes" section_only="yes" weight="sure">}}
+{{<series-listing title="Advanced Scenarios" tag="advanced_series" include_all="yes" section_only="yes" weight="sure">}}
 {{</link-boxes>}}
 
 Other blog posts I wrote include:

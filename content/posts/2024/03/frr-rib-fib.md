@@ -3,8 +3,9 @@ title: "FRRouting RIB and FIB"
 date: 2024-03-20 07:39:00+0100
 tags: [ BGP, OSPF ]
 pre_scroll: True
-series: bgp-os
+series: [ bgp-os, bgp-quirks ]
 bgp-os_tag: frr
+bgp-quirks_tag: other
 ---
 This is how we [described the interactions](/2010/09/ribs-and-fibs/) between routing protocol tables, RIB, and FIB in the ancient times:
 

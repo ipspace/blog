@@ -3,6 +3,8 @@ title: "BGP Labeled Unicast on Cisco IOS"
 date: 2022-03-23 07:50:00
 tags: [ BGP, MPLS ]
 pre_scroll: True
+series: bgp-config
+bgp-config_tag: other
 ---
 While researching the BGP RFCs for the *[Three Dimensions of BGP Address Family Nerd Knobs](/2022/01/bgp-af-nerd-knobs/)*, I figured out that the BGP Labeled Unicast (BGP-LU, advertising MPLS labels together with BGP prefixes) uses a different address family. So far so good.
 

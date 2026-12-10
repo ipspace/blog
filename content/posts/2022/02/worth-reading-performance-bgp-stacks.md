@@ -2,6 +2,8 @@
 title: "Worth Reading: Performance Testing of Commercial BGP Stacks"
 date: 2022-02-19 08:27:00
 tags: [ BGP ]
+series: bgp-quirks
+bgp-quirks_tag: bugs
 ---
 For whatever reason, most IT vendors attach "_you cannot use this for performance testing and/or publish any results_" caveat to their licensing agreements, so it's really hard to get any independent test results that are not vendor-sponsored and thus suitably biased.
 

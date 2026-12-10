@@ -2,6 +2,8 @@
 title: "BGP Labeled Unicast Interoperability Challenges"
 date: 2022-04-05 07:11:00
 tags: [ BGP, MPLS ]
+series: bgp-quirks
+bgp-quirks_tag: other
 ---
 Jeff Tantsura left me tantalizing hint after reading the _[BGP Labeled Unicast on Cisco IOS](/2022/03/bgp-labeled-unicast-cisco-ios/)_ blog post:
 

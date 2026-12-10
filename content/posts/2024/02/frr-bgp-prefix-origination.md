@@ -3,8 +3,9 @@ title: "Removing FRRouting Configuration Is Not Idempotent"
 date: 2024-02-07 08:22:00+0100
 tags: [ BGP ]
 lastmod: 2024-02-09 19:07:00+0100
-series: bgp-os
+series: [ bgp-os, bgp-quirks ]
 bgp-os_tag: frr
+bgp-quirks_tag: other
 ---
 One of the few beauties of most "industry standard CLI" implementations[^ISC] is that they're idempotent: nothing changes (apart from ACLs) if you configure the same stuff a dozen times. Most of these implementations allow you to deconfigure the same stuff multiple times; FRRouting is one of the unfortunate exceptions.
 

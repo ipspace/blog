@@ -6,6 +6,8 @@ tags:
 title: Load Balancing with Parallel EBGP Sessions
 url: /2008/08/load-balancing-with-parallel-ebgp/
 lastmod: 2020-12-28 12:35:00
+series: bgp-config
+bgp-config_tag: lb
 ---
 Establishing parallel EBGP sessions across parallel links between two edge routers (EBGP peers) -- as displayed in the diagram below -- is the most versatile form of EBGP load balancing. It does not require static routing or extra routing protocol (like the design running EBGP between routers’ loopback interfaces), device-specific tricks like configuring the same IP address on multiple interfaces) or specific layer-2 encapsulation (like Ethernet LAG or Multilink PPP).
 

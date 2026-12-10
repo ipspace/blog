@@ -3,6 +3,8 @@ url: /2008/02/time-based-bgp-policy-routing/
 title: "Time-based BGP policy routing"
 date: "2008-02-25T07:14:00.002+01:00"
 tags: [ BGP,EEM ]
+series: bgp-config
+bgp-config_tag: policy
 ---
 <p>Petr Lapukhov describes an interesting scenarion in his post <a href="http://blog.internetworkexpert.com/2008/01/25/bgp-time-based-policy-routing/">BGP Time-Based Policy Routing</a>: a multi-homed customer that uses one upstream link (for example, more reliable but slower one) during the work hours, switching to the other upstream link (faster, less reliable) after that. </p>
 <p>He uses BGP communities to achieve the switch (perfect solution if your ISP supports them) and time-based ACL in a <strong>route-map</strong> to set the community based on time-of-day. As Cisco changed the way BGP imports local routes in IOS release 12.3T, he then devises an ingenious solution based on <a href="/2007/02/reliable-static-routing/">reliable static routing</a> to trigger a change in the IP routing table. </p>
