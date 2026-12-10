@@ -8,6 +8,8 @@ title: Internet-in-a-VRF and LFIB Explosion
 url: /2013/02/internet-in-vrf-and-lfib-explosion/
 comment: |
   This blog post is over a decade old. I hope the only time you'll see a Catalyst 6500 is in a computer museum (although I've heard some organizations still run them in production networks), and the full BGP table has almost a million entries. However, the underlying dilemma is as relevant as it was in those days; we still don't have infinite forwarding tables.
+series: bgp-vpn
+bgp-vpn_tag: mplsvpn
 ---
 [Matthew Stone](http://twitter.com/bigmstone) encountered another unintended consequence of [full Internet routing in a VRF](/2012/07/is-it-safe-to-run-internet-in-vrf/) design: the TCAM on his 6500 was 80% utilized even though he has the new Sup modules with one million IPv4 routes.
 

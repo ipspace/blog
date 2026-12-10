@@ -8,8 +8,9 @@ tags:
 - MPLS VPN
 title: Beware of the Pre-Bestpath Cost Extended BGP Community
 url: /2012/10/beware-of-pre-bestpath-cost-extended/
-series: bgp-quirks
+series: [ bgp-quirks, bgp-vpn ]
 bgp-quirks_tag: ios
+bgp-vpn_tag: mplsvpn
 ---
 One of my readers sent me an interesting problem a few days ago: the BGP process running on a PE-router in his MPLS/VPN network preferred an iBGP route received from another PE-router to a locally sourced (but otherwise identical) route. When I looked at the detailed printout, I spotted something "interesting" -- the *pre-bestpath cost* extended BGP community.
 <!--more-->

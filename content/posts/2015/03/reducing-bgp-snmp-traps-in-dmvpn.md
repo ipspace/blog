@@ -7,8 +7,9 @@ tags:
 - BGP
 title: Reducing BGP SNMP Traps in DMVPN Networks
 url: /2015/03/reducing-bgp-snmp-traps-in-dmvpn/
-series: bgp-config
+series: [ bgp-config, bgp-vpn ]
 bgp-config_tag: other
+bgp-vpn_tag: dmvpn
 ---
 One of my readers decided to [build an extensive DMVPN network with BGP as the WAN routing protocol](/2014/03/scaling-bgp-based-dmvpn-networks/) (good choice!) and configured BGP SNMP traps with **snmp-server enable traps bgp** command on the hub router to detect spoke router failures. It turns out that's not exactly a good idea.
 <!--more-->
