@@ -4,6 +4,8 @@ date: 2024-03-18 08:01:00+0100
 lastmod: 2025-12-05 19:33:00+0100
 netlab_tag: use
 tags: [ netlab, BGP ]
+series: bgp-labs
+bgp-labs_tag: project
 ---
 I usually say that you cannot run netlab on Apple Silicon because the vendors don't provide ARM images. However, when I saw an ARM version of the FRRouting container, I wondered whether I could run the BGP labs (admittedly only on FRR containers) on my M2 MacBook Pro.
 

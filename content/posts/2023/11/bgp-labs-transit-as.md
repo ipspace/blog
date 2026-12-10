@@ -5,7 +5,8 @@ date: 2023-11-02 07:06:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
 BGP_tag: lab
-redirect: https://bgplabs.net/ibgp/2-transit/
+series: bgp-labs
+bgp-labs_tag: ibgp
 ---
 Last time we [built a network with two adjacent BGP routers](https://bgplabs.net/ibgp/1-edge/). Now let's see what happens when we add a core router between them:
 

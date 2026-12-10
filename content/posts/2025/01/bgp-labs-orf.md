@@ -4,6 +4,8 @@ date: 2025-01-24 08:11:00+01:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
 BGP_tag: lab
+series: bgp-labs
+bgp-labs_tag: policy
 ---
 When a BGP router cannot fit the whole BGP table into its forwarding table (FIB), we often use inbound filters to limit the amount of information the device keeps in its BGP table. That's usually a waste of resources:
 

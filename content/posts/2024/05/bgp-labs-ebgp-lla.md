@@ -5,7 +5,8 @@ date: 2024-05-02 08:22:00+02:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
 BGP_tag: lab
-redirect: https://bgplabs.net/basic/d-interface/
+series: bgp-labs
+bgp-labs_tag: basic
 ---
 If you insist on building your network with EBGP as a better IGP, make sure your implementation supports running IPv4 and IPv6 address families over EBGP sessions established between IPv6 link-local addresses (the functionality lovingly called *[unnumbered EBGP sessions](/2022/11/bgp-unnumbered-duct-tape/)*).
 

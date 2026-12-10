@@ -4,6 +4,8 @@ series_title: "Simple Routing Policy Tools"
 date: 2023-09-04 06:26:00
 tags: [ BGP, netlab ]
 netlab_tag: bgplab
+series: bgp-labs
+bgp-labs_tag: policy
 ---
 The first set of [BGP labs](https://bgplabs.net/) covered [the basics](/2023/08/bgp-labs-basic-setup/); the next four will help you master simple routing policy tools (BGP weights, AS-path filters, prefix filters) using real-life examples:
 
