@@ -4,6 +4,9 @@ date: 2025-06-18 07:50:00+0200
 tags: [ EVPN, netlab ]
 netlab_tag: quirks
 evpn_tag: rant
+series: [ bgp-quirks, bgp-vpn ]
+bgp-quirks_tag: other
+bgp-vpn_tag: evpn
 ---
 _Another scary tale from the [Archives of Sloppy Code](/tag/netlab#quirks): we can't decide whether some attributes are mandatory or optional._
 

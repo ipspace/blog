@@ -1,8 +1,10 @@
 ---
 title: "ArubaCX: When BGP Soft Reconfiguration Becomes a No-Op"
 date: 2025-07-25 07:58:00+0200
-tags: [ netlab ]
+tags: [ netlab, BGP ]
 netlab_tag: quirks
+series: bgp-quirks
+bgp-quirks_tag: other
 ---
 Changing an existing BGP routing policy is always tricky on platforms that apply line-by-line changes to device configurations (Cisco IOS and most other platforms claiming to have *industry-standard CLI*, with the notable exception of Arista EOS). The safest approach seems to be:
 

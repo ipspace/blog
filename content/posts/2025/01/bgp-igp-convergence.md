@@ -1,7 +1,9 @@
 ---
 title: "Comparing IGP and BGP Data Center Convergence"
 date: 2025-01-15 07:01:00+0100
-tags: [ design, data center ]
+tags: [ design, data center, BGP ]
+series: dcbgp
+dcbgp_tag: design
 ---
 A Thought Leader[^TL] recently published a LinkedIn article comparing IGP and BGP convergence in data center fabrics[^DH]. In it, they[^TH] claimed that:
 

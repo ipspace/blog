@@ -3,6 +3,9 @@ title: "Why Is EVPN-over-EBGP Slow to Converge on Cisco IOS/XE?"
 date: 2026-12-09 07:49:00+0100
 tags: [ EVPN ]
 evpn_tag: tshoot
+series: [ bgp-quirks, bgp-vpn ]
+bgp-quirks_tag: ios
+bgp-vpn_tag: evpn
 ---
 **TL&DR:** If you use a feature in a way it wasn't designed to be used, you get the results you deserve.
 
