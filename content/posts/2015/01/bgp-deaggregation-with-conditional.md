@@ -33,7 +33,7 @@ The configuration seems easy:
 
 {{<note info>}}The requirement to match on IP route source seems annoying, but is actually quite cool. It allows you (for example) to advertise more specific prefixes for locally-advertised aggregates, but not for aggregates received from other locations (see [this video for more details](/2013/01/redundant-data-center-internet/)).{{</note>}}
 
-Here's a working configuration that inserts two hosts routes (192.168.10.2/32 and 192.168.10.3/32) when the router receives 192.168.10.0/24 from BGP neighbor 192.168.0.1.
+Here's a working configuration that inserts two host routes (192.168.10.2/32 and 192.168.10.3/32) when the router receives 192.168.10.0/24 from BGP neighbor 192.168.0.1.
 
 ``` code
 router bgp 65001

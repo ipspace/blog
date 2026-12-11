@@ -22,6 +22,6 @@ I don't want to know what [crazy stunt](/2013/08/temper-your-macgyver-streak/) t
 
 - Now that you managed to get the host route into the BGP table, create a prefix list to match it, and [use the prefix list in a route-map](/2011/10/bgp-and-route-maps/) to do all the prepending you want to do.
 
-On, and don't forget that most ISPs won't be too happy to see your /32 in their BGP table, so talk with your ISP first, and make sure you [tag the host route with **no-export** community](/2012/10/setting-no-export-bgp-community/) so you don't pollute the global Internet with your tricks.
+Oh, and don't forget that most ISPs won't be too happy to see your /32 in their BGP table, so talk with your ISP first, and make sure you [tag the host route with **no-export** community](/2012/10/setting-no-export-bgp-community/) so you don't pollute the global Internet with your tricks.
 
 {{<note>}}MPLS/VPN networks are a different story, MPLS/VPN providers care only about the number of routes you insert into the VPN. Find out the maximum and have a party ;){{</note>}}

@@ -13,7 +13,7 @@ You did read my [blog post on ThousandEyes](/2013/09/monitor-public-saas-provide
 <!--more-->
 ### Enter the SDN Kool-Aid Factory
 
-Here's a typical Internet connectivity setup used by reasonably-sized entities: two edge routers running EBGP with upstream provides and IBGP between them.
+Here's a typical Internet connectivity setup used by reasonably-sized entities: two edge routers running EBGP with upstream providers and IBGP between them.
 
 {{<figure src="/2013/11/s1600-ThousandEyes_Routers.png">}}
 
