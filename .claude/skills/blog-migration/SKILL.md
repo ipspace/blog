@@ -132,6 +132,7 @@ Compare the Markdown with the original HTML and fix these known converter artifa
 | `pandoc` simple/grid tables (columns aligned with spaces and `----` rules) | Hugo's Markdown renderer doesn't render them: convert to a pipe table (`\| a \| b \|` with a `\|---\|` separator) |
 | Unneeded backslash escapes: `\'`, `\"`, `\...`, `\@`, `\$` | Remove the backslash. Keep escapes that matter in Markdown (`\*`, `\_`, `\[`, `\|` in tables, `\<`) -- `\*\*\*\*` is usually the author censoring a word (`the dismal **** called MPLS-TE`), not an artifact. **Keep `\"` in CLI commands and other literal strings** (`**show ip bgp quote-regexp \"^$\"**`): Hugo's typographer turns straight quotes without a backslash into curly quotes, which break copy-paste. Remove `\"` only around ordinary prose quotes |
 | Empty or split emphasis: `****`, `**foo** **bar**`, commands split around italic arguments (`**neighbor** ***a.b.c.d*** **soft in**`, `**alias exec** **mybgp** **show** ...`) | Remove empty markers; merge into one bold run with the italic argument inside it: `**neighbor *a.b.c.d* soft in**` |
+| Author corrections: `<del class="error">old</del><ins class="corr">new</ins>` become `~~old~~[new]{.underline}` | `~~old~~ new` -- the format Markdown posts use for corrections |
 | `-   item` lists with extra spaces | Fine as is; don't reformat |
 | `<script>` elements (embedded tweets load `platform.twitter.com/widgets.js`) | **Remove them** -- Hugo renders raw HTML as is (`goldmark.renderer.unsafe`), so a kept script runs third-party code on the page. Keep the tweet's text as a `>` quote with a link to the tweet, and mention it in your report |
 | Embedded videos: `pandoc` *downloads* the `<iframe>` source and inserts what it gets (for YouTube: nested `:::` fences, `{#player}`, and an `# An error occurred.` heading from the player's error page) | Replace the whole block with the original `<iframe>` element from the HTML (check the video still exists: `https://www.youtube.com/oembed?url=<watch URL>&format=json`). Don't use Hugo's built-in `youtube` shortcode: it has no Markdown variant, so `md-check.py` rejects it. `pandoc --sandbox` stops the download, but still drops the `<iframe>` |
@@ -158,6 +159,9 @@ It prints titles (check the title-case rules), leftover artifacts, `md-check.py`
 non-spelling `vale` findings, text differences (shortcode braces, typographic quotes,
 ellipses, and image placeholders filtered out), and per-page box/figure counts compared
 with the HTML original. Investigate every remaining text difference and count mismatch.
+Known false alarm: `pandoc` joins the paragraph after a `<!--more-->` line to the previous
+one in its plain-text output, so the first paragraphs of the post look reordered (Hugo
+renders them correctly).
 
 The individual checks:
 
