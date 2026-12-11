@@ -8,7 +8,7 @@ url: /2008/01/bgp-essentials-peer-session-templates/
 series: bgp-essentials
 bgp-essentials_tag: config
 ---
-Configuring a large number of similar BGP peers on a router and ensuring that the changes in your routing policy or BGP design are applied to all of them can be a management nightmare. BGP peer groups were the only scalability tool available on Cisco IOS until the IOS release 12.3T and they had significant limitations as they were also used as a [performance improvement tool](/2006/10/bgp-peer-groups-no-longer-performance/).
+Configuring a large number of similar BGP peers on a router and ensuring that the changes in your routing policy or BGP design are applied to all of them can be a management nightmare. BGP peer groups were the only scalability tool available on Cisco IOS until the IOS release 12.3T and they had significant limitations as they were also used as a performance improvement tool.
 
 IOS releases 12.0S and 12.3T introduced *peer templates*, a scalable hierarchical way of configuring BGP session parameters and inbound/outbound policies. For example, to configure the *session parameters* for all your IBGP sessions, use the following session template:
 <!--more-->
