@@ -1,7 +1,7 @@
 ---
 title: "Should We Use LISP?"
 date: 2022-03-10 08:21:00
-tags: [ LISP, BGP ]
+tags: [ LISP ]
 ---
 LISP started as yet-another ocean-boiling project focused initially on solving the "_we use locators as identifiers_" mess ([not quite](/2022/03/lisp-false-economy/)), and providing scalable IPv6 connectivity over IPv4-only transport networks by adding another layer of indirection and thus yet again proving RFC 1925 rule 6a. At least those are the diagrams I remember from the early "look at this wonderful tool" presentations explaining for example how Facebook is using LISP to deploy IPv6 (more details in [this presentation](https://archive.nanog.org/meetings/nanog50/presentations/Tuesday/NANOG50.Talk9.lee_nanog50_atlanta_oct2010_007_publish.pdf)).
 

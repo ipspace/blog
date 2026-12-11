@@ -2,6 +2,8 @@
 title: "Looking for a Simple Multihop EBGP Use Case"
 date: 2024-06-26 08:23:00+0200
 tags: [ BGP ]
+series: bgp-labs
+bgp-labs_tag: project
 ---
 I plan to add several challenge labs using multihop EBGP sessions to the [BGP labs project](https://bgplabs.net/), including:
 

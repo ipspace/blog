@@ -1,12 +1,11 @@
 ---
 date: 2023-11-03 07:16:00+00:00
 series_title: Hacking BGP for Fun and Profit
-tags:
-- BGP
-- security
-- video
+tags: [ BGP, security, video ]
 title: 'Video: Hacking BGP for Fun and Profit'
 video_tag: bgp
+series: bgp-security
+bgp-security_tag: incidents
 ---
 At least some people learn from others' mistakes: using the concepts proven by some [well-publicized BGP leaks](/2023/10/video-history-bgp-route-leaks/), malicious actors quickly figured out how to [hijack BGP prefixes for fun and profit](https://my.ipspace.net/bin/get/Net101/NS5.2%20-%20Hacking%20BGP%20for%20Fun%20and%20Profit.mp4?doccode=Net101).
 

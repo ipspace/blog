@@ -1,11 +1,10 @@
 ---
 date: 2011-08-15 07:21:00+02:00
-tags:
-- Internet
-- BGP
-- design
+tags: [ Internet, BGP, design ]
 title: The Road to Complex Designs Is Paved with Great Recipes
 url: /2011/08/road-to-complex-designs-is-paved-with/
+series: multihoming
+multihoming_tag: bgp
 ---
 A while ago someone asked me to help him troubleshoot his Internet connectivity. He was experiencing totally weird symptoms that turned out to be a mix of MTU problems, asymmetric routing (probably combined with RPF checks on ISP side) and non-routable PE-CE subnets. While trying to figure out what might be wrong from the router configurations, I was surprised by the amount of complexity he'd managed to introduce into his DMZ design by following recipes and best practices we all dole out in blog posts, textbooks and training materials.
 <!--more-->

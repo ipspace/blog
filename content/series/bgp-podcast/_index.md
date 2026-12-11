@@ -27,4 +27,10 @@ Ever since Petr Lapukhov got the idea to [use BGP as an IGP replacement](/2021/0
 
 {{<series-listing tag="dc" year="sure">}}
 
+### Design Clinic
+
+We also discussed several BGP-related design challenges in the [ipSpace.net Design Clinic](https://designclinic.ipspace.net/):
+
+{{<series-listing tag="clinic" year="sure">}}
+
 {{<series-listing notag="sure" title="Posts I Forgot to Classify">}}
