@@ -43,7 +43,7 @@ echo "== titles"
 grep -H '^title:' "${MD[@]}"
 
 echo "== leftover artifacts"
-grep -nE ':::|\{[.#][^}]*\}|\]\{|\\['"'"'.@$]|\*\*\*\*|<(span|div|p|br|font|a) |^#### |^ *-{5,} ' "${MD[@]}"
+grep -nE ':::|\{[.#][^}]*\}|\]\{|\\['"'"'.@$]|\*\*\*\*|<(span|div|p|br|font|a) |^#### |^ *-{5,} |\^[a-z]+\^' "${MD[@]}"
 
 echo "== md-check (errors)"
 tools/md-check.py "${MD[@]}" | grep -v '^Reading'
