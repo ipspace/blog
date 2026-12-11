@@ -53,8 +53,8 @@ vale --output=line "${MD[@]}" | grep -v 'Vale.Spelling'
 
 echo "== text differences"
 for p in "${POSTS[@]}"; do
-  git show "$BASE:$p.html" | awk 'n>=2; /^---$/{n++}' | pandoc -f html -t plain --wrap=none > "$S/old.txt"
-  awk 'n>=2; /^---$/{n++}' "$p.md" | pandoc -f markdown -t plain --wrap=none > "$S/new.txt"
+  git show "$BASE:$p.html" | awk 'n>=2; /^---$/{n++}' | pandoc --sandbox -f html -t plain --wrap=none > "$S/old.txt"
+  awk 'n>=2; /^---$/{n++}' "$p.md" | pandoc --sandbox -f markdown -t plain --wrap=none > "$S/new.txt"
   # Ignore: shortcode braces, quote/ellipsis typography, image placeholders,
   # and -/+ pairs that are identical once those are removed
   git diff --no-index --word-diff=porcelain "$S/old.txt" "$S/new.txt" |
