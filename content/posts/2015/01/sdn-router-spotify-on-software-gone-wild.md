@@ -1,14 +1,12 @@
 ---
 date: 2015-01-16 10:32:00+01:00
 media: http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_19-SDN_Router_at_Spotify.mp3
-tags:
-- podcast
-- SDN
-- Software Gone Wild
+tags: [ podcast, SDN, Software Gone Wild ]
 title: SDN Router @ Spotify on Software Gone Wild
 url: /2015/01/sdn-router-spotify-on-software-gone-wild/
-series: vagg
+series: [ vagg, bgp-sdn ]
 vagg_tag: sdn
+bgp-sdn_tag: solutions
 ---
 Imagine you need a data center WAN edge router with multiple 10GE uplinks. You'd probably go for an ASR or an MX-series router, right? How about using a 2 Tbps ToR switch and an SDN solution to make it work with the full Internet routing table?
 

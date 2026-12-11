@@ -4,12 +4,11 @@ dcbgp_tag: sdn
 lastmod: 2023-02-28 17:46:00
 series:
 - dcbgp
-tags:
-- SDN
-- OpenFlow
-- BGP
+- bgp-sdn
+tags: [ SDN, OpenFlow, BGP ]
 title: The Four Paths to SDN
 url: /2014/09/the-four-paths-to-sdn/
+bgp-sdn_tag: ideas
 ---
 After the initial onslaught of SDN washing, four distinct approaches to SDN have started to emerge, from centralized control plane architectures to smart reuse of existing protocols.
 
