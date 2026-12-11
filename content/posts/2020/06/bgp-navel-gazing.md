@@ -3,12 +3,11 @@ date: 2020-06-25 05:57:00+00:00
 media: http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_112-BGP_Navel_Gazing.mp3
 series:
 - bgp-security
-tags:
-- BGP
-- podcast
-- Software Gone Wild
+- bgp-podcast
+tags: [ BGP, podcast, Software Gone Wild ]
 title: BGP Navel Gazing on Software Gone Wild
 bgp-security_tag: rpki
+bgp-podcast_tag: protocol
 ---
 _This podcast introduction was written by [Nick Buraglio](https://www.ipspace.net/Expert:Nick_Buraglio), the host of today's podcast._
 
