@@ -1,7 +1,10 @@
 ---
 title: "Podcast: Ironing Out the BGP Ruffles"
+series_title: "Ironing Out the BGP Ruffles"
 date: 2021-12-10 07:48:00
 tags: [ BGP, Internet ]
+series: bgp-podcast
+bgp-podcast_tag: internet
 ---
 After the (in)famous [October 2021 Facebook outage](https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/), Corey Quinn invited me for another [Screaming in the Cloud](https://www.lastweekinaws.com/podcast/screaming-in-the-cloud/) chat, this time [focusing on what went wrong](https://www.lastweekinaws.com/podcast/screaming-in-the-cloud/ironing-out-the-bgp-ruffles-with-ivan-pepelnjak/) (hint: it wasn't DNS or BGP).
 

@@ -4,16 +4,13 @@ dcbgp_tag: newrp
 media: http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_89-OpenFabric.mp3
 series:
 - dcbgp
+- bgp-podcast
 series_title: OpenFabric with Russ White
 series_weight: 850
-tags:
-- podcast
-- data center
-- fabric
-- IP routing
-- Software Gone Wild
+tags: [ podcast, data center, fabric, IP routing, Software Gone Wild ]
 title: OpenFabric with Russ White on Software Gone Wild
 url: /2018/04/openfabric-with-russ-white-on-software/
+bgp-podcast_tag: dc
 ---
 Continuing the series of [data center routing protocol podcasts](/2018/03/data-center-routing-with-rift-on/), we sat down with Russ White (of the CCDE fame), author of another proposal: [OpenFabric](https://tools.ietf.org/html/draft-white-openfabric-05).
 
