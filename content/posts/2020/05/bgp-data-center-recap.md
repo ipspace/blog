@@ -2,6 +2,8 @@
 title: "Explore: BGP in Data Center Fabrics"
 date: 2020-05-04 06:58:00
 tags: [ BGP, data center, design ]
+series: dcbgp
+dcbgp_tag: design
 ---
 Got mentioned in [this tweet](https://twitter.com/vpackets/status/1253371082788220929?s=11) a while ago:
 

@@ -2,6 +2,8 @@
 title: "Small Site EBGP-Only Design"
 date: 2023-05-03 07:03:00
 tags: [ BGP, design ]
+series: bgp-essentials
+bgp-essentials_tag: design
 ---
 One of my subscribers found an unusual BGP specimen in the wild:
 

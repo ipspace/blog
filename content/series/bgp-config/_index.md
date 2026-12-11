@@ -1,5 +1,6 @@
 ---
 title: BGP Configuration Hints
+bgp_title: Configuration Hints
 description: "BGP configuration hints: configuring BGP sessions, AS numbers, route origination, routing policies, and load balancing, and displaying BGP information on Cisco IOS, Arista EOS, and other platforms."
 sidebar_box: skip
 layout: custom
@@ -46,6 +47,12 @@ Before BGP implementations got decent load balancing mechanisms (more about thos
 A few show commands and CLI extensions I found useful in the past:
 
 {{<series-listing tag="show" year="sure">}}
+
+### Automating BGP Configuration
+
+Generating BGP configurations from a data model and using the data collected from BGP routers:
+
+{{<series-listing tag="automation" year="sure">}}
 
 ### Other Configuration Hints
 
