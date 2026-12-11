@@ -1,7 +1,7 @@
 ---
 title: BGP Route Reflectors
 description: "BGP route reflectors: why we need them, how they work, how they impact network design, and how to get optimal paths in networks using them."
-sidebar_box: rb
+sidebar_box: skip
 layout: custom
 tags: [ BGP ]
 bgp_tag: tech_series

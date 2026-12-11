@@ -1,7 +1,7 @@
 ---
 title: BGP Next Hop Processing
 description: "Why do we need next hops on BGP routes? How does BGP handle them? Can we trust that information?"
-sidebar_box: rb
+sidebar_box: skip
 layout: custom
 tags: [ BGP ]
 bgp_tag: tech_series

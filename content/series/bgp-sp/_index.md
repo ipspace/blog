@@ -1,7 +1,7 @@
 ---
 title: BGP in Service Provider Networks
 description: "BGP in service provider networks: BGP-free core and MPLS transport, Internet routing and peering, Internet exchange points, and traffic engineering with BGP-LS and PCEP."
-sidebar_box: rb
+sidebar_box: skip
 layout: custom
 tags: [ BGP ]
 bgp_tag: using_series

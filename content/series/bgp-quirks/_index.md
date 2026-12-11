@@ -1,7 +1,7 @@
 ---
 title: BGP Implementation Quirks
 description: "BGP implementation quirks: unexpected behavior, limitations, and bugs in BGP implementations on Cisco IOS, Arista EOS, Cisco NX-OS, SR Linux, FRRouting, and other platforms."
-sidebar_box: rb
+sidebar_box: skip
 layout: custom
 tags: [ BGP ]
 bgp_tag: config_series

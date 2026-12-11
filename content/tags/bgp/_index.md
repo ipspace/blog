@@ -3,6 +3,7 @@ title: BGP
 description: "Border Gateway Protocol (BGP): the Routing Protocol Powering the Internet"
 page_title: Border Gateway Protocol (BGP)
 #minimal_sidebar: true
+sidebar_box: rb
 layout: custom
 ---
 [Border Gateway Protocol](https://en.wikipedia.org/wiki/Border_Gateway_Protocol) (BGP) is the routing protocol powering the global Internet. It was designed to carry a humongous amount of endpoint reachability information (IP prefixes in the global Internet) and provide a rich set of policy mechanisms, not to provide fast convergence or the hop-by-hop optimal path.

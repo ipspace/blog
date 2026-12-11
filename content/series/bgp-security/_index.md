@@ -1,7 +1,7 @@
 ---
 title: BGP Security
 description: "BGP security: Internet routing security and RPKI, route hijacks and leaks, routing policy safeguards, and protecting BGP sessions."
-sidebar_box: rb
+sidebar_box: skip
 layout: custom
 tags: [ BGP, security ]
 bgp_tag: tech_series

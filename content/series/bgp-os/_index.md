@@ -1,7 +1,7 @@
 ---
 title: BGP in Open-Source Routing Software
 description: "BGP in open-source routing software: FRRouting, Cumulus Linux, BIRD, OpenBGPD, ExaBGP, GoBGP, and other open-source BGP implementations."
-sidebar_box: rb
+sidebar_box: skip
 layout: custom
 tags: [ BGP ]
 bgp_tag: config_series

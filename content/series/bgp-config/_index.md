@@ -1,7 +1,7 @@
 ---
 title: BGP Configuration Hints
 description: "BGP configuration hints: configuring BGP sessions, AS numbers, route origination, routing policies, and load balancing, and displaying BGP information on Cisco IOS, Arista EOS, and other platforms."
-sidebar_box: rb
+sidebar_box: skip
 layout: custom
 tags: [ BGP ]
 bgp_tag: config_series
