@@ -2,7 +2,7 @@
 title: BGP
 description: "Border Gateway Protocol (BGP): the Routing Protocol Powering the Internet"
 page_title: Border Gateway Protocol (BGP)
-minimal_sidebar: true
+#minimal_sidebar: true
 layout: custom
 ---
 [Border Gateway Protocol](https://en.wikipedia.org/wiki/Border_Gateway_Protocol) (BGP) is the routing protocol powering the global Internet. It was designed to carry a humongous amount of endpoint reachability information (IP prefixes in the global Internet) and provide a rich set of policy mechanisms, not to provide fast convergence or the hop-by-hop optimal path.
@@ -20,8 +20,13 @@ I wrote hundreds of blog posts on BGP. I grouped them into these topics[^CAI]; t
 {{<series-listing title="Advanced Scenarios" tag="advanced_series" include_all="yes" section_only="yes" weight="sure">}}
 {{</link-boxes>}}
 
-You might also want to read the [third-party content I found interesting](/series/bgp-read/).
+You might also want to:
 
-Finally, I didn't classify these blog posts yet:
+* Listen to [podcast episodes about BGP](/series/bgp-podcast/)
+* Explore ipSpace.net [Internetworking Technologies](https://www.ipspace.net/Roadmap/Internetworking_Fundamentals) webinars
+* Get some hands-on experience with [free open-source BGP labs](https://bgplabs.net/)
+* Read the [third-party content I found interesting](/series/bgp-read/)
+
+Looking for even more BGP goodies? How about these other blog posts I didn't classify yet:
 
 {{<series-untagged year="sure" format="2006" notitle="yes" no_related="yes">}}
