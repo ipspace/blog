@@ -53,7 +53,9 @@ Accept a file path, a `content/posts/...` path, or a post URL. For a URL, strip
 `https://blog.ipspace.net/` (or `http://localhost:1313/`), turn a trailing `/` into
 `.html`, and prefix `content/posts/`. If the post is already a `.md` file, there's nothing
 to migrate -- say so. Look at the HTML source before converting so you know what to expect
-(images, code printouts, tables, `<p class=...>` boxes, updates).
+(images, code printouts, tables, `<p class=...>` boxes, updates). In particular, list the
+embedded content (`grep -o '<iframe[^>]*>\|<script[^>]*>\|<object[^>]*>'`): the converter
+mangles it (see the `<iframe>` row in step 4), so you have to restore it by hand.
 
 When asked to pick posts (for example "10 posts tagged BGP"), find HTML posts with that tag
 in either tag format (`tags: [ BGP, ... ]` or a `- BGP` block list), and prefer posts that
@@ -62,7 +64,8 @@ landing pages. Migrating a whole series sub-section at a time makes the review e
 
 Use `bash` (or a `bash <<'EOF'` here document) for loops over lists of posts: the user's shell
 is `zsh`, which doesn't split `$VAR` into words, so `for p in $LIST` silently runs once
-with the whole list.
+with the whole list. Redirect `stdin` from `/dev/null` in such loops: a `grep` that ends
+up with an empty file list reads `stdin` and hangs until the command times out.
 
 ### 2. Run the converter
 
@@ -100,7 +103,9 @@ for every fix below.
   field (see AGENTS.md). The HTML post never needed it, so a migrated post is the place
   where `md-check.py` starts complaining. Pick the section from the landing page's
   `series-listing tag="..."` values based on the post content; if it's not obvious, ask
-  the user (list the candidate sections) rather than guess.
+  the user (list the candidate sections) rather than guess. Check *every* tag: a post
+  picked for its BGP series can also carry `OSPF` (or another tag with a section-based
+  landing page) and need an `ospf_tag` too.
 * **Exception -- series-based landing pages:** some landing pages (for example
   `content/tags/bgp/`) list *series* (`series-listing ... section_only="yes"`) instead of
   posts. Their posts are classified with `series:` and `<series>_tag:`, and `md-check.py`
@@ -125,11 +130,12 @@ Compare the Markdown with the original HTML and fix these known converter artifa
 | `#### Heading` (Blogger used `<h4>` for top-level sections) | Shift heading levels so the post's highest-level heading becomes `###` and keep the relative nesting: in most posts `<h4>` is the only level (`####` → `###`); a post using both `<h3>` and `<h4>` keeps `###` and `####`. Use Title Case like the post title (`titlecase` gives a good start; same preposition rules as titles) |
 | `` ``` code `` / `` ``` {.code} `` fences | Leave them -- they're common in Markdown posts. Bold/highlight inside `<pre>` printouts is lost; that's accepted, but mention it if the highlighting carried meaning the text now lacks |
 | `pandoc` simple/grid tables (columns aligned with spaces and `----` rules) | Hugo's Markdown renderer doesn't render them: convert to a pipe table (`\| a \| b \|` with a `\|---\|` separator) |
-| Unneeded backslash escapes: `\'`, `\"`, `\...`, `\@`, `\$` | Remove the backslash. Keep escapes that matter in Markdown (`\*`, `\_`, `\[`, `\|` in tables, `\<`). **Keep `\"` in CLI commands and other literal strings** (`**show ip bgp quote-regexp \"^$\"**`): Hugo's typographer turns straight quotes without a backslash into curly quotes, which break copy-paste. Remove `\"` only around ordinary prose quotes |
+| Unneeded backslash escapes: `\'`, `\"`, `\...`, `\@`, `\$` | Remove the backslash. Keep escapes that matter in Markdown (`\*`, `\_`, `\[`, `\|` in tables, `\<`) -- `\*\*\*\*` is usually the author censoring a word (`the dismal **** called MPLS-TE`), not an artifact. **Keep `\"` in CLI commands and other literal strings** (`**show ip bgp quote-regexp \"^$\"**`): Hugo's typographer turns straight quotes without a backslash into curly quotes, which break copy-paste. Remove `\"` only around ordinary prose quotes |
 | Empty or split emphasis: `****`, `**foo** **bar**`, commands split around italic arguments (`**neighbor** ***a.b.c.d*** **soft in**`, `**alias exec** **mybgp** **show** ...`) | Remove empty markers; merge into one bold run with the italic argument inside it: `**neighbor *a.b.c.d* soft in**` |
 | `-   item` lists with extra spaces | Fine as is; don't reformat |
 | `<script>` elements (embedded tweets load `platform.twitter.com/widgets.js`) | **Remove them** -- Hugo renders raw HTML as is (`goldmark.renderer.unsafe`), so a kept script runs third-party code on the page. Keep the tweet's text as a `>` quote with a link to the tweet, and mention it in your report |
-| Other raw HTML that survived (`<span>`, `<div>`, `<br>`, `<iframe>`) | Replace with Markdown or a shortcode (`video`, `figure`, `quote`) where one fits; otherwise keep the raw HTML and mention it. Never keep `<script>`, event-handler attributes (`onclick=`...), or iframes from unknown sources without asking |
+| Embedded videos: `pandoc` *downloads* the `<iframe>` source and inserts what it gets (for YouTube: nested `:::` fences, `{#player}`, and an `# An error occurred.` heading from the player's error page) | Replace the whole block with the original `<iframe>` element from the HTML (check the video still exists: `https://www.youtube.com/oembed?url=<watch URL>&format=json`). Don't use Hugo's built-in `youtube` shortcode: it has no Markdown variant, so `md-check.py` rejects it. `pandoc --sandbox` stops the download, but still drops the `<iframe>` |
+| Other raw HTML that survived (`<span>`, `<div>`, `<br>`) | Replace with Markdown or a shortcode (`video`, `figure`, `quote`) where one fits; otherwise keep the raw HTML and mention it. Never keep `<script>`, event-handler attributes (`onclick=`...), or iframes from unknown sources without asking |
 | `<blockquote class="cite">` | Already a `>` quote; nothing to do (use `{{<long-quote>}}` only for longer texts) |
 
 Then search the result for leftovers:
@@ -187,8 +193,10 @@ The individual checks:
    (expected). Check that CLI commands in the text kept straight quotes.
 4. **Links:** for every `http://` link, try the `https://` variant (`curl -sL -m 15`) and
    switch only if it returns 200 *and* lands on the same content -- a redirect to a search
-   or home page (Cisco documentation does that) isn't a working link. Skip URLs embedded
-   in `web.archive.org` links; they're archive targets, not links.
+   or home page (Cisco documentation does that) isn't a working link. Check the existing
+   `https://` links too; they can be dead as well. Skip URLs embedded in `web.archive.org`
+   links; they're archive targets, not links. Some sites reject curl's default user agent
+   (403) and others reject browser-like ones, so try both before calling a link dead.
 
    **Dead links and links that return generic pages** (checked over both `http://` and
    `https://`; a page title is a quick way to spot generic pages) get replaced with an
