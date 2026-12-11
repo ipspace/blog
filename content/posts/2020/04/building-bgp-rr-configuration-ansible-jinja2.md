@@ -2,6 +2,8 @@
 title: "Building BGP Route Reflector Configuration with Ansible/Jinja2"
 date: 2020-04-08 06:57:00
 tags: [ Ansible, BGP, automation ]
+series: bgp-config
+bgp-config_tag: automation
 ---
 One of our subscribers sent me this email when trying to use ideas from [Ansible for Networking Engineers](https://www.ipspace.net/Ansible_for_Networking_Engineers) webinar to build BGP route reflector configuration:
 
