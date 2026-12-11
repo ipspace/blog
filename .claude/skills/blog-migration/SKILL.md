@@ -121,7 +121,7 @@ Compare the Markdown with the original HTML and fix these known converter artifa
 | Images: `::: separator` / `::: {.separator ...}` blocks with `[![](/YYYY/MM/s400-x.png){border="0" ...}](/YYYY/MM/s1600-x.png){imageanchor="1" ...}` | `{{<figure src="/YYYY/MM/s1600-x.png">}}` -- use the largest variant that exists in `static/YYYY/MM/`. Text under the image in the same `separator` div becomes `caption="..."` (escape `"` in it). Images not in a `separator` div get the same treatment. **Remote images** (`upload.wikimedia.org`, `i.imgur.com`...) have no local copy: keep the remote URL in `src` (switch to `https://` only if it works), and tell the user if it no longer loads -- never point `src` at a local file that doesn't exist |
 | Inline `pandoc` attributes and spans: `{border="0"}`, `{.high}`, `[text]{.corr}`, `{#id}` on headings | Remove the attributes; `[text]{.high}` → `**text**`, other spans → plain `text` |
 | A span wrapping a whole paragraph or post (Word/Outlook leftovers like `<span class="987010308-23102006"><font size="2">`): `[In Cisco IOS ... parameters.]{.987010308-23102006}` | Remove the brackets and the attribute; the text is a plain paragraph |
-| Superscripts: `2[nd]{style="vertical-align: super; ..."}` | `2{{<sup>}}nd{{</sup>}}` |
+| Superscripts: `2[nd]{style="vertical-align: super; ..."}` (styled `<span>`) or `2^nd^` (the `pandoc` syntax for `<sup>`, which Hugo doesn't render) | `2{{<sup>}}nd{{</sup>}}` -- also inside link text |
 | `#### Heading` (Blogger used `<h4>` for top-level sections) | Shift heading levels so the post's highest-level heading becomes `###` and keep the relative nesting: in most posts `<h4>` is the only level (`####` → `###`); a post using both `<h3>` and `<h4>` keeps `###` and `####`. Use Title Case like the post title (`titlecase` gives a good start; same preposition rules as titles) |
 | `` ``` code `` / `` ``` {.code} `` fences | Leave them -- they're common in Markdown posts. Bold/highlight inside `<pre>` printouts is lost; that's accepted, but mention it if the highlighting carried meaning the text now lacks |
 | `pandoc` simple/grid tables (columns aligned with spaces and `----` rules) | Hugo's Markdown renderer doesn't render them: convert to a pipe table (`\| a \| b \|` with a `\|---\|` separator) |
@@ -135,7 +135,7 @@ Compare the Markdown with the original HTML and fix these known converter artifa
 Then search the result for leftovers:
 
 ```bash
-grep -nE ':::|\{[.#][^}]*\}|\]\{|\\['"'"'".@$]|\*\*\*\*|<(span|div|p|br|font|a) |^#### |^ *-{5,} ' content/posts/YYYY/MM/post.md
+grep -nE ':::|\{[.#][^}]*\}|\]\{|\\['"'"'".@$]|\*\*\*\*|<(span|div|p|br|font|a) |^#### |^ *-{5,} |\^[a-z]+\^' content/posts/YYYY/MM/post.md
 ```
 
 ### 5. Verify
@@ -185,10 +185,29 @@ The individual checks:
    in `static/`, and that the summary (the text before `<!--more-->`) is a complete
    paragraph. Posts whose `url` ends in `.html` don't get an `index.md.txt` Markdown copy
    (expected). Check that CLI commands in the text kept straight quotes.
-4. **Links:** for every `http://` link, try the `https://` variant (`curl -sIL -m 15`) and
+4. **Links:** for every `http://` link, try the `https://` variant (`curl -sL -m 15`) and
    switch only if it returns 200 *and* lands on the same content -- a redirect to a search
-   or home page (Cisco documentation does that) isn't a working link. Dead links stay as
-   they are; list them in the report.
+   or home page (Cisco documentation does that) isn't a working link. Skip URLs embedded
+   in `web.archive.org` links; they're archive targets, not links.
+
+   **Dead links and links that return generic pages** (checked over both `http://` and
+   `https://`; a page title is a quick way to spot generic pages) get replaced with an
+   archive.org copy from the time the post was published:
+
+   * Find the snapshot closest to the post date with
+     `https://archive.org/wayback/available?url=<url>&timestamp=<YYYYMMDD>`. When it
+     returns nothing, try the CDX API, which finds more captures:
+     `https://web.archive.org/cdx/search/cdx?url=<url-encoded url>&filter=statuscode:200&fl=timestamp,original`.
+   * Open the snapshot and check its title: it must show the original content, not an
+     error page, a redirect, or a login page.
+   * Use the format the blog already uses -- the archived URL plus an `(archived)` marker
+     after the link: `[text](https://web.archive.org/web/<timestamp>/<original url>) (archived)`.
+   * When there's no usable snapshot, remove the link and keep its text (the policy agreed
+     with the author), and list it in the report. That includes WebCite
+     (`webcitation.org`) links: WebCite served its archives through session-based frames,
+     so neither the site nor its archive.org copies contain the archived pages.
+   * Sites that block automated checks (LinkedIn returns 999) can't be verified; leave
+     those links alone and mention them.
 
 ### 6. Report
 
