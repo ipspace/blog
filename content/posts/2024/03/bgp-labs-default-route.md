@@ -5,8 +5,10 @@ date: 2024-03-28 08:44:00+01:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
 BGP_tag: lab
-series: bgp-labs
 bgp-labs_tag: basic
+series: [ bgp-labs, bgp-default ]
+short_summary: |
+  Practice advertising the default route in BGP updates (for example, from an ISP to its customers, or from WAN edge routers to site core routers) in this hands-on BGP lab exercise.
 ---
 If you're an Internet Service Provider running BGP with your customers, you might not want to send them the whole Internet routing table. Sending the regional prefixes *and the default route* is usually good enough.
 

@@ -2,8 +2,10 @@
 title: "Default Routes or Full BGP Table for Internet Access?"
 date: 2026-12-03 08:32:00+0100
 tags: [ BGP, Internet ]
-series: vagg
 vagg_tag: recap
+series: [ vagg, bgp-default ]
+short_summary: |
+  Should an enterprise with two upstream ISPs take the full Internet routing table or rely on default routes? Usually something in between: partial routes plus a default route that depends on the reachability of third-party prefixes. The post also includes an AI-generated overview of the relevant ipSpace.net content.
 ---
 _**TL&DR:** Searching for information has never been easier; LLMs made the Internet search usable again. What they'll find in search results and who'll write the new content is a more interesting question, though 🤷🏻‍♂️_
 
