@@ -55,6 +55,15 @@ Accept a file path, a `content/posts/...` path, or a post URL. For a URL, strip
 to migrate -- say so. Look at the HTML source before converting so you know what to expect
 (images, code printouts, tables, `<p class=...>` boxes, updates).
 
+When asked to pick posts (for example "10 posts tagged BGP"), find HTML posts with that tag
+in either tag format (`tags: [ BGP, ... ]` or a `- BGP` block list), and prefer posts that
+already belong to a series (`series:` plus `<series>_tag`), so they keep their place on the
+landing pages. Migrating a whole series sub-section at a time makes the review easier.
+
+Use `bash` (or a `bash <<'EOF'` here document) for loops over lists of posts: the user's shell
+is `zsh`, which doesn't split `$VAR` into words, so `for p in $LIST` silently runs once
+with the whole list.
+
 ### 2. Run the converter
 
 Clear the series variables so a value left in the author's environment doesn't tag the
@@ -74,14 +83,30 @@ for every fix below.
 
 * Rewrite `tags` as a single line without duplicates: `tags: [ BGP, IP routing ]`.
 * Keep the other fields (`date`, `title`, `url`, `series`, `*_tag`, `media`...) as the
-  converter wrote them. Check that the title-cased `title` didn't mangle acronyms or
-  product names (`titlecase` handles most, but compare with the original title).
+  converter wrote them -- including Blogger dates with milliseconds
+  (`07:33:00.003000+01:00`) and block-style `series` lists.
+* **Check the title-cased `title`** against the original title. Known `titlecase` mistakes:
+  * mangled acronyms: `Local As` → `Local AS`;
+  * capitalized 4-letter prepositions: the blog uses lowercase `with`, `from`, `into`,
+    `over` in titles (`Deploy BGP Routing with YANG`);
+  * the word after a hyphenated all-caps prefix stays lowercase: `AS-path` → `AS-Path`;
+  * commands and keywords quoted in a title keep their original case
+    (`Use the Explicit "address-family ipv4" in BGP Configurations`).
+* `yaml.dump` mangles multi-line values: a `short_summary: |` block becomes a quoted,
+  folded string with an extra newline. Restore such fields from the original front matter
+  (`git show HEAD:<post>.html`).
 * **Tag sub-categories:** for every tag that has a landing page
   (`content/tags/<tag-slug>/_index.md`), the post needs a `<tag-slug>_tag: <section>`
   field (see AGENTS.md). The HTML post never needed it, so a migrated post is the place
   where `md-check.py` starts complaining. Pick the section from the landing page's
   `series-listing tag="..."` values based on the post content; if it's not obvious, ask
   the user (list the candidate sections) rather than guess.
+* **Exception -- series-based landing pages:** some landing pages (for example
+  `content/tags/bgp/`) list *series* (`series-listing ... section_only="yes"`) instead of
+  posts. Their posts are classified with `series:` and `<series>_tag:`, and `md-check.py`
+  reports a false `<tag>_tag frontmatter field is missing` error for every such post
+  (all Markdown BGP posts have it). Don't add a `<tag>_tag` field to silence it; mention
+  the error in your report.
 * Leave any existing `series`, `*_tag`, or `needs_fix` fields alone.
 
 ### 4. Clean up the body
@@ -91,17 +116,20 @@ Compare the Markdown with the original HTML and fix these known converter artifa
 | Artifact in the Markdown | Fix |
 |---|---|
 | `<!--more-->` splitting a sentence or paragraph (the HTML had it inside a `<p>`) | Rejoin the text; put `<!--more-->` on its own line after the paragraph it ended |
-| Lost box classes: `pandoc` drops the class of `<p class="note/info/warn/more/update">`, so those paragraphs become plain text | Wrap them: `note` → `{{<note>}}…{{</note>}}`, `info` and `more` → `{{<note info>}}`, `warn` → `{{<note warn>}}`, `update` → `{{<note update>}}`. Single paragraphs go on one line (`{{<note info>}}text{{</note>}}`) |
+| Lost box classes: `pandoc` drops the class of `<p class="note/info/warn/more/update/important">`, so those paragraphs become plain text | Wrap them: `note` → `{{<note>}}…{{</note>}}`, `info` and `more` → `{{<note info>}}` (`.more` and `.info` share the same style and icon, and earlier migrations used `info`), `warn` → `{{<note warn>}}`, `update` → `{{<note update>}}`. For other classes (`important`...) pick the box by content -- an `important` paragraph starting with "Update" is a `{{<note update>}}`. Single paragraphs go on one line (`{{<note info>}}text{{</note>}}`). Boxes in the summary (before `<!--more-->`) are fine |
 | `::: update`, `::: more`, other leftover `:::` fences | Same mapping as above; no `:::` may remain |
-| Images: `::: separator` / `::: {.separator ...}` blocks with `[![](/YYYY/MM/s400-x.png){border="0" ...}](/YYYY/MM/s1600-x.png){imageanchor="1" ...}` | `{{<figure src="/YYYY/MM/s1600-x.png">}}` -- use the largest variant that exists in `static/YYYY/MM/`. Text under the image in the same `separator` div becomes `caption="..."` (escape `"` in it). Images not in a `separator` div get the same treatment |
+| Images: `::: separator` / `::: {.separator ...}` blocks with `[![](/YYYY/MM/s400-x.png){border="0" ...}](/YYYY/MM/s1600-x.png){imageanchor="1" ...}` | `{{<figure src="/YYYY/MM/s1600-x.png">}}` -- use the largest variant that exists in `static/YYYY/MM/`. Text under the image in the same `separator` div becomes `caption="..."` (escape `"` in it). Images not in a `separator` div get the same treatment. **Remote images** (`upload.wikimedia.org`, `i.imgur.com`...) have no local copy: keep the remote URL in `src` (switch to `https://` only if it works), and tell the user if it no longer loads -- never point `src` at a local file that doesn't exist |
 | Inline `pandoc` attributes and spans: `{border="0"}`, `{.high}`, `[text]{.corr}`, `{#id}` on headings | Remove the attributes; `[text]{.high}` → `**text**`, other spans → plain `text` |
-| `#### Heading` (Blogger used `<h4>`) | `### Heading`, in Title Case like the post title (`titlecase` gives a good start) |
+| A span wrapping a whole paragraph or post (Word/Outlook leftovers like `<span class="987010308-23102006"><font size="2">`): `[In Cisco IOS ... parameters.]{.987010308-23102006}` | Remove the brackets and the attribute; the text is a plain paragraph |
+| Superscripts: `2[nd]{style="vertical-align: super; ..."}` | `2{{<sup>}}nd{{</sup>}}` |
+| `#### Heading` (Blogger used `<h4>` for top-level sections) | Shift heading levels so the post's highest-level heading becomes `###` and keep the relative nesting: in most posts `<h4>` is the only level (`####` → `###`); a post using both `<h3>` and `<h4>` keeps `###` and `####`. Use Title Case like the post title (`titlecase` gives a good start; same preposition rules as titles) |
 | `` ``` code `` / `` ``` {.code} `` fences | Leave them -- they're common in Markdown posts. Bold/highlight inside `<pre>` printouts is lost; that's accepted, but mention it if the highlighting carried meaning the text now lacks |
 | `pandoc` simple/grid tables (columns aligned with spaces and `----` rules) | Hugo's Markdown renderer doesn't render them: convert to a pipe table (`\| a \| b \|` with a `\|---\|` separator) |
-| Unneeded backslash escapes: `\'`, `\"`, `\...`, `\@`, `\$` | Remove the backslash. Keep escapes that matter in Markdown (`\*`, `\_`, `\[`, `\|` in tables, `\<`) |
-| Empty or split emphasis: `****`, `**foo** **bar**` | Remove empty markers; merge adjacent bold runs |
+| Unneeded backslash escapes: `\'`, `\"`, `\...`, `\@`, `\$` | Remove the backslash. Keep escapes that matter in Markdown (`\*`, `\_`, `\[`, `\|` in tables, `\<`). **Keep `\"` in CLI commands and other literal strings** (`**show ip bgp quote-regexp \"^$\"**`): Hugo's typographer turns straight quotes without a backslash into curly quotes, which break copy-paste. Remove `\"` only around ordinary prose quotes |
+| Empty or split emphasis: `****`, `**foo** **bar**`, commands split around italic arguments (`**neighbor** ***a.b.c.d*** **soft in**`, `**alias exec** **mybgp** **show** ...`) | Remove empty markers; merge into one bold run with the italic argument inside it: `**neighbor *a.b.c.d* soft in**` |
 | `-   item` lists with extra spaces | Fine as is; don't reformat |
-| Raw HTML that survived (`<span>`, `<div>`, `<br>`, `<iframe>`, embedded tweets, `<script>`) | Replace with Markdown or a shortcode (`video`, `figure`, `quote`) where one fits; otherwise keep the raw HTML (unsafe rendering is enabled) and mention it |
+| `<script>` elements (embedded tweets load `platform.twitter.com/widgets.js`) | **Remove them** -- Hugo renders raw HTML as is (`goldmark.renderer.unsafe`), so a kept script runs third-party code on the page. Keep the tweet's text as a `>` quote with a link to the tweet, and mention it in your report |
+| Other raw HTML that survived (`<span>`, `<div>`, `<br>`, `<iframe>`) | Replace with Markdown or a shortcode (`video`, `figure`, `quote`) where one fits; otherwise keep the raw HTML and mention it. Never keep `<script>`, event-handler attributes (`onclick=`...), or iframes from unknown sources without asking |
 | `<blockquote class="cite">` | Already a `>` quote; nothing to do (use `{{<long-quote>}}` only for longer texts) |
 
 Then search the result for leftovers:
@@ -111,6 +139,21 @@ grep -nE ':::|\{[.#][^}]*\}|\]\{|\\['"'"'".@$]|\*\*\*\*|<(span|div|p|br|font|a) 
 ```
 
 ### 5. Verify
+
+`verify.sh` (next to this file) runs all the checks below for a list of posts:
+
+```bash
+bash .claude/skills/blog-migration/verify.sh <scratchpad>/verify content/posts/YYYY/MM/post ...
+```
+
+It reads the original HTML from `HEAD`; after the migration has been committed, set `BASE`
+to the commit before it (`BASE=HEAD~1 bash .claude/skills/blog-migration/verify.sh ...`).
+It prints titles (check the title-case rules), leftover artifacts, `md-check.py` errors,
+non-spelling `vale` findings, text differences (shortcode braces, typographic quotes,
+ellipses, and image placeholders filtered out), and per-page box/figure counts compared
+with the HTML original. Investigate every remaining text difference and count mismatch.
+
+The individual checks:
 
 1. **No text lost or added** -- compare the plain text of the original and the migration:
 
@@ -124,10 +167,12 @@ grep -nE ':::|\{[.#][^}]*\}|\]\{|\\['"'"'".@$]|\*\*\*\*|<(span|div|p|br|font|a) 
 
    Expect only differences caused by shortcodes, figure captions, headings, and escapes.
    Anything else means the conversion (or your cleanup) changed the content.
-2. **Checks:** `tools/md-check.py <file>.md` must report no errors (missing `<tag>_tag`
-   is an error). Run `vale <file>.md`; old posts often trigger spelling errors -- add
-   legitimate technical terms only if the user agrees, and report (don't silently fix)
-   real typos.
+2. **Checks:** `tools/md-check.py <file>.md` must report no errors other than the
+   series-based landing page false positive (see step 3). Old posts can also trigger
+   warnings you shouldn't fix: afternoon publication times and publication dates shared
+   with another (HTML) post. Run `vale <file>.md`; old posts trigger many spelling errors
+   (command words like `ip`/`bgp`, names, technical terms) -- add legitimate terms only if
+   the user agrees, and report (don't silently fix) real typos.
 3. **Rendering:** build into the scratchpad and inspect the generated page:
 
    ```bash
@@ -139,7 +184,11 @@ grep -nE ':::|\{[.#][^}]*\}|\]\{|\\['"'"'".@$]|\*\*\*\*|<(span|div|p|br|font|a) 
    `{{<`, `:::`, `{.`, and `\` characters, check that figures point to existing files
    in `static/`, and that the summary (the text before `<!--more-->`) is a complete
    paragraph. Posts whose `url` ends in `.html` don't get an `index.md.txt` Markdown copy
-   (expected).
+   (expected). Check that CLI commands in the text kept straight quotes.
+4. **Links:** for every `http://` link, try the `https://` variant (`curl -sIL -m 15`) and
+   switch only if it returns 200 *and* lands on the same content -- a redirect to a search
+   or home page (Cisco documentation does that) isn't a working link. Dead links stay as
+   they are; list them in the report.
 
 ### 6. Report
 
@@ -151,6 +200,14 @@ it with the local preview (`hugo server`, then the same path on `http://localhos
 
 ## Batches
 
-For several posts, migrate and clean them one by one (the artifacts differ per post), run
-`md-check.py` on all of them, build once, and report per post. Keep a batch to a size the
-author can review in one sitting (around 10 posts) unless asked otherwise.
+For several posts, run the converter on all of them, then review and clean them one by
+one against the HTML (the artifacts differ per post; a small Python script that applies
+exact, count-checked replacements per file works well), run `verify.sh` on the whole
+batch, and report per post. Keep a batch to a size the author can review in one sitting
+(around 10 posts) unless asked otherwise.
+
+The author may delete some of the migrated posts as irrelevant. After that, check that
+nothing links to them (`grep -rn <slug> content layouts themes`, plus a Hugo build to
+catch links rendered in list pages through post summaries) and that no series or landing
+page section became empty. Leave generated files (`data/*.json`, `comments/`) alone;
+`tools/publish` regenerates `data/`.
