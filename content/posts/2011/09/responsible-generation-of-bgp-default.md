@@ -1,11 +1,12 @@
 ---
 date: 2011-09-16 07:14:00+02:00
-tags:
-- BGP
+tags: [ BGP ]
 title: Responsible Generation of BGP Default Route
 url: /2011/09/responsible-generation-of-bgp-default/
-series: vagg
 vagg_tag: default
+series: [ vagg, bgp-default ]
+short_summary: |
+  Don't advertise a default route to your customers unless you have upstream Internet connectivity. Use the **neighbor default-originate route-map** command that makes the default route depend on prefixes in the IP routing table, and use EEM or a central BGP server to decide whether to advertise the default or not.
 ---
 Chris sent me the following question a while ago:
 
