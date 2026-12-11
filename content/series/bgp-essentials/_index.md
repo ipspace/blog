@@ -1,7 +1,7 @@
 ---
 title: BGP Attributes and Mechanisms
 description: "BGP essentials: IBGP sessions, route reflectors, next-hop processing, AS-path prepending, route maps, and advertising prefixes into the Internet."
-sidebar_box: rb
+sidebar_box: skip
 layout: custom
 tags: [ BGP ]
 bgp_tag: tech_series

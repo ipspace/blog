@@ -1,7 +1,7 @@
 ---
 title: What Others Are Saying About BGP
 description: "Worth reading: BGP blog posts, articles, research papers, videos, and tools created by other networking engineers and researchers."
-sidebar_box: rb
+sidebar_box: skip
 layout: custom
 tags: [ BGP ]
 bgp_tag: extra_series
