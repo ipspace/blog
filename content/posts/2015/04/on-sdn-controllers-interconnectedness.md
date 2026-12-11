@@ -3,12 +3,12 @@ date: 2015-04-27 13:57:00+02:00
 distributed-systems_tag: sdn
 series:
 - distributed-systems
+- bgp-sdn
 series_weight: 1500
-tags:
-- SDN
-- BGP
+tags: [ SDN, BGP ]
 title: On SDN Controllers, Interconnectedness and Failure Domains
 url: /2015/04/on-sdn-controllers-interconnectedness/
+bgp-sdn_tag: ideas
 ---
 A long long time ago Colin Dixon [wrote the following tweet](https://twitter.com/colin_dixon/status/509515070981033984) in response to my [*Controller Cluster Is a Single Failure Domain*](/2014/09/controller-cluster-is-single-failure/) blog post:
 

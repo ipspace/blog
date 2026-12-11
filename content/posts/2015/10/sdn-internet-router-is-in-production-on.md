@@ -1,16 +1,12 @@
 ---
 date: 2015-10-16 08:45:00+02:00
 media: http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_42-SDN_Internet_Router_-_Update.mp3
-tags:
-- podcast
-- SDN
-- Internet
-- WAN
-- Software Gone Wild
+tags: [ podcast, SDN, Internet, WAN, Software Gone Wild ]
 title: SDN Internet Router Is in Production on Software Gone Wild
 url: /2015/10/sdn-internet-router-is-in-production-on/
-series: vagg
+series: [ vagg, bgp-sdn ]
 vagg_tag: sdn
+bgp-sdn_tag: solutions
 ---
 You might remember the [great idea David Barroso had last autumn](/2015/01/sdn-router-spotify-on-software-gone-wild/) -- turn an Arista switch into an Internet edge router (SDN Internet Router -- SIR). In the meantime, he implemented that solution in a production environment serving high-speed links at multiple Internet exchange points. It was obviously time for [another podcast on the same topic](http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_42-SDN_Internet_Router_-_Update.mp3).
 <!--more-->

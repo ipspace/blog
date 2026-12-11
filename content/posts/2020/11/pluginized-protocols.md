@@ -4,8 +4,9 @@ series_title: "Pluginized Protocols"
 date: 2020-11-30 07:47:00
 tags: [ BGP, intent-based networking ]
 intent-based-networking_tag: related
-series: bgp-read
+series: [ bgp-read, bgp-sdn ]
 bgp-read_tag: impl
+bgp-sdn_tag: programmable
 ---
 Remember my _[BGP route selection rules are a clear failure of intent-based networking paradigm](/2018/01/bgp-route-selection-failure-of-intent/)_ blog post? I wrote it almost three years ago, so maybe you want to start by rereading it...
 
