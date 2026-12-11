@@ -1,7 +1,7 @@
 ---
 title: BGP Labs
 description: "Hands-on BGP labs: free open-source lab exercises covering BGP sessions, IBGP, routing policies, load balancing, and BGP challenges, plus building your own BGP labs with netlab."
-sidebar_box: rb
+sidebar_box: skip
 layout: custom
 tags: [ BGP ]
 bgp_tag: config_series

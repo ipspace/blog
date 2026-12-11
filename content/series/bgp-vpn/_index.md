@@ -1,7 +1,7 @@
 ---
 title: Building VPN Services with BGP
 description: "Building VPN services with BGP: MPLS/VPN, BGP in DMVPN networks, and EVPN."
-sidebar_box: rb
+sidebar_box: skip
 layout: custom
 tags: [ BGP ]
 bgp_tag: using_series
