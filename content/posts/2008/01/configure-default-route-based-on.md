@@ -15,7 +15,7 @@ You've probably already heard the phrase "[When the only tool you have is a hamm
 I've set up the following scenario:
 
 - My router has two BGP neighbors: 10.0.7.2 and 10.0.7.6;
-- Internet access through10.0.7.2 is the primary path;
+- Internet access through 10.0.7.2 is the primary path;
 - The default route through 10.0.7.6 should be used as a backup only.
 
 The solution shown below is probably a bit over-engineered, as it would be sufficient to track solely the availability of the primary BGP peer and insert/remove the primary static default route (leaving the floating one intact) ... or you could use yet another floating default route as the backup-of-last-resort. It's important, though, that you remove the default routes when the router is restarted, as there will be no BGP-related syslog messages if the BGP neighbor is not available after the reload.
