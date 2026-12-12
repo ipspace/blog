@@ -9,7 +9,23 @@
   {{<series-listing title="..." tag="...">}}
   {{<series-listing title="..." tag="...">}}
   {{</link-boxes>}}
+
+  To add a "manual" link box inside the series of boxes:
+
+  {{<link-boxes>}}
+  {{<link-boxes title="...">}}
+    ... content ...
+  {{</link-boxes>}}
+  {{</link-boxes>}}
+
 */ -}}
-<div class="link-boxes">
-{{ .Inner }}
+{{ $box := false }}
+{{ with .Parent }}{{ $box = eq .Name "link-boxes" }}{{ end }}
+{{ if $box }}<div>
+{{ else }}<div class="link-boxes">
+{{ end }}
+{{ with (.Get "title") }}
+<h3>{{ . }}</h3>
+{{ end }}
+{{ if $box }}{{ .Inner | markdownify }}{{ else }}{{ .Inner }}{{ end }}
 </div>

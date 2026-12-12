@@ -22,13 +22,14 @@ I wrote hundreds of blog posts on BGP. I grouped them into these topics[^CAI]; I
 {{<series-listing title="Hands-On BGP" tag="config_series" include_all="yes" section_only="yes" weight="sure">}}
 {{<series-listing title="Advanced Scenarios" tag="advanced_series" include_all="yes" section_only="yes" weight="sure">}}
 {{</link-boxes>}}
-
-You might also want to:
-
+{{<link-boxes>}}
+{{<link-boxes title="Even More BGP" full="yes">}}
 * Listen to [podcast episodes about BGP](/series/bgp-podcast/)
 * Explore ipSpace.net [Internetworking Technologies](https://www.ipspace.net/Roadmap/Internetworking_Fundamentals) webinars
 * Get some hands-on experience with [free open-source BGP labs](https://bgplabs.net/)
 * Read the [third-party content I found interesting](/series/bgp-read/)
+{{</link-boxes>}}
+{{</link-boxes>}}
 
 Finally, a few bits are always destined to become a leftover. Here are my BGP ones:
 
