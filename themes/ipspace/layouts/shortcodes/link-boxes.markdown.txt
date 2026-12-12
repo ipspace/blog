@@ -1,2 +1,5 @@
 {{- /* Markdown copy: no boxes, just the nested listings */ -}}
+{{ with (.Get "title") }}
+### {{ . }}
+{{ end }}
 {{ trim .Inner "\n" }}
