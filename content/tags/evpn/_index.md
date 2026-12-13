@@ -65,5 +65,5 @@ You can watch numerous videos from the [EVPN Technical Deep Dive](https://www.ip
 
 ### {{<plushy happy>}} What Others Wrote About EVPN {#read}
 
-{{<series-listing tag="read">}}
+{{<series-listing tag="read" weight="yes">}}
 {{<series-listing title="Other EVPN Blog Posts" notag="yes">}}

@@ -1,7 +1,8 @@
 ---
 date: 2018-06-26 07:57:00+02:00
 evpn_tag: read
-series_title: EVPN in Data Center
+series_title: EVPN in Data Center (Book)
+series_weight: 900
 tags:
 - data center
 - EVPN
