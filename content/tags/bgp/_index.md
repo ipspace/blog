@@ -2,7 +2,7 @@
 title: BGP
 description: "Border Gateway Protocol (BGP): the Routing Protocol Powering the Internet"
 page_title: Border Gateway Protocol (BGP)
-#minimal_sidebar: true
+minimal_sidebar: true
 sidebar_box: rb
 layout: custom
 ---
