@@ -204,14 +204,25 @@ def check_tag_category(slug: str, frontmatter: dict, path: str) -> None:
 # blocks, code shortcodes and inline code (they could contain function calls)
 #
 CODE_RE = re.compile(r"""
-    ^ [ \t]* (```|~~~) .*? ^ [ \t]* \1  # Fenced code block (from the opening to the
-                                        # matching closing fence)
-  | \{\{[<%] \s* (ascii|printout|code) \b
-    .*? \{\{[<%] \s* / \s* \2 \s* [>%]\}\}
+    ^ [ \t]{0,3} (?P<fence> (?P<fc>[`~]) (?P=fc){2,} ) [^\n]* \n
+                                        # Fenced code block: opening fence (three or more
+                                        # backticks or tildes, optional info string) ...
+    .*?                                 # ... code (non-greedy, can span lines) ...
+    (?: ^ [ \t]{0,3} (?P=fence) (?P=fc)* [ \t]* $ | \Z )
+                                        # ... up to a closing fence using the same character,
+                                        # at least as long as the opening one, and nothing
+                                        # else on the line (or the end of the document)
+  | \{\{[<%] \s* (?P<sc>ascii|printout|code) \b
+    .*? \{\{[<%] \s* / \s* (?P=sc) \s* [>%]\}\}
                                         # Code shortcodes ({{<ascii>}}, {{<printout>}},
                                         # {{<code>}}) up to their closing tag
-  | ` [^`\n]+ `                         # Inline code
-  """, re.M | re.S | re.X)              # ^ matches at line starts, '.' matches newlines,
+  | (?<!`) (?P<bt>`+) (?!`)             # Inline code: a backtick string ...
+    (?: [^`\n]                          # ... followed by anything but backticks,
+      | \n (?![ \t]*\n)                  # line breaks within the paragraph,
+      | (?!(?P=bt)(?!`)) `+             # or backtick strings of a different length ...
+    )+?
+    (?P=bt) (?!`)                       # ... up to a backtick string of the same length
+  """, re.M | re.S | re.X)              # ^/$ match at line starts/ends, '.' matches newlines,
                                         # whitespace and comments in the pattern are ignored
 EMPTY_LINK_RE = re.compile(r'\]\(\s*\)')   # The '()' part of '[text]()'
 
