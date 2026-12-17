@@ -12,3 +12,4 @@ It's time for another _this is what we did in the last six months_ blog post. In
 * Work-in-progress: [Network Automation Concepts](https://my.ipspace.net/bin/list?id=AutConcepts)
 
 That's about it for the first half of 2021. I'll be back in early September.
+<!--more-->

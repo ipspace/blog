@@ -18,3 +18,4 @@ Remember:
 -   If absolutely needed, use [OSPF LSA flood filter](/kb/tag/OSPF/OSPF_Flood_Reduction_Hub_Spoke/) on the hub router and a static default route on the spokes.
 
 For more information, watch the *[DMVPN Technology and Configuration](http://ipspace.net/DMVPN)* webinar.
+<!--more-->

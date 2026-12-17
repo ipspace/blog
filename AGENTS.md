@@ -67,7 +67,10 @@ Raw HTML is allowed in Markdown (`goldmark.renderer.unsafe: true`), as are block
 Pre-commit (`.pre-commit-config.yaml`) runs:
 
 * `yamllint` (except `styles/`)
-* `tools/md-check.py` -- verifies front matter (title, date, tags as a list, `<tag>_tag` fields), path/date consistency and duplicate publication dates (posts only), links to the local Hugo server or the internal site, potentially empty links; warns about posts scheduled after 10:00
+* `tools/md-check.py` -- verifies front matter (title, date, tags as a list, `<tag>_tag` fields), path/date consistency and duplicate publication dates (posts only), links to the local Hugo server or the internal site, potentially empty links, missing `<!--more-->` summary break in Markdown posts longer than `summaryLength` words; warns about posts scheduled after 10:00
+  * `<tag>_tag` fields are not needed on posts belonging to a series whose landing page uses the same tag.
+  * Drafts are ignored when checking for duplicate publication dates.
+  * Warnings are displayed only when the check finds errors (pre-commit hides the output of passing hooks), so anything that must be fixed has to be an error.
   * Tags must match the spelling used in the rest of the content: tags that map to the same URL (`/tag/<slug>/`, lowercase with spaces replaced by hyphens) but are spelled differently are errors, because Hugo would generate conflicting pages. Brand-new tags trigger a warning.
   * Every shortcode used in a Markdown file must have a Markdown variant (`<name>.markdown.txt`, see *Markdown versions of pages*).
   * Tag and series landing pages (`_index.md`) without a `description:` (used in `<meta name="description">` and link previews) trigger a warning.

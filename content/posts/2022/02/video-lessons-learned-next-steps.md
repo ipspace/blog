@@ -18,4 +18,4 @@ I tried to wrap up my [Lessons Learned](https://my.ipspace.net/bin/list?id=NetBi
 * Humans are not perfect -- automate as much as it makes sense, but no more.
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/NetBiz/L5%20-%20The%20Way%20Forward.mp4?doccode=NetBiz){{</jump>}}
-
+<!--more-->

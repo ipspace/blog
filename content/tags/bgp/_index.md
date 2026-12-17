@@ -33,4 +33,4 @@ I wrote hundreds of blog posts on BGP. I grouped them into these topics[^CAI]; I
 
 Finally, a few bits are always destined to become a leftover. Here are my BGP ones:
 
-{{<series-untagged format="2006" notitle="yes" no_related="yes">}}
+{{<series-untagged tag="other" format="2006" notitle="yes" no_related="yes">}}
