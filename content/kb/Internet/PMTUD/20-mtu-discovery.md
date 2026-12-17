@@ -5,7 +5,7 @@ title: Path MTU Discovery
 url: /kb/Internet/PMTUD/20-mtu-discovery/
 ---
 The early IPv4 host implementations were extremely simple: if the destination IPv4 address was directly connected, the interface MTU size was used; otherwise the MTU was fixed at 576 bytes. This algorithm proved impractical in both low-speed networks due to extra overhead introduced by small packet sizes as well as in high-speed networks due to extra CPU utilization required to process the same amount of data. Furthermore, as the routers started being used to connect LAN segments (for example, in collapsed backbone scenarios), the usage of small packet sizes between LAN segments was bordering on ridiculous.
-
+<!--more-->
 {{<note info>}}The overhead of the 40 bytes of IPv4 and TCP headers in a 576-byte packet is 7.5% (<sup>40</sup>/<sub>532</sub>), the same overhead in a 1500-byte packet is 2,7%.{{</note>}}
 
 The imperfect solution that was proposed almost 30 years ago is still present in modern TCP implementations: IP end-hosts detect the end-to-end MTU size with *Path MTU discovery*, defined in [RFC 1191](https://tools.ietf.org/html/rfc1191). The Path MTU Discovery (PMTUD) relies on the following properties of the IP and ICMP protocols:

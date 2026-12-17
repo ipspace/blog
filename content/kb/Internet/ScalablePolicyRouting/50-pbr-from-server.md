@@ -6,7 +6,7 @@ title: Policy Routing from the Server
 url: /kb/Internet/ScalablePolicyRouting/50-pbr-from-server/
 ---
 The changes to BGP routing that force the traffic flow from the *Legacy* servers to remote sites through the slower links are slightly more complex. Obviously, both core routers (*CoreFR* and *CoreInet*) have to prefer BGP prefixes received from remote sites over the same BGP prefixes received from the other core router. That’s the default BGP behavior (so we need no configuration change on *CoreInet* and *CoreFR*), but this requirement also precludes the usage of tools like BGP Local Preference or Multi-Exit Discriminator as any of these attributes would make routes from one of the core routers preferable on all other routers on the central site.
-
+<!--more-->
 Even though the *CoreInet* and *CoreFR* routers cannot modify any BGP attributes of the routes received from the remote sites, the *Legacy* router has to prefer BGP routes received from the *CoreFR* router (to ensure the traffic from the legacy servers is sent over the slower link) and the *Web* router has to prefer BGP routes received from the *CoreInet* router (making the traffic from the internal Web servers flow over through the GRE-over-Internet tunnels).
 
 The easiest BGP tool available to do the job is the **weight** mechanism[^WL] that is local to a router and does not change any of the BGP attributes, ensuring that even if the *Web* and *Legacy* routers would propagate their BGP routes, these would not be changed. You could use any other mechanism that influences BGP route selection algorithm, including _local preference_ (set with an inbound route map) or IGP cost (increase IGP cost on the link between *Legacy* and *CoreInet* routers).

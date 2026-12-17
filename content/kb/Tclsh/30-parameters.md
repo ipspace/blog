@@ -11,7 +11,7 @@ The [Tcl list commands](http://www.tcl.tk/man/tcl8.5/tutorial/Tcl14.html) can 
 ## Scalar context example
 
 The following script executes the **show ip interface** command and filters the outputs to include only the relevant lines (the lines with the *address* or *protocol* keywords):
-
+<!--more-->
 {{<cc>}}ipconfig.tcl{{</cc>}}
 ```
 puts [exec "show ip interface $argv ¦ include address¦protocol"] 

@@ -15,5 +15,5 @@ I concluded the _[Focus on Business Challenges First](https://my.ipspace.net/bin
 * Always select what's best for your business, not for the sales quota of your friendly $vendor account manager.
 
 For more guidelines, [watch the video](https://my.ipspace.net/bin/get/NetBiz/BF4%20-%20High-Level%20Technology%20Guidelines.mp4?doccode=NetBiz).
-
+<!--more-->
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/NetBiz/BF4%20-%20High-Level%20Technology%20Guidelines.mp4?doccode=NetBiz){{</jump>}}

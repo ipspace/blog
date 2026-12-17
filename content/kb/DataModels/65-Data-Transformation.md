@@ -7,7 +7,7 @@ url: /kb/DataModels/65-Data-Transformation/
 Our journey took us from the [initial simplistic data model full of duplicate data](/kb/DataModels/) to [highly optimized data model with automatic IP address allocation](/kb/DataModels/40-Link%20Prefixes/). However, as we kept simplifying the data model and squeezing out redundancies, the complexity of our templates increased dramatically &ndash; we replaced explicit (data) complexity with hidden (template) complexity.
 
 While it's hard to reduce overall system complexity, sometimes we can at least control where we want to have it. It doesn't make sense to push the complexity onto system operators; after all, we use network automation to make changes to the network more reliable, and burdening operators with a complex data model will not get us there. 
-
+<!--more-->
 It also doesn't make sense to intertwine complex logic with device configuration templates, in particular if we plan to use multiple device types or even network operating systems. In that  case, we would have to have the same logic repeated in every device template or use complex Jinja2 constructs like macros and includes.
 
 Many successful network automation platforms like Cisco NSO or Apstra AOS use multiple data models &ndash; a high-level data model that is easy to work with, a low-level data model that can be directly transformed into device configurations, and a transformation engine that dynamically converts data from high-level data model into low-level data model(s).

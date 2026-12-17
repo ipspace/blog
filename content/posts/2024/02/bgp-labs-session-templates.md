@@ -11,5 +11,5 @@ bgp-labs_tag: session
 Configuring an IBGP session on a route reflector takes a half-dozen parameters, starting with the remote BGP AS number (equal to the local one), remote IP address, and the source IP address or interface. You might have to specify the propagation of BGP communities and an MD5 password, and you will definitely have to specify that the BGP neighbor is a route reflector client.
 
 Wouldn't it be nice if you could group those parameters into a template and apply the template to a neighbor? Most BGP implementations have something along those lines. That feature could be called a *session template* or a *peer group*, and you can practice it in the [next BGP lab exercise](https://bgplabs.net/session/6-templates/).
-
+<!--more-->
 {{<figure src="https://bgplabs.net/session/topology-session-templates.png">}}

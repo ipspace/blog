@@ -17,7 +17,7 @@ route-map FRBest permit 10
 ```
 
 The *RemoteSite* peer policy template is changed on the *CoreInet* router to set the MED to 200 on all outgoing updates:
-
+<!--more-->
 {{<cc>}}BGP configuration changes on the *CoreInet* router{{</cc>}}
 ```
 router bgp 65000

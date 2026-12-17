@@ -11,7 +11,7 @@ kb_tag: automation
 One of the toughest challenges in the hands-on part of [Building Network Automation Solutions](https://www.ipspace.net/Building_Network_Automation_Solutions) online course is the [create a data model describing your service](https://my.ipspace.net/bin/list?id=NetAutSol&module=3#M3S6) exercise. Networking engineers never had to think about data models describing their networks or services, data deduplication, or normalized data structures, and the first attempt often results in something that looks like simplified device configuration in YAML or JSON format.
 
 A very typical scenario models a leaf-and-spine fabric using BGP as a routing protocol. We’ll be using Ansible as tool-of-choice throughout this article because it’s usually easier to master than a full-blown programming language, and the way Ansible inventory is structured usually nudges the engineer solving the challenge into this approach:
-
+<!--more-->
 * We’ll describe the leaf-and-spine fabric using node (device) attributes;
 * Device attributes will be stored in YAML files in host_vars directory.
 

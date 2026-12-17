@@ -9,7 +9,7 @@ Not surprisingly, vendor marketing teams don't always get it right when talking 
 ## Why a Quantum Random Number Generator Doesn't Help
 
 Random number generators generate random numbers. For this you need a good entropy source and this is definitely available in a QRNG. But the random number with good entropy does not protect at all against attacks by quantum computers and is therefore not quantum safe. There are also many alternatives for a good entropy source.
-
+<!--more-->
 ## Too Complicated for Self-Proclaimed Security Experts
 
 If one happens to read announcements and marketing materials from security vendors after understanding the basics of post-quantum cryptography, one comes to an inevitable conclusion that "security experts" such as Fortinet or Thales have understood neither QKD nor QRNG correctly, but are using it in marketing anyway. 

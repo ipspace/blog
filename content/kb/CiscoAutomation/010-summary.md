@@ -18,7 +18,7 @@ Approaching IT automation can be confusing even for seasoned tech guys. There ar
 * your needs are pretty unique and it seems that no tool can fit your needs.
 
 If every IT infrastructure is like a snowflake, all snowflakes have some similarities in common. In other words:
-
+<!--more-->
 * Try to abstract your infrastructure;
 * Understand pros, cons and limits of every tool/framework/technology available today;
 * Choose a set of tools that can cover 80% of your needs and extend them (or adapt your environment).

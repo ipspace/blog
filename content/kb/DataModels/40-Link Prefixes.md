@@ -15,7 +15,7 @@ We got very far from the [initial simplistic data model full of duplicate data](
         GigabitEthernet0/1: 172.16.0.2/30
 
 The data structure defines two IP addresses which (usually) have to belong to the same prefix and have the same subnet mask (or we'd make some routing protocols extremely unhappy). It might make sense to make the IP prefix a property of the link (subnet) and number interfaces automatically using a data structure similar to this one:
-
+<!--more-->
 {{<cc>}}Making the subnet prefix a link attribute{{</cc>}}
 
     - prefix: 172.16.0.0/30

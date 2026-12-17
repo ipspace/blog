@@ -14,7 +14,7 @@ Ansible runs on Linux and Mac OSX. While some people install Ansible on their Ma
 - I managed to completely mess up my Python environment while trying to work with multiple Ansible versions simultaneously. Fortunately I messed up my Linux virtual machine and not my Mac, and because I’m using Vagrant and install scripts (see below) I was back in business in less than 10 minutes.
 
 Please note:
-
+<!--more-->
 - If you feel confident in your Python or sysadmin skills, it's perfectly fine to install Ansible and NAPALM on your OSX machine. I would use [homebrew](https://brew.sh/) to do it.
 - If you’re running Windows you have no options anyway – Ansible doesn’t run on Windows.
 - An alternative if you're trying to solve the *Ansible platform* problem not the *build the lab* problem is to run [Ansible in a Docker container](https://github.com/cidrblock/ansible-docker) ([[another recipe](https://packetpushers.net/building-a-docker-network-automation-container/)). Docker containers run on Linux, OSX and Windows.

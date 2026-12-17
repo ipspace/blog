@@ -8,7 +8,7 @@ url: /kb/tag/QoS/QoS_Policing/
 The activity called *policing* or *rate limiting* in various QoS implementations is a *traffic contract conformance measurement* that can result in *marking* (changing QoS attributes of individual packets in the traffic flow) or *policing* (dropping of packets violating the traffic contract).
 
 This document describes various algorithms used to implement traffic measurement and rate limiting on non-distributed platforms using software packet switching (including most routers running Cisco IOS). While the document focuses primarily on Cisco IOS implementations, the same concepts apply to most other implementations. Platforms using hardware-based packet switching might use different algorithms depending on the hardware QoS implementations.
-
+<!--more-->
 ## Cisco IOS Implementations
 
 Cisco IOS implements policing/marking functionality with two unrelated mechanisms:

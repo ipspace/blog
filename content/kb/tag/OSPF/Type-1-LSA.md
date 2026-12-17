@@ -15,7 +15,7 @@ The OSPF type-1 (router) LSA describes an OSPF router, its stub interfaces and l
 * Virtual links (type-4 link)
 
 An OSPF router originates a single type-1 LSA for each area that it belongs to. The type-1 LSA is flooded within a single area and never crosses an area boundary. Type-3 (summarization) LSA is used to advertise IP prefixes listed in a type-1 LSA into another area.
-
+<!--more-->
 ## Stub Interfaces
 
 A type-3 (stub) link is added to the router LSA for each stub interface belonging to the OSPF process. A stub interface could be a loopback interface or any other point-to-point or multipoint interface on which there are no OSPF neighbors.

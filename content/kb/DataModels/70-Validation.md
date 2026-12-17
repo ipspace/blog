@@ -8,7 +8,7 @@ url: /kb/DataModels/70-Validation/
 Optimizing a data model and removing duplicate data is great... but how do we know that we're working with a _valid_ data model? 
 
 That question is easy to answer in a traditional IPAM/CMDB implementation using a back-end database and a custom data handling logic offering a REST API, a GUI, or both. The custom data handling logic validates data before it's entered in the database, and the database thus contains syntactically and semantically valid data.
-
+<!--more-->
 In a simpler solution that relies on text files to store the network data model (also known as _source-of-truth_) it's hard to do a rigorous per-transaction validation, more so if you're using a text editor to modify those files. In these cases you have to write your own validation pipeline using tools that check:
 
 * Text file syntax;

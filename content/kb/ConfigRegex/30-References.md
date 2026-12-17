@@ -92,7 +92,7 @@ ansible@ubuntu:~/set_managed_configuration_ios (master)*$ tree
 ```
 
 The full source is [available on GitHub](https://github.com/jifox/set_managed_configuration_ios).
-
+<!--more-->
 ## NAPALM Compatibilty
 
 The solution relies on [NAPALM](https://github.com/napalm-automation/napalm-ansible) (Network Automation and Programmability Abstraction Layer with Multivendor support) to fetch and replace device configuration.

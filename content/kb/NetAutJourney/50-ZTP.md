@@ -19,7 +19,7 @@ that anyone can restore or provision a switch.</div>
 What I like about the FreeZTP setup is that anyone in the IT department
 (including, God forbid, the manager), could deploy configuration onto a replacement
 switch to have it swapped out, or provision a new switch before having it installed.
-
+<!--more-->
 The HTML forms I used have all the hooks you need to check the input. For instance:
 
 * Required fields can be highlighted when left empty;

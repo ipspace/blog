@@ -8,5 +8,5 @@ I totally understand that entities relying on sponsors have to become creative w
 > [...] explore how Gluware aims to democratize automation; that is, get you quick wins around common tasks such as configuration changes and OS updates.
 
 Democratizing automation? Because it's authoritarian now? By providing the abilities like configuration changes and OS updates that have been available in network management tools like CiscoWorks or SolarWinds for ages?
-
+<!--more-->
 You know what's really hard when automating existing networks? Figuring out how to simplify them to the point where it makes sense to automate them. Will any shrink-wrapped GUI product solve that? Of course not.

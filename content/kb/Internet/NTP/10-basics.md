@@ -7,7 +7,7 @@ url: /kb/Internet/NTP/10-basics/
 The Network Time Protocol (NTP, [RFC 1305](http://tools.ietf.org/html/rfc1305)) is a simple protocol using UDP port 123. The RFC describes the protocol itself as well as the architectural framework and in-depth implementation recommendations.
 
 The NTP architectural framework specifies a hierarchy of time servers using *stratum* values from one to sixteen to indicate their relative accuracy. The most accurate servers using external clocks (GPS receivers are commonly used due to their low cost) are *stratum one* servers and any server synchronizing itself to a *stratum X* server advertises itself as *stratum X+1* server.
-
+<!--more-->
 Two NTP servers communicate in client-server or peer-to-peer mode (the desired peering mode is configured manually on the servers and indicated in the outgoing NTP packets). The fundamental difference is the synchronization behavior: an NTP server can synchronize to a peer with better stratum, whereas it will never synchronize to its client (regardless of the client’s stratum).
 
 The upstream NTP *servers* have to be defined manually in the *client* NTP server (or the NTP client); there is no auto-discovery mechanism in the client-server relationships. If you use NTP on the Cisco IOS, the NTP peers have to be defined only on one side; the IOS implementation of the NTP server automatically creates a peer-to-peer association when it receives an incoming NTP packet indicating the remote IP host wants to establish a peering relationship.

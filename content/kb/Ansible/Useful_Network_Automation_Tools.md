@@ -15,7 +15,7 @@ List of useful network automation tools found on the 'net:
 - [Jerikan+Ansible: a network configuration management system](https://vincent.bernat.ch/en/blog/2021-network-jerikan-ansible)
 
 Ansible and Jinja2 tools:
-
+<!--more-->
 - [Online Jinja2 parser/renderer](http://jinja.quantprogramming.com/)
 - [Jinja2 Linter](https://pypi.org/project/j2lint/) (checks Jinja2 syntax and writing style)
 - [NetTowel](https://github.com/InfrastructureAsCode-ch/nettowel) providers a CLI interface to Jinja2 renderer and several popular text parsers

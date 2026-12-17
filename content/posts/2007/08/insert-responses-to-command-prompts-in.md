@@ -15,5 +15,5 @@ exec "clear counter dialer 0";
 ```
 
 **Warning:** if the input is not consumed by the executed commands, it stays in the typeahead buffer; quite dangerous if you have a sequence of commands, as the wrong command could be acknowledged.
-
+<!--more-->
 {{<jump>}}[Keep reading](/kb/Tclsh/){{</jump>}}

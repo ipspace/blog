@@ -28,7 +28,7 @@ Flag: 0x820
 ```
 
 The "mistery" is solved when you inspect the entry in the IP routing table:
-
+<!--more-->
 ``` code
 GW#show ip route 10.2.0.0
 Routing entry for 10.2.0.0/16

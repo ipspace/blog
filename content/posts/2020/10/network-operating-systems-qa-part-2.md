@@ -14,5 +14,5 @@ Unfortunately we got so far into the weeds at that time that we answered only ha
 * What will be the impact on hardware vendors and networking engineers?
 
 And of course we couldn't avoid the famous _last question_: "_Should network engineers program network devices?_"
-
+<!--more-->
 You'll find the videos [here](https://my.ipspace.net/bin/list?id=NOSModels#DDNOS).

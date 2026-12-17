@@ -11,7 +11,7 @@ The [MPLS Label Stack Encoding](http://tools.ietf.org/html/rfc3032) (RFC 3032) 
 -   3: implicit NULL. Used in signaling protocols only. It should never appear in the label stack. Its use in a signaling protocol indicates that the upstream router should perform *penultimate hop popping* (PHP; remove the top label on the stack).
 
 The *implicit NULL* should be used whenever possible, as the PHP reduces the amount of lookup required on the last hop of an LSP (sometimes that could mean the difference between hardware and software lookup).
-
+<!--more-->
 With *implicit NULL*, the penultimate router performs a simple label lookup, pops the label, and sends an IP packet to the egress router. The egress router performs a simple IP lookup.
 
 {{<figure src="/kb/tag/MPLS/Label_Implicit_Null.png" caption="Penultimate hop popping with implicit NULL">}}

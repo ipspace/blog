@@ -15,7 +15,7 @@ short_summary: |
 The primary mission of Border Gateway Protocol (BGP) (transport of Internet routing between ISPs) has influenced the implementation of BGP default route origination, advertisements and propagation. This article describes the functionality and caveats of BGP default routing. All router configurations and printouts are taken from a sample network illustrated in the following diagram:
 
 {{<figure src="/kb/tag/BGP/BGP_Default_Route_Diagram.png" caption="Test network used to produce the printouts in this article">}}
-
+<!--more-->
 ## Default Route Origination in BGP
 
 Contrary to some other routing protocols, you cannot redistribute default route (0.0.0.0/0) from the IP routing table into BGP.

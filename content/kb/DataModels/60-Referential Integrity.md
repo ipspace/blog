@@ -25,7 +25,7 @@ Unfortunately it's impossible to remove the last bit of data duplication as we n
 * Refer to an object in another object (what relational database people call *[foreign key](https://en.wikipedia.org/wiki/Foreign_key)*).
 
 The only choice we have is what data we want to use as object identifier. We could:
-
+<!--more-->
 * Use unique identifiers like numbers or *[Universally Unique Identifiers](https://en.wikipedia.org/wiki/Universally_unique_identifier)* to identify devices and links (*[surrogate key](https://en.wikipedia.org/wiki/Surrogate_key)*)
 * Use object attributes like device names or a combination of device and interface names that uniquely identify the object (*[natural key](https://en.wikipedia.org/wiki/Natural_key)*)
 

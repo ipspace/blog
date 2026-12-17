@@ -17,7 +17,7 @@ leaf-2     ansible_host=127.0.0.1         ansible_port=2202
 ```
 
 Extracting the information from the printout produced by **vagrant ssh-config** and copying the values into an Ansible inventory file is a perfect job for an automation script. You’ll find [mine](https://github.com/ipspace/NetOpsWorkshop/tree/master/topologies/tools) in the *topologies* directory of my [Network Automation Workshop](https://github.com/ipspace/NetOpsWorkshop) GitHub repository.
-
+<!--more-->
 Using Vagrant2Inventory
 -----------------------
 

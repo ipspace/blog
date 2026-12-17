@@ -13,7 +13,7 @@ Tcl shell (started with the **tclsh** Cisco IOS CLI command) was introduced in C
 ## Running tclsh Scripts
 
 Cisco IOS **tclsh** implementation behaves similarly to the **tclsh** implementations on other operating systems. The **tclsh** command without parameters starts the interactive shell. When one or more parameters are present in the **tclsh** command, the first parameter represents the name of the Tcl script to execute and the remaining parameters are passed to the script.
-
+<!--more-->
 The first parameter of the Cisco IOS **tclsh** command is an Integrated File System (IFS) URL that can point to a local file (for example **flash:myScript.tcl** or **nvram:script.tcl**) or a file accessible through any of the remote file access methods available in Cisco IOS (TFTP, FTP, RCP, SCP, HTTP or HTTPS).
 
 ### Example

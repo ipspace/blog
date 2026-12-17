@@ -28,7 +28,7 @@ router bgp 64500
 ```
 
 Try to figure out what the end-result will be without connecting to a router or reading the rest of this blog post.
-
+<!--more-->
 Ok, here's what totally threw me off (and wasted an hour of my life): **next-hop-self** is removed from neighbors in the IPv4 address family. Here's why:
 
 - There is no **maximum-paths ibgp** command in VPNv4 address family;

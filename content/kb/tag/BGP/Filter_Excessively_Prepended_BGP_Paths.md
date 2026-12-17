@@ -12,7 +12,7 @@ bgp-security_tag: policy
 **Short description**: BGP AS-path prepending is commonly used to influence BGP path selection in upstream autonomous systems, forcing the upstream networks to use one of the advertised paths as a primary path and another one as a backup path based on the AS path length.
 
 Excessive AS-path prepending (more than five or six copies of the same AS in the AS-path) very rarely solves the path selection issues, pollutes the BGP routing tables and adversely impacts routers throughout the Internet. As an ISP cannot rely on its customers’ ability to advertise acceptable BGP prefixes, AS path access lists should be used to filter inbound BGP updates and drop excessively prepended prefixes.
-
+<!--more-->
 **Solution**: Use the following statement in an AS-path access list to block all AS-paths where the same AS number appears more than five times consecutively (change the number of *\1* expressions to tailor the filter to your needs).
 
 ```

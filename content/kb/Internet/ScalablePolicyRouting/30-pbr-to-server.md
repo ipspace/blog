@@ -10,7 +10,7 @@ Whenever you want to implement policy routing in a network, you have to consider
 {{<note warn>}}Asymmetrical traffic flow should be avoided, as it could introduce unwanted jitter and subsequently reduce the overall throughput.{{</note>}}
 
 In this section, we’ll focus on the traffic flow from remote sites toward the servers; the next section will deal with return traffic.
-
+<!--more-->
 To influence the traffic flow toward the servers, remote site routers have to prefer IP prefixes for the legacy servers received from the *CoreFR* router over those received from the *CoreInet* router. You could use a variety of BGP mechanisms, but the only one that requires no configuration changes on remote sites (and this is crucial to achieve scalability) is the Multi-Exit Discriminator (MED) attribute, which can be set on the central site routers and accepted by the remote sites.
 
 The following MED values are used in the sample network:

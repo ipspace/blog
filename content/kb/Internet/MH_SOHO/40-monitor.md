@@ -13,6 +13,7 @@ GW#show ip route track-table
 ```
 
 However, state tracking generates logging messages, and you can use the **debug track** command to get even more details.
+<!--more-->
  
 {{<cc>}}Track state logging and debugging{{</cc>}}
 ```

@@ -9,7 +9,7 @@ Some IOS CLI commands (for example, the **clear counter** command) require use
 {{<note warn>}}The **typeahead** command might not work correctly in earlier IOS releases. All the tests in this article were performed with the IOS release 12.4(15)T5.{{</note>}}
 
 Simulated typeahead is accepted only by the IOS commands executed through the **exec** Tcl command; if you execute an IOS CLI command directly from the **tclsh** script, Tcl cannot control its input/output and thus cannot insert the user response.
-
+<!--more-->
 The **typeahead** text is consumed as needed. You can execute more than one IOS CLI command with multiple **exec** Tcl commands without replenishing the typeahead buffer; Cisco IOS obviously opens a single VTY session for the duration of the **tclsh** script and executes all IOS CLI commands requested with the **exec** command in that session.
 
 For example, the following code sequence will clear the interface counters even though the **clear counter** command is the second command in the sequence.

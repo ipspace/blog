@@ -18,7 +18,7 @@ After (hopefully) [agreeing on what routing, bridging, and switching are](/2020/
 * The network performs hop-by-hop destination-address-based packet forwarding.
 
 More details in the [Getting Packets Across the Network](https://my.ipspace.net/bin/get/Net101/SW2%20-%20Getting%20Packets%20Across%20the%20Network.mp4?doccode=Net101) video.
-
+<!--more-->
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/Net101/SW2%20-%20Getting%20Packets%20Across%20the%20Network.mp4?doccode=Net101){{</jump>}}
 
 {{<note free>}}The video is part of _[How Networks Really Work](https://www.ipspace.net/Net101)_ webinar.{{</note>}}

@@ -19,7 +19,7 @@ Nuno wrote an interesting comment to my [Stretched Firewalls across L3 DCI](/201
 Not so fast, my young padawan.
 
 Let's define *prevailing fashion* first. You might define it as *Kool-Aid id peddled by snake oil salesmen* or *cool network designs by people who know what they're doing*. If we stick with the first definition, you're absolutely right.
-
+<!--more-->
 Now let's look at the second camp: how people who know what they're doing build their network (Amazon VPC, Microsoft Azure or Bing, Google, Facebook, a number of other large-scale networks). You'll find L3 down to ToR switch (or even virtual switch), and absolutely no inter-site vMotion or clustering -- because they don't want to bet their service, ads or likes on the whims of technology that was designed to [emulate thick yellow cable](/2015/02/lets-get-rid-of-thick-yellow-cable/).
 
 {{<note info>}}Want to know how to design an application to work over a stable network? Watch my [Designing Active-Active and Disaster Recovery Data Centers](http://www.ipspace.net/Designing_Active-Active_and_Disaster_Recovery_Data_Centers) webinar.{{</note>}}

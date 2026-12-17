@@ -15,7 +15,7 @@ have its limitations;  the current mainstream version does not support full join
 insert-or-update ([upsert](https://wiki.postgresql.org/wiki/UPSERT)) operations,
 or transactions. Besides, MySQL is just as easy to use and can run on a different
 server, so I went with that for the inventory database.
-
+<!--more-->
 Having data in a database gives you great flexibility. You can create a query to
 display an overview of all different OS’s in the network and how many devices run
 each version, a count of all different device models... and if you want to include

@@ -10,7 +10,7 @@ pre_scroll: true
 Based on our history of dealing with independent device configurations we usually model our networks as a set of nodes with interfaces. In reality, networks are *graphs* with nodes and edges (and interfaces happen to connect the two).
 
 How about restructuring our data model into a set of nodes and links? Here’s the first attempt in which we'll keep the stub (VLAN) interfaces tied to individual nodes and describe the core links as graph edges:
-
+<!--more-->
 {{<cc>}}Data structure describing S1 attributes and stub interfaces{{</cc>}}
 
     ---

@@ -36,7 +36,7 @@ S1#show ntp associations
 ```
 
 A single NTP neighbor is selected as the NTP master. If the local clock is synchronized to the NTP master, its status is *master (synced*), otherwise it’s *master (unsynced).* Other NTP neighbors could be *selected* for potential synchronization should the current master fail or be *candidates* for synchronization.
-
+<!--more-->
 In-depth NTP association information can be displayed with the **show ntp associations detail** command. Unfortunately, this command does not accept the IP address of the NTP neighbor; the only means of reducing its output is to use the output filters:
 
 {{<cc>}}Detail of NTP association between S2 and NTP server 10.0.0.5{{</cc>}}

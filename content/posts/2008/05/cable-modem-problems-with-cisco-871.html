@@ -14,4 +14,5 @@ tags: [ DHCP,security ]
 <li>The router sends DHCP request on the outside interface, but the modem ignores it, as the MAC address of the DHCP request differs from the previously cached one.</li>
 </ol>
 <p>In most cases, the cable modem has to be power-cycled to lose the cached MAC address.</p>
+<!--more-->
 <p class="note">This behavior can be observed only if the router and the cable modem are reset at the same time and the cable provider doesn't care much about MAC security and allows the modem to learn the MAC address. If you reset only the cable modem, the router is not bridging (no problem); if you reset just the router, the cable modem still caches the router's MAC address and ignores the DHCP request from the inside workstation(s).</p>

@@ -16,7 +16,7 @@ This is very easy to do when the router originating the default route into OSPF 
 3.  [Advertise the default route into OSPF](/2007/06/ospf-default-route-design-scenarios/) with the **default-information originate** router configuration command
 
 The solution is a bit more complex when the router originating the default route into OSPF should not have a default route. In this case, you could use a routing trick:
-
+<!--more-->
 1.  Configure IP SLA and a corresponding **track** object as before;
 2.  Use [reliable static routing](/2007/02/reliable-static-routing/) to configure a static host route for a bogus IP address (for example, *10.0.0.1/32*) pointing to *null0* (for example, **ip route 10.0.0.1 255.255.255.255 null 0 track 100**). Obviously, this host route should not be redistributed into any routing protocol.
 3.  [Conditionally advertise default route into OSPF](/2007/08/conditional-ospf-default-route-tested/) based on presence of the static host route.

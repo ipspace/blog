@@ -12,7 +12,7 @@ Most network automation tutorials using Ansible with Vagrant assume that you’r
 -   If you’re running Windows you have no options anyway – Ansible doesn’t run on Windows.
 
 However, Ansible running in a virtual machine has to be able to access other network devices via SSH or HTTP(S) connections. Accessing network devices outside of the host machine is easy (Vagrant VMs have full access to outside networks), accessing other virtual machines (network devices) running on the same host could become an interesting exercise, more so if you use VirtualBox.
-
+<!--more-->
 <div class='warn' markdown='1'>Use the information in this article *only when running Ansible in a virtual machine*. If you want to run Ansible on the host on which you run Vagrant, [you need this one](https://www.ipspace.net/kb/Ansible/Ansible_Inventory_Vagrant.html).</div>
 
 ## VMware Desktop Virtualization
