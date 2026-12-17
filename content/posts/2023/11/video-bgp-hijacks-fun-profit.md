@@ -17,3 +17,4 @@ Fortunately, those shenanigans wouldn't spread as far today as they did in the p
 * You'll find more [Network Security Fallacies videos](https://my.ipspace.net/bin/list?id=Net101#NETSEC) in the [How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work) webinar.
 
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/Net101/NS5.2%20-%20Hacking%20BGP%20for%20Fun%20and%20Profit.mp4?doccode=Net101){{</jump>}}
+<!--more-->

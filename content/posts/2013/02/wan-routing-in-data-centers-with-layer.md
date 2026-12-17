@@ -2,6 +2,7 @@
 date: 2013-02-20 06:54:00+01:00
 ospf_tag: areas
 tags: [ OSPF, data center, workshop, Internet, BGP ]
+bgp_tag: other
 title: WAN Routing in Data Centers with Layer-2 DCI
 url: /2013/02/wan-routing-in-data-centers-with-layer/
 ---

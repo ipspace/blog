@@ -14,3 +14,4 @@ A tangential note in case you're wondering how "easy" it is to refurbish old stu
 * Finally, it took my audio editor quite a while to make the sound recorded with 8-bit 8 kHz codec (thank you, WebEx) sound better than Apollo 11 communications with Houston.
 
 {{<jump>}}[Explore](https://my.ipspace.net/bin/list?id=DMVPN){{</jump>}}
+<!--more-->

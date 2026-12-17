@@ -1,10 +1,8 @@
 ---
 date: 2017-02-10 09:21:00+01:00
 series_title: Simplify BGP Configurations
-tags:
-- BGP
-- data center
-- video
+tags: [ BGP, data center, video ]
+bgp_tag: other
 title: 'Video: Simplify BGP Configurations'
 url: /2017/02/video-simplify-bgp-configurations/
 video_tag: bgp

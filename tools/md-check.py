@@ -109,6 +109,94 @@ def check_shortcodes(text: str, path: str) -> None:
     if SHORTCODES.get(name) is False:   # Ignore unknown (Hugo built-in) shortcodes
       reportError(f"Shortcode {name!r} has no Markdown variant ({name}.markdown.txt)",path)
 
+#
+# Summary break check
+#
+# Without the <!--more--> marker (or 'summary' front matter), Hugo generates the
+# summary displayed on list pages from the first paragraphs of the post that
+# contain at least summaryLength words. Posts longer than that should have an
+# explicit summary break.
+#
+# The word count is an approximation: we split the text into blocks separated by
+# blank lines, remove the markup that Hugo doesn't render as text (or renders
+# elsewhere), and count whitespace-separated words like Hugo does. Hugo ends the
+# auto-summary at a block boundary, so the post needs a summary break if:
+#
+# * There's anything (including figures or shortcodes) after the block in which
+#   the word count reaches summaryLength, or
+# * That block is a blockquote (the summary would end within the quote)
+#
+# The check errs on the side of caution: Hugo counts words in the rendered HTML,
+# and sometimes includes trailing non-paragraph elements in the summary. Adding a
+# <!--more--> to the end of a post is always safe.
+#
+SUMMARY_LENGTH = None                   # summaryLength from config.yaml (read on first use)
+
+MARKUP_RE = re.compile(r"""
+    \{\{ [<%] .*? [>%] \}\}             # Shortcode tags like {{<figure ...>}} or {{%/note%}}
+                                        # (non-greedy, can span lines; content between
+                                        # opening and closing tags is kept)
+  | \] \( [^)]* \)                      # Link target: the '](url)' part of [text](url),
+                                        # keeping the link text
+  | < [^>]+ >                           # HTML tags and comments (up to the first '>')
+  | ^ \[\^ [^\]]+ \]: [^\n]*            # Footnote definitions ([^id]: text) -- Hugo
+                                        # moves them to the end of the page. Not using
+                                        # '.*' because '.' matches newlines (re.S)
+  """, re.M | re.S | re.X)              # ^ matches at line starts, '.' matches newlines,
+                                        # whitespace and comments in the pattern are ignored
+
+def check_summary_break(text: str, path: str) -> None:
+  global SUMMARY_LENGTH
+  if SUMMARY_LENGTH is None:
+    SUMMARY_LENGTH = common.findRootConfig().get('summaryLength',70)
+  words = 0
+  # Blocks (paragraphs, lists, code blocks, figures...) are separated by blank lines
+  blocks = [ b.strip('\n') for b in re.split(r'\n\s*\n',text) if b.strip() ]
+  for (idx,block) in enumerate(blocks):
+    words += len(MARKUP_RE.sub(' ',block).split())
+    if words < SUMMARY_LENGTH:
+      continue
+    if idx < len(blocks) - 1:
+      reportError(f"Missing <!--more--> summary break (auto-summary would use the first {words} words)",path)
+    elif block.startswith('>'):
+      reportError("Missing <!--more--> summary break (auto-summary would end within the final blockquote)",path)
+    return
+
+#
+# Tag landing page sub-categories
+#
+# A post using a tag with a landing page (content/tags/<tag>/_index.md) needs a
+# '<tag>_tag' front matter field, unless it belongs to a series whose landing
+# page uses the same tag (the tag landing page lists the series, not individual
+# posts)
+#
+LANDING_CACHE = {}
+
+def read_landing_page(path: str) -> tuple:
+  if path not in LANDING_CACHE:
+    try:
+      LANDING_CACHE[path] = common.read_blog_post(path)
+    except Exception:
+      LANDING_CACHE[path] = (None,None)
+  return LANDING_CACHE[path]
+
+def series_tag_slugs(series: str) -> set:
+  (fm,_) = read_landing_page(f'content/series/{series}/_index.md')
+  if fm is None:
+    (fm,_) = read_landing_page(f'content/series/{tag_slug(series)}/_index.md')
+  tags = fm.get('tags') if isinstance(fm,dict) else None
+  return { tag_slug(t) for t in tags if isinstance(t,str) } if isinstance(tags,list) else set()
+
+def check_tag_category(slug: str, frontmatter: dict, path: str) -> None:
+  if f'{slug}_tag' in frontmatter:
+    return
+  series = frontmatter.get('series') or []
+  if isinstance(series,str):
+    series = [ series ]
+  if any(isinstance(s,str) and slug in series_tag_slugs(s) for s in series):
+    return
+  reportError(f'{slug}_tag frontmatter field is missing',path)
+
 def check_duplicate_date(path,date):
   prefix = os.path.dirname(path)
 #  if VERBOSE:
@@ -118,8 +206,11 @@ def check_duplicate_date(path,date):
     if entry != path:
 #      if VERBOSE:
 #        print("Inspecting %s " % entry)
-      if os.path.isfile(entry):
-        (pfront,ptext) = common.read_blog_post(entry)
+      if not os.path.isfile(entry):
+        continue
+      (pfront,ptext) = common.read_blog_post(entry)
+      if not isinstance(pfront,dict) or pfront.get("draft"):   # Drafts can be rescheduled
+        continue
       pdate = pfront.get("date")
       if pdate and pdate.date() == date.date():
         reportError("Publication date %s overlaps with %s" % (date.date(),entry),path)
@@ -152,6 +243,9 @@ def check_file(path: str,listing: bool, post: bool):
     return
 
   draft = frontmatter.get('draft')
+
+  if post and not draft and path.endswith('.md') and '<!--more-->' not in text and not frontmatter.get('summary'):
+    check_summary_break(text,path)
 
   if not(draft):
     if not(frontmatter.get('title')):
@@ -194,8 +288,7 @@ def check_file(path: str,listing: bool, post: bool):
         check_tag_spelling(t,path)
       t = tag_slug(t)                   # Landing page directories use tag URL slugs
       if os.path.isdir(f'content/tags/{t}'):
-        if f'{t}_tag' not in frontmatter:
-          reportError(f'{t}_tag frontmatter field is missing',path)
+        check_tag_category(t,frontmatter,path)
 
 args = parseCLI()
 #LOGGING = args.logging or args.verbose
