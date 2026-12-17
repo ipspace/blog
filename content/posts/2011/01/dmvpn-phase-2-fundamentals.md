@@ -17,3 +17,4 @@ Phase 2 DMVPN in a nutshell:
 -   Routing adjacencies are established only between the hub and the spoke routers unless you use statically configured neighbors.
 
 For more details watch the [DMVPN webinar](http://www.ipspace.net/DMVPN) webinar.
+<!--more-->

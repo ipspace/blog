@@ -117,12 +117,20 @@ def check_shortcodes(text: str, path: str) -> None:
 # contain at least summaryLength words. Posts longer than that should have an
 # explicit summary break.
 #
-# The word count is an approximation: we remove the markup that Hugo doesn't
-# render as text (or renders elsewhere), split the rest into blocks separated by
-# blank lines, and count whitespace-separated words like Hugo does.
+# The word count is an approximation: we split the text into blocks separated by
+# blank lines, remove the markup that Hugo doesn't render as text (or renders
+# elsewhere), and count whitespace-separated words like Hugo does. Hugo ends the
+# auto-summary at a block boundary, so the post needs a summary break if:
+#
+# * There's anything (including figures or shortcodes) after the block in which
+#   the word count reaches summaryLength, or
+# * That block is a blockquote (the summary would end within the quote)
+#
+# The check errs on the side of caution: Hugo counts words in the rendered HTML,
+# and sometimes includes trailing non-paragraph elements in the summary. Adding a
+# <!--more--> to the end of a post is always safe.
 #
 SUMMARY_LENGTH = None                   # summaryLength from config.yaml (read on first use)
-MIN_REST_LENGTH = 20                    # Ignore posts where less than this would remain after the summary
 
 MARKUP_RE = re.compile(r"""
     \{\{ [<%] .*? [>%] \}\}             # Shortcode tags like {{<figure ...>}} or {{%/note%}}
@@ -142,16 +150,17 @@ def check_summary_break(text: str, path: str) -> None:
   if SUMMARY_LENGTH is None:
     SUMMARY_LENGTH = common.findRootConfig().get('summaryLength',70)
   words = 0
-  # Blocks (paragraphs, lists, code blocks...) are separated by blank lines;
-  # skip blocks that contained nothing but markup
-  blocks = [ b for b in re.split(r'\n\s*\n',MARKUP_RE.sub(' ',text)) if re.search(r'\w',b) ]
+  # Blocks (paragraphs, lists, code blocks, figures...) are separated by blank lines
+  blocks = [ b.strip('\n') for b in re.split(r'\n\s*\n',text) if b.strip() ]
   for (idx,block) in enumerate(blocks):
-    words += len(block.split())
-    if words >= SUMMARY_LENGTH:
-      rest = sum(len(b.split()) for b in blocks[idx+1:])
-      if rest >= MIN_REST_LENGTH:       # Auto-summary would be truncated (ignore short leftovers)
-        reportError(f"Missing <!--more--> summary break (auto-summary would use the first {words} words)",path)
-      return
+    words += len(MARKUP_RE.sub(' ',block).split())
+    if words < SUMMARY_LENGTH:
+      continue
+    if idx < len(blocks) - 1:
+      reportError(f"Missing <!--more--> summary break (auto-summary would use the first {words} words)",path)
+    elif block.startswith('>'):
+      reportError("Missing <!--more--> summary break (auto-summary would end within the final blockquote)",path)
+    return
 
 #
 # Tag landing page sub-categories
