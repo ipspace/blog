@@ -10,7 +10,7 @@ In the [previous section](/kb/DockerSvc/30-nat-iptables/) we identified two scen
 * When a local process tries to reach the service through loopback interface.
 
 In both cases, Docker uses a userland (Linux process) TCP or UDP proxy. You can easily identify the proxy with **netstat** command after starting a container with a published port (we'll yet again use [our standard Flask application](/kb/DockerSvc/10-Exposed/)):
-
+<!--more-->
 {{<cc>}}Userland proxy created to support a published port{{</cc>}}
 ```
 $ docker run --rm -d --name web_1 -p 8080:80 webapp

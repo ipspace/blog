@@ -31,7 +31,7 @@ links:
 ```
 
 ...and generate device-level data describing device attributes (BGP AS number), interfaces, and IP addresses:
-
+<!--more-->
 {{<cc>}}Data structure describing an individual device{{</cc>}}
 ```
 ---

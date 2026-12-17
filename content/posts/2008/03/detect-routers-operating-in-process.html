@@ -5,6 +5,7 @@ date: "2008-03-25T07:30:00.001+01:00"
 tags: [ ERM ]
 ---
 <p>Sometimes the CPU utilization on a router would raise unexpectedly due to incoming packets being process switched. A very common scenario is a <a href="/2008/01/never-ending-story-of-ip-fragmentation/">GRE tail-end router that has to reassemble IP fragments</a> (usually generated due to incorrect MTU size on the GRE head-end or due to IPSec+GRE combination) or a router under Denial-of-Service attack. To detect these conditions, you can define Embedded Resource Manager (ERM) policy that raises an alert when the CPU utilization of the <em>IP Input</em> process exceeds predefined limits.</p>
+<!--more-->
 <pre class="code">resource policy<br/>  policy HighProcCPU type iosprocess<br/>   system<br/>    cpu process<br/>     critical rising 40 falling 25<br/>     major rising 20 falling 10<br/>    !<br/>   !<br/>  !<br/><br/>  user group IPInput type iosprocess<br/>   instance "IP Input"<br/>   policy HighProcCPU</pre><p>And here are some more ERM usage guidelines:</p>
 <ul><li>This time, we're monitoring a group of processes, so the <strong>policy</strong> definition is no longer <strong>global</strong> but has a <strong>type</strong> (<strong>iosprocess</strong> is the only type defined at the moment).</li>
 <li>As in the previous ERM example, we're monitoring CPU utilization of the main CPU (<strong>system</strong>), but this time we're interested in the <strong>process</strong> utilization.</li>

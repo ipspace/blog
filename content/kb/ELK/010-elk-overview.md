@@ -20,7 +20,7 @@ In recent years network engineers turned from CLI jockeys into a hybrid between 
 - and do everything else not covered by other IT teams.
 
 To get there, NetDevOps started to learn Linux, Python, and automation frameworks. In this article, we'll add **log management** to the mix.
-
+<!--more-->
 Log management is the ability to collect any event from information systems and get them automatically analyzed to help NetDevOps react faster to information system issues.
 
 There are many commercial or open-source log management platforms; I would mention:

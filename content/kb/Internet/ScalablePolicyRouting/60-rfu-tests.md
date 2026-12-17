@@ -13,7 +13,7 @@ To test the correct operation of the policy routing in your network, you should 
 {{<note warn>}}The record route option available in the IOS **traceroute** command does not help you, as it records forward route (which you test with the traceroute command anyway), not the return route.{{</note>}}
 
 The tests should be performed under all possible link conditions (both links active, failure of the primary link, failure of the backup link).
-
+<!--more-->
 The first set of the tests, executed between a client on site A and the legacy (TN3270) and web (MAIL) servers are displayed in the following printout:
 
 {{<cc>}}Traceroute executed from a client on site A toward various servers{{</cc>}}

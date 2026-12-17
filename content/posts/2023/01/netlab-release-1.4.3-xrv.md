@@ -13,5 +13,5 @@ I had tons of plans to implement new _netlab_ features during the last week of D
 -   [Custom templates for container configuration files](https://netlab.tools/labs/clab/#clab-config-template)
 
 To upgrade, execute `pip3 install --upgrade networklab`.
-
+<!--more-->
 New to *netlab*? Start with the [Getting Started document](https://netlab.tools/tutorials/) and the [installation guide](https://netlab.tools/install/).

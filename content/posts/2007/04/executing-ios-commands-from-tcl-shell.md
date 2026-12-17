@@ -11,5 +11,5 @@ The Tcl procedures used to execute IOS commands in Embedded Event Manager (cli\_
 -   **ios\_config *mode* *command*** to configure the router
 
 If the first parameter of the ios\_config command is a global configuration command, you shall omit the second parameter (for example, **ios\_config "hostname router"**). To configure a parameter in one of the sub-configuration modes (for example, interface state), use the first parameter to specify the configuration mode and the second parameter as the actual configuration command (for example, **ios\_config "interface loop 0" "no shutdown"**).
-
+<!--more-->
 {{<jump>}}[Keep reading](/kb/Tclsh/){{</jump>}}

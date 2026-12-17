@@ -25,7 +25,7 @@ Assuming we're interested in hosts connected to LAN interfaces, we could write a
     {{ entry["intf"] }},{{ entry["addr"] }}
     {%   endif %}
     {% endfor %}
-
+<!--more-->
 Now let's add a minor twist to the task: we'd love to have a header and a footer line, but only if there is at least one LAN-attached host (so we can't just print the header and the footer before and after the **for** loop).
 
 The obvious idea would be to use *loop.first* and *loop.last* variables to identify the first and last loop iteration:

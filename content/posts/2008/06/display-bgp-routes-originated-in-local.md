@@ -21,7 +21,7 @@ r>i10.0.1.2/32      10.0.1.2                 0    100      0 i
 ```
 
 If you want to apply a show filter to the printout of this command, you have to use the **quote-regexp** variant; otherwise the rest of the line is interpreted as regular expression. To skip the header explaining the BGP status code (we know them by heart by now, don't we?), use ...
-
+<!--more-->
 ``` code
 PE-A#show ip bgp quote-regexp "^$" | begin Network
    Network          Next Hop            Metric LocPrf Weight Path

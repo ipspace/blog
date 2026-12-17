@@ -10,7 +10,7 @@ Network designers aiming to increase overall network reliability usually deploy 
 {{<figure src="/kb/Internet/EIGRP_stub/EIGRP_5.gif" caption="Dual-homed hub-and-spoke WAN network">}}
 
 Heavy route summarization is usually deployed on the links between the core routers and remote offices to reduce the amount of routing information exchange. In our example, the core routers announce only a summary default route toward the remote offices:
-
+<!--more-->
 {{<cc>}}IP routing and EIGRP configuration on core router (A1){{</cc>}}
 ```
 hostname a1

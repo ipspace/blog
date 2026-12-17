@@ -41,7 +41,7 @@ Most network engineers attending [Building Network Automation Solutions](https:/
 ## Solving Interesting Challenges
 
 You might find these tips and tricks useful while trying to master Ansible in network automation environment.
-
+<!--more-->
 {{<kb-section-toc>}}
 
 ## Does Ansible Make Sense?

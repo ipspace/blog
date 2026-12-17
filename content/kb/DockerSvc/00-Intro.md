@@ -12,7 +12,7 @@ One of the most common container use cases is providing services to other parts 
 ## Starting Services in Docker Containers
 
 Starting services in Docker containers is as simple as:
-
+<!--more-->
 * Find the software you're interested in on Docker Hub
 * Download the Docker image
 * Start a container.

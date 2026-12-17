@@ -14,7 +14,7 @@ You might want to tackle the unexpected route flaps introduced by OSPF inter-are
 {.fmtTable}
 
 There are two solutions (although both imperfect) to the unexpected OSPF route flaps:
-
+<!--more-->
 * Inter-area route summarization removes the preconditions for the route flap, as the summary LSA inserted into area 0 is less specific than the disappearing IP prefix from a non-backbone OSPF area.
 * You could also use the (non-standard) [OSPF ABR Type 3 LSA Filtering](http://www.cisco.com/en/US/products/ps6350/products_configuration_guide_chapter09186a00804556e1.html) feature of Cisco IOS to prevent an ABR from propagating backbone summary LSAs back into a non-backbone area.
 

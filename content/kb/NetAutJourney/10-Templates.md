@@ -18,7 +18,7 @@ Use templates to define the configuration standard with global management parame
 policies..., and get rid manually hacked together configs with omissions and deviations from the
 standard. At the very least, you can start by ensuring no new devices will be deployed with
 configuration deviating from the defined standard.
-
+<!--more-->
 {{<note info>}}Tip for Cisco IOS templates: include an EEM applet in the template to have the device generate
 a key and enable ssh upon booting, see the appendix.{{</note>}}
 

@@ -15,7 +15,7 @@ PE-A#show ip bgp quote-regexp "^$" | inc Network|32768
 ```
 
 This would work if you don't play with BGP weights in **network** statements. If you've changed the weights, you should filter the routes based on the BGP next-hop: locally originated routes have the next-hop 0.0.0.0 and all other routes should have a non-zero BGP next-hop. To filter BGP routes based on the next-hop you have to:
-
+<!--more-->
 - Define an **access-list** that matches desired next-hop (0.0.0.0)
 - Define a **route-map** that uses the **access-list** to match IP next hop.
 - Display BGP routes matched by a **route-map**.

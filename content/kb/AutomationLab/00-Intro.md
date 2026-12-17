@@ -15,7 +15,7 @@ To complete the exercises included in the [Building Network Automation Solutions
 - [Establish connectivity](/kb/AutomationLab/30-Connectivity/) between your network automation environment and your networking lab.
 
 The rest of this document describes some of the potential approaches to building a network automation lab. Don’t limit yourself to what’s described here – go out and experiment.
-
+<!--more-->
 You might also be interested in these alternative approaches:
 
 - [Full-blown development environment created by Carl Buchmann](https://blog.ipspace.net/2018/10/network-automation-development.html)

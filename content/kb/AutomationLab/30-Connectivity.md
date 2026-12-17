@@ -7,7 +7,7 @@ url: /kb/AutomationLab/30-Connectivity/
 The network automation environment you build [in the first step](/kb/AutomationLab/10-Ansible_Environment/) has to be able to access your networking lab.
 
 If you’re running a physical lab or a virtual lab on another server, make sure your workstation can access the devices (how to get there is out of scope of this document - but hey, you're a networking engineer). If you can access the lab from your workstation, you’ll be able to access it from the Ansible VM, as all desktop hypervisor products use either bridging between VM Ethernet interface and workstation Ethernet interface or NAT on the workstation to access the outside world.
-
+<!--more-->
 If you're running your networking lab in a wrapper product like GNS3 or VIRL, read their instructions on accesing the network devices from outside. Once you're able to reach the devices in the networking lab from your workstation you're almost there.
 
 ## Running Your Environment on a Single Machine

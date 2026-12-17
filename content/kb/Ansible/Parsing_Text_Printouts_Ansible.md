@@ -8,7 +8,7 @@ url: /kb/Ansible/Parsing_Text_Printouts_Ansible/
 Ansible can take data produced by an external script (or **show** command executed on a network device) and use it in subsequent tasks in an Ansible playbook – an ideal solution if you need to collect device data to generate a report, verify device state (example: *are BGP neighbors up*) or check device state before configuring it (example: *is another customer configured on this interface?*)
 
 Ansible can use *structured data* in JSON or YAML format directly. There are Ansible plug-ins that can process data returned in XML format. But what if the networking device cannot do anything else but return text printout in tabular or free-form format (I’m looking at you, Cisco IOS)?
-
+<!--more-->
 ## Try to Get the Structured Data First
 
 Before starting to build a kludge that would turn a **show** command printout into something that Ansible could use explore all other options:

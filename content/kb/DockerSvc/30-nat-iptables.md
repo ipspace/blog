@@ -19,7 +19,7 @@ web_1               webapp              0.0.0.0:8080->80/tcp
 {{<note note>}}We'll use `alias dps='docker ps --format "table {{.Names}}\t{{.Image}}\t{{.Ports}}"'` throughout the rest of this article to simplify the printouts.{{</note>}}
 
 After starting our web server and publishing its HTTP port to host port 8080, the host NAT table contains these rules:
-
+<!--more-->
 ```
 $ sudo iptables -t nat -S
 -P PREROUTING ACCEPT

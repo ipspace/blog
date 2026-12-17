@@ -10,3 +10,4 @@ I would just like to send a huge thank you, I’ve been a fan of your appearance
  
 This series on Azure networking was fantastic, it’s been frustrating to find any kind of good material on this topic. Even if Microsofts documentation is generally good, they really don’t have any resources to compare it to “regular” networking in physical equipment. So just a huge thank you, this has definitely saved me countless hours of reading and googling questions!
 {{</long-quote>}}
+<!--more-->

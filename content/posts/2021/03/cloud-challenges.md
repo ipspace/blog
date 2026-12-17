@@ -11,4 +11,5 @@ And now we're being asked to be agile and learn new stuff all the time about mov
 
 Always interested to hear your experiences with the cloud networking though -- it's what I subscribed to ipspace.net for TBH as I think it's the most complete reference source for that purpose and a vital part of enterprise networking these days!
 {{</long-quote>}}
+<!--more-->
 It's always extremely nice to hear someone finds your work valuable ;) Thanks a million!

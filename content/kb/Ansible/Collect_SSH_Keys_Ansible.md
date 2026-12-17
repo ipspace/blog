@@ -10,7 +10,7 @@ One of the annoyances of running ephemeral virtual labs where you recreate the d
 ### Create SSH Keys on Reload
 
 A major nuisances of running a virtual copy of Cisco IOS in VIRL is the lack of persistent storage of SSH keys (I am positive they are permanently stored in the CSR 1000V disk image). The SSH keys are not stored in router configuration and as the only information that's retained across VIRL simulations is the router configuration the routers usually get started with no SSH keys.
-
+<!--more-->
 Here's an EEM applet that solves that problem:
 
     event manager applet ssh-keys

@@ -10,3 +10,4 @@ Before we managed to recover from the [automation cargo cults](/2023/01/network-
 Also, a bit of a historical perspective is never a bad thing:
 
 > Impressive progress in AI, including the recent sensation of ChatGPT, has been dominated by the success of a single, decades-old machine-learning approach called a multilayer (or deep) neural network. This approach was invented in the 1940s, and essentially all of the foundational concepts of neural networks  and associated methods—including convolutional neural networks and backpropagation—were in place by the 1980s.
+<!--more-->

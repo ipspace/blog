@@ -10,7 +10,7 @@ In most mission-critical networks, the remote sites have at least two upstream l
 {{<figure src="/kb/Internet/EIGRP_stub/EIGRP_3.gif" caption="Dual-homed hub-and-spoke WAN network">}}
 
 Furthermore, if the core routers lose their direct connectivity (for example, the LAN interface of one of them fails), the transit traffic might start flowing across remote sites, congesting their slow-speed links:
-
+<!--more-->
 {{<figure src="/kb/Internet/EIGRP_stub/EIGRP_4.gif" caption="Link failure turns spoke sites into transit sites">}}
 
 Both undesired effects are solved very effectively by the EIGRP stub routers. The stub routers are not queried in the DUAL process, thus the WAN link congestion is avoided. Furthermore, as these routers never propagate EIGRP routes to other EIGRP neighbors, they cannot become transit routers.

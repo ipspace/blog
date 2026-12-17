@@ -8,7 +8,7 @@ url: /kb/tag/QoS/Queuing_Principles/
 An interface _output_ queue can form only if the arrival rate of packets (routed or router-generated) is higher than the departure rate (usually the interface line speed). If the arrival rate is lower than the departure rate, the packets are sent immediately and no queuing is performed even when it’s configured on an interface.
 
 An interface _input_ queue can form on software switching platforms when the packet arrival rate exceeds the forwarding capacity of the CPU.
-
+<!--more-->
 Virtual interfaces (VLAN interfaces, subinterfaces, tunnels...) have no concept of departure rate (there is no hardware directly tied to them) and thus cannot perform output queuing. It’s impossible to configure a queuing *service policy* (or any other queuing mechanism) directly on a virtual interface.
 
 {{<note note>}}The technical details of this article apply to Cisco IOS routers with non-distributed software switching architecture. High-end routers and high-speed switches have dedicated hardware-implemented or hardware-assisted queuing structures. While the general principles still apply to those platforms, the implementations differ significantly from the simple model described here.{{</note>}}

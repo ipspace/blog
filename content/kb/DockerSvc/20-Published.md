@@ -11,7 +11,7 @@ As mentioned in the [overview](/kb/DockerSvc/) part of this article, the default
 ## Publishing a Container Port
 
 You can publish a container port when starting the container, for example with the **-p** parameter of the **docker run** command. It's impossible to publish a port once the container is running.
-
+<!--more-->
 Although it's recommended for documentation purposes, a published container port does not have to be listed as an *exposed* port. For example, using our [Flask application](/kb/DockerSvc/10-Exposed/) it's perfectly OK to map container port 80 into host port 8080 even though the container port 80 is not declared as an exposed port.
 
 {{<cc>}}Publishing container port 80 to host port 8080{{</cc>}}

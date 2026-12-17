@@ -11,3 +11,4 @@ The next time you're about to whimper how you can't do anything to get rid of st
 > * Find a place to work that has higher standards (or start your own).
 >
 > Unfortunately the most common choice might be #4: complain and/or do nothing.
+<!--more-->

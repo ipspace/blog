@@ -7,7 +7,7 @@ url: /kb/Layer3Fabrics/10-problem/
 In most small-to-medium-sized leaf-and-spine fabric deployments you’d want to have the servers redundantly connected to two leaf switches (also called *top-of-rack* or *ToR* switches) to reduce the impact of a leaf switch failure or software upgrade. Usually this requires a single IP subnet and thus a single VLAN spanning both leaf switches.
 
 {{<figure src="/kb/Layer3Fabrics/Redundant-Connectivity-Basics.png" caption="Typical implementation of redundant server connections. Source: [Leaf-and-Spine Fabric Architectures](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures)">}}
-
+<!--more-->
 {{<note info>}}Most of the diagrams in this section are taken straight from the [Leaf-and-Spine Fabric Architectures](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) webinar. That webinar explains the problem in great details; here’s just a quick summary.{{</note>}}
 
 You could configure the server uplinks in active/standby mode, in active/active mode (example: vSphere load-based teaming), or bundle them in a link aggregation group (LAG, aka port channel). No solution is ideal; each one introduces its own set of complexities. For example, the LAG approach requires MLAG functionality on the two ToR switches.

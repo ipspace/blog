@@ -13,7 +13,7 @@ In many cases, that part of the organization is the majority.
 Initially, I looked at AWX, the open-source fork of Ansible Tower, but it does not seem (to me)
 to be much more than a (nice and elaborate) wrapper around Ansible playbooks - not exactly what
 I was looking for.
-
+<!--more-->
 So when my colleague cooked up a PHP based frontend for the inventory database, I jumped at and
 ran with it. I would have preferred a Python-based frontend like flask as I had no prior PHP
 experience and would prefer investing my time into Python.

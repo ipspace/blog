@@ -14,7 +14,7 @@ and preferred the simple version without interface information.
 
 {{<figure src="/kb/NetAutJourney/Network-Diagram.png" caption="Overall Network Diagram">}}
 <div class='caption figure'>Figure 5: Auto-generated network diagram</div>
-
+<!--more-->
 The above diagram is auto-generated daily with Graphviz. While it might not be
 particularly useful, it showcases some of the nice possibilities of Graphviz.
 Each color corresponds to a different Ansible group - a number determining

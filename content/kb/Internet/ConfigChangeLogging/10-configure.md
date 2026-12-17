@@ -12,7 +12,7 @@ The Configuration Change Notification feature is configured within the **log con
 * It's also a good idea to configure **hidekeys** to hide passwords and other sensitive information in the log buffer and syslog messages.
 
 A typical configuration is shown in the following printout:
-
+<!--more-->
 {{<cc>}}Configuration commands for Configuration Change Notification and Logging feature{{</cc>}}
 ```
 archive

@@ -9,7 +9,7 @@ NTP configuration in Cisco IOS uses global configuration commands that start wit
 {{<note>}}The router’s behavior will not change if you define all neighboring servers with the **ntp peer** configuration commands, but since the router will send out NTP packets indicating peer-to-peer mode, an unprotected upstream server could decide to synchronize to them.{{</note>}}
 
 Once the router synchronizes with its NTP neighbors, it will insert the **ntp clock-period _some-number_** command in the running configuration. This command specifies an estimate of the actual frequency of the local clock (the internal router’s clock is believed to be highly precise, but not necessarily running at the correct frequency). Don’t change it and make sure it’s stored in the NVRAM after the router’s time synchronization reaches steady state (upstream NTP servers are polled every 1024 seconds).
-
+<!--more-->
 It’s highly recommended that you track the status of your time synchronization with *syslog* commands; the **ntp logging** command was introduced in IOS release 12.4. Some people [complain that it generates too much output](http://blog.ipspace.net/2007/10/log-ntp-events.html), but the repeating messages about NTP synchronization loss and subsequent resynchronization usually indicate a real problem somewhere in your network:
 
 * The **ntp clock-period** command could be a bad estimate of the drift of the router’s internal clock;

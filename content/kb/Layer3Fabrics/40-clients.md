@@ -12,7 +12,7 @@ Traffic flow symmetry is desirable property in most deployments, but becomes cru
 * Using strict separation of transport networks like SAN-A/SAN-B separation in MPIO iSCSI deployments.
 
 You could use policy-based routing, VRFs, or routing trick to implement consistent outbound interface selection. The first two approaches have been described in the [previous section](/kb/Layer3Fabrics/30-servers/), we'll use multi-path iSCSI example to describe the typical routing tricks used in iSCSI clients (for example, VMware ESXi). 
-
+<!--more-->
 ### Example: Multi-Path iSCSI
 
 Imagine the following scenario:

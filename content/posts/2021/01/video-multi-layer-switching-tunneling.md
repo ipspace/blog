@@ -11,7 +11,7 @@ After [discussing the technology options one has when trying to get a packet acr
 * What happens when you do layer-N forwarding over layer-M transport core where N <= M (example: IPv6 packets over IPv4 packets) aka tunneling?
 
 You'll find more details (including other hybrids like Loose Source Routing) in *[Multi-Layer Switching and Tunneling](https://my.ipspace.net/bin/get/Net101/SW3%20-%20Multi-Layer%20Switching%20and%20Tunneling.mp4?doccode=Net101)* video.
-
+<!--more-->
 {{<jump>}}[Watch the video](https://my.ipspace.net/bin/get/Net101/SW3%20-%20Multi-Layer%20Switching%20and%20Tunneling.mp4?doccode=Net101){{</jump>}}
 
 {{<note free>}}The video is part of _[How Networks Really Work](https://www.ipspace.net/Net101)_ webinar.{{</note>}}

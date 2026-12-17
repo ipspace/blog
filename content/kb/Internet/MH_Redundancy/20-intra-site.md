@@ -22,7 +22,7 @@ OSPF will not announce the redistributed default route until you configure **def
 {{</note>}}
 
 If no workstations are attached to the LAN between GW-A and GW-B, we’re finished; all routers attached to that LAN will get the default route pointing to the currently active gateway router through a dynamic routing protocol (Figure 4).
-
+<!--more-->
 {{<figure src="/kb/Internet/MH_Redundancy/Redundant Multihoming_4.jpg" caption="Intra-site routing in a large site">}}
 
 Intra-site routing with workstations attached to the same LAN as GW-A and GW-B is a bit more complex. You can usually configure only a single default gateway on the workstations, so you have to provide a dynamic switchover of the default gateway with a first-hop redundancy protocol (FHRP), for example, Virtual Router Redundancy Protocol (VRRP) or Hot Standby Router Protocol (HSRP). The configuration is straightforward since the **track** object that you can use to adjust the router’s HRSP priority based on the state of the upstream link has already been configured (see the following two listings; the only difference is the default HSRP priority, which is higher on GW A).
