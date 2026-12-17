@@ -197,6 +197,35 @@ def check_tag_category(slug: str, frontmatter: dict, path: str) -> None:
     return
   reportError(f'{slug}_tag frontmatter field is missing',path)
 
+#
+# Empty link check
+#
+# Look for Markdown links with an empty target ('[text]()'), ignoring code
+# blocks, code shortcodes and inline code (they could contain function calls)
+#
+CODE_RE = re.compile(r"""
+    ^ [ \t]{0,3} (?P<fence> (?P<fc>[`~]) (?P=fc){2,} ) [^\n]* \n
+                                        # Fenced code block: opening fence (three or more
+                                        # backticks or tildes, optional info string) ...
+    .*?                                 # ... code (non-greedy, can span lines) ...
+    (?: ^ [ \t]{0,3} (?P=fence) (?P=fc)* [ \t]* $ | \Z )
+                                        # ... up to a closing fence using the same character,
+                                        # at least as long as the opening one, and nothing
+                                        # else on the line (or the end of the document)
+  | \{\{[<%] \s* (?P<sc>ascii|printout|code) \b
+    .*? \{\{[<%] \s* / \s* (?P=sc) \s* [>%]\}\}
+                                        # Code shortcodes ({{<ascii>}}, {{<printout>}},
+                                        # {{<code>}}) up to their closing tag
+  | (?<!`) (?P<bt>`+) (?!`)             # Inline code: a backtick string ...
+    (?: [^`\n]                          # ... followed by anything but backticks,
+      | \n (?![ \t]*\n)                  # line breaks within the paragraph,
+      | (?!(?P=bt)(?!`)) `+             # or backtick strings of a different length ...
+    )+?
+    (?P=bt) (?!`)                       # ... up to a backtick string of the same length
+  """, re.M | re.S | re.X)              # ^/$ match at line starts/ends, '.' matches newlines,
+                                        # whitespace and comments in the pattern are ignored
+EMPTY_LINK_RE = re.compile(r'\]\(\s*\)')   # The '()' part of '[text]()'
+
 def check_duplicate_date(path,date):
   prefix = os.path.dirname(path)
 #  if VERBOSE:
@@ -232,7 +261,7 @@ def check_file(path: str,listing: bool, post: bool):
   if "wwwint.ipspace.net" in lc_text:
     reportError("Link to internal web site",path)
 
-  if "()" in lc_text:
+  if EMPTY_LINK_RE.search(CODE_RE.sub(' ',text)):
     reportError("Potentially empty link",path)
 
   if path.endswith('.md'):              # Legacy HTML posts have no Markdown copy

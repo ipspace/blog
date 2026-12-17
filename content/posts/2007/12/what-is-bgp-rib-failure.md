@@ -27,7 +27,7 @@ Flag: 0x820
       Origin IGP, metric 0, localpref 100, valid, external, best
 ```
 
-The "mistery" is solved when you inspect the entry in the IP routing table:
+The "mystery" is solved when you inspect the entry in the IP routing table:
 <!--more-->
 ``` code
 GW#show ip route 10.2.0.0
@@ -44,4 +44,4 @@ Let's conclude with a few interesting facts about the RIB failures:
 
 - The [RIB failure](https://www.cisco.com/warp/public/459/bgpfaq_5816.shtml#twenty-three) feature was introduced in IOS release 12.2T; prior to that, the BGP routes with higher administrative distance than other route sources were silently ignored (similar to all other routing protocols).
 - You can display BGP routes that are not inserted in the IP routing table with the **show ip bgp rib-failure** command, which also explains why the BGP route was not inserted in the IP routing table.
-- The BGP routes that are not used due to higher administrative distance are still advertised to all BGP peers (contrary to what most other distance-vector routing protocols do), unless you configure [bgp suppress-inactive](https://web.archive.org/web/20070713104921/http://www.cisco.com/univercd/cc/td/doc/product/software/ios122s/122snwft/release/122s25/fs_sbair.htm) (archived) (introducted in 12.2T and 12.0(26)S).
+- The BGP routes that are not used due to higher administrative distance are still advertised to all BGP peers (contrary to what most other distance-vector routing protocols do), unless you configure [bgp suppress-inactive](https://web.archive.org/web/20070713104921/http://www.cisco.com/univercd/cc/td/doc/product/software/ios122s/122snwft/release/122s25/fs_sbair.htm) (archived) (introduced in 12.2T and 12.0(26)S).

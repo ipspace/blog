@@ -7,7 +7,7 @@ title: More Details on OSPF Route Filters
 url: /2007/10/more-details-on-ospf-route-filters/
 ---
 I did a few follow-up tests with the **distribute-list in** OSPF configuration command and stumbled across a few interesting facts (IOS release 12.4(15)T1 on a 3725 platform):
-
+<!--more-->
 -   Although the router allows you to configure **distribute-list *acl* in *interface***, it does not work. Routes received through that interface (or having the interface as the next-hop) are not filtered.
 -   When you apply the distribute-list in command, the routing table is not changed. Clearing the IP routing table does not help, you have to clear *ALL* OSPF processes (including bringing down all OSPF adjacencies) with the **clear ip ospf process** command for the route filter to take effect.
 -   The same limitations don\'t apply in the other direction: when you remove the **distribute-list in**, SPF is triggered and the routes appear in the IP routing table automatically.
