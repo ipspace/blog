@@ -3,7 +3,7 @@ title: Security Aspects of Using Smart NICs
 date: 2020-06-23 07:18:00
 tags: [ cloud ]
 ---
-After I published the blog post describing how infrastructure cloud provides (example: AWS) might use smart Network Interface Cards (NICs) as the sweet spot to implement overlay virtual networking, my friend Christoph Jaggi sent me links to two interesting presentations:
+After I published the blog post describing how infrastructure cloud providers (example: AWS) might use smart Network Interface Cards (NICs) as the sweet spot to implement overlay virtual networking, my friend Christoph Jaggi sent me links to two interesting presentations:
 
 * [Can you still trust your network card](https://www.ssi.gouv.fr/uploads/IMG/pdf/csw-trustnetworkcard.pdf)
 * [The Jedi Packet Trick Takes over the Deathstar](http://www.alchemistowl.org/arrigo/Papers/Arrigo-Triulzi-CANSEC10-Project-Maux-III.pdf)
