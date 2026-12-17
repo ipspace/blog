@@ -2,6 +2,7 @@
 title: "Reviving Old Content, Part 2"
 date: 2020-12-11 07:21:00
 tags: [ BGP, QoS, MPLS ]
+bgp_tag: other
 ---
 Continuing my [archeological explorations](/2020/11/reviving-old-content-part-1/), I found a dusty bag of old QoS content:
 
