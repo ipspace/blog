@@ -10,5 +10,5 @@ Following a link in [Martin Fowler](https://martinfowler.com/)'s [Fragments](htt
 And the proposed solution?
 
 > You probably saw this one coming—nobody knows.
-
+<!--more-->
 Yeah, that about sums it up.

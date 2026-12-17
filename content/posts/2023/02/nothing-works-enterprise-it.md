@@ -6,9 +6,9 @@ tags: [ worth reading ]
 Dmitry Perets [left a thoughtful comment](/2023/01/worth-reading-nothing-works/#1629) on my Nothing Works blog post describing why enterprise IT might be even worse than consumer world.
 
 > I think another reason for the "Nothing Works" world is that the only true Management Plane separation that exists in our industry is that of the real "human" management. In the medium/large enterprises they (and their interests, KPIs and so on) are very much separated from the technical workforce. And increasingly so, because today the technical workforce might not even be the employees of the same enterprise. They are likely to come from some IT consultancy outsource -- degree of separation which makes a true SDN evangelist envious.
-<!--more-->
-> So take an example. You -- as a private person -- buy a piece of consumer goods. Doesn't really matter what it is and what fruit appears on its back. What matters is that you are the end-user of it. And if using it causes a lot of pain, this will be your pain. So there is at least a tiny chance that you will rethink your choice next time and maybe try looking around or waiting for improvements.
 
+> So take an example. You -- as a private person -- buy a piece of consumer goods. Doesn't really matter what it is and what fruit appears on its back. What matters is that you are the end-user of it. And if using it causes a lot of pain, this will be your pain. So there is at least a tiny chance that you will rethink your choice next time and maybe try looking around or waiting for improvements.
+<!--more-->
 I can immediately see two gotchas:
 
 * Very few people take the time to write a scathing review if they get burned buying a product they only need once, so the rest of us don't benefit from their horrible experience.

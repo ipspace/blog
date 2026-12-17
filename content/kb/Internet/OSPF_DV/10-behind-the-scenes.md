@@ -10,7 +10,7 @@ To understand why OSPF behaves like it does in a multi-area environment, you mus
 {{<figure src="/kb/Internet/OSPF_DV/InterAreaGeneration.gif" caption="Generation of inter-area summary LSA">}}
 
 The contents of the LSA are displayed in the next printout. The LSA contains only the prefix and the cost toward the prefix (typical distance-vector information), but not even the area in which the prefix originates.
-
+<!--more-->
 {{<cc>}}Summary LSA for IP prefix 10.0.0.11/32 in area 0{{</cc>}}
 ```
 A1#show ip ospf database summary 10.0.0.11

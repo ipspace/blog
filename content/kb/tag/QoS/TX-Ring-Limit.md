@@ -8,7 +8,7 @@ url: /kb/tag/QoS/TX-Ring-Limit/
 Output interface queues in most software switching platforms contain a software-only component and a FIFO queue shared between the CPU and the outgoing interface. That FIFO queue is usually organized as a ring structure, and its maximum size can be controlled with the **tx-ring-limit** parameter in Cisco IOS.
 
 The impact of that parameter should be obvious: larger **tx-ring-limit** values cause more delay and jitter, resulting in reduced quality-of-service of time-critical applications (like voice-over-IP) over low-speed interfaces. A series of tests performed in a small tightly controlled test-bed quantifies the actual impact.
-
+<!--more-->
 ## Overview
 
 The default value of **tx-ring-limit** is a good compromise between the latency/jitter requirements of medium speed links and increased CPU utilization due to I/O interrupts caused by low tx-ring-limit values. On low-speed links (128 kbps and below), the **tx-ring-limit** should be decreased to 1.

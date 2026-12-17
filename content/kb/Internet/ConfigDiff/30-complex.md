@@ -21,7 +21,7 @@ access-list 101 permit icmp any any echo
 ```
 
 Even such a basic example exposes an inherent weakness in the contextual differences. While the removals and additions in configuration files are correctly identified (but then any *diff* program would be able to do the same), you are not warned that the meaning of the **access-list** has changed drastically, as access list rules were inserted and/or reordered:
-
+<!--more-->
 {{<cc>}}Reported changes in a traditional access list{{</cc>}}
 ```
 fw#whatsnew

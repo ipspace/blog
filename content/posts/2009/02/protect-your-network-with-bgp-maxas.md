@@ -11,7 +11,7 @@ bgp-security_tag: policy
 In February 2009, a greenhorn ISP (they joined RIPE less than four months before the incident) in central Europe managed to generate a BGP update with too many AS numbers in the AS path, confusing older routers. [You can find the details in an old Renesys blog post](https://web.archive.org/web/20110211072612/http://www.renesys.com/blog/2009/02/the-flap-heard-around-the-worl.shtml); at the peak of the instability, they were receiving over 100.000 BGP updates *per second*.
 
 It's very easy to protect yourself (and your downstream neighbors) from an operational error like this one. Cisco has [implemented the AS-path length limiting code in IOS release 12.2](http://www.cisco.com/en/US/docs/ios/iproute/command/reference/irp_bgp1.html). One would hope that the major ISPs would have started using this feature years ago; obviously that's not the case, so here's how you do it... just to make sure everyone understands what the **bgp maxas-limit** command does and hopefully implements it in this millennium.
-
+<!--more-->
 {{<ct3_rescue>}}
 
 BGP allows numerous attributes (including AS-path, metrics, local preference and communities) to be attached to every advertised IP prefix. The total length of BGP attributes attached to a single IP prefix can be very large (up to 64K bytes). IP prefixes with excessive amount of attribute data residing in the BGP table can results in significant memory utilization and trigger software bugs.

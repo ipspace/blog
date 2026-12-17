@@ -12,7 +12,7 @@ The two approaches to post-quantum cryptography that are the most practical and 
 ## Symmetric Encryption of Asymmetric Key Exchange
 
 This is the approach selected by a leading developer of high-assurance network encryption devices, the German company Atmedia. Co-founder and co-CEO Jörg Friedrich explains why and how they do it:
-
+<!--more-->
 ---
 
 Starting the development of our high-speed encryption products 20 years ago, we decided to offer a robust and largely future proof encryption solution to customers. Since Perfect Forward Secrecy (PFS) and an overall key strength of 256 bit were required, we decided to use an asymmetric key agreement scheme based on Elliptic Curve Cryptography (ECDH). The device authentication (protection against Man-in-the-Middle attacks) has been realized with symmetric AES encryption based on pre-shared secrets. A key derivation function uses these components to generate the SA (security association) keys which are used to exchange master keys.

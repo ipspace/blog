@@ -7,7 +7,7 @@ url: /kb/DockerSvc/10-Exposed/
 Any Docker container (assuming default Docker settings) can start a TCP or UDP service on any port. After all, the top process in every container runs as root, and every container gets its own IP address and TCP/IP stack (network namespace).
 
 It's good form to document the ports a container listens on using the **EXPOSE** command in Dockerfile (the file used to build a Docker container image), but the container-based services work even without that.
-
+<!--more-->
 Let's use the [following Dockerfile](https://github.com/ipspace/docker-examples/blob/master/app/websvc/Dockerfile.noexpose) to build a Docker container running a Python [Flask application listening on TCP port 80](https://github.com/ipspace/docker-examples/tree/master/app/websvc). The application returns the container ID (useful when testing Docker Swarm environment) and the IP address of the HTTP client (useful when trying to figure out the convoluted setup Docker uses to implement published ports).
 
 ```

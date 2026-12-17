@@ -14,7 +14,7 @@ After identifying some of the challenges every network solution must address ([p
 The Roman Empire had an answer more than 2000 years ago: divide-and-conquer (aka "*eating the elephant one bite at a time*"). These days, we call it *layering* and *abstractions*.
 
 In the [Need for Network Layers](https://my.ipspace.net/bin/get/Net101/L2.1%20-%20The%20Need%20for%20Network%20Layers.mp4?doccode=Net101) video, I listed all the challenges we have to address and then described how you could group them in meaningful modules (called *networking layers*).
-
+<!--more-->
 
 {{<jump>}}
 [Watch the video](https://my.ipspace.net/bin/get/Net101/L2.1%20-%20The%20Need%20for%20Network%20Layers.mp4?doccode=Net101)

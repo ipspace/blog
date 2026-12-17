@@ -9,7 +9,7 @@ Connecting a small site to multiple service providers can be extremely easy – 
 {{<figure src="/kb/Internet/MH_SOHO/MultihomedSOHO_1.jpg" caption="IP addressing in small multi-homed site" width="500">}}
 
 Most ISPs are unwilling to run a dynamic routing protocol with small sites, so you must configure static default routing on your router. Since you would almost always prefer one provider over the other, you would create a primary and a backup default route.
-
+<!--more-->
 {{<figure src="/kb/Internet/MH_SOHO/MultihomedSOHO_2.jpg" caption="Static default routing" width="500">}}
 
 {{<note>}}With careful configuration, it’s also possible to achieve rudimentary load sharing with two equally good default routes.

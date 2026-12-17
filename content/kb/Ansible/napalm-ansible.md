@@ -12,7 +12,7 @@ There seem to be two ways of using NAPALM with Ansible:
 * New **napalm** connection plugin.
 
 NAPALM modules like **napalm_get_facts** are not (as of today) part of Ansible core, described in Ansible documentation, or included in Ansible distribution. They are third-party modules and have to be installed separately. The process is described in [ansible-napalm documentation](https://napalm.readthedocs.io/en/latest/tutorials/ansible-napalm.html). As part of that installation, you either:
-
+<!--more-->
 * Copy third-party modules into Ansible distribution on your system (not recommended)
 * Install third-party modules in a separate directory and add the path to that directory to your [Ansible configuration](https://docs.ansible.com/ansible/latest/reference_appendices/config.html), be it through ansible.cfg file (local, per-user, or system-wide) or Ansible environment variables.
 

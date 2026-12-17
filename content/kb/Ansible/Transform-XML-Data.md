@@ -65,7 +65,7 @@ Junos represents interface configuration in a data structure similar to the foll
 ```
 
 The data structure we would like to get out of that XML document should look like this:
-
+<!--more-->
 ```
 ge-0/0/0.0:
  address: 192.168.1.101/24

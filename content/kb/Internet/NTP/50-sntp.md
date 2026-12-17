@@ -13,7 +13,7 @@ The SNTP configuration in Cisco IOS is (as one would expect) much simpler than t
 {{<note>}}You cannot configure the SNTP process running on a Cisco IOS router to update the internal clock, as you're supposed to use SNTP solely on the low-end models with no battery backed-up clock.{{</note>}}
 
 The SNTP process will not synchronize to the configured SNTP servers if you’ve previously entered any NTP-related configuration commands on the router (**ntp logging** is enough), as the *NTP* process in Cisco IOS receives replies that should be received by the *SNTP* process (remember: NTP and SNTP use the same UDP port number). The only way to fix this problem is to reload the router.
-
+<!--more-->
 {{<note warn>}}A router using SNTP synchronization cannot be used to provide NTP services to downstream clients, as these services would require the NTP process to run, thus blocking the SNTP synchronization.{{</note>}}
 
 ### Configuration Example

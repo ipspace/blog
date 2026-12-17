@@ -9,7 +9,7 @@ Tcl policies run within the Embedded Event Manager (EEM) environment can use the
 {{<note info>}}The messages written to the **syslog:** file system have the LOG\_DEBUG priority. The priority of these messages cannot be changed.{{</note>}}
 
 The ability to generate logging messages from a **tclsh** script allows you to separate the script output from the debugging stream. For example, you could open two Telnet sessions to the router, execute the script in one telnet session and monitor the debugging printouts in the second telnet session with the **terminal monitor** command. You can also use this approach to generate debugging messages from other Tcl-based subsystems (for example, Embedded Menu Manager or Embedded Syslog Manager).
-
+<!--more-->
 To generate debugging messages from a Tcl script, use the following sequence:
 
 ```

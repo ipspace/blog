@@ -9,5 +9,5 @@ Ever wondered who manages to produce [deja-moo](/2021/01/deja-moo.jpg) like this
 > We unveiled a vision to create an intuitive system that anticipates actions, stops security threats in their tracks, and continues to evolve and learn. It will help businesses to unlock new opportunities and solve previously unsolvable challenges in an era of increasing connectivity and distributed technology.
 
 As Erik Dietrich explains in [his blog post](https://www.daedtech.com/c-level-executive/), it's usually nothing more than a lame attempt to pretend there are some clothes hanging on the emperor.
-
+<!--more-->
 Just in case you're interested: we discussed the state of Intent-Based Majesty's wardrobe in [Network Automation Use Cases](http://www.ipspace.net/Network_Automation_Use_Cases) webinar.

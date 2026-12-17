@@ -19,7 +19,7 @@ Most networking-focused Ansible examples or blog posts focus on basic proof-of-c
 ### David Barroso
 
 The best way to get better with any tool is to learn from the masters, and David (one of the most popular speakers in the [Network Automation course](https://www.ipspace.net/Building_Network_Automation_Solutions) is an open-source network automation legend. Not only is he one of the authors of NAPALM, napalm-validate, napalm-yang and Nornir, he's also sharing a wide range of network-focused Ansible playbooks:
-
+<!--more-->
 -   [Abstract All the Things](https://github.com/dravetech/preso_abstract_all_the_things)
 -   [Network Automation Tutorials](https://github.com/dravetech/network-tutorials)
 -   [Deploy a network fabric with Ansible](https://github.com/dbarrosop/ansible_demo) - NANOG64 demo ([video](https://www.youtube.com/watch?v=93q-dHC0u0I))

@@ -5,7 +5,7 @@ title: Design Guidelines
 url: /kb/Internet/NTP/20-design/
 ---
 Typical NTP design guidelines recommend that every NTP server uses at least two upstream servers and peers with at least one more server of the same stratum. Of course, these recommendations have to be tailored to the actual network design. For example, if you have remote sites with a single router, it makes no sense for the router to peer with anyone but the upstream routers (or central NTP servers); if the upstream connectivity is gone, it has no reasonable peers anyway.
-
+<!--more-->
 {{<figure src="/kb/Internet/NTP/design-non-redundant.png" caption="NTP sessions on a non-redundant site">}}
 
 On the other hand, if you have a redundant network design that has two routers on each remote site, it’s advisable that you configure them as NTP peers; even if one of them loses upstream connectivity, it can still synchronize to the other one:

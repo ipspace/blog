@@ -9,5 +9,5 @@ Jason Gintert published an excellent explanation why [AI won't replace (all) net
 Here's a quote to get you in the mood:
 
 > AI will make good engineers better and will expose mediocre ones. If your value proposition is memorizing CLI commands or being a human grep for log files, then yes, you might need to be worried.
-
+<!--more-->
 {{<jump>}}[Keep reading](https://www.bitsinflight.com/ai-wont-replace-network-engineers/){{</jump>}}

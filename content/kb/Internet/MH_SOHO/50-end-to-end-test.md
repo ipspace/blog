@@ -19,7 +19,7 @@ ip sla schedule 100 life forever start-time now
 ```
 
 Unfortunately, there's a serious problem with this setup when the path between GW and PE_A fails in a way that is not detected by the GW router (for example, there's a problem in an intermediate layer-2 switch):
-
+<!--more-->
 * IP SLA fails, and the default route to PE_A is removed
 * GW installs the default route to PE_B
 * Pings are now sent from an IP address belonging to the ISP-A uplink onto a path going through the ISP-B.

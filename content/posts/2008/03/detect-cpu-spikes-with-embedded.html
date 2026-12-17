@@ -6,6 +6,7 @@ tags: [ ERM ]
 ---
 <p>David Winter wanted to detect high-CPU spikes and act on them. The first part (high CPU utilization) <a href="http://www.cisco.com/warp/public/477/SNMP/collect_cpu_util_snmp.html">could be done with SNMP</a>, but since IOS release 12.3(14)T, the right tool for the job is the <a href="http://www.cisco.com/en/US/docs/ios/12_3t/12_3t14/feature/guide/gt_rmimg.html">Embedded Resource Manager (ERM)</a>.</p>
 <p>The ERM syntax is a bit baroque (and not well documented), so let's work through the example: this is the configuration you need to detect high overall CPU utilization on the main CPU in the box:</p>
+<!--more-->
 <pre class="code">resource policy<br/> policy HighGlobalCPU global<br/>  system<br/>   cpu total<br/>    critical rising 95 falling 70 interval 10<br/>    major rising 75 falling 50 interval 10<br/> !<br/> user global HighGlobalCPU</pre><p>And here are the usage/configuration guidelines:</p>
 <ul><li>The whole ERM subsystem is configured under the <b>resource policy</b> section;</li>
 <li>You always have to configure a <strong>policy</strong> and a <strong>user</strong> to which the policy applies. In our example, the user is <strong>global</strong> (as we're measuring the global CPU load);</li>

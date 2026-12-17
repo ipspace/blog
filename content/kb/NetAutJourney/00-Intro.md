@@ -21,7 +21,7 @@ in my daytime job.
 The idea was to see if I could integrate Ansible into the organization- and business processes to the point where
 it would become an indispensable tool, a tool worth maintaining by others after I moved on to the next job.
 And of course, to have fun while finding out.
-
+<!--more-->
 And indeed, while the projects discussed in this article are a never-ending work-in-progress, they have so
 far resulted in several useful applications which are finding their way into daily routines. More importantly,
 they have opened up endless possibilities for future projects and initiatives. So if you haven’t started

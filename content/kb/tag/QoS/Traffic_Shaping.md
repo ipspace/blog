@@ -9,7 +9,7 @@ url: /kb/tag/QoS/Traffic_Shaping/
 In Cisco IOS Modular QoS CLI framework you configure traffic shaping with the **shape** command within a **policy-map class**. 
 
 Both shaping and [policing](/kb/tag/QoS/QoS_Policing/) can be used to in Cisco IOS to enforce the traffic contract. Policing drops or relabels out-of-contract packets without incurring any transmission delay or processing overhead while shaping delays out-of-contract packets, resulting in increased delay and jitter. Most TCP implementations respond much better to shaping of excess traffic (increased transmission delay) than policing which result in packet drops, retransmissions, and drastic reduction in transmission rate. On the other hand, excessive amount of shaping and buffering results in [buffer bloat](https://en.wikipedia.org/wiki/Bufferbloat).
-
+<!--more-->
 The configuration details of this article apply to Cisco IOS traffic shaping on non-distributed software switching architecture (low-end and midrange routers). High-speed routers and devices using hardware packet switching use a variety of device-specific shaping mechanisms (assuming the hardware is complex enough to support traffic shaping).
 
 ## Typical Usage Scenarios

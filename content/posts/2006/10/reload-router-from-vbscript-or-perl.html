@@ -11,6 +11,7 @@ url: /2006/10/reload-router-from-vbscript-or-perl/
 <blockquote class="code">ip http server<br/>ip http access-class 90<br/>access-list 90 permit <i>network-management-ip-address</i></blockquote><p>
 The <strong>ip http access-class </strong>configuration command is vital - it limits the access to the web server on your router to well-defined IP addresses.</p>
 <p>The Visual Basic script to reload the router is extremely simple (just save the following lines into a file called <i>reload.vbs</i>): </p>
+<!--more-->
 <blockquote class="code">Const RouterIP = "10.0.0.1" ' replace with router's IP address<br/>Const EnablePassword = "password" ' replace with enable password<br/><br/>Set WebRq = CreateObject("MSXML2.XMLHTTP")<br/>WebRq.Open "GET","http://" &amp; RouterIP &amp; "/level/15/exec/reload/CR",false,"Username",EnablePassword<br/>WebRq.Send</blockquote><p>
 And here is the equivalent PERL code for the open source community: </p>
 <blockquote class="code">use LWP::UserAgent;<br/><br/>$routerIP = "10.0.0.1";<br/>$enablePwd = "password";<br/><br/>$ua = LWP::UserAgent-&gt;new;<br/>$req = HTTP::Request-&gt;new(GET =&gt; "http://$routerIP/level/15/exec/reload/CR");<br/>$req-&gt;authorization_basic('', $enablePwd);<br/>print $ua-&gt;request($req)-&gt;as_string;</blockquote><p>

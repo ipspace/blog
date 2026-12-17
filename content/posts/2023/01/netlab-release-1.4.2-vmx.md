@@ -15,5 +15,5 @@ One of the last things I did before going on the Christmas break was to push out
 - CSR 1000v VLAN and VXLAN support
 
 Upgrading is as easy as ever: execute `pip3 install --upgrade networklab`.
-
+<!--more-->
 New to *netlab*? Start with the [Getting Started document](https://netlab.tools/tutorials/) and the [installation guide](https://netlab.tools/install/).

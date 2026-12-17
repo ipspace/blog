@@ -15,7 +15,7 @@ You can use the following procedure to upgrade firewall software in an active/st
 * The offline node (previously Active node) can be updated and restarted.
 * After the restart, the upgraded node synchronizes its state with the currently active node (still running the previous version of the software). Most firewall vendors usually guarantee state synchronization across minor version upgrades; in some cases, they also support state synchronization across major version upgrades.
 * The Active/Standby role can now be safely reverted, applying the original routing policy on the data center border switch and restoring the original traffic-flow without service interruption.
-
+<!--more-->
 The upgraded node is now performing the security enforcement and traffic analysis. However, it's safe and straightforward to trigger an immediate (stateful) switchover to the previous release still loaded on the backup node in case you start experiencing problems with the upgraded software.
 
 Once the monitoring period has been completed (which can easily spread over a few days), you can upgrade the secondary node without requiring a further maintenance window.

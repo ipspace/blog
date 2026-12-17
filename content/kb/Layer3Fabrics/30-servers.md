@@ -12,7 +12,7 @@ Networking configuration on servers offering the same services on IP addresses b
 * IP forwarding should be disabled on the server, in particular when you're running routing protocols on it instead of using static- or DHCP-derived default routes.
 
 {{<figure src="/kb/Layer3Fabrics/Redundant-Server-Connection.png" caption="Server setup with multiple independent IP interfaces">}}
-
+<!--more-->
 {{<note note>}}IBM used similar setup to connect mainframes to IP networks. I was told some networks were a single link failure away from turning an IBM mainframe into the world's most expensive router.{{</note>}}
 
 Assuming an application client figures out how to connect to one or more of the available server IP addresses[^1], TCP-based applications require no changes in the server-side application code – TCP stack ensures that the return packets are always sent from the same IP address to which the incoming packet was sent.

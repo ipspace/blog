@@ -17,7 +17,7 @@ Elastic Stack also includes Beats -  lightweight shippers (agents lighter than L
 - Winlogbeat: used to analyze Windows events.
 
 Elastic Stack includes many other tools, but they are out of the scope of this introductory post.
-
+<!--more-->
 You can get Elastic Stack as:
 
 - Opensource: downloadable from [GitHub](https://github.com/elastic "GitHub Elastic repository") but also from [Opendistro](https://opendistro.github.io/for-elasticsearch/ "Opendistro");

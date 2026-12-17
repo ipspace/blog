@@ -15,5 +15,5 @@ FRR or (pre-NVUE) Cumulus Linux are the [best bets](/2023/06/learn-routing-proto
 * If you need a routing daemon (for example, the BGP daemon), you must enable it in the FRR configuration file and restart FRR. 
 
 A [new lab exercise](https://bgplabs.net/basic/0-frrouting/) covers these intricate details and will help you get fluent in configuring BGP on FRR or Cumulus Linux virtual machines or containers.
-
+<!--more-->
 {{<jump>}}[Explore the lab exercise](https://bgplabs.net/basic/0-frrouting/){{</jump>}}

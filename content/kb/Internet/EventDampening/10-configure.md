@@ -16,7 +16,7 @@ The IP Event Dampening is configured with a single interface-level configuration
 { .fmtTable style="width: auto" }
 
 The **dampening** command can be applied only on physical interfaces; IP event dampening does not work on subinterfaces or virtual templates. The events triggering the dampening penalty include a change in the interface state (loss of carrier) and the line protocol state.
-
+<!--more-->
 There are two confusingly similar commands that monitor the IP event dampening feature: the **show dampening interface**  displays an overview of the IP event dampening configuration and the **show interface dampening** displays the actual status of every interface where the IP event dampening is configured.
 
 {{<cc>}}Display a summary of the IP event-dampening configuration{{</cc>}}

@@ -10,7 +10,7 @@ Continuing from the previous [*Tools That I Use*](/2013/06/the-tools-that-i-use-
 [Wacom Cintiq](https://www.wacom.com/en-us/products/pen-displays/wacom-cintiq) with SketchBook Pro has been indispensable for high-resolution drawings I used in case studies. I’ve tried to import router symbols in SketchBook Pro and make them look like they would be hand-drawn, but my illustrating skills are almost non-existent.
 
 {{<figure src="https://www.ipspace.net/wk/images/thumb/4/4b/ExL2DCI_Figure_1_-_Physical_topology.jpg/500px-ExL2DCI_Figure_1_-_Physical_topology.jpg" caption="Typical SketchBook Pro drawing">}}
-
+<!--more-->
 SketchBook Pro is an overkill for low-resolution blog post drawings … and it forces me to sit down with my computer, so I prefer to draw all other diagrams on an iPad. My fingers are way too clumsy and fat (supposedly rock climbing helps to make them oversized), so I’m relying on Apple Pencil to get some reasonable precision.
 
 Paper 53 was my favorite drawing program, particularly due to its interesting brush-resembling strokes, but they stopped enhancing it years ago (or so it seems), so I switched to Procreate.

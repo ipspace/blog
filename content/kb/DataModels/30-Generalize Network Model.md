@@ -6,7 +6,7 @@ url: /kb/DataModels/30-Generalize Network Model/
 pre_scroll: true
 ---
 After starting with [simplistic data model full of duplicate data](/kb/DataModels/), [removing duplicate data](/kb/DataModels/10-Removing%20Duplicate%20Data/), and [restructuring the data model into a network-focused one](/kb/DataModels/20-Restructure/) we're pretty close to an ideal solution. The only thing that still annoys me is the *left* and *right* part of an edge (link). In an undirected graph, we shouldn’t differentiate between the two ends of a connection. Furthermore, our data model can’t cope with rare multi-access links we might still find in real-life networks (examples: Carrier Ethernet E-LAN, DMVPN tunnels, wireless...).
-
+<!--more-->
 {{<note note>}}At this point, we’re slightly diverging from “*network is a graph*” paradigm. Modeling multi-access network as a graph requires an extra node representing the network... in case you ever wondered why OSPF needs type-2 LSAs ;){{</note>}}
 
 We can solve both challenges by replacing the left/right attributes of a link with a dictionary of nodes. Our revised data model would look like this:

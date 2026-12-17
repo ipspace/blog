@@ -22,7 +22,7 @@ as I since learned) leaves you with a limited set of tools when it comes to more
 logical structures. Before long, you create a task that loops over a long list,
 calling an Ansible module for each item in the list. This approach utterly kills
 the playbook performance and leads to a vast consumption of resources.
-
+<!--more-->
 Which brings me to the next issue with Ansible: it is very resource-intensive.
 Initially, I thought that pulling data from network devices would be a bottleneck,
 but in most cases, the bottleneck is the CPU of the Ansible server. It's not a

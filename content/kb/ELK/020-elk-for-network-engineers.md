@@ -9,7 +9,7 @@ url: /kb/ELK/020-elk-for-network-engineers/
 Any information system gets through many incidents every year. Most of them are light, but (hopefully) very few can be very serious. The key to resolve incidents fast enough, additionally resulting in a valuable "lesson learned," is visibility.
 
 I would define visibility as the ability to have a clear view of what's going in information systems. I also would point out that using a _single pane of glass_ helps more than having multiple dashboards; specialized dashboards help to drill down into details during an investigation, but a _single pane of glass_ is usually the best starting point for initial analysis.
-
+<!--more-->
 We commonly use SIEM (Security Information and Event Management) systems to help us collect logs and get them automatically analyzed. SIEMs are also the preferred solution to sort security logs and to analyze security incidents.
 
 However, if you want to manage information systems successfully, you need more: ELK is the perfect bucket to store and analyze all logs (analysis could be manual or automatic). You could also use ELK as a log management platform with advanced features like machine learning.

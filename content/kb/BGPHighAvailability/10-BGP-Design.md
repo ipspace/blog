@@ -9,7 +9,7 @@ The [first part of this article](index.html) outlined the advantages of using a 
 ## eBGP versus iBGP
 
 The role of BGP in this context is to get a symmetrical traffic flow through firewall nodes in an Active-Standby fashion, and to provide a fast failover in case of a fault of any component of the active chain. BGP is a network border protocol designed to achieve a uniform convergence of traffic entering and leaving the Autonomous System (AS), rather than the path it uses within the AS. The ideal solution is to use EBGP, dedicating an AS different from the external backbone and from the data center to the firewall cluster.
-
+<!--more-->
 {{<figure src="/kb/BGPHighAvailability/bgp-for-HA-02-01-ebgp.png" caption="Using EBGP across the firewall cluster">}}
 
 The use of eBGP also solves problems like the resolution of the next-hop or the full-mesh requirement of iBGP, but above all, it makes the various zones of data center edge network (WAN backbone, firewall, and data center fabric) independent and separate.

@@ -9,7 +9,7 @@ There are four options you can use to protect your keys and encrypted data again
 ## Symmetric Key Exchange
 
 You could avoid asymmetric key exchange algorithms by using fully symmetrical procedures. Those procedures require the prior distribution of a secret shared with the other participants, and come lack Perfect Forward Secrecy (another serious disadvantage). If the shared secret becomes known, all previously recorded communication can be decrypted.
-
+<!--more-->
 ## Symmetric Encryption of the Asymmetric Key Exchange
 
 Symmetric encryption with sufficiently long keys is quantum safe. With a symmetric signature, an asymmetric key exchange procedure can be secured symmetrically. This is the most efficient method for network encryption, but is only practicable for static site-to-site networks.

@@ -10,6 +10,7 @@ url: /2009/06/what-went-wrong-atm/
 <blockquote class="cite">ATM has the potential to displace all existing internetworking technologies</blockquote>
 <blockquote class="cite"><a href="/2009/06/atm-is-like-duck/">One single network handles all traffic types</a>: Bursty data and Time-sensitive continuous traffic (voice/video).</blockquote>
 <p>All these claims are still true if you just replace »ATM« with »IP«. So what went wrong with ATM (and why did the underdog IP win)? I can see the following major issues:</p>
+<!--more-->
 <ul class="Bullet1"><li>ATM is a layer-2 technology that wanted to replace all other layer-2 technologies. Sometimes it made sense (ADSL), sometimes not so much (LAN … not to mention LANE). IP is a layer-3 technology that <em>embraced</em> all layer-2 technologies and unified them into a single network.</li>
 <li>ATM is an end-to-end circuit-oriented technology, which made perfect sense in a world where a single session (voice call, terminal session to mainframes) lasted for minutes or hours and therefore the cost of session setup became negligible. In a Web 2.0 world where each host opens tens of sessions per minute to servers all across the globe, the session setup costs would be prohibitive.</li>
 <li>Because of its circuit-oriented nature, ATM causes per-session overhead in each node in the network. Core IP routers don’t have to keep the session state as they forward individual IP datagrams independently. IP is thus inherently more scalable than ATM.</li>

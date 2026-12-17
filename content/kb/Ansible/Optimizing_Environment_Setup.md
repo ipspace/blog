@@ -7,7 +7,7 @@ url: /kb/Ansible/Optimizing_Environment_Setup/
 One of the simplest network automation tasks is generating device configurations from data models, service descriptions, and configuration templates. You can use almost any tool to do that - from Excel to Ansible, Python or Nornir. However, it makes sense if the tool is easy to use and can handle device inventory and data models out-of-the box, making Ansible a common choice.
 
 After the first few failed attempts, most engineers quickly discover the need for structured templates, and might start liking Ansible roles and **assemble** task to merge configuration snippets into final configuration... requiring numerous work directories (usually one per managed device).
-
+<!--more-->
 If you want to write reliable playbooks, you shouldn't assume a particular state of your working directories. Always assume the worst, reset everything to a known state, and start from there. A typical setup sequence might include:
 
 * Create final configuration directory (if it doesn't exist)

@@ -13,7 +13,7 @@ Cisco IOS provides three mechanisms to execute CLI and configuration commands fr
 ## Executing CLI commands in Tclsh
 
 When you execute a CLI command in a **tclsh** script, the command is executed on the line on which the **tclsh** script was started. Results of the command are sent directly to the terminal (line) and cannot be captured in a Tcl variable for further processing. Invalid IOS CLI commands raise Tcl errors that can be caught with the **catch** command.
-
+<!--more-->
 ### Example
 
 The following script executes the **show users** command to verify which line is used to execute the IOS commands embedded in the Tcl code. An invalid command (**show ipx route**) is then executed, first within a **catch** block, then without an error handling mechanism.

@@ -21,7 +21,7 @@ title: 'For the Record: I Am Not Against OpenFlow ...'
 url: /2011/05/for-record-i-am-not-against-openflow/
 ---
 ... as some of its supporters seem to believe every now and then (I do get severe allergic reaction when someone claims it will [change the laws of physics](/2011/03/open-networking-foundation-fabric/) or when I'm faced with [technical inaccuracies peddled by an Instant Expert](https://web.archive.org/web/20111018065642/https://www.networkworld.com/news/2011/052511-openflow-expert.html) not to mention [knee-jerking financial experts](https://www.barrons.com/articles/BL-TB-32802)). Even more, assuming it can [cross the adoption gap](https://web.archive.org/web/20110519082955/http://etherealmind.com/openflow-why-it-can-cross-the-adoption-gap/) (archived)[^DN], it could fundamentally change the business models of networking vendors (maybe not in the way you'd like them to be changed). 
-
+<!--more-->
 On the more technological front, I still don't expect to see miracles. Most OpenFlow-related ideas I've heard about have been tried (and failed) before. I fail to see why things would be different just because we use a different protocol to program the forwarding tables.
 
 I wrote about my OpenFlow views in an article that was published on SearchNetworking.com in 2011. That article is long gone, so I'm including in this blog post.

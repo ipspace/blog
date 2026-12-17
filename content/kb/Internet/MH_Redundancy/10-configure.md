@@ -45,7 +45,7 @@ ip nat inside source route-map Internet_Exit interface Ethernet0/2 overload
 * The gateway router configuration was recreated on a [_netlab_ topology](https://github.com/ipspace/netlab-examples/blob/master/multihoming/redundant-small-site/topology.yml) using IOS-on-Linux (IOL) as the gateway router and a pair of FRRouting nodes acting as PE-routers.
 * All nodes in _[netlab](https://netlab.tools/)_-powered labs use the first LAN interface as a management interface, which is why the first data plane (inside) interface is Ethernet0/1.
 {{</long-quote>}}
-
+<!--more-->
 To implement reliable static routes on both gateway routers, you have to configure:
 
 * An IP SLA object to track end-to-end connectivity to an IP address that is “far enough” (at least within the ISP network's core; tracking an upstream ISP server is even better).

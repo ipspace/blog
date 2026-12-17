@@ -10,7 +10,7 @@ The introduction of EIGRP route leaking on the stub routers has to be based on a
 {{<figure src="/kb/Internet/EIGRP_stub/EIGRP_7.gif" caption="Remote site with a primary and a backup uplink">}}
 
 If the route leaking is configured on B1 and B2 to leak the default route, B2 will leak the default route back to A2, which will store it in its EIGRP topology database:
-
+<!--more-->
 {{<cc>}}Default route is leaked back to the core router{{</cc>}}
 ```
 a2#show ip eigrp topology 0.0.0.0

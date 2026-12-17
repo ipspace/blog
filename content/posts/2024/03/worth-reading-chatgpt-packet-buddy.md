@@ -8,5 +8,5 @@ tags: [ worth reading, AI ]
 [Packet Buddy](https://github.com/automateyournetwork/packet_buddy) application on GitHub. It's a Python UI that takes a PCAP file, converts it to JSON, and includes that JSON as part of the ChatGPT chat, allowing you to discuss the captured packets with ChatGPT.
 
 His idea is one of the best uses of generative AI in networking I've seen so far, as long as you remember that you're dealing with an overconfident intern who has no problem making up an answer just to sound smart. Have fun!
-
+<!--more-->
 Finally, if you don't want to use ChatGPT (I wouldn't blame you) or send captured data into The Cloud, someone already [adapted his idea to use local LLMs](https://github.com/kspviswa/local-packet-whisperer).
