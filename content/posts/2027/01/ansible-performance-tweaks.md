@@ -1,10 +1,9 @@
 ---
-title: "Ansible Performance Tweaks"
-date: 2026-12-15 11:33:00+0100
+title: "Repost: Ansible Performance Tweaks"
+date: 2027-01-12 11:33:00+0100
 tags: [ Ansible ]
-draft: True
 ---
-[Cora R](https://www.linkedin.com/in/corarain/) wrote a comment documenting several Ansible performance tweaks. It's too good to waste, and she agreed to have it republished as a blog post, so here we go:
+[Cora R](https://www.linkedin.com/in/corarain/) left a comment on LinkedIn documenting several Ansible performance tweaks. It's too good to waste, and she agreed to have it republished as a blog post, so here we go:
 
 ---
 
