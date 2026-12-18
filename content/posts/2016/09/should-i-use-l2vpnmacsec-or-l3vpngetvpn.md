@@ -17,7 +17,7 @@ Should they buy L2VPN and use MACsec on it or L3VPN and use GETVPN on it (consid
 <!--more-->
 As always, the correct answer is *it depends,* in this case on how much you value SP independence versus performance, cost and equipment manufacturer independence.
 
-{{<note warn>}}Please note that they were not looking for a highly secure solution. That requirement would totally change the conversation and I'd recommend they get in touch with [Christoph Jaggi](https://web.archive.org/web/20160919111603/http://uebermeister.com/about.html) (archived) who knows infinitely more about that topic than I do.{{</note>}}
+{{<note warn>}}Please note that they were not looking for a highly secure solution. That requirement would totally change the conversation and I'd recommend they get in touch with Christoph Jaggi who knows infinitely more about that topic than I do.{{</note>}}
 
 The first recommendation I made was *try to be as independent from your Service Provider as you can be*. In other words, don't go for a classic L3VPN where the SP owns your core routing (yes, I know that sounds weird coming from the guy who wrote several MPLS books).
 

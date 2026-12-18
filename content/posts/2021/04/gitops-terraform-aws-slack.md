@@ -7,7 +7,7 @@ series: [ niac, cicd ]
 niac_tag: solution
 cicd_tag: solution
 ---
-I know the title sounds like a buzzword-bingo-winning clickbait, but it's true. [Adrian Giacometti](https://web.archive.org/web/20210415041505/https://adriangiacometti.net/index.php/about-adrian/) (archived) decided to merge the topics of two [ipSpace.net online courses](https://www.ipspace.net/Courses) and automated deployment of AWS security rules using Terraform within GitLab CI pipeline, with Slack messages serving as manual checks and approvals.
+I know the title sounds like a buzzword-bingo-winning clickbait, but it's true. Adrian Giacometti decided to merge the topics of two [ipSpace.net online courses](https://www.ipspace.net/Courses) and automated deployment of AWS security rules using Terraform within GitLab CI pipeline, with Slack messages serving as manual checks and approvals.
 
 Not only did he do a great job mastering- and gluing together so many diverse bits and pieces, he also documented the solution and published the source code:
 <!--more-->

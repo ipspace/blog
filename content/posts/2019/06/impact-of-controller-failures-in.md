@@ -16,7 +16,7 @@ tags:
 title: Impact of Controller Failures in Software-Defined Networks
 url: /2019/06/impact-of-controller-failures-in/
 ---
-[Christoph Jaggi](https://web.archive.org/web/20190515102647/http://uebermeister.com/about.html) (archived) sent me this observation during one of our SD-WAN discussions:
+Christoph Jaggi sent me this observation during one of our SD-WAN discussions:
 
 > The centralized controller is another shortcoming of SD-WAN that hasn't been really addressed yet. In a global WAN it can and does happen that a region might be cut off due to a cut cable or an attack. Without connection to the central SD-WAN controller the part that is cut off cannot even communicate within itself as there is no control plane...
 

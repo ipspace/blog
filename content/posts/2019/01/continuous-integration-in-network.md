@@ -8,7 +8,7 @@ series: [ cicd ]
 cicd_tag: principles
 series_weight: 400
 ---
-In the first part of his interview with [Christoph Jaggi](https://web.archive.org/web/20190515102647/http://uebermeister.com/about.html) (archived) [Kristian Larsson](https://www.ipspace.net/Building_Network_Automation_Solutions#KL19) talked about the [basics of CI testing](/2019/01/what-is-continuous-integration/). Now let's see how you can use these concepts in network automation.
+In the first part of his interview with Christoph Jaggi [Kristian Larsson](https://www.ipspace.net/Building_Network_Automation_Solutions#KL19) talked about the [basics of CI testing](/2019/01/what-is-continuous-integration/). Now let's see how you can use these concepts in network automation.
 
 > How does CI testing fit into an overall testing environment?
 
