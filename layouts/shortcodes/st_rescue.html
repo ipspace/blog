@@ -1,0 +1,19 @@
+<div class='migrated'>
+  <p>
+    The following text written by Ivan Pepelnjak
+    was originally published
+    {{ with .Get "title" }}as <em>{{ . }}</em>{{ end }}
+    on SearchTelecom.com. That website no longer exists. We retrieved the original text
+    from the Internet Archive, cleaned it up, and republished it on ipSpace.net blog
+    {{ if .Page.Params.rescued }}
+      on {{ dateFormat "January 2, 2006" .Page.Params.rescued }}
+    {{ else if .Page.Params.lastmod }}
+      on {{ with .Page.Lastmod }}{{ dateFormat "January 2, 2006" . }}{{ end }}
+    {{ end }}
+  </p>
+  <p>
+    Please remember that the text was written in
+    {{ with .Get "year" }}{{ . }}{{ else }}{{ dateFormat "2006" .Page.Date }}{{ end }}
+    and reflects the state of networking industry or technology at that time.
+  </p>
+</div>
