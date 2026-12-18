@@ -35,6 +35,6 @@ For more details:
 _[Switching, Routing and Bridging](https://my.ipspace.net/bin/list?id=Net101#SWITCH)_ part of _[How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work)_ webinar.
 
 
-[^1]: That's also the reason I'm [highly recommending running BGP between your data center fabric and virtual appliances](/2013/08/virtual-appliance-routing-network/). It looked like the VMware NSBU grasped the concept when they made BGP the only routing protocol supported in NSX-T, but of course the sane days didn't last long... NSX-T 3.1.1 [added OSPF support to NSX Edge](https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.1/rn/VMware-NSX-T-Data-Center-311-Release-Notes.html).
+[^1]: That's also the reason I'm [highly recommending running BGP between your data center fabric and virtual appliances](/2013/08/virtual-appliance-routing-network/). It looked like the VMware NSBU grasped the concept when they made BGP the only routing protocol supported in NSX-T, but of course the sane days didn't last long... NSX-T 3.1.1 [added OSPF support to NSX Edge](https://web.archive.org/web/20210305210500/https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.1/rn/VMware-NSX-T-Data-Center-311-Release-Notes.html) (archived).
 
 [^2]: *Virtual circuits* are the important bit -- it doesn't matter whether they're established with RSVP, PCEP, or segment routing label stack pushed into head-end device.

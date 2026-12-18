@@ -8,7 +8,7 @@ url: /2008/06/is-internet-melting-down/
 series: bgp-sp
 bgp-sp_tag: internet
 ---
-A while ago I've read a [post about the potential Internet meltdown by Michael Morris](http://www.networkworld.com/community/node/27191). He provided an amazingly accurate analysis of the facts ... and ended with a wrong conclusion. To understand the whole issue, please [thoroughly read his text in its entirety](http://www.networkworld.com/community/node/27191) before proceeding.
+A while ago I've read a [post about the potential Internet meltdown by Michael Morris](https://web.archive.org/web/20080705035808/http://www.networkworld.com/community/node/27191) (archived). He provided an amazingly accurate analysis of the facts ... and ended with a wrong conclusion. To understand the whole issue, please [thoroughly read his text in its entirety](https://web.archive.org/web/20080705035808/http://www.networkworld.com/community/node/27191) (archived) before proceeding.
 
 Back? OK. As I said, his analysis was great, but the conclusions were wrong. Regardless of whether we use IPv4 (and advertise smaller and smaller prefixes) or IPv6, the problem is the same: everyone wants to have chunks of non-aggregatable provider-independent public address space (so you can freely move between Service Providers) and everyone advertises these PI prefixes to multiple service providers (because multihoming is so cheap these days). Even networks that are not multihomed today use their own PI address space and private AS numbers to connect to a single ISP, so they could get multi-homed in a second if they feel like it.
 <!--more-->

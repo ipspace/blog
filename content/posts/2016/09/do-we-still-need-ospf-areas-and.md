@@ -70,4 +70,4 @@ Meh, maybe it's easier to rely on the magic properties of OSPF route summarizati
 ### More Information
 
 * I explained the routing protocol fundamentals in the *[Routing Protocols](https://my.ipspace.net/bin/list?id=Net101#ROUTING)* part of [How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work) webinar.
-* Russ White wrote two articles about *slicing and dicing flooding domains*: [part 1](https://rule11.tech/flooding-domains-1/), [part 2](https://rule11.tech/flooding-domains-2/).
+* Russ White wrote two articles about *slicing and dicing flooding domains*: [part 1](https://web.archive.org/web/20190718045733/https://rule11.tech/flooding-domains-1/) (archived), [part 2](https://rule11.tech/flooding-domains-2/).

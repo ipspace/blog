@@ -9,7 +9,7 @@ tags:
 title: Is OSPF Unpredictable or Just Unexpected?
 url: /2018/04/is-ospf-unpredictable-or-just-unexpected/
 ---
-I was listening to a very interesting [Future of Networking with Fred Baker](http://packetpushers.net/podcast/podcasts/show-354-future-networking-fred-baker/) a long while ago and enjoyed Fred's perspectives and historical insight until Greg Ferro couldn't possibly resist the usual bashing of traditional routing protocols and praising of intent-based (or [flow-based](/2015/11/packet-and-flow-based-forwarding/) or SDN or...) whatever.
+I was listening to a very interesting [Future of Networking with Fred Baker](https://web.archive.org/web/20180416135121/http://packetpushers.net/podcast/podcasts/show-354-future-networking-fred-baker/) (archived) a long while ago and enjoyed Fred's perspectives and historical insight until Greg Ferro couldn't possibly resist the usual bashing of traditional routing protocols and praising of intent-based (or [flow-based](/2015/11/packet-and-flow-based-forwarding/) or SDN or...) whatever.
 
 Here's what I understood he said around 35:17
 <!--more-->

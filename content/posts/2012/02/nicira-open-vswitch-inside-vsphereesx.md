@@ -8,7 +8,7 @@ tags:
 title: Nicira Open vSwitch Inside vSphere/ESX
 url: /2012/02/nicira-open-vswitch-inside-vsphereesx/
 ---
-I got intrigued when reading [Nicira's white paper](http://www.nicira.com/en/network-virtualization-platform) claiming their Open vSwitch can run within vSphere/ESX hypervisor. There are three APIs that you could use to get that job done: [dvFilter API](http://blogs.vmware.com/vcloud/2010/04/what-actually-is-vmsafe-and-the-vmsafe-api.html) (intercepting VM NIC like [vCDNI](/2011/04/vcloud-director-networking/) does), the undocumented virtual switch API used by Cisco's Nexus 1000v, or the device driver interface (intercepting uplink traffic). Turns out Nicira decided to use a fourth approach using nothing but publicly available APIs.
+I got intrigued when reading [Nicira's white paper](https://web.archive.org/web/20120219172019/http://www.nicira.com/en/network-virtualization-platform) (archived) claiming their Open vSwitch can run within vSphere/ESX hypervisor. There are three APIs that you could use to get that job done: [dvFilter API](https://web.archive.org/web/20111231160132/http://blogs.vmware.com/vcloud/2010/04/what-actually-is-vmsafe-and-the-vmsafe-api.html) (archived) (intercepting VM NIC like [vCDNI](/2011/04/vcloud-director-networking/) does), the undocumented virtual switch API used by Cisco's Nexus 1000v, or the device driver interface (intercepting uplink traffic). Turns out Nicira decided to use a fourth approach using nothing but publicly available APIs.
 <!--more-->
 {{<figure src="/2012/02/s1600-Nicira-ESX-API.png" caption="Available ESX APIs">}}
 

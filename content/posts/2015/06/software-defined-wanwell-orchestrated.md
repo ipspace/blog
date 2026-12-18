@@ -18,7 +18,7 @@ I am, however, disgusted by all the hype cloaked as technical discussions and th
 
 ### What Is SD-WAN?
 
-With no definition from a respectable body, let's fall back to the [description on Open Networking User Group web site](http://opennetworkingusergroup.com/onug-spring-2014-use-cases/software-defined-wide-area-network-sd-wan/). Looking at their diagrams, it looks like SD-WAN is the thing that allows you to use the public Internet in parallel with private WAN to reduce the costs.
+With no definition from a respectable body, let's fall back to the [description on Open Networking User Group web site](https://web.archive.org/web/20150501154904/http://opennetworkingusergroup.com/onug-spring-2014-use-cases/software-defined-wide-area-network-sd-wan/) (archived). Looking at their diagrams, it looks like SD-WAN is the thing that allows you to use the public Internet in parallel with private WAN to reduce the costs.
 
 Wait, what? We've been doing that for ages, and most our customers weaned themselves off MPLS/VPN years ago, using solutions like IPsec, DMVPN, or even [MPLS/VPN-over-GRE-over-IPsec](/2011/03/mplsvpn-over-gre-over-ipsec-does-it/).
 

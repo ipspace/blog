@@ -9,7 +9,7 @@ tags:
 title: Cumulus Linux in Real Life on Software Gone Wild
 url: /2014/10/cumulus-linux-in-real-life-on-software/
 ---
-A year ago Matthew Stone first heard about Cumulus Linux when I [ranted about it on a Packet Pushers podcast](http://packetpushers.net/show-162-the-bourbonator-rises-at-nfd6/) (which only proves that any publicity is good publicity even though some people thought otherwise at that time), and when his cloud service provider company started selecting ToR switches he considered Cumulus together with Cisco and Arista... and chose Cumulus.
+A year ago Matthew Stone first heard about Cumulus Linux when I [ranted about it on a Packet Pushers podcast](https://web.archive.org/web/20141101160624/http://packetpushers.net/show-162-the-bourbonator-rises-at-nfd6/) (archived) (which only proves that any publicity is good publicity even though some people thought otherwise at that time), and when his cloud service provider company started selecting ToR switches he considered Cumulus together with Cisco and Arista... and chose Cumulus.
 <!--more-->
 I firmly believe hands-on experience in production environment always beats vendor marketing, so I was really keen to hear how he feels after running his whole data center network on Cumulus-powered switches for a few months... and thus the [Episode 13 of Software Gone Wild](http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_13-Cumulus_Linux.mp3) was recorded.
 

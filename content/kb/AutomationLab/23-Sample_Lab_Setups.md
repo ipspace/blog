@@ -22,7 +22,7 @@ Most of them used VIRL, EVE-NG, or GNS3 (details below); here are a few outliers
 
 - Erik Ruiter [decided to run EVE-NG and Ansible VM on ESX host](https://github.com/erikruiter2/ansible_lab)
 - Martijn van Overbeek [built a huge topology on EVE-NG-Pro running under VMware Workstation Professional](https://github.com/martijnvanoverbeek/NETAUTOMATION/tree/master/NETAUTOMATION/LABSETUP)
-- Jaap de Voos [used Proxmox hypervisor to run EVE-NG and Ubuntu on pretty powerful server](https://github.com/jwdevos/netauto/tree/master/getting-started) and [described how to get it all up and running](https://www.lab-time.it/2018/09/22/building-a-network-automation-lab/)
+- Jaap de Voos used Proxmox hypervisor to run EVE-NG and Ubuntu on pretty powerful server and [described how to get it all up and running](https://web.archive.org/web/20190821203725/https://www.lab-time.it/2018/09/22/building-a-network-automation-lab/) (archived)
 - Martin Ferfecky used [EVE-NG to build vMX lab](https://github.com/ferfemar/ipspace-training/tree/master/hw-1-lab-test)... and included UNL topology file in his repository so you can recreate what he did.
 
 ## GNS3 Solutions

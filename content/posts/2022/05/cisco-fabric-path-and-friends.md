@@ -30,7 +30,7 @@ How about standard-based layer-2 fabric implementations? I'm not aware of anyone
 
 I probably missed a few things, in which case a comment from someone with more details (preferably with links to product documentation) would be most welcome.
 
-[^TRILL]: However, there's always someone saying "_I could use this technology to solve X_". According to [Kevin Myers](https://twitter.com/stubarea51/status/1521623586435444744?s=27&t=KXFFusJOyV2VgLVQklG26A), at least one company uses TRILL in their [fixed wireless mesh products](https://www.ignitenet.com/network-switches/meshlinq).
+[^TRILL]: However, there's always someone saying "_I could use this technology to solve X_". According to [Kevin Myers](https://twitter.com/stubarea51/status/1521623586435444744?s=27&t=KXFFusJOyV2VgLVQklG26A), at least one company uses TRILL in their [fixed wireless mesh products](https://web.archive.org/web/20220503225259/https://www.ignitenet.com/network-switches/meshlinq) (archived).
 
 ### Revision History
 

@@ -5,7 +5,7 @@ tags: [ IP routing ]
 ---
 After I published the [Source IP Address in Multicast Packets](/2023/06/multicast-source-address/) blog post, [Erik Auerswald](https://www.linkedin.com/in/erik-auerswald-2b8b73171) sent me several examples of network devices sending IP packets with source IP address set to 0.0.0.0:
 
-* Cisco wireless access points [using 0.0.0.0 as the source IP address in VRRP packets](https://extremeportal.force.com/ExtrArticleDetail?an=000111647).
+* Cisco wireless access points [using 0.0.0.0 as the source IP address in VRRP packets](https://web.archive.org/web/20230706072900/https://extremeportal.force.com/ExtrArticleDetail?an=000111647) (archived).
 * Extreme (formerly Avaya) switches sending IGMP queries with source IP address 0.0.0.0 on VLANs on which they have no IP address.
 <!--more-->
 There's also the infamous case of switches configured with EVPN proxy ARP functionality but without a usable IP address. Those switches send ARP requests with source IP address 0.0.0.0 when trying to validate cached ARP entries, confusing Windows hosts acquiring their IP address via DHCP -- ARP requests sent from IP address 0.0.0.0 are used early in DHCP address acquisition process to allow DHCP clients to detect duplicate IPv4 addresses.

@@ -12,7 +12,7 @@ tags:
 title: Can You Afford to Reformat Your Data Center?
 url: /2015/11/can-you-afford-to-reformat-your-data/
 ---
-I love listening to the Datanauts podcast (Ethan and Chris are fantastic hosts), starting from the [very first episode](http://packetpushers.net/podcast/podcasts/datanauts-001-hyper-convergence-with-scott-d-lowe/) (hyper-converged infrastructure) in which Chris made a very valid comment along the lines of "*with the hyper-converged infrastructure it's possible to get so many things done without knowing too much about any individual thing...*" and I immediately thought "*... and what happens when it fails?*"
+I love listening to the Datanauts podcast (Ethan and Chris are fantastic hosts), starting from the [very first episode](https://web.archive.org/web/20160312042615/http://packetpushers.net/podcast/podcasts/datanauts-001-hyper-convergence-with-scott-d-lowe/) (archived) (hyper-converged infrastructure) in which Chris made a very valid comment along the lines of "*with the hyper-converged infrastructure it's possible to get so many things done without knowing too much about any individual thing...*" and I immediately thought "*... and what happens when it fails?*"
 <!--more-->
 ### It Looks Easier and Easier
 

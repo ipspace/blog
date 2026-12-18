@@ -6,7 +6,7 @@ tags:
 - netlab
 title: netsim-tools (now netlab) on the Modem Podcast
 ---
-A few weeks ago, [Nick Buraglio](https://www.ipspace.net/Expert:Nick_Buraglio) and [Chris Cummings](https://slash64.tech/) invited me for an [hour-long chat about netlab on the Modem Podcast](https://www.modem.show/post/s02e01/)[^NL].
+A few weeks ago, [Nick Buraglio](https://www.ipspace.net/Expert:Nick_Buraglio) and [Chris Cummings](https://web.archive.org/web/20220117032152/https://slash64.tech/) (archived) invited me for an [hour-long chat about netlab on the Modem Podcast](https://www.modem.show/post/s02e01/)[^NL].
 
 [^NL]: *netlab* was known as *netsim-tools* when we were recording that podcast.
 

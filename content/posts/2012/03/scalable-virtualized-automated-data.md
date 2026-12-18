@@ -9,7 +9,7 @@ title: Scalable, Virtualized, Automated Data Center
 url: /2012/03/scalable-virtualized-automated-data/
 lastmod: 2020-12-25 18:17:00
 ---
-Matt Stone sent me a great set of questions about the emerging Data Center technologies (the headline is also his, not mine) together with an interesting observation "it seems as though there is a lot of reinventing the wheel going on". Sure is -- read [Doug Gourlay's OpenFlow article for a skeptical insider view](http://www.networkworld.com/community/blog/will-openflow-solve-financial-crisis). Here\'s a lovely tidbit:
+Matt Stone sent me a great set of questions about the emerging Data Center technologies (the headline is also his, not mine) together with an interesting observation "it seems as though there is a lot of reinventing the wheel going on". Sure is -- read [Doug Gourlay's OpenFlow article for a skeptical insider view](https://web.archive.org/web/20130317175725/http://www.networkworld.com/community/blog/will-openflow-solve-financial-crisis) (archived). Here\'s a lovely tidbit:
 
 > So every few years the networking industry invents some new term whose primary purpose is to galvanize the thinking of IT purchasers, give them a new rallying cry to generate budget, hopefully drive some refresh of the installed base so us vendor folks can make our quarter bookings targets.
 
@@ -37,7 +37,7 @@ Absolutely, but solving the packet filtering/firewalling problem in the ToR swit
 
 {{<note update>}}Please allow the late-2020 version of me to interrupt this blog post. Xen is mostly dead, OpenFlow is a fringe technology not a world-dominating miracle, vShield is dead (NSX-T is the current cool kid on the block), and I haven't heard from NEC in a long long while. Just so you know how fast things change when you're dealing with "emerging" ideas. In the meantime, VMware vSwitch remained a kludge. Some things never change.{{</note>}}
 
-You can apply packet filters directly to VM interfaces if you use Xen or KVM and [use OpenFlow](http://blogs.citrix.com/2011/05/16/how-openflow-is-changing-networking-and-xenserver/) to download the filters to the hypervisor hosts if your distribution includes Open vSwitch. XenServer distribution includes [vSwitch Controller](http://docs.vmd.citrix.com/XenServer/6.0.0/1.0/en_gb/dvs_controller.html), an OpenFlow controller for the Open vSwitch.
+You can apply packet filters directly to VM interfaces if you use Xen or KVM and [use OpenFlow](https://web.archive.org/web/20110913063506/http://blogs.citrix.com/2011/05/16/how-openflow-is-changing-networking-and-xenserver/) (archived) to download the filters to the hypervisor hosts if your distribution includes Open vSwitch. XenServer distribution includes [vSwitch Controller](https://web.archive.org/web/20120305194144/http://docs.vmd.citrix.com/XenServer/6.0.0/1.0/en_gb/dvs_controller.html) (archived), an OpenFlow controller for the Open vSwitch.
 
 VMware is solving the same problem with vShield Zones/App that has ["slightly" lower performance than kernel-based packet filters](/2011/11/junipers-virtual-gateway-virtual/) because all VM traffic has to travel through firewall's userland.
 

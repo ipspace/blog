@@ -8,7 +8,7 @@ tags:
 title: Do Not EVER Run OSPF or IS-IS With Your Internet Customers
 url: /2009/08/do-not-ever-run-ospf-or-is-is-with-your/
 ---
-Someone started an [interesting discussion on the NANOG mailing list](http://www.merit.edu/mail.archives/nanog/msg20171.html). He inherited a network that extended its internal OSPF to its multihomed customers and wondered whether he should leave the network, change OSPF to IS-IS, or deploy BGP. Here are a few thoughts from [my reply](http://www.merit.edu/mail.archives/nanog/msg20189.html).
+Someone started an [interesting discussion on the NANOG mailing list](https://web.archive.org/web/20090822145131/http://www.merit.edu/mail.archives/nanog/msg20171.html) (archived). He inherited a network that extended its internal OSPF to its multihomed customers and wondered whether he should leave the network, change OSPF to IS-IS, or deploy BGP. Here are a few thoughts from [my reply](https://web.archive.org/web/20090825081419/http://www.merit.edu/mail.archives/nanog/msg20189.html) (archived).
 
 {{<note>}}Please remember that we were discussing running global OSPF with the customer routers. Running OSPF in a VRF is a different story, as the customer cannot impact another customer's routing (they can only burn your CPU cycles).{{</note>}}
 <!--more-->
@@ -26,4 +26,4 @@ If you absolutely insist on not using BGP (but then BGP is the only currently av
 
 {{<note>}}I've also seen a Service Provider running RIP with their customer ... but they were not using any filters when redistributing RIP routes into their IGP.{{</note>}}
 
-Numerous other respondents shared my feelings, and [Steve Bertrand provided the best summary](http://www.merit.edu/mail.archives/nanog/msg20205.html): "If in the same sentence you read 'my network' and 'customer network,' use BGP."
+Numerous other respondents shared my feelings, and Steve Bertrand provided the best summary: "If in the same sentence you read 'my network' and 'customer network,' use BGP."

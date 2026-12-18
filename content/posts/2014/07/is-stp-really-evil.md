@@ -31,7 +31,7 @@ You might have a different opinion on what "open" or "close" means, and it's as 
 
 ### Back to Bridging and STP
 
-The solution to the *confused bridge traffic forwarding* problem is quite simple: Cisco IOS has [*bridge assurance*](http://www.netcraftsmen.net/blogs/entry/what-is-bridge-assurance.html) -- you configure a port to expect an adjacent bridge, and the port doesn't forward traffic if it doesn't receive BPDUs from the other end.
+The solution to the *confused bridge traffic forwarding* problem is quite simple: Cisco IOS has [*bridge assurance*](https://web.archive.org/web/20140705231702/http://www.netcraftsmen.net/blogs/entry/what-is-bridge-assurance.html) (archived) -- you configure a port to expect an adjacent bridge, and the port doesn't forward traffic if it doesn't receive BPDUs from the other end.
 
 The generic solution to this particular problem (and a few others, including hosts turning into bridges) seems to be extremely simple: allow a switch port to be a host-facing port (implicitly configuring *BPDU guard* and a few other things) or a fabric port (implicitly configuring *bridge assurance* and VLAN trunking). Why hasn't [any vendor implemented such a simple concept](/2022/02/vtp-insecure/)? I can't figure it out -- your comments are most welcome!
 

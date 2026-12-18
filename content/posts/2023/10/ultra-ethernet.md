@@ -68,7 +68,7 @@ Now imagine you disaggregate[^DG] a chassis switch, repackage linecards and fabr
 
 [^VOQ]: Or bad things start to happen, like a congested port slowing down adjacent ports. How do you think we know that? ;)
 
-There's just one tiny problem with Broadcom's approach: while it (probably) works, it's proprietary and will likely stay that way forever[^BCM]. That might upset other vendors (more so if they don't have a comparable ASIC), so they're trying hard to hammer the square peg (RoCE) into the round hole (Ethernet with minimal modifications). [Ultra Ethernet position paper](https://ultraethernet.org/wp-content/uploads/sites/20/2023/07/23.07.12-UEC-1.0-Overview-FINAL-WITH-LOGO.pdf) claims they plan to:
+There's just one tiny problem with Broadcom's approach: while it (probably) works, it's proprietary and will likely stay that way forever[^BCM]. That might upset other vendors (more so if they don't have a comparable ASIC), so they're trying hard to hammer the square peg (RoCE) into the round hole (Ethernet with minimal modifications). [Ultra Ethernet position paper](https://web.archive.org/web/20231001192716/https://ultraethernet.org/wp-content/uploads/sites/20/2023/07/23.07.12-UEC-1.0-Overview-FINAL-WITH-LOGO.pdf) (archived) claims they plan to:
 
 [^BCM]: At least considering the [history of Broadcom's openness](/2016/05/what-are-problems-with-broadcom/).
 

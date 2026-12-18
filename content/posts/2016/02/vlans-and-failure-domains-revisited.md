@@ -13,7 +13,7 @@ tags:
 title: VLANs and Failure Domains Revisited
 url: /2016/02/vlans-and-failure-domains-revisited/
 ---
-My friend [Christoph Jaggi](http://uebermeister.com/about.html), the author of fantastic [Metro Ethernet and Carrier Ethernet Encryptors](/2015/06/just-out-metro-and-carrier-ethernet/) documents, sent me this question when we were discussing the [Data Center Fabrics Overview workshop](http://www.digs.ch/digs-workshop-data-center-fabrics-overview/) I'll run in Zurich in a few weeks:
+My friend [Christoph Jaggi](https://web.archive.org/web/20160304122704/http://uebermeister.com/about.html) (archived), the author of fantastic Metro Ethernet and Carrier Ethernet Encryptors documents, sent me this question when we were discussing the [Data Center Fabrics Overview workshop](http://www.digs.ch/digs-workshop-data-center-fabrics-overview/) I'll run in Zurich in a few weeks:
 
 > When you are talking about large-scale VLAN-based fabrics I assume that you are pointing towards highly populated VLANs, such as VLANs containing 1000+ Ethernet addresses. Could you provide a tipping point between reasonably-sized VLANs and large-scale VLANs?
 

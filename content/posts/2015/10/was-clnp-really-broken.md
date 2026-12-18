@@ -6,7 +6,7 @@ tags:
 title: Was CLNP Really Broken?
 url: /2015/10/was-clnp-really-broken/
 ---
-One of my readers sent me this question after listening to the [podcast with Douglas Comer](/2015/10/douglas-comer-on-future-of-networking/):
+One of my readers sent me this question after listening to the podcast with Douglas Comer:
 
 > Professor Comer mentioned that IP choose a network attachment address model over an endpoint model because of scalability. He said if you did endpoint addressing it wouldn't scale. I remember reading a bunch of your blog posts about CNLP (I hope I'm remembering the right acronym) and I believe [you liked endpoint addressing better](/2015/05/reinventing-clns-with-l3-only-forwarding/) than network attachment point addressing.
 

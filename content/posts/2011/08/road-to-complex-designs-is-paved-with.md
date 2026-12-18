@@ -28,7 +28,7 @@ Both CE-routers had **network** statements to advertise the public IP subnet (PU
 
 I could easily recognize each and every design choice he made; the whole DMZ was a perfect implementation of various BGP recipes that I can trace back to (at least) the BGP course I developed for Cisco Europe in mid-1990s. Note: I don't think I could claim to be the author of any one of them; they were always considered (at least by some) best practices.
 
-While most of the recipes made his design more complex than necessary, the last one (*static route to null 0*) was actually harmful (as the [academics say](http://www.catb.org/jargon/html/E/exercise--left-as-an.html): the proof is left as an exercise for the reader -- post it in the comments).
+While most of the recipes made his design more complex than necessary, the last one (*static route to null 0*) was actually harmful (as the [academics say](https://web.archive.org/web/20110805041233/http://www.catb.org/jargon/html/E/exercise--left-as-an.html) (archived): the proof is left as an exercise for the reader -- post it in the comments).
 
 There are numerous changes one could make to simplify this design, for example:
 

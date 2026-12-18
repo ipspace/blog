@@ -33,7 +33,7 @@ On the other hand, Cisco IOS implementation of NETCONF fell far short of these g
 
 ### But Isn't That Extra Work?
 
-Of course it is if you have "suboptimal" software architecture ... but if you did it right from the very beginning, every single CLI command should be accessible as an API call and vice versa. Also, adding the full-blown functionality isn't hard -- you get most of what you need with [Tail-f's ConfD](http://www.tail-f.com/on-device-configuration-management/) (but of course that doesn't work if you're infected with the Not Invented Here plague).
+Of course it is if you have "suboptimal" software architecture ... but if you did it right from the very beginning, every single CLI command should be accessible as an API call and vice versa. Also, adding the full-blown functionality isn't hard -- you get most of what you need with [Tail-f's ConfD](https://web.archive.org/web/20140329044142/http://www.tail-f.com/on-device-configuration-management/) (archived) (but of course that doesn't work if you're infected with the Not Invented Here plague).
 
 Oh, and before anyone mentions increased testing requirements -- if you don't have an automated testing mechanism that would test CLI and API access to every object exposed by your software, you have a much bigger problem on your hands.
 

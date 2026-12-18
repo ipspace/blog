@@ -44,7 +44,7 @@ After the initial magical dust of SDN-washing settled down, only a few vendors r
 -   Arista has eAPI (access to EOS command line through JSON-formatted REST calls) as well as the capability to install any Linux component on their switches, and use programmatic access to EOS data structures (sysdb);
 -   Cisco has NX-API which is slightly better than sending configuration commands in XML envelopes -- it can accept structured XML data.
 -   Juniper has some SDK that's safely tucked behind a partner-only regwall. Just the right thing to do.
--   F5 had [iRules and iControl for years](https://devcentral.f5.com/articles/what-is-icontrol) (and [there's a Perl library to use it](https://metacpan.org/pod/BigIP::iControl), which is totally awesome).
+-   F5 had iRules and iControl for years (and [there's a Perl library to use it](https://metacpan.org/pod/BigIP::iControl), which is totally awesome).
 
 Have I missed anyone? Please write a comment (and no, I don't want to hear about [NETCONF](/2012/06/netconf-expect-on-steroids/) support).
 

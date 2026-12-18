@@ -17,7 +17,7 @@ url: /2012/04/beware-of-fabric-wide-link-aggregation/
 <p>Assuming the fabric vendor did a good job and implemented equal-cost multipath within the fabric, let’s see how the traffic from A to E will flow:</p>
 <ul class="ListParagraph"><li>A would split the traffic across both links in the LAG (A has no idea LAG terminates on two switches). B and D will both get 50% of the traffic.</li>
 </ul>
-<p class="info">Remember that most switches don’t offer per-packet load balancing on layer-2 (exception: <a href="/2011/04/brocade-vcs-fabric-has-almost-perfect/">Brocade can do per-packet load balancing on intra-fabric links</a>) – you can get a traffic split close to 50-50 ratio only <a href="http://gestaltit.com/all/tech/networking/ethan/scaling-limitations-etherchannel/">if you have many flows and a bit of luck</a>.</p>
+<p class="info">Remember that most switches don’t offer per-packet load balancing on layer-2 (exception: <a href="/2011/04/brocade-vcs-fabric-has-almost-perfect/">Brocade can do per-packet load balancing on intra-fabric links</a>) – you can get a traffic split close to 50-50 ratio only <a href="https://web.archive.org/web/20120602215156/http://gestaltit.com/all/tech/networking/ethan/scaling-limitations-etherchannel/">if you have many flows and a bit of luck</a> (archived).</p>
 <ul class="ListParagraph"><li>B has two equal-cost paths to E and would thus perform equal-cost load balancing. Half of the traffic arriving from A would be sent to C, the other half to D.</li>
 <li>D sees E as being directly connected and <a href="/2010/12/multi-chassis-link-aggregation-mlag-and/">sends all traffic directly to E</a> (otherwise you could get some interesting traffic loops).</li>
 </ul>

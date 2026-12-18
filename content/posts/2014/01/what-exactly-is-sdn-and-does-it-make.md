@@ -28,7 +28,7 @@ Does this definition make sense or is it too limiting? Is there more to SDN? Wou
 <!--more-->
 ### A Bit of a History
 
-It's worth looking at the [founding members of ONF](https://www.opennetworking.org/news-and-events/press-releases/261-onf-formed-to-speed-network-innovation) and their interests: most of them are large cloud providers looking for cheapest possible hardware, preferably using a standard API so it can be sourced from multiple suppliers, driving the prices even lower. Most of them are big enough to write their own control plane software (and Google already did).
+It's worth looking at the founding members of ONF and their interests: most of them are large cloud providers looking for cheapest possible hardware, preferably using a standard API so it can be sourced from multiple suppliers, driving the prices even lower. Most of them are big enough to write their own control plane software (and Google already did).
 
 A separation of control plane (running their own software) and data plane (implemented in a low-cost white-label switches) was exactly what they wanted to see, and the Stanford team working on OpenFlow provided the architectural framework they could use. No wonder ONF pushes this particular definition of SDN.
 

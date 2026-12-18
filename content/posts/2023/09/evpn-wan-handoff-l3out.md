@@ -23,7 +23,7 @@ Multi-Pod or Super-Spine is just an extended underlay with no controller in the 
 
 In the first option, you do Inter-AS Option A. You bring the IP prefixes into individual VRFs on the Border node. From there, you use, preferably, sub-interfaces and per-VRF eBGP peering to get these prefixes to the “outside world”. In that operation, you have all the goodies of classic BGP filtering on the per-VRF eBGP session -- simple and straightforward.
 
-You can, of course, do this also with IGPs and/or SVIs but then mutual redistribution comes into the game. You might want to watch [this Cisco Live](https://www.ciscolive.com/on-demand/on-demand-details.html?#/session/1655424224206001QF9P) session for the RIGHT way and all the convoluted ways of implementing this design.
+You can, of course, do this also with IGPs and/or SVIs but then mutual redistribution comes into the game. You might want to watch [this Cisco Live](https://web.archive.org/web/20230923045705/https://www.ciscolive.com/on-demand/on-demand-details.html?#/session/1655424224206001QF9P) (archived) session for the RIGHT way and all the convoluted ways of implementing this design.
 
 For the second option, you use the Multi-Site Border Gateway (BGW), which is able to do just the routing part (you can also do the bridging but that is more of a add-on). The reason why you need to have some function of EVPN re-origination at BGW is that EVPN uses an RMAC extended community -- the inner destination MAC address for the VXLAN encapsulation that is part of the route. When you receive such a route from a Leaf, that community has to be changed to the Border node that re-originates the route towards the remote domain.
 

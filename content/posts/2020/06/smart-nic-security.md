@@ -5,7 +5,7 @@ tags: [ cloud ]
 ---
 After I published the blog post describing how infrastructure cloud providers (example: AWS) might use smart Network Interface Cards (NICs) as the sweet spot to implement overlay virtual networking, my friend Christoph Jaggi sent me links to two interesting presentations:
 
-* [Can you still trust your network card](https://www.ssi.gouv.fr/uploads/IMG/pdf/csw-trustnetworkcard.pdf)
+* [Can you still trust your network card](https://web.archive.org/web/20201109042707/https://www.ssi.gouv.fr/uploads/IMG/pdf/csw-trustnetworkcard.pdf) (archived)
 * [The Jedi Packet Trick Takes over the Deathstar](http://www.alchemistowl.org/arrigo/Papers/Arrigo-Triulzi-CANSEC10-Project-Maux-III.pdf)
 
 Both presentations describe how you can take over a smart NIC with a properly crafted packet, and even bypass CPU on a firewall using smart NICs.

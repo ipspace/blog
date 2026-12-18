@@ -35,7 +35,7 @@ After building a BGP-only data center, you can start to insert controller-genera
 
 {{<figure src="/2013/10/s520-BGP_SDN_Controller.png" caption="Add a BGP controller to the mix">}}
 
-Obviously I'm handwaving over lots of moving parts -- you need topology discovery, reliable next hops, and a few other things. If you really want to know all those details, listen to the [Packet Pushers podcast](http://packetpushers.net/show-164-cool-or-hot-lapukhov-nkposongs-bgp-sdn/) where we deep dive around them.
+Obviously I'm handwaving over lots of moving parts -- you need topology discovery, reliable next hops, and a few other things. If you really want to know all those details, listen to the [Packet Pushers podcast](https://web.archive.org/web/20131014062523/http://packetpushers.net/show-164-cool-or-hot-lapukhov-nkposongs-bgp-sdn/) (archived) where we deep dive around them.
 
 ### Results: Unequal-Cost Multipath
 
@@ -53,4 +53,4 @@ You can get even fancier results if you run MPLS in your network (hint: read the
 -   [Routing Design for Large-Scale Data Centers](http://www.nanog.org/meetings/nanog55/presentations/Monday/Lapukhov.pdf) (Petr's presentation @ NANOG 55)
 -   [Use of BGP for Routing in Large-Scale Data Centers](http://tools.ietf.org/html/draft-lapukhov-bgp-routing-large-dc-06) (IETF draft)
 -   [Centralized Routing Control in BGP Networks](http://tools.ietf.org/html/draft-lapukhov-bgp-sdn-00) (IETF draft)
--   [Cool or Hot? Lapukhov + Nkposong's BGP SDN](http://packetpushers.net/show-164-cool-or-hot-lapukhov-nkposongs-bgp-sdn/) (Packet Pushers Podcast)
+-   [Cool or Hot? Lapukhov + Nkposong's BGP SDN](https://web.archive.org/web/20131014062523/http://packetpushers.net/show-164-cool-or-hot-lapukhov-nkposongs-bgp-sdn/) (archived) (Packet Pushers Podcast)

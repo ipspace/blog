@@ -7,7 +7,7 @@ title: We’re All Brothers on Link-Local
 url: /2014/03/were-all-brothers-on-link-local/
 video_tag: ipv6sec
 ---
-I was listening to [excellent opening presentation](https://www.ernw.de/download/TROOPERS_IPv6SecSummit_ERNW_IPv6_Structural_Deficits.pdf) Enno Rey had at [Troopers 2014 IPv6 security summit](https://www.troopers.de/troopers14/troopers14-ipv6-security-summit-2014/index.html) (he claimed he was ranting, but it sounded more like some of my polite blog posts) and when I've seen this slide I could literally hear a blog post clicking together in my head.
+I was listening to [excellent opening presentation](https://www.ernw.de/download/TROOPERS_IPv6SecSummit_ERNW_IPv6_Structural_Deficits.pdf) Enno Rey had at [Troopers 2014 IPv6 security summit](https://web.archive.org/web/20140701054310/https://www.troopers.de/troopers14/troopers14-ipv6-security-summit-2014/index.html) (archived) (he claimed he was ranting, but it sounded more like some of my polite blog posts) and when I've seen this slide I could literally hear a blog post clicking together in my head.
 
 {{<figure src="/2014/03/s1600-We're+All+Brothers+on+Link+Local.jpg">}}
 

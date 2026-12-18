@@ -25,11 +25,11 @@ In other words, packets sent from port A to port B are never hindered by traffic
 
 #### Trouble in Trident land?
 
-The comment made by the attendee could indicate that [Trident II chipset](http://www.broadcom.com/products/Switching/Carrier-and-Service-Provider/BCM56850-Series) (BCM56850 series) cannot perform linerate forwarding at low packet sizes.
+The comment made by the attendee could indicate that [Trident II chipset](https://web.archive.org/web/20140409214222/http://www.broadcom.com/products/Switching/Carrier-and-Service-Provider/BCM56850-Series) (archived) (BCM56850 series) cannot perform linerate forwarding at low packet sizes.
 
 {{<note info>}}Architectures with a single lookup pipeline would become blocking when the load exceeds their packet-per-second rating; the proof is left as an exercise for the reader.{{</note>}}
 
-I couldn't find any packet forwarding performance figures on Broadcom's web site (if your GoogleFoo is better than mine, please share the link), the most technical document I found was a [marketing blabber claiming linerate performance](http://www.broadcom.com/collateral/pb/56850-PB03-R.pdf).
+I couldn't find any packet forwarding performance figures on Broadcom's web site (if your GoogleFoo is better than mine, please share the link), the most technical document I found was a [marketing blabber claiming linerate performance](https://web.archive.org/web/20141031133740/http://www.broadcom.com/collateral/pb/56850-PB03-R.pdf) (archived).
 
 {{<note>}}As it's impossible to get anything out of Broadcom without signing an NDA with your blood, ~~the gentleman making the comment probably violated the NDA his employer signed with Broadcom~~. Broadcom's behavior is also an excellent breeding ground for vendor FUD. Great job, everyone! One has to love this industry.
 

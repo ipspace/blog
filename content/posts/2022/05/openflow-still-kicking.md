@@ -32,7 +32,7 @@ I wouldn't be surprised to find it used to implement programmable patch panels, 
 
 OpenFlow hype started in large data centers, so I first checked whether Arista[^ARISTA] still supports it. EOS 4.28.0F User Manual does mention OpenFlow, but the implementation hasn't changed in years -- EOS supports only OpenFlow 1.0 on ancient 7050/7050X switches. It looks like nobody large enough to interest Arista is asking for an OpenFlow implementation on a data center forwarding ASIC designed in the last decade.
 
-Arista isn't the only vendor dealing with the remnants of the OpenFlow hype. It looks like [Alcatel Lucent also supports OpenFlow 1.3 on old hardware](/2022/05/openflow-still-kicking/#1269), and I'm positive there are other vendors that have to do the same. On the other hand, Broadcom seem to have [stopped their OF-DPA efforts](https://twitter.com/networkservice/status/1527279230383337474); the latest commit in the [OF-DPA repository](https://github.com/Broadcom-Switch/of-dpa) was made 6 years ago.
+Arista isn't the only vendor dealing with the remnants of the OpenFlow hype. It looks like [Alcatel Lucent also supports OpenFlow 1.3 on old hardware](/2022/05/openflow-still-kicking/#1269), and I'm positive there are other vendors that have to do the same. On the other hand, Broadcom seem to have [stopped their OF-DPA efforts](https://twitter.com/networkservice/status/1527279230383337474); the latest commit in the [OF-DPA repository](https://web.archive.org/web/20221116061304/https://github.com/Broadcom-Switch/of-dpa) (archived) was made 6 years ago.
 
 [^ARISTA]: I'm assuming a second vendor in a large-enough market segment would be interested in implementing things customers want to buy.
 
@@ -59,7 +59,7 @@ Readers of my blog sent me pointers to three publicly-known OpenFlow production 
 
 [^TRELLIS]: Or maybe ONF is just super-sloppy updating their materials to [reflect their own announcements](https://opennetworking.org/news-and-events/blog/stratum-now-powers-trellis-and-odtn-opening-the-door-to-embedding-network-functions-into-the-fabric/), which is also telling us something.
 
-[^TS]: Terastream generated huge amount of publicity when it was [announced in 2012](https://www.telekom.com/en/media/media-information/archive/deutsche-telekom-tests-terastream-the-network-of-the-future-in-croatia-358444). The hype [continued in 2018](https://www.lightreading.com/automation/dts-terastream-a-bigger-splash/d/d-id/746072), but for whatever incomprehensible reason, its demise in 2021 wasn't made public. German journalists had to [pry the information from Deutsche Telekom](https://www.golem.de/news/terastream-telekom-stellt-pilotprojekt-fuer-revolution-von-glasfaser-ein-2103-155159.html).
+[^TS]: Terastream generated huge amount of publicity when it was [announced in 2012](https://web.archive.org/web/20220516143358/https://www.telekom.com/en/media/media-information/archive/deutsche-telekom-tests-terastream-the-network-of-the-future-in-croatia-358444) (archived). The hype [continued in 2018](https://www.lightreading.com/automation/dts-terastream-a-bigger-splash/d/d-id/746072), but for whatever incomprehensible reason, its demise in 2021 wasn't made public. German journalists had to [pry the information from Deutsche Telekom](https://www.golem.de/news/terastream-telekom-stellt-pilotprojekt-fuer-revolution-von-glasfaser-ein-2103-155159.html).
 
 ### Have I missed something?
 

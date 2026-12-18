@@ -8,7 +8,7 @@ url: /2008/01/redistributing-customer-routes-into-bgp/
 series: bgp-config
 bgp-config_tag: origin
 ---
-I\'m often [promoting the idea of separating customer routing from core routing](http://searchtelecom.techtarget.com/tip/0,289483,sid103_gci1289458,00.html) in the design articles I write. The only viable solution (unless you want to implement MPLS VPN and migrate customer routing into VPNv4) is to carry customer routes in BGP, redistributing them into BGP from other routing sources. On the other hand, I'm telling you that [you should advertise only static IP prefixes into the public Internet](/2008/01/bgp-essentials-advertising-public-ip/). Obviously there's a seeming disconnect between the two advices.
+I\'m often [promoting the idea of separating customer routing from core routing](https://web.archive.org/web/20080116105815/http://searchtelecom.techtarget.com/tip/0,289483,sid103_gci1289458,00.html) (archived) in the design articles I write. The only viable solution (unless you want to implement MPLS VPN and migrate customer routing into VPNv4) is to carry customer routes in BGP, redistributing them into BGP from other routing sources. On the other hand, I'm telling you that [you should advertise only static IP prefixes into the public Internet](/2008/01/bgp-essentials-advertising-public-ip/). Obviously there's a seeming disconnect between the two advices.
 
 However, the dilemma is easily solved with the **no-export** BGP community that prevents an IP prefix from being advertised over EBGP sessions. Whenever you redistribute customer routes into BGP, you should attach the **no-export** community to them, ensuring that only the statically advertised IP prefixes will be propagated outside of your AS boundaries.
 <!--more-->

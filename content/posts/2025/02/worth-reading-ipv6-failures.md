@@ -5,8 +5,8 @@ tags: [ worth reading, IPv6 ]
 ---
 Ole Troan, an excellent networking engineer working on IPv6 for decades, has decided to comment on the color of the IPv6 kettle, starting with:
 
-* [Is the transition to IPv6 inevitable?](https://ipv6.hanazo.no/posts/ipv6-transition-inevitable/) (hint: [Betteridge's law of headlines](https://en.wikipedia.org/wiki/Betteridge%27s_law_of_headlines))
-* [The mistakes and missed opportunities in the design of IPv6 - episode 1](https://ipv6.hanazo.no/posts/ipv6-missed-opportunities-1/) (aka [Second System Effect](https://en.wikipedia.org/wiki/Second-system_effect)[^WK])
+* [Is the transition to IPv6 inevitable?](https://web.archive.org/web/20250226084500/https://ipv6.hanazo.no/posts/ipv6-transition-inevitable/) (archived) (hint: [Betteridge's law of headlines](https://en.wikipedia.org/wiki/Betteridge%27s_law_of_headlines))
+* [The mistakes and missed opportunities in the design of IPv6 - episode 1](https://web.archive.org/web/20250226084758/https://ipv6.hanazo.no/posts/ipv6-missed-opportunities-1/) (archived) (aka [Second System Effect](https://en.wikipedia.org/wiki/Second-system_effect)[^WK])
 
 I'm pretty sure Ole won't stop there, so stay tuned.
 <!--more-->

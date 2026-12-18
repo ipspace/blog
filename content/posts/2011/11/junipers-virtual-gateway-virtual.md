@@ -30,7 +30,7 @@ Not only that, you can't protect just a few VMs in a vSphere host. Once you load
 
 {{<figure src="/2011/11/s320-VGW_SlowPath.png" caption="Virtual Gateway slow path">}}
 
-The above description applies to vShield Zones/App 4.1. [vShield 5.0 release notes](http://www.vmware.com/support/vshield/doc/releasenotes_vshield_50.html) mention "*improved performance due to architectural improvements*". I wasn't able to test vShield 5.0 yet; if you know more, please write a comment.
+The above description applies to vShield Zones/App 4.1. [vShield 5.0 release notes](https://web.archive.org/web/20111110130946/http://www.vmware.com/support/vshield/doc/releasenotes_vshield_50.html) (archived) mention "*improved performance due to architectural improvements*". I wasn't able to test vShield 5.0 yet; if you know more, please write a comment.
 
 Juniper's Virtual Gateway uses a completely different approach. It still needs per-host firewall VM, but uses it only for configuration and logging purposes. All the traffic filtering is performed in the module loaded in the hypervisor kernel (*Fast Path*). Not only that, you can specify which VMs or portgroups are protected, further reducing the CPU overhead.
 

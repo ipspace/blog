@@ -17,7 +17,7 @@ To be more precise, *any tunneling protocol that uses global ID in the data plan
 
 ### SMB LAMP stack
 
-Numerous service providers that were previously offering simple web hosting are now selling cloudwashed VM-based services (example: the hosting company I use for one of my private web sites is now offering [Virtual Private Servers](http://myhosting.com/virtual-private-server/)). The deployment model is simple: you get a single Linux (or Windows) server with Internet connectivity (hopefully firewalled to stop the script kiddies), and you'd usually install the [LAMP stack](http://en.wikipedia.org/wiki/LAMP_(software_bundle)) or [something similar](http://en.wikipedia.org/wiki/List_of_AMP_packages) on that server (LAMP = Linux, Apache, MySQL, PHP/Perl/Python). Sometimes the service provider offers hosted database service promising redundancy and backup.
+Numerous service providers that were previously offering simple web hosting are now selling cloudwashed VM-based services (example: the hosting company I use for one of my private web sites is now offering [Virtual Private Servers](https://web.archive.org/web/20120815105630/http://myhosting.com/virtual-private-server/) (archived)). The deployment model is simple: you get a single Linux (or Windows) server with Internet connectivity (hopefully firewalled to stop the script kiddies), and you'd usually install the [LAMP stack](http://en.wikipedia.org/wiki/LAMP_(software_bundle)) or [something similar](http://en.wikipedia.org/wiki/List_of_AMP_packages) on that server (LAMP = Linux, Apache, MySQL, PHP/Perl/Python). Sometimes the service provider offers hosted database service promising redundancy and backup.
 
 {{<figure src="/2012/08/s400-LAMP_stack.png" caption="Typical LAMP stack">}}
 

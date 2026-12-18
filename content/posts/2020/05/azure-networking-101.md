@@ -52,7 +52,7 @@ Consequences:
 * You cannot run a routing protocol between your instance and Azure router. You could either use orchestration system to modify the subnet route table(s) based on VM instance route tables, or run BGP with a VPN gateway in another VNet (see the corresponding section of [AWS Networking 101](/2020/05/aws-networking-101/) blog post for details).
 * You could use a unicast-based routing protocol between VMs in the same subnet, but the routes derived from the routing protocol would be ignored by the Azure router, so packet forwarding wouldn't work anyway. The only way to enable routing between virtual appliances is to create a tunnel and run routing protocol and packet forwarding across that tunnel... but even there you'd hit a snag: Azure router forwards only TCP, UDP, and ICMP traffic, so you'd have to use a VXLAN tunnel.
 
-{{<note note>}}Many thanks to [Remi Locherer](https://ngworx.ag/en/about-us/team/remi-locherer/) for pointing out the need for VXLAN tunnel.{{</note>}}
+{{<note note>}}Many thanks to [Remi Locherer](https://web.archive.org/web/20200711122642/https://ngworx.ag/en/about-us/team/remi-locherer/) (archived) for pointing out the need for VXLAN tunnel.{{</note>}}
 
 Need more details? I already told you [where to find them](https://www.ipspace.net/Microsoft_Azure_Networking), and we covered [numerous BYOA (Bring Your Own Appliance) designs](https://my.ipspace.net/bin/list?id=PubCloud&module=7#M9S20) in [Networking in Public Cloud Deployments](https://www.ipspace.net/PubCloud/) online course.
 

@@ -14,7 +14,7 @@ url: /2020/02/live-vmotion-into-vmware-on-aws-cloud/
 ---
 Considering VMware's [enrapturement with vMotion](/2014/09/vmotion-enhancements-in-vsphere/) the following news ([reported by Salman Naqvi in a comment to my blog post](/2020/01/youre-responsible-for-resiliency-of/#c5624129873759076242)) was clearly inevitable:
 
-> I was surprised to learn that [LIVE vMotion is supported between on-premise and Vmware on AWS Cloud](https://cloud.vmware.com/vmc-aws/faq#workload-migration)
+> I was surprised to learn that [LIVE vMotion is supported between on-premise and Vmware on AWS Cloud](https://web.archive.org/web/20200317040523/https://cloud.vmware.com/vmc-aws/faq#workload-migration) (archived)
 
 What's more interesting is *how did they manage to do it?*
 <!--more-->

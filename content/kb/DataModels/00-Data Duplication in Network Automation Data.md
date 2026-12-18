@@ -76,7 +76,7 @@ There are a few things obviously wrong with our initial data model:
 
 As Elisa Jasinska loved to say in her *[Design Your Network Automation Systems](https://my.ipspace.net/bin/list?id=NetAutSol&module=1#M1S3)* presentation in the [Getting Started](https://my.ipspace.net/bin/list?id=NetAutSol&module=1) module of our [network automation course](https://www.ipspace.net/Building_Network_Automation_Solutions): “*data duplication makes rockets explode*”[^CRU]
 
-[^CRU]: It was really [code reuse from an older version](https://around.com/ariane.html) not data duplication but the statement does sound great.
+[^CRU]: It was really [code reuse from an older version](https://web.archive.org/web/20150117133008/https://around.com/ariane.html) (archived) not data duplication but the statement does sound great.
 
 Now what? First rule: don’t panic[^HHG]. As Frederick Brooks explained in The Mythical Man-Month: “*the first system will fail. It’s just a question whether someone promised it to the customer*”... or as Ron Broersma usually says when talking about IPv6 addressing plans: “*Don’t waste time on your first IPv6 addressing plan. You’ll get it wrong no matter what.*”
 

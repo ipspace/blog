@@ -40,7 +40,7 @@ The moment your NVA advertises a default route to the Azure route server, that d
 
 To fix that problem, **use a separate route table for the NVA subnet** with a user-defined default route pointing to *Internet* next hop. User-defined routes[^1] take precedence over virtual hub routes[^2], and so the route server cannot overwrite the default route used within the NVA subnet.
 
-After considering all this, please tell the next person who has an opinion that we don't need networking engineers to deploy complex designs in a public cloud that he's shouting from the highest peak of [Mount Stupid](https://www.ascpsychological.com/blog/mount-stupid/).
+After considering all this, please tell the next person who has an opinion that we don't need networking engineers to deploy complex designs in a public cloud that he's shouting from the highest peak of [Mount Stupid](https://web.archive.org/web/20210127221922/https://www.ascpsychological.com/blog/mount-stupid/) (archived).
 
 Next time: hands-on route server experience (including waiting for an eternity while it's being provisioned).
 

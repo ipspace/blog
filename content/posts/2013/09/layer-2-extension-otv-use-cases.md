@@ -10,7 +10,7 @@ tags:
 title: Layer-2 Extension (OTV) Use Cases
 url: /2013/09/layer-2-extension-otv-use-cases/
 ---
-I was listening to the fantastic [OTV Deep Dive PQ Packet Pushers](http://packetpushers.net/pq-show-24-cisco-otv-deep-dive-part-1/) podcast while biking around the wonderful Slovenian forests. They started the podcast by discussing OTV use cases, Ethan throwing in long-distance vMotion (the usual long-distance L2 extension selling point), but refreshingly some of the engineers said "well, that's not really the use case we see in real life."
+I was listening to the fantastic [OTV Deep Dive PQ Packet Pushers](https://web.archive.org/web/20131024091503/http://packetpushers.net/pq-show-24-cisco-otv-deep-dive-part-1/) (archived) podcast while biking around the wonderful Slovenian forests. They started the podcast by discussing OTV use cases, Ethan throwing in long-distance vMotion (the usual long-distance L2 extension selling point), but refreshingly some of the engineers said "well, that's not really the use case we see in real life."
 
 So what were the use cases they were mentioning?
 <!--more-->
@@ -28,7 +28,7 @@ Now, I totally understand that some customers love to sprinkle another layer of 
 
 **Data Center migration**, which is a perfect use case that even I would support. Do keep in mind that you have to sync a lot of things (including storage), which could make the migration project a bit more complex than a simple shutdown-move-powerup procedure, but if you have to move the data center and cannot agree on a reasonably long maintenance window within the next 6 months, you just might have to use long-distance vMotion hoping nothing crashes in the process.
 
-Also, keep in mind that your migration [might not be as fast as you expect it to be](/2011/09/long-distance-vmotion-for-disaster/) -- some people [managed to move 30 VMs in a weekend](/2012/07/long-distance-workload-mobility-in/), which was such a phenomenal achievement that EMC simply [had to document it in a press release](http://www.emc.com/about/news/press/2012/20120709-01.htm).
+Also, keep in mind that your migration [might not be as fast as you expect it to be](/2011/09/long-distance-vmotion-for-disaster/) -- some people [managed to move 30 VMs in a weekend](/2012/07/long-distance-workload-mobility-in/), which was such a phenomenal achievement that EMC simply [had to document it in a press release](https://web.archive.org/web/20140123062325/http://www.emc.com/about/news/press/2012/20120709-01.htm) (archived).
 
 Finally, don't forget to turn off layer-2 extension when you're done -- you wouldn't want to turn two data centers into a [single failure domain](/2012/05/layer-2-network-is-single-failure/), would you?
 

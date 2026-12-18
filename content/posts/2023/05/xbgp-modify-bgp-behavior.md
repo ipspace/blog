@@ -6,7 +6,7 @@ series: [ bgp-os, bgp-sdn ]
 bgp-os_tag: other
 bgp-sdn_tag: programmable
 ---
-When I reposted a link to *[xBGP: Faster Innovation in Routing Protocols](https://nsg.ee.ethz.ch/fileadmin/user_upload/publications/xbgp_nsdi23spring-final.pdf)* paper, someone immediately replied
+When I reposted a link to *[xBGP: Faster Innovation in Routing Protocols](https://web.archive.org/web/20230408224531/https://nsg.ee.ethz.ch/fileadmin/user_upload/publications/xbgp_nsdi23spring-final.pdf) (archived)* paper, someone immediately replied
 
 > Quite interesting, but it feels like this could become the proverbial 15th standard. 
 

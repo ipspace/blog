@@ -17,7 +17,7 @@ As we know, DMVPN utilizes a [particular mix of technologies](/2011/01/dmvpn-pha
 -   Start with introductory material (CCNA level) to get familiar with the router\'s CLI and basic functions;
 -   Move to CCNP-level material to get exposure to technologies underlying DMVPN;
 -   Add a few networking bibles (like Jeff Doyle's Routing TCP/IP) to the mix.
--   Read everything [Petr Lapukhov](http://blog.ine.com/author/petr/) and Jeremy Stretch wrote on the above-mentioned topics
+-   Read everything [Petr Lapukhov](https://web.archive.org/web/20110412005145/http://blog.ine.com/author/petr/) (archived) and Jeremy Stretch wrote on the above-mentioned topics
 -   Follow the [blogs on Stretch's list of networking blogs](https://web.archive.org/web/20110322005838/http://packetlife.net/wiki/networking-blogs/) (archived).
 
 I was not able to recommend specific books as I never read them (your comments would be highly appreciated).

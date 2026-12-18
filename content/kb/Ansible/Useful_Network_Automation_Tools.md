@@ -21,7 +21,6 @@ Ansible and Jinja2 tools:
 - [NetTowel](https://github.com/InfrastructureAsCode-ch/nettowel) providers a CLI interface to Jinja2 renderer and several popular text parsers
 - [Online Regex testing tool](https://regex101.com/) (described in a [NetworkToCode blog post](https://blog.networktocode.com/post/contributing-open-source-parsers/))
 - Another [Learn, Build and Test RegEx](https://regexr.com/) tool
-- [Ansible Silo](https://groupon.github.io/ansible-silo/)
 - [Ansible MySQL Query](https://github.com/zauberpony/ansible-mysql-query)
 - [Ansible Runtime Analysis](https://github.com/openstack/ara)
 - [Molecule](https://github.com/metacloud/molecule/) - testing framework for Ansible roles
@@ -39,7 +38,7 @@ Python libraries:
 Inventory tools:
 
 - [motherstarter](https://github.com/writememe/motherstarter/): convert Excel, CSV, or JSON files into Ansible, Nornir, or pyATS inventories
-- [NetDoc](https://www.adainese.it/blog/2022/08/28/netdoc-automated-network-discovery-and-documentation/): automated network discovery and documentation
+- NetDoc: automated network discovery and documentation
 
 Regular expression and parsing tools:
 
@@ -60,7 +59,6 @@ Other interesting tools:
 - [GraphViz](https://graphviz.org/): create graphs from text file descriptions
 - [Markmap](https://markmap.js.org/): build mind maps from Markdown (HT: [John Capobianco](https://twitter.com/John_Capobianco/status/1327718529018318848))
 - [NetGrph: IP network modeling database](https://github.com/yantisj/netgrph)
-- [Rundeck](http://rundeck.org/index.html): job scheduled and runbook automation
 - [docopt](http://docopt.org/) - command line interface description language (similar: [clint](https://github.com/kennethreitz/clint), [cement](https://github.com/datafolklabs/cement) and [invoke](https://www.pyinvoke.org/))
 - [Dolt](https://github.com/liquidata-inc/dolt), Git for data (see also [Versionable Database](https://blog.networktocode.com/post/Versionable-Database/) blog post)
 - [Traffic generators](https://github.com/cisco-system-traffic-generator) open-sourced by Cisco Systems

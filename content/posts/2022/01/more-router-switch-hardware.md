@@ -26,7 +26,7 @@ Yes! A very accessible set of documentation on merchant silicon has been develop
 Finally, if you want to learn a little more, my dear friend Tom Strickx has a very accessible [article on switching ASICs](https://blog.cloudflare.com/asics-at-the-edge/) on Cloudflare blog.
 
 [^1]: https://www.broadcom.com/products/ethernet-connectivity/switching/stratadnx
-[^2]: https://azure.github.io/SONiC/Supported-Devices-and-Platforms.html
+[^2]: https://web.archive.org/web/20220120082745/https://azure.github.io/SONiC/Supported-Devices-and-Platforms.html (archived)
 [^3]: https://www.broadcom.com/products/ethernet-connectivity/switching/stratadnx/bcm88670
 [^4]: https://www.ufispace.com/products/telco/core-edge/s9705-48d-400g-disaggregated-core-router
 [^5]: https://github.com/Broadcom-Network-Switching-Software/OpenBCM

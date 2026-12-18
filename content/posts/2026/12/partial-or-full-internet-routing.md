@@ -90,7 +90,7 @@ The September 2022 Design Clinic session is the closest match, but its videos ar
 
 The strongest case for full tables is a partition: one ISP has lost the route to a destination while the other still has it.
 
-In the [2015 NANOG thread on this exact question](https://mailman.nanog.org/pipermail/nanog/2015-June/075653.html), William Herrin pointed out that a default route sends such packets to an ISP that will drop them, and you don't get to choose which ISP lacks the route. He also said that defaults from two ISPs are still more reliable than a single ISP.
+In the [2015 NANOG thread on this exact question](https://web.archive.org/web/20250129155510/https://mailman.nanog.org/pipermail/nanog/2015-June/075653.html) (archived), William Herrin pointed out that a default route sends such packets to an ISP that will drop them, and you don't get to choose which ISP lacks the route. He also said that defaults from two ISPs are still more reliable than a single ISP.
 
 Accepting each ISP's customer prefixes, as the 768K post recommends, covers part of this gap but not all of it.
 

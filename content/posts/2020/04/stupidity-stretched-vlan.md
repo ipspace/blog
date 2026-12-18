@@ -22,7 +22,7 @@ Let's start with the _IP routing on host addresses_ camp:
 
 * At least one startup solved the challenge years ago (and had a shipping products).
 * I know networking engineers who built their own solution (it's not that hard to do).
-* Microsoft Azure productized it in two ways: [using LISP on CSR-1000V](https://github.com/microsoft/Azure-LISP), or using a [simpler solution that needs just two VMs and a bit of orchestration](/2019/11/stretched-layer-2-subnets-in-azure/).
+* Microsoft Azure productized it in two ways: [using LISP on CSR-1000V](https://web.archive.org/web/20201112021357/https://github.com/microsoft/Azure-LISP) (archived), or using a [simpler solution that needs just two VMs and a bit of orchestration](/2019/11/stretched-layer-2-subnets-in-azure/).
 
 Then you have the vendors with shiny hammers (or engineers believing in _[Flat Ethernet Everywhere](/2011/09/large-scale-bridging-nuked-earth/)_ mantra). The worst idea I've seen in this category is probably (now long gone) Nexus 1000v Intercloud - custom NICs in cloud VMs connecting to another cloud VM that acted as a virtual switch (linecard) for on-premises supervisor VM. Not surprisingly, it worked as reliably as trying to make a T-shirt out of spaghetti bolognese.
 

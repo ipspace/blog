@@ -24,7 +24,7 @@ Luckily I've passed through the very grumpy phase already and have prompted the 
 
 For whatever reason, this story reminds me of a handset OS vendor who refuses to implement DHCPv6 because *they know better*. Who cares about doing the right thing when we can persuade the users of our gadgets that it's the infrastructure teams' fault no matter what.
 
-Unfortunately, this is not the only _Service Discovery is breaking my network_ scenario. [Erik Auerswald](https://www.unix-ag.uni-kl.de/~auerswal/) sent me this one:
+Unfortunately, this is not the only _Service Discovery is breaking my network_ scenario. [Erik Auerswald](https://web.archive.org/web/20210724012429/https://www.unix-ag.uni-kl.de/~auerswal/) (archived) sent me this one:
 
 ---
 

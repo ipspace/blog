@@ -172,4 +172,4 @@ The **regex\_replace** filter allows you to grab something matched with a regula
 
 Got this far? Congratulations.
 
-Also, you’ve seen how complex regular expressions can get. Try to use any other method before resorting to this particular [Swiss Army Chainsaw](http://www.catb.org/jargon/html/S/Swiss-Army-chainsaw.html).
+Also, you’ve seen how complex regular expressions can get. Try to use any other method before resorting to this particular [Swiss Army Chainsaw](https://web.archive.org/web/20150402225801/http://www.catb.org/jargon/html/S/Swiss-Army-chainsaw.html) (archived).
