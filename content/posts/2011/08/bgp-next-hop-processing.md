@@ -60,7 +60,7 @@ The internal details of an AS should not influence packet forwarding between aut
 
 {{<note warn>}}You can always set the BGP next hop to any value you like with an outbound route-map. Risky (because it's hard to check whether the next hop you advertise is actually reachable), but ensures pretty decent good job security.{{</note>}}
 
-### Next Hop Optimization on EBGP sessions
+### Next Hop Optimization on EBGP Sessions
 
 EBGP next hop is not changed if the BGP next hop in the BGP table belongs to the same IP subnet as the EBGP neighbor to which the update is sent. This rule ensures optimum packet forwarding in partially meshed EBGP deployments (example: internet exchange points).
 
@@ -70,7 +70,7 @@ You can disable the EBGP next hop optimization with **neighbor next-hop-self** r
 
 **Example**: Assuming **neighbor 192.168.0.2 next-hop-self** is configured on PE-A, the BGP next hop of all BGP routes sent to X2 from PE-A will be 192.168.0.3 and the traffic between X1 and X2 will flow through PE-A.
 
-### BGP Next Hop Is not Changed on IBGP Sessions
+### BGP Next Hop Is Not Changed on IBGP Sessions
 
 All routers within an autonomous system are assumed to be able to reach the same set of subnets (advertised through IGP). Consequently, when an AS edge router propagates external BGP prefixes to internal BGP peers, it does not change the BGP next hop.
 

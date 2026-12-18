@@ -329,7 +329,7 @@ line vty 0 4
 end 
 ```
 
-## Single-hop EBGP session between loopback interfaces
+## Single-Hop EBGP Session Between Loopback Interfaces
 
 IOS releases prior to 12.2(13)T and 12.0(22)S required a *multihop* EBGP session between loopback interfaces of adjacent routers. Adjacent routers are by definition not using true multihop session, but the **neighbor ebgp-multihop** router configuration command was still needed to bypass the “directly connected EBGP neighbor” check built into Cisco IOS. 
 

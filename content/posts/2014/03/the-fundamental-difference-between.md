@@ -4,7 +4,7 @@ dmvpn_tag: basics
 series_weight: 200
 tags:
 - DMVPN
-title: The Fundamental Difference between Phase 2 and Phase 3 DMVPN
+title: The Fundamental Difference Between Phase 2 and Phase 3 DMVPN
 url: /2014/03/the-fundamental-difference-between/
 ---
 DMVPN networks still confuse some engineers, particularly the true differences between Phase 2 and Phase 3 DMVPN. Here's the explanation that worked for an engineer that sent me a question along these lines.

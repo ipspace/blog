@@ -15,7 +15,7 @@ He's absolutely right, but you shouldn't try to shoehorn VXLAN into existing dep
 <!--more-->
 To be more precise, *any tunneling protocol that uses global ID in the data plane [**and uses flooding to compensate for lack of control plane**](/2011/12/vxlan-ip-multicast-openflow-and-control/) cannot support PVLAN*. [Nicira's NVP](/2012/02/nicira-uncloaked/) has port isolation (which is equivalent to a simple PVLAN); they could do it because the NVP controller(s) [download all MAC-to-IP mappings and MAC forwarding entries into the hypervisor switches](/2011/10/what-is-nicira-really-up-to/).
 
-### SMB LAMP stack
+### SMB LAMP Stack
 
 Numerous service providers that were previously offering simple web hosting are now selling cloudwashed VM-based services (example: the hosting company I use for one of my private web sites is now offering [Virtual Private Servers](https://web.archive.org/web/20120815105630/http://myhosting.com/virtual-private-server/) (archived)). The deployment model is simple: you get a single Linux (or Windows) server with Internet connectivity (hopefully firewalled to stop the script kiddies), and you'd usually install the [LAMP stack](http://en.wikipedia.org/wiki/LAMP_(software_bundle)) or [something similar](http://en.wikipedia.org/wiki/List_of_AMP_packages) on that server (LAMP = Linux, Apache, MySQL, PHP/Perl/Python). Sometimes the service provider offers hosted database service promising redundancy and backup.
 
@@ -29,7 +29,7 @@ Evacuating a whole pod is bit more complex, but then (hopefully) you won't be do
 
 **Summary:** you don't need VXLAN if you're selling individual VMs. PVLANs work just fine.
 
-### Scale-out Application Architecture
+### Scale-Out Application Architecture
 
 Modern scale-out application architectures are way more complex than a simple non-redundant LAMP stack. You'd have numerous web servers sitting behind a load balancer, you might be using web caches (example: Varnish) or offload servers (example: FastCGI), message queues, batch worker processes, cache daemons, and a bunch of database servers. As [\@devops_borat wrote](https://twitter.com/DEVOPS_BORAT/status/222837225921060864):
 

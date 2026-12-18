@@ -1,5 +1,5 @@
 ---
-title: "Worth Reading: Crazy about VMware SD-WAN"
+title: "Worth Reading: Crazy About VMware SD-WAN"
 date: 2022-02-12 07:22:00
 tags: [ worth reading, SD-WAN ]
 sd-wan_tag: ignore

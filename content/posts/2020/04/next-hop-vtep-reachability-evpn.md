@@ -18,7 +18,7 @@ I'd like to bring back EVPN context. The discussion is more nuanced, the common 
 <!--more-->
 The fact that an end-point is reachable doesn't mean it is functional, and other way around, well, if it is functional but unreachable - it doesn't really matter. There are 2 ways to validate the functionality: locally to the device or through a path-trace that emulates encapsulation and semantics of the real traffic that is destined to the end-point (VTEP is the end-point for VxLAN encapsulated traffic).
 
-### Local validation
+### Local Validation
 
 For obvious reasons it doesn't make sense to withdraw the underlay route (VTEP) _[ even if the VTEP is not functional &mdash; IP ]_.
 
@@ -28,11 +28,11 @@ When the hosts are multi-homed and EVPN ESI is in use, this is much more interes
 
 As we know - ESI functionality is provided by type 1(per ES; per EVI) and type 4 (DF election) routes. Withdrawing type 1 per ES route (function called for a reason - mass withdraw) would achieve exactly that.
 
-### Remote validation
+### Remote Validation
 
 We could also use path trace that is VxLAN aware. In NX-OS realm NG-OAM (draft-tissa-nvo3-oam-fm) could [validate VTEP functionality](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus9000/sw/92x/vxlan-92x/configuration/guide/b-cisco-nexus-9000-series-nx-os-vxlan-configuration-guide-92x/b_Cisco_Nexus_9000_Series_NX-OS_VXLAN_Configuration_Guide_9x_chapter_0110.html) on the device and potentially notify sending device of the failure.
 - - -
-### Ivan's summary
+### Ivan's Summary
 
 As far as I'm aware no vendor implemented either option to check VTEP functionality in real time and adjust the forwarding behavior (NG-OAM **ping** and **traceroute** can be run as diagnostic commands).
 

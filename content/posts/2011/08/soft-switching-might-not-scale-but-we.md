@@ -5,7 +5,7 @@ tags:
 - data center
 - workshop
 - virtualization
-title: Soft Switching Might not Scale, but We Need It
+title: Soft Switching Might Not Scale, but We Need It
 url: /2011/08/soft-switching-might-not-scale-but-we/
 ---
 Following a [series of soft switching articles](https://networkheresy.wordpress.com/category/open-vswitch/) written by Nicira engineers (hint: they are using a similar approach as Juniper’s QFabric marketing team), Greg Ferro wrote a scathing [Soft Switching Fails at Scale](https://web.archive.org/web/20110714081702/http://etherealmind.com/soft-switching-fails-at-scale/) (archived) reply. 

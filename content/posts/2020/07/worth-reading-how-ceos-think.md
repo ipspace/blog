@@ -1,5 +1,5 @@
 ---
-title: "Worth Reading: How CEOs think"
+title: "Worth Reading: How CEOs Think"
 date: 2020-07-31 06:08:00
 tags: [ security, worth reading ]
 ---

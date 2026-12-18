@@ -63,7 +63,7 @@ Connecting to HTTP port on 172.17.0.2 (IP address of our **web** container) retu
 
 ```
 $ curl http://172.17.0.2
-<html><body><h1>It works!</h1></body></html>
+<html><body><h1>It Works!</h1></body></html>
 ```
 
 It seems almost too good to be true... and it is. We have just a tiny problem to solve: while you can always connect to a Docker container from the host running it, the IP address of the Docker container is usually not accessible from the outside network.

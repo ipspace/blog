@@ -106,7 +106,7 @@ X1#show ip route 10.2.2.0 | begin Routing Descriptor
       Route tag 65001
 ```
 
-### Unequal-cost Load Sharing
+### Unequal-Cost Load Sharing
 
 EBGP load sharing ignores interface bandwidth unless you configure DMZ link bandwidth feature. To enable unequal-cost load sharing, you have to:
 

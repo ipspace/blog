@@ -8,7 +8,7 @@ tags:
 - fabric
 - design
 - high availability
-title: So You Need ISSU on Your ToR switch? Really?
+title: So You Need ISSU on Your ToR Switch? Really?
 url: /2015/06/so-you-need-issu-on-your-tor-switch/
 ---
 During the Cumulus Linux presentation Dinesh Dutt had at [Data Center Fabrics webinar](http://www.ipspace.net/Data_Center_Fabrics), someone asked an unexpected question: "*Do you have In-Service Software Upgrade (ISSU) on Cumulus Linux*" and we both went like "*What? Why?*"
@@ -42,6 +42,6 @@ Assuming hardware failures are unlikely (you might disagree with that, in which 
 
 Also, do keep in mind that ISSU (and associated [Graceful Restart ](/2021/09/graceful-restart/)and [Non-Stop Forwarding](/2021/09/non-stop-forwarding/)) [vastly increases the device complexity](/2014/04/should-we-use-redundant-supervisors/), resulting in higher costs, more subtle bugs, and more opportunities for weird hangs and crashes.
 
-### Want to know more?
+### Want to Know More?
 
 Interested in data center switches and fabrics? Check out the [Data Center Fabrics](http://www.ipspace.net/Data_Center_Fabrics) webinar.

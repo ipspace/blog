@@ -33,7 +33,7 @@ Enabling MPLS between two routers does not affect the end hosts -- their MTU is 
 
 MTU path discovery usually works well in enterprise network, unless an overzealous security administrator decides to configure a firewall (or a router ACL) to drop all ICMP packets. A networking engineer misapplying best-practices documents and configuring **no ip unreachables** has the same effect. In both cases, path MTU discovery is broken and most of the application traffic crashes when you enable MPLS (VoIP might not be affected due to small packet sizes it uses).
 
-#### More information
+#### More Information
 
 To learn more about MTU path discovery and related problems, read the [Never-Ending Story of IP Fragmentation](/kb/Internet/PMTUD/).
 

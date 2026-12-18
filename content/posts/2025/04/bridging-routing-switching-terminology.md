@@ -65,7 +65,7 @@ Routing protocols—like OSPF, IS-IS, or BGP—run in the control plane. They:
 
 This forwarding table is what the data plane uses to efficiently forward packets.
 
-### Layer-2 vs Layer-3 Forwarding (And Marketing Confusion)
+### Layer-2 vs Layer-3 Forwarding (and Marketing Confusion)
 
 There are two major ways to forward packets across a network:
 

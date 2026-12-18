@@ -1,5 +1,5 @@
 ---
-title: "Worth Reading: A Historical Perspective On The Usage Of IP Version 9"
+title: "Worth Reading: A Historical Perspective on the Usage of IP Version 9"
 date: 2021-08-30 06:52:00
 tags: [ IPv6, worth reading ]
 ---

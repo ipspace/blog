@@ -1,5 +1,5 @@
 ---
-title: "Tagged VLAN 1 In a Trunk Is a Really Bad Idea"
+title: "Tagged VLAN 1 in a Trunk Is a Really Bad Idea"
 date: 2025-02-11 08:05:00+0100
 tags: [ bridging, LAN, netlab ]
 netlab_tag: quirks

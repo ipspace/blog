@@ -2,7 +2,7 @@
 date: 2009-09-28 06:43:00.001000+02:00
 tags:
 - DHCP
-title: DHCP Logging in Cisco IOS Is a Nightmare
+title: DHCP Logging In Cisco IOS Is a Nightmare
 url: /2009/09/dhcp-logging-in-cisco-ios-is-nightmare/
 ---
 One of the readers sent me an interesting question: he'd like to know the IP address of his home router (to be able to connect to it from the office), but its IP address is assigned through DHCP and changes occasionally.

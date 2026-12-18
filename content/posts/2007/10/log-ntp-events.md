@@ -2,7 +2,7 @@
 date: 2007-10-03 06:51:00+02:00
 tags:
 - NTP
-title: Log the NTP events
+title: Log the NTP Events
 url: /2007/10/log-ntp-events/
 pre_scroll: true
 ---

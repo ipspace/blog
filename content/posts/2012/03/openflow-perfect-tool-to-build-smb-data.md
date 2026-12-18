@@ -7,7 +7,7 @@ tags:
 - workshop
 - OpenFlow
 - virtualization
-title: 'OpenFlow: A perfect tool to build SMB data center'
+title: 'OpenFlow: A Perfect Tool to Build SMB Data Center'
 url: /2012/03/openflow-perfect-tool-to-build-smb-data/
 ---
 When I was [writing about the NEC+IBM OpenFlow trials](/2012/02/necibm-enterprise-openflow-you-can/), I figured out a perfect use case for OpenFlow-controlled network forwarding: SMB data centers that need less than a few hundred physical servers -- be it bare-metal servers or hypervisor hosts (hat tip to [Brad Hedlund](https://bradhedlund.com/) for nudging me in the right direction a while ago)
@@ -32,7 +32,7 @@ Finally, assuming server virtualization is the most common use case in a SMB dat
 
 {{<figure src="http://upload.wikimedia.org/wikipedia/en/a/a3/Escher%27s_Relativity.jpg" caption="Auto-configured data center with no spanning tree? Sure, why not ([Relativity by M.C.Escher](http://en.wikipedia.org/wiki/File:Escher%27s_Relativity.jpg)">}}
 
-### Scenario\#1 -- GE-attached servers
+### Scenario\#1 -- GE-Attached Servers
 
 If you decide to use GE-attached servers, and run virtual machines on them, it would be wise to use four to six uplinks per hypervisor host (two for VM data, two for kernel activities, optionally additional two for iSCSI or NFS storage traffic).
 
@@ -42,7 +42,7 @@ Using just two PF5820 spine switches you could get over 1200 1GE server ports --
 
 You\'d want to keep the number of switches controlled by the OpenFlow controller low to avoid scalability issues. NEC claims they can control up to 50 ToR switches with a controller cluster; I would be slightly more conservative.
 
-### Scenario\#2 -- 10GE attached servers
+### Scenario\#2 -- 10GE Attached Servers
 
 Things get hairy if you want to use 10GE-attached servers (or, to put it more diplomatically, IBM and NEC are not yet ready to handle this use case):
 
@@ -52,13 +52,13 @@ Things get hairy if you want to use 10GE-attached servers (or, to put it more di
 
 Anyhow, assuming all the bumps eventually do get ironed out, you could have a very easy-to-manage network connecting a few hundred 10GE-attached servers.
 
-### Will it ever happen?
+### Will It Ever Happen?
 
 I remain skeptical, mostly because every vendor seems obsessed with cloud computing and [zettascale](/2011/04/new-data-center-switches-from-force10/) data centers, ignoring [mid-scale market](https://telecomoccasionally.wordpress.com/2012/02/20/mid-market-innovators-dilemma/) ... but there might be silver lining. This idea would make most sense if you'd be able to buy a prepackaged data center (think VCE block) at a reasonably low price (to make it attractive to SMB customers).
 
 A few companies have all the components one would need in a SMB data center (Dell, HP, IBM), and Dell just might be able to pull it off (while HP is telling everyone how they'll [forever change the networking industry](https://web.archive.org/web/20120312121624/http://searchnetworking.techtarget.com/news/2240037298/HP-Discover-Wheres-the-core-networking-evolution) (archived)). And now that I've mentioned Dell: how about configuring your data center through a user-friendly web interface, and have it shipped to your location in a few weeks.
 
-### More information
+### More Information
 
 If you need to know more about data centers, network virtualization, and OpenFlow, you might find these webinars relevant:
 

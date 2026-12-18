@@ -132,7 +132,7 @@ With the improved IBGP loop avoidance, you could use more relaxed designs, rangi
 
 {{<figure src="/2008/08/BGP_RR_Hierarchy.png" caption="IBGP session topology with bidirectional route-reflector-client configuration">}}
 
-### Cluster-ID is Obsolete
+### Cluster-ID Is Obsolete
 
 Cisco IOS implementation of route reflector functionality supports the **bgp** **cluster-id** parameter, which is used in the *Cluster list* attribute instead of the *Router ID*. The **cluster-id** parameter is useful in redundant route reflector scenarios where multiple route reflectors serve the same set of clients, but can lead to partial connectivity when multiple IBGP sessions are disrupted ([more details](/2022/02/bgp-rr-cluster-myths/)).
 

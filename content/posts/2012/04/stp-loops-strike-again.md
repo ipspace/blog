@@ -7,7 +7,7 @@ series:
 tags:
 - bridging
 - high availability
-title: STP loops strike again
+title: STP Loops Strike Again
 url: /2012/04/stp-loops-strike-again/
 ---
 [Vasilis](http://www.linkedin.com/pub/vasilis-bouloukos/2/a66/b69) sent me an interesting campfire story. It started with a common mistake:

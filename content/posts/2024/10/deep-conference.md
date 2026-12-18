@@ -1,5 +1,5 @@
 ---
-title: "DEEP: a Boutique Security Conference"
+title: "DEEP: A Boutique Security Conference"
 date: 2024-10-30 11:54:00+0100
 tags: [  ]
 ---

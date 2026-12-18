@@ -40,7 +40,7 @@ In theory, VNI (like MPLS labels) has local significance, which means that diffe
 
 Do you need locally-significant VNI to implement PVLAN-like hub-and-spoke VPN, or could you do it with a globally-significant VNI? Let's leave that as an exercise for the reader ;)
 
-### More information
+### More Information
 
 You could get tons of relevant EVPN details from our [EVPN Technical Deep Dive](https://www.ipspace.net/EVPN_Technical_Deep_Dive) webinar or go straight to the source:
 

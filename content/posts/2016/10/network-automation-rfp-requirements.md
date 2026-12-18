@@ -52,7 +52,7 @@ I don't know why I should write another configuration scraping program to figure
 
 **Mostly there:** Cisco IOS and IOS-XE (prior to release 16).
 
-### Atomic configuration changes
+### Atomic Configuration Changes
 
 *Changes to device configuration MUST be **atomic**, more so if the device supports NETCONF -- either all the submitted changes are accepted or none is.*
 
@@ -82,7 +82,7 @@ Sometimes I really don't want to waste my time calculating the differences that 
 
 {{<note info>}}The importance of *configuration replace* functionality is the focus of [module 4 (Changing Network Configuration or State)](http://automation.ipspace.net/Public:Description#Changing_Network_Configurations_or_State) of [Building Network Automation Solutions](http://www.ipspace.net/Building_Network_Automation_Solutions) online course.{{</note>}}
 
-### Configuration diff
+### Configuration Diff
 
 *The device SHOULD be able to create a list of configuration commands needed to transform one configuration into another.*
 

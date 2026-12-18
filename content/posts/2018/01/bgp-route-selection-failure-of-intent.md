@@ -5,7 +5,7 @@ tags:
 - intent-based networking
 - SDN
 - BGP
-title: 'BGP Route Selection: a Failure of Intent-Based Networking'
+title: 'BGP Route Selection: A Failure of Intent-Based Networking'
 url: /2018/01/bgp-route-selection-failure-of-intent/
 intent-based-networking_tag: drawback
 series: bgp-essentials

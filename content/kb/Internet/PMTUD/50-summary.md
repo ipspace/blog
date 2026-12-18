@@ -12,7 +12,7 @@ If you cannot get PMTUD to work reliably in your network, you can at least fix t
 
 The worst impact of IP fragmentation is in the router-to-router communication (GRE tunnels or IPSec encryption). If a router-to-router IP packet is fragmented somewhere in the path, the receiving router has to reassemble the original packet, resulting in significantly reduced switching performance. In these cases, it’s best to enable the router’s support for PMTUD with the **tunnel path-mtu-discovery** interface configuration command (assuming the end hosts support PMTUD as well). Worst case, you can still lower the tunnel MTU size as well as TCP MSS value, resulting in slightly higher switching overhead but ensuring that the GRE or IPSec packets will not be fragmented.
 
-## More to explore:
+## More to Explore:
 
 **Related webinars:**
 

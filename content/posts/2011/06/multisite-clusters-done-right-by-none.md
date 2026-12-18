@@ -3,7 +3,7 @@ date: 2011-06-30 06:13:00.003000+02:00
 tags:
 - data center
 - load balancing
-title: Multisite Clusters Done Right... by None Other than Microsoft
+title: Multisite Clusters Done Right... by None Other Than Microsoft
 url: /2011/06/multisite-clusters-done-right-by-none/
 ---
 I had to check the Microsoft clustering terminology a few days ago, so I used Google to find the most relevant pages for "Windows cluster" and landed on the *Failover clustering* home page where the *Multisite Clustering* link immediately caught my attention. Dreading the [humongous amount of layer-2 DCI stupidities](/2011/06/stretched-clusters-almost-as-good-as/) that could lurk hidden behind such a concept, I barely dared to click on the link... which unveiled one of the most pleasant surprises I've got from an IT vendor in a very long time.

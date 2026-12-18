@@ -36,7 +36,7 @@ Finally, all routing protocols assume [*shared fate*](/2014/08/fate-sharing-in-i
 
 {{<note>}}The situation is particularly bad in IXP environments using BGP route servers, and while [people keep proposing solutions to that problem](https://ripe70.ripe.net/archives/video/11/), none of them is anywhere close to perfect.{{</note>}}
 
-### Routing in SD-WAN environments
+### Routing in SD-WAN Environments
 
 Routing in SD-WAN environment is almost trivial:
 
@@ -77,7 +77,7 @@ However, these operations have nothing to do with *routing protocols* -- they ar
 
 In short, don't blame the routing protocols if you don't want to configure PfR/OER or if you think they suck.
 
-#### Could We Do This With Routing Protocols?
+#### Could We Do This with Routing Protocols?
 
 We could, but that doesn't mean we should. There have been numerous attempts to include QoS-awareness in traditional routing protocols, from *load* parameter in IGRP to QoS-based metrics in OSPF, and Cisco's Multi-Topology Routing.
 

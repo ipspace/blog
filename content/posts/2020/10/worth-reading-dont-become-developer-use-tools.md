@@ -1,5 +1,5 @@
 ---
-title: "Worth Reading: Don't Become A Developer, But Use Their Tools"
+title: "Worth Reading: Don't Become a Developer, but Use Their Tools"
 date: 2020-10-11 07:43:00
 tags: [ automation, worth reading ]
 ---

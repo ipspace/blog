@@ -20,6 +20,7 @@ if [ $# -lt 2 ]; then
   echo "Usage: $0 <scratch-dir> <post>..." >&2
   exit 1
 fi
+SKILL_DIR=$(cd "$(dirname "$0")" && pwd)
 S=$1; shift
 BASE=${BASE:-HEAD}
 mkdir -p "$S"
@@ -41,6 +42,9 @@ for p in "${POSTS[@]}"; do MD+=("$p.md"); done
 
 echo "== titles"
 grep -H '^title:' "${MD[@]}"
+
+echo "== title case (titles and headings that don't follow Chicago style)"
+python3 "$SKILL_DIR/chicago.py" -n "${MD[@]}" | grep -v '^review:'
 
 echo "== leftover artifacts"
 grep -nE ':::|\{[.#][^}]*\}|\]\{|\\['"'"'.@$]|\*\*\*\*|<(span|div|p|br|font|a) |^#### |^ *-{5,} |\^[a-z]+\^' "${MD[@]}"

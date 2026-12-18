@@ -5,7 +5,7 @@ ospf_tag: dmvpn
 tags:
 - DMVPN
 - OSPF
-title: Redundant DMVPN designs, Part 1 (The Basics)
+title: Redundant DMVPN Designs, Part 1 (the Basics)
 url: /2012/01/redundant-dmvpn-designs-part-1-basics/
 ---
 Most of the DMVPN-related questions I get are a variant of the "*how many tunnels/hubs/interfaces/areas do I need for a redundant DMVPN design?*" As always, the right answer is "_it depends_", but here's what I've learned so far.

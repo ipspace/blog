@@ -1,5 +1,5 @@
 ---
-title: "Worth Reading: Redistributing Your Entire IS-IS Network By Mistake"
+title: "Worth Reading: Redistributing Your Entire IS-IS Network by Mistake"
 date: 2020-08-14 08:57:00
 tags: [ IS-IS, worth reading ]
 ---

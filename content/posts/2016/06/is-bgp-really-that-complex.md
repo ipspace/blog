@@ -6,7 +6,7 @@ series:
 tags:
 - SDN
 - BGP
-title: Is BGP Really that Complex?
+title: Is BGP Really That Complex?
 url: /2016/06/is-bgp-really-that-complex/
 ---
 Anyone following the popular networking blogs and podcasts is probably familiar with the claim that BGP is way too complex to be used in whatever environment. On the other hand, more and more smart people use it when building their data center or WAN infrastructure. There's something wrong with this picture.

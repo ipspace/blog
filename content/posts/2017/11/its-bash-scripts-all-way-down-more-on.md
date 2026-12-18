@@ -5,7 +5,7 @@ series:
 - cli
 tags:
 - automation
-title: It’s Bash Scripts All the Way Down (more on CLI versus API)
+title: It’s Bash Scripts All the Way Down (More on CLI Versus API)
 url: /2017/11/its-bash-scripts-all-way-down-more-on/
 ---
 Netfortius made an interesting comment to my [*Ansible playbook as a bash script*](/2017/10/turn-your-ansible-playbook-into-bash/) blog post:

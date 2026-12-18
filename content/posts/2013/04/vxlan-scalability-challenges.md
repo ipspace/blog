@@ -5,12 +5,12 @@ tags:
 - workshop
 - overlay networks
 - virtualization
-title: VXLAN scalability challenges
+title: VXLAN Scalability Challenges
 url: /2013/04/vxlan-scalability-challenges/
 ---
 [VXLAN](/2011/08/finally-mac-over-ip-based-vcloud/), one of the first MAC-over-IP (overlay) virtual networking solutions is definitely a major improvement over traditional VLAN-based virtual networking technologies ... but not without its own [scalability limitations](/2011/12/vxlan-ip-multicast-openflow-and-control/).
 <!--more-->
-### Implementation issues
+### Implementation Issues
 
 VXLAN was first implemented in Nexus 1000v, which presents itself as a Virtual Distributed Switch (vDS) to VMware vCenter. A single Nexus 1000V instance cannot have more than 64 VEMs (vSphere kernel modules), limiting the Nexus 1000v domain to 64 hosts (or approximately two racks of UCS blade servers).
 
@@ -24,7 +24,7 @@ VXLAN is also available in VMware's vDS switch \... but can only be managed thro
 
 {{<note update>}}2020-11-19: vShield is also gone, it's been replaced by NSX-V which was obsoleted when [NSX-T](https://www.ipspace.net/VMware_NSX_Technical_Deep_Dive) came along..{{</note>}}
 
-### IP multicast scalability issues
+### IP Multicast Scalability Issues
 
 VXLAN floods layer-2 frames using IP multicast (Cisco has [demonstrated unicast-only VXLAN](https://blogs.cisco.com/datacenter/cisco-vxlan-innovations-overcoming-ip-multicast-challenges/) but there's nothing I could touch on their web site yet), and you can either manually associate an IP multicast address with a VXLAN segment, or let vShield Manager do it automatically (using IP multicast addresses from a single configurable pool).
 
@@ -40,12 +40,12 @@ The number of IP multicast groups (together with the size of the network) obviou
 
 The size of the multicast routing table would obviously depend on the number of hosts, number of VXLAN segments, and PIM configuration -- do you use shared trees or switch to source tree as soon as possible ... and keep in mind that [Nexus 7000 doesn't support more than 32000 multicast entries](http://www.cisco.com/en/US/docs/switches/datacenter/sw/verified_scalability/b_Cisco_Nexus_7000_Series_NX-OS_Verified_Scalability_Guide.html#reference_04BA8513CF3140D2A2A6C5E5B4E7C60C) and Arista's 7500 [cannot have more than 4000 multicast routes on a linecard](http://www.aristanetworks.com/media/system/pdf/Datasheets/7500_Datasheet.pdf).
 
-### Rules-of-thumb
+### Rules-of-Thumb
 
 VXLAN has no flooding reduction/suppression mechanisms, so the rules-of-thumb from [RFC 5556](http://tools.ietf.org/html/rfc5556#page-9) still apply: a single broadcast domain should have around 1000 end-hosts. In VXLAN terms, that's around 1000 VMs per IP multicast address.
 
 However, it might be simpler to take another approach: use shared multicast trees (and hope the amount of flooded traffic is negligible ;), and assign anywhere between 75% and 90% of (lowest) IP multicast table size on your data center switches to VXLAN. Due to vShield Manager's wraparound multicast address allocation policy, the multicast traffic should be well-distributed across all the whole allocated address range.
 
-### More information
+### More Information
 
 VXLAN is also mentioned in the [Introduction to Virtual Networking](http://www.ipspace.net/Introduction_to_Virtualized_Networking) webinar and described in details in the [VXLAN Technical Deep Dive](http://www.ipspace.net/VXLAN_Technical_Deep_Dive) webinar. You'll find some VXLAN use cases in [Cloud Computing Networking](http://www.ipspace.net/Cloud_Computing_Networking) webinar.

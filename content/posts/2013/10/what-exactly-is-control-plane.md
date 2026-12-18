@@ -12,7 +12,7 @@ series_weight: 290
 tags:
 - IP routing
 - SDN
-title: What Exactly Is The Control Plane?
+title: What Exactly Is the Control Plane?
 url: /2013/10/what-exactly-is-control-plane/
 ---
 Tassos opened an [interesting can of worms](/2013/08/management-control-and-data-planes-in/#c568301941276652542) in a comment to my [*Management, Control and Data Planes*](/2013/08/management-control-and-data-planes-in/) post: *Is ICMP response to a forwarded packet (TTL exceeded, fragmentation needed or destination unreachable) a control- or data-plane activity?*

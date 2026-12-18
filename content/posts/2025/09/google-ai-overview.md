@@ -32,7 +32,7 @@ Key Concepts
 -   **Generation:** 
     Based on the YAML topology, netlab can generate configuration files for tools like Containerlab, Vagrant, and Ansible inventory files for automation. 
 
-### How it Works 
+### How It Works 
 
 1.  **Define the Topology:** You create a YAML file to describe your desired network, including devices, their connections (links), and initial configurations like VLANs or routing protocols.
 2.  **Use netlab Commands:** You use netlab CLI commands to process your YAML topology.

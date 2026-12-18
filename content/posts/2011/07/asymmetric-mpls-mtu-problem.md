@@ -4,7 +4,7 @@ tags:
 - firewall
 - MPLS
 - workshop
-title: Asymmetric MPLS MTU problem
+title: Asymmetric MPLS MTU Problem
 url: /2011/07/asymmetric-mpls-mtu-problem/
 ---
 
@@ -28,7 +28,7 @@ When C sends a packet to S, R2 inserts a single MPLS label in front of the IP pa
 
 In properly configured networks, asymmetric MTUs wouldn’t matter; combined with misconfigured firewalls they can be fatal and extremely hard to troubleshoot. In our scenario, client would be able to download any content from the server (unless the HTTP request header or its equivalent grows beyond 1456 bytes), but would fail to upload anything longer than ~1400 bytes.
 
-#### More information
+#### More Information
 
 To learn more about MTU path discovery and related problems, read the [Never-Ending Story of IP Fragmentation](/kb/Internet/PMTUD/).
 

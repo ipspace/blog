@@ -2,7 +2,7 @@
 kb_section: OSPF_DV
 minimal_sidebar: true
 pre_scroll: true
-title: What’s going on?
+title: What’s Going On?
 #url: /kb/Internet/EIGRP_stub/10-dual-homed-sites/
 ---
 To understand why OSPF behaves like it does in a multi-area environment, you must realize that it’s a link-state protocol only within a single area. For example, the path toward the 10.0.0.11/32 prefix (loopback interface on S1) is announced into area 0 as a summary (type-3) Link State Advertisement (LSA), as shown in Figure 2.

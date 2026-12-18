@@ -202,7 +202,7 @@ What you get back is a *ROW_vlanbrief* **dictionary**, not a list of VLANs, prov
 
 **Long story short**: Have fun trying to deal with things that might have one or more instances. The path to network automation is truly littered with broken glass.
 
-## Fix: Use NXAPI with cli_array Method
+## Fix: Use NXAPI with Cli_array Method
 
 Shortly after the blog post was published [Gerard Sheehan](https://www.linkedin.com/in/gerard-sheehan/) contacted me and provided a solution to this conundrum... assuming you can use NXAPI instead of CLI
 

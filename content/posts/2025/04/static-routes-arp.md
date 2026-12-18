@@ -223,6 +223,6 @@ ge-0-0-0.0.dut (10.1.0.1) at <incomplete>  on eth1
 
 Ultimately, my incredible "luck" (I chose the wrong interface to ping) created this perfect storm, and I don't want to tell you how much time we wasted chasing this particular gremlin.
 
-### Of Course, There's a sysctl Hack {#sysctl}
+### Of Course, There's a Sysctl Hack {#sysctl}
 
 A few days after I wrote this blog post, Stefano Sasso encountered the same weird behavior when testing static routes on VyOS. This time, he [found the nerd knob to tweak](https://github.com/ipspace/netlab/issues/2157) to make Linux behave like a reasonable multi-subnet device. We [added that setting to the Linux and FRR initial configuration script](https://github.com/ipspace/netlab/pull/2159), hoping we won't encounter yet another even weirder variant in the future.

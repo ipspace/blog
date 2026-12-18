@@ -14,7 +14,7 @@ url: /2013/09/to-ula-or-not-to-ula-thats-question/
 ---
 Ed Horley, an awesome IPv6 geek I had the privilege to meet at NFD6, wrote an interesting blog post [arguing against IPv6 ULA usage](https://www.howfunky.com/2013/09/ipv6-unique-local-address-or-ula-what.html) (particularly when combined with NPT66). We would all love to get rid of NAT, however \...
 <!--more-->
-### Meanwhile in the SMB world
+### Meanwhile in the SMB World
 
 It makes perfect sense to use public IPv6 addressing in your private network and get rid of NAT forever *if and only if*:
 

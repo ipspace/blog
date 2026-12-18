@@ -1,5 +1,5 @@
 ---
-title: "MUST Read: Blockchain, the amazing solution for almost nothing"
+title: "MUST Read: Blockchain, the Amazing Solution for Almost Nothing"
 date: 2020-09-19 06:59:00
 tags: [ worth reading ]
 ---

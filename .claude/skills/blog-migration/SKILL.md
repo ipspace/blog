@@ -15,7 +15,8 @@ About 1,900 posts in `content/posts/` are still HTML files with YAML front matte
      `pandoc --from=html --to=markdown+definition_lists --column=9999 --wrap=none`,
    * maps `pandoc` `:::` blocks to shortcodes: `jump-link` → `{{<jump>}}`, `note` → `{{<note>}}`,
      `info` → `{{<note info>}}`, `warn` → `{{<note warn>}}`,
-   * title-cases the `title` (Python `titlecase`),
+   * title-cases the `title` (Python `titlecase` -- which doesn't follow the blog's
+     Chicago style, see step 3),
    * adds a series/category tag when `BLOG_SERIES`/`BLOG_CATEGORY` (+ `BLOG_SERIES_TAG`,
      `BLOG_SERIES_WEIGHT`) are set in the environment,
    * writes `<file>.md` (front matter via `yaml.dump`: keys sorted, block-style lists)
@@ -88,13 +89,24 @@ for every fix below.
 * Keep the other fields (`date`, `title`, `url`, `series`, `*_tag`, `media`...) as the
   converter wrote them -- including Blogger dates with milliseconds
   (`07:33:00.003000+01:00`) and block-style `series` lists.
-* **Check the title-cased `title`** against the original title. Known `titlecase` mistakes:
-  * mangled acronyms: `Local As` → `Local AS`;
-  * capitalized 4-letter prepositions: the blog uses lowercase `with`, `from`, `into`,
-    `over` in titles (`Deploy BGP Routing with YANG`);
-  * the word after a hyphenated all-caps prefix stays lowercase: `AS-path` → `AS-Path`;
-  * commands and keywords quoted in a title keep their original case
-    (`Use the Explicit "address-family ipv4" in BGP Configurations`).
+* **Titles use Chicago Manual of Style (18th edition) title case**, and so do headings
+  (step 4). Don't keep the converter's `titlecase` result -- it capitalizes `With`,
+  `From`, `Into`, `Over`, lowercases `If`, and mangles acronyms (`Local AS` →
+  `Local As`). Instead, **restore the `title` from the original HTML front matter**
+  (`git show HEAD:<post>.html`) and let `chicago.py` (next to this file) apply the rules
+  at the end of step 4. The rules:
+  * lowercase articles (`a`, `an`, `the`), `and`/`but`/`for`/`or`/`nor`, `to`/`as`, and
+    prepositions of four letters or fewer (`at`, `by`, `in`, `of`, `on`, `off`, `up`,
+    `via`, `per`, `with`, `from`, `into`, `onto`, `over`, `upon`, `near`):
+    `Deploy BGP Routing with YANG`;
+  * capitalize everything else, including prepositions of five letters or more
+    (`About`, `Between`, `Through`, `Toward`, `Without` -- the 18th-edition change),
+    prepositions used adverbially (`Set Up`, `Turn Off`, `Game Over`), both parts of
+    hyphenated compounds (`Multi-Pod`, `Hands-On`, `AS-Path`), and the first and last
+    word of the title and of a subtitle (after a colon: `Railroads and Cars: A Fairy Tale`);
+  * leave product names and tokens with their own casing (`netlab`, `netsim-tools`,
+    `iBGP`, `IPv6`, `Gbps`, `Tcl`) and quoted commands or keywords
+    (`Use the Explicit "address-family ipv4" in BGP Configurations`) as they are.
 * `yaml.dump` mangles multi-line values: a `short_summary: |` block becomes a quoted,
   folded string with an extra newline. Restore such fields from the original front matter
   (`git show HEAD:<post>.html`).
@@ -127,7 +139,7 @@ Compare the Markdown with the original HTML and fix these known converter artifa
 | Inline `pandoc` attributes and spans: `{border="0"}`, `{.high}`, `[text]{.corr}`, `{#id}` on headings | Remove the attributes; `[text]{.high}` → `**text**`, other spans → plain `text` |
 | A span wrapping a whole paragraph or post (Word/Outlook leftovers like `<span class="987010308-23102006"><font size="2">`): `[In Cisco IOS ... parameters.]{.987010308-23102006}` | Remove the brackets and the attribute; the text is a plain paragraph |
 | Superscripts: `2[nd]{style="vertical-align: super; ..."}` (styled `<span>`) or `2^nd^` (the `pandoc` syntax for `<sup>`, which Hugo doesn't render) | `2{{<sup>}}nd{{</sup>}}` -- also inside link text |
-| `#### Heading` (Blogger used `<h4>` for top-level sections) | Shift heading levels so the post's highest-level heading becomes `###` and keep the relative nesting: in most posts `<h4>` is the only level (`####` → `###`); a post using both `<h3>` and `<h4>` keeps `###` and `####`. Use Title Case like the post title (`titlecase` gives a good start; same preposition rules as titles) |
+| `#### Heading` (Blogger used `<h4>` for top-level sections) | Shift heading levels so the post's highest-level heading becomes `###` and keep the relative nesting: in most posts `<h4>` is the only level (`####` → `###`); a post using both `<h3>` and `<h4>` keeps `###` and `####`. Capitalization is handled by `chicago.py` (below) |
 | `` ``` code `` / `` ``` {.code} `` fences | Leave them -- they're common in Markdown posts. Bold/highlight inside `<pre>` printouts is lost; that's accepted, but mention it if the highlighting carried meaning the text now lacks |
 | `pandoc` simple/grid tables (columns aligned with spaces and `----` rules) | Hugo's Markdown renderer doesn't render them: convert to a pipe table (`\| a \| b \|` with a `\|---\|` separator) |
 | Unneeded backslash escapes: `\'`, `\"`, `\...`, `\@`, `\$` | Remove the backslash. Keep escapes that matter in Markdown (`\*`, `\_`, `\[`, `\|` in tables, `\<`) -- `\*\*\*\*` is usually the author censoring a word (`the dismal **** called MPLS-TE`), not an artifact. **Keep `\"` in CLI commands and other literal strings** (`**show ip bgp quote-regexp \"^$\"**`): Hugo's typographer turns straight quotes without a backslash into curly quotes, which break copy-paste. Remove `\"` only around ordinary prose quotes |
@@ -145,6 +157,19 @@ Then search the result for leftovers:
 grep -nE ':::|\{[.#][^}]*\}|\]\{|\\['"'"'".@$]|\*\*\*\*|<(span|div|p|br|font|a) |^#### |^ *-{5,} |\^[a-z]+\^' content/posts/YYYY/MM/post.md
 ```
 
+Finally, apply Chicago title case to the title and the headings:
+
+```bash
+python3 .claude/skills/blog-migration/chicago.py content/posts/YYYY/MM/post.md
+```
+
+It changes only letter case and prints every change, so check them against the rules in
+step 3. `review:` lines flag what it can't decide reliably: phrasal verbs it capitalized
+(`Set Up`; wrong when the word is a preposition, as in `Switching over VXLAN`) and short
+prepositions it lowercased that might be adverbs. It also can't recognize a lowercase
+acronym (`ospf` becomes `Ospf`) or a product name it doesn't know -- fix those by hand
+and, for product names, add them to `PROTECT_LOWER` in the script.
+
 ### 5. Verify
 
 `verify.sh` (next to this file) runs all the checks below for a list of posts:
@@ -155,7 +180,8 @@ bash .claude/skills/blog-migration/verify.sh <scratchpad>/verify content/posts/Y
 
 It reads the original HTML from `HEAD`; after the migration has been committed, set `BASE`
 to the commit before it (`BASE=HEAD~1 bash .claude/skills/blog-migration/verify.sh ...`).
-It prints titles (check the title-case rules), leftover artifacts, `md-check.py` errors,
+It prints titles, titles and headings that don't follow the Chicago style (should be
+empty after step 4), leftover artifacts, `md-check.py` errors,
 non-spelling `vale` findings, text differences (shortcode braces, typographic quotes,
 ellipses, and image placeholders filtered out), and per-page box/figure counts compared
 with the HTML original. Investigate every remaining text difference and count mismatch.

@@ -8,7 +8,7 @@ tags:
 - data center
 - fabric
 - high availability
-title: To Centralize or not to Centralize, That’s the Question
+title: To Centralize or Not to Centralize, That’s the Question
 url: /2019/01/to-centralize-or-not-to-centralize/
 ---
 One of the attendees of the Building Next-Generation Data Center online course solved the *build small data center fabric* challenge with [Virtual Chassis Fabric (VCF)](https://my.ipspace.net/bin/get/DCFabric/M53%20-%20Virtual%20Chassis.mp4). I pointed out that I would prefer not to use VCF as it uses centralized control plane and is thus a single failure domain.
@@ -32,7 +32,7 @@ As always, it's the question of [explicit versus hidden complexity](/2018/02/how
 -   [Should we use redundant supervisors?](/2014/04/should-we-use-redundant-supervisors/)
 -   [Do you need ISSU on your ToR switch?](/2015/06/so-you-need-issu-on-your-tor-switch/)
 
-### To Learn More about These Topics
+### To Learn More About These Topics
 
 Check out ipSpace.net [data center webinars](https://www.ipspace.net/Roadmap/Data_center_webinars), in particular
 

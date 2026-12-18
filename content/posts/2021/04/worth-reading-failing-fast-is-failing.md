@@ -5,7 +5,7 @@ high-availability_tag: dr
 tags:
 - worth reading
 - high availability
-title: 'Worth Reading: Fail-Fast is Failing... Fast'
+title: 'Worth Reading: Fail-Fast Is Failing... Fast'
 ---
 Here's an interesting fact: cloud-based stuff often refuses to die; it might become insufferably slow, but would still respond to the health checks. The usual fast failover approach used in traditional high-availability clusters is thus of little use.
 

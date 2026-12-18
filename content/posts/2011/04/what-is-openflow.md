@@ -14,7 +14,7 @@ tags:
 - switching
 - data center
 - OpenFlow
-title: What is OpenFlow?
+title: What Is OpenFlow?
 url: /2011/04/what-is-openflow/
 ---
 A typical networking device (bridge, router, switch, LSR ...) has [*control* and *data* plane](/2013/08/management-control-and-data-planes-in/). The control plane runs all the control protocols (including port aggregation, STP, TRILL, MAC address learning and routing protocols) and downloads the forwarding instructions into the *data plane* structures, which can be simple lookup tables or specialized hardware (hash tables or TCAMs).

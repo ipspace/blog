@@ -1,5 +1,5 @@
 ---
-title: "netlab 26.02: KinD support, more EVPN/VXLAN"
+title: "netlab 26.02: KinD Support, More EVPN/VXLAN"
 series_title: "KinD support, more EVPN/VXLAN (Release 26.02)"
 date: 2026-02-11 10:15:00+01:00
 tags: [ netlab ]

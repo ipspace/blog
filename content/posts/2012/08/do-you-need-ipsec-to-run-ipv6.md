@@ -24,7 +24,7 @@ There's no difference between IPsec running on top of IPv4 or IPv6. The first st
 
 No. For example, [IP Base technology package on ISR G2 includes IPv6 support](http://www.cisco.com/en/US/prod/collateral/routers/ps10616/white_paper_c11_556985_ps10537_Products_White_Paper.html#wp9000809). However, you should use the [feature navigator](http://tools.cisco.com/ITDIT/CFN/jsp/index.jsp) to confirm which images support IPv6 on your specific platform/release.
 
-## More information
+## More Information
 
 * To get an overview of IPv6 deployment requirements, watch the [*Enterprise IPv6 -- the first steps*](http://www.ipspace.net/Enterprise_IPv6_-_the_First_Steps) webinar or its [*service provider equivalent*](http://www.ipspace.net/Service_Provider_IPv6_Introduction). 
 * You'll find IPv6 network design and deployment guidelines in the [*Building Large IPv6 Service Provider Networks*](https://www.ipspace.net/Building_Large_IPv6_Service_Provider_Networks) webinar.

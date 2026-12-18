@@ -42,7 +42,7 @@ The *efficient load balancing across server cores* (as opposed to *across the ne
 
 Speaking of high-speed networking: most optimized implementations use CPU cores dedicated to packet processing, sometimes reaching a throughput of tens of Gbps per CPU core -- see for example [Snap: a Microkernel Approach to Host Networking](https://research.google/pubs/pub48630/), or what [fd.io](https://fd.io/) is doing. I have no idea where the author got "_Driving a 100 Gbps network at 80% utilization in both directions consumes 10–20 cores just in the networking stack_" -- the Snap paper quoted as a reference definitely does not support that claim.
 
-### Everything about TCP Is Wrong
+### Everything About TCP Is Wrong
 
 The next section of the article identifies everything that's wrong with TCP:
 

@@ -1,5 +1,5 @@
 ---
-title: "Ansible Release 12: the Windows Vista Moment"
+title: "Ansible Release 12: The Windows Vista Moment"
 date: 2025-11-03 07:44:00+0100
 tags: [ Ansible ]
 ---

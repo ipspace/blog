@@ -268,7 +268,7 @@ Paths: (1 available, best #1)
 
 * S1 (SR Linux) can create an ARP entry using the updated EVPN route. It no longer needs to send ARP requests and can deliver the ICMP reply from H3 to H2.
 
-### But Why Does It Work With Arista EOS?
+### But Why Does It Work with Arista EOS?
 
 Arista EOS and most other EVPN implementations:
 

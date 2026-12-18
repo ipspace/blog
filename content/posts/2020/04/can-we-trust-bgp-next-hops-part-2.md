@@ -39,7 +39,7 @@ In the _[BGP over MPLS core](https://my.ipspace.net/bin/get/MPLS101/SR1%20-%20MP
 * Hope that it has an LSP toward L1 in its LFIB, or that everyone in the forwarding path knows how to reach A.
 * Having an LSP toward L1, trust that the LSP is not broken, and that everyone on the LSP does proper label swapping.
 
-### What could possibly go wrong?
+### What Could Possibly Go Wrong?
 
 In the [last blog post](/2020/04/can-we-trust-bgp-next-hops-part-1/) I mentioned two things that can go wrong in a directly-connected BGP scenario:
 

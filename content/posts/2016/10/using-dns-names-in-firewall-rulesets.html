@@ -12,7 +12,7 @@ url: /2016/10/using-dns-names-in-firewall-rulesets/
 <blockquote class="twitter-tweet" data-lang="en"><p dir="ltr" lang="en"><a href="https://twitter.com/ioshints">@ioshints</a> What’s your take on firewall rule sets &amp; IP addresses vs. hostnames?</p>
 — Matthias Luft (@uchi_mata) <a href="https://twitter.com/uchi_mata/status/765521105327185920">August 16, 2016</a></blockquote>
 <script async="" charset="utf-8" src="//platform.twitter.com/widgets.js"></script><p>All I could say in 160 characters was “<em>it depends</em>”. Here’s a longer answer.<!--more--></p>
-<h4>Read this first</h4><p>I’m looking at this challenge from the data center perspective: how do you build firewall rules that protect hosts within your data center (for north-south or east-west traffic)?</p>
+<h4>Read This First</h4><p>I’m looking at this challenge from the data center perspective: how do you build firewall rules that protect hosts within your data center (for north-south or east-west traffic)?</p>
 <p>There’s another more interesting (= harder) challenge: how do you allow your clients controlled access to external services. I would not use DNS in that scenario as I don’t trust third-party DNS servers enough to use their data in my security rules. For more details, see the comments.</p>
 <h4>The Problem</h4><p>Application developers and architects don’t think in IP addresses and port numbers (one would hope), they want to express their needs in terms of “<em>these hosts have to talk to those other hosts using this software package/library</em>”.</p>
 <p>On the other hand, all firewall products have packet filters working on IP addresses and TCP/UDP ports hidden deep down within their bowels.</p>
@@ -28,7 +28,7 @@ url: /2016/10/using-dns-names-in-firewall-rulesets/
 <p>On the other extreme, most decent cloud management platforms perform the mapping automatically, using cloud orchestration system as the single source of truth. For more details, listen to the <a href="/2015/03/microsegmentation-in-vmware-nsx-on/">excellent podcast with Brad Hedlund</a> explaining how VMware NSX distributed firewall does its job. </p>
 <p><strong>TL&amp;DL summary</strong>: Looking through the NSX Manager GUI it looks like the NSX distributed firewall is using VM groups or portgroups to enforce security policies. In reality, these definitions are compiled into sets of IP address using vCenter data and pushed into distributed firewalls as packet filters that are changed dynamically every time a VM is started, stopped, or assigned to a different security group.</p>
 <p>OpenStack security groups are doing the same operations behind the scenes using <strong>iptables </strong>and <strong>ipset </strong>when implemented on Linux.</p>
-<h4>Best of both worlds?</h4><p>Is there a middle ground? Could you use DNS names to translate human-readable rules into packet filters? The traditional answer was “<em>no, because I don’t trust DNS”</em>. OK, let’s look at some details:</p>
+<h4>Best of Both Worlds?</h4><p>Is there a middle ground? Could you use DNS names to translate human-readable rules into packet filters? The traditional answer was “<em>no, because I don’t trust DNS”</em>. OK, let’s look at some details:</p>
 <ul class="ListParagraph"><li>Most decently-managed enterprise environments have some sort of IPAM solution serving as single source of addressing truth (note I said “<em>decently managed”</em> ;)</li>
 <li>The same IPAM solution is used to generate data populating DNS zones;</li>
 <li>DNS server is using a read-only set of IPAM data to answer queries;</li>

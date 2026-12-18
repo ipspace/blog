@@ -1,7 +1,7 @@
 ---
 date: 2014-10-06T07:20:00.000+02:00
 tags: [ link aggregation, IP routing ]
-title: LAG versus ECMP
+title: LAG Versus ECMP
 url: /2014/10/lag-versus-ecmp/
 ---
 
@@ -29,7 +29,7 @@ Using more than two spine switches in a layer-2-only fabric forces you to use TR
 
 Anything else? Write a comment!
 
-#### More information
+#### More Information
 
 Speaking of leafs and spines -- you’ll find numerous L2/L3 designs in my [Leaf-and-Spine Fabric Architectures](http://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) webinar. Worried about forwarding table sizes of popular data center switches? Check out the [Data Center Fabric Architectures](http://www.ipspace.net/Data_Center_Fabrics) webinar.
 

@@ -22,7 +22,7 @@ tags: [ switching ]
 <p>Actually, you wouldn’t want to send too many packets to the <em>IP Input </em>process; it’s better to create the host route in the FIB (pointing to the bit bucket, <em>/dev/null</em> or something equivalent) even before the ARP/ND reply is received to ensure subsequent packets sent to the same destination are dropped, not punted – behavior <a href="/2011/05/ipv6-neighbor-discovery-exhaustion/">nicely exploitable by ND exhaustion attack</a>.</p>
 <p>It’s pretty obvious that the CEF table must stay current. For example, if the adjacency information is lost (due to ARP/ND aging), the packets sent to that destination are yet again punted to the process switching. No wonder the router <a href="/2007/06/ar/">periodically refreshes ARP entries</a> to ensure they never expire.</p>
 <p>Next time ... hardware switching.</p>
-<h4>More information</h4><p>You might want to read these blog posts:</p>
+<h4>More Information</h4><p>You might want to read these blog posts:</p>
 <ul class="ListParagraph"><li><a href="/2010/09/ribs-and-fibs/">RIBs and FIBs (aka IP routing table and CEF table)</a></li>
 <li><a href="/2007/06/ar/">ARP entries are periodically refreshed if you use CEF switching</a></li>
 <li><a href="/2008/08/ios-scheduling-parameters/">IOS scheduling parameters</a></li>

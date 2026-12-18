@@ -1,5 +1,5 @@
 ---
-title: "Jerikan+Ansible: a Configuration Management System"
+title: "Jerikan+Ansible: A Configuration Management System"
 date: 2021-11-14 06:38:00
 tags: [ automation ]
 ---

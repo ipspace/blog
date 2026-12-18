@@ -30,7 +30,7 @@ url: /2016/10/do-enterprises-need-vrfs/
 </div>
 </div>
 </div>
-<h4>More on separate routing domains</h4><p>You might be wondering whether you need a routing domain for a tenant or security zone, or whether a simple VLAN would be good enough. The only answer I can give for a multi-tenant setup is “<em>it depends</em>” (on your service definition), but there’s an easy answer for security zones.</p>
+<h4>More on Separate Routing Domains</h4><p>You might be wondering whether you need a routing domain for a tenant or security zone, or whether a simple VLAN would be good enough. The only answer I can give for a multi-tenant setup is “<em>it depends</em>” (on your service definition), but there’s an easy answer for security zones.</p>
 <ul class="ListParagraph"><li>If it’s OK that all traffic exiting a security zone passes through a firewall (or load balancer) that serves as the default gateway, then you don’t need a routing domain (and VRF) for the security zone.</li>
 <li>If you want to split traffic based on destinations and send it to multiple exit points (next hops) then it’s better to implement a security zone as a routing domain instead of configuring static routes on all hosts.</li>
 </ul>

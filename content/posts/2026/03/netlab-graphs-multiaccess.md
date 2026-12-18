@@ -93,6 +93,6 @@ Unfortunately, that doesn't work yet. Like most other link attributes, the **gra
 
 For the moment, we're stuck with the ugly solution (set **graph.linkorder** on host interfaces), but I'll do my best to have something better in one of the upcoming netlab releases.
 
-### Kicking The (Free) Tires
+### Kicking the (Free) Tires
 
 Want to try out various graph attributes? Use the procedure I described in the [Changing Colors and Line Styles in netlab Graphs](/2025/09/netlab-graphs-colors-lines/#trygraphs) blog post, but [start the GitHub Codespace from the netlab repository](https://github.com/codespaces/new/ipspace/netlab) and use the `tests/platform-integration/graph` directory.

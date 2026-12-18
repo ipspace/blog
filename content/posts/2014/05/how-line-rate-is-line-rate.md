@@ -4,7 +4,7 @@ lastmod: 2021-02-15 15:00:00
 tags:
 - data center
 - fabric
-title: How Line-rate Is Line-rate?
+title: How Line-Rate Is Line-Rate?
 url: /2014/05/how-line-rate-is-line-rate/
 ---
 During yesterday's [*Data Center Fabrics Update*](http://www.ipspace.net/Data_Center_Fabrics_Update) presentation, one of the attendees sent me this question while I was talking about the Arista 7300 series switches:
@@ -13,7 +13,7 @@ During yesterday's [*Data Center Fabrics Update*](http://www.ipspace.net/Data_Ce
 
 It was an obvious example of vendor bickering, so I ignored the question during the presentation, but it still intrigued me, so I decided to do some more research.
 <!--more-->
-#### What exactly is non-blocking?
+#### What Exactly Is Non-Blocking?
 
 I struggled to find a rigorous definition of *non-blocking architecture* that would apply to networking devices (the original definition came from circuit switching and is obviously irrelevant in our context). Weird, considering every vendor claims to have non-blocking architecture ;)
 
@@ -23,7 +23,7 @@ A [15 year old presentation](http://lhcb-comp.web.cern.ch/lhcb-comp/daq/postscri
 
 In other words, packets sent from port A to port B are never hindered by traffic sent from port C to port D.
 
-#### Trouble in Trident land?
+#### Trouble in Trident Land?
 
 The comment made by the attendee could indicate that [Trident II chipset](https://web.archive.org/web/20140409214222/http://www.broadcom.com/products/Switching/Carrier-and-Service-Provider/BCM56850-Series) (archived) (BCM56850 series) cannot perform linerate forwarding at low packet sizes.
 
@@ -41,7 +41,7 @@ The specifications for their [7300 series switches](https://www.arista.com/en/pr
 
 The attendee making the comment was thus technically correct: Arista 7300-series switches cannot perform linerate forwarding of 40-byte TCP SYN packets.
 
-#### Is this relevant?
+#### Is This Relevant?
 
 You might have an environment in which thousands of servers have nothing better to do than saturate 10GE uplinks sending 64-byte VoIP packets or test each other's readiness by sending continuous streams of TCP SYN/RST packets.
 
@@ -57,7 +57,7 @@ It's nice to know the actual limitations of each platform you're considering. If
 
 Would this "discovery" stop me from recommending Arista 7300-series switches in average data center environments? Of course not.
 
-#### Warning: rant ahead
+#### Warning: Rant Ahead
 
 ... which brings me to the ranty part of this blog post. I understand the bitterness of a hot-shot vendor SE who just lost a big deal to a competitor, but please do yourself a favor and stop parroting the "facts" thrown at you by your competitive analysis team, particularly when those facts are totally irrelevant to real-life use cases. Such a behavior is (choose one):
 

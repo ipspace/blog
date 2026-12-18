@@ -1,5 +1,5 @@
 ---
-title: "Worth Reading: What Is Going on With BGP?"
+title: "Worth Reading: What Is Going on with BGP?"
 series_title: "What Is Going on With BGP?"
 date: 2023-06-25 06:08:00
 tags: [ BGP ]

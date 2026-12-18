@@ -5,7 +5,7 @@ tags:
 - LAN
 - networking fundamentals
 networking-fundamentals_tag: rant
-title: Lies, damned lies and product marketing
+title: Lies, Damned Lies and Product Marketing
 url: /2009/12/lies-damned-lies-and-product-marketing/
 ---
 Greg Ferro's "[Layer-3 routing](https://web.archive.org/web/20091203182505/http://etherealmind.com/network-dictionary-layer-3-routing/) (archived)" post successfully kicked my huge sore spot: the numerous ways technical terminology is abused by product marketing gurus.

@@ -45,7 +45,7 @@ The blog post I quoted at the beginning of this article is a few years old, and 
 -   Deploy VXLAN with EVPN or static ingress replication on top of them;
 -   Connect DCI link to two deep-buffer leaf switches.
 
-### Need more details? {#if-you-want-to-know-more}
+### Need More Details? {#if-you-want-to-know-more}
 
 -   Start with [Leaf-and-Spine Fabrics Architectures](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures)
 -   Explore individual technologies with [VXLAN Technical Deep Dive](https://www.ipspace.net/VXLAN_Technical_Deep_Dive) and [EVPN Technical Deep Dive](https://www.ipspace.net/EVPN_Technical_Deep_Dive)

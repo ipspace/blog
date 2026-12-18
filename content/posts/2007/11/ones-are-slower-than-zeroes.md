@@ -1,6 +1,6 @@
 ---
 url: /2007/11/ones-are-slower-than-zeroes/
-title: "Ones Are Slower than Zeroes"
+title: "Ones Are Slower Than Zeroes"
 date: "2007-11-11T06:59:00.000+01:00"
 tags: [ WAN ]
 ---

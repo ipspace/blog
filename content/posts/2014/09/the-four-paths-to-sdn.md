@@ -37,7 +37,7 @@ The proponents of overlay virtual networking solutions use the same architectura
 
 The decoupling approach works well assuming there are no leaky abstractions (in other words, the overlay can ignore the transport network -- which wasn't exactly the case in Frame Relay or ATM networks). Overlay virtual networks work well over fabrics with equidistant endpoints, and fail as miserably as any other technology when being misused for long-distance VLAN extensions.
 
-### Vendor-specific APIs
+### Vendor-Specific APIs
 
 After the initial magical dust of SDN-washing settled down, only a few vendors remained standing (I'm skipping those that allow you to send configuration commands in XML envelope and call that programmability):
 
@@ -59,7 +59,7 @@ Also, don't forget that we've been using remote-triggered black holes for years 
 Finally, controllers focused on device- or service provisioning or orchestration commonly use existing management plane protocols like NETCONF.
 
 
-### Which one should I use?
+### Which One Should I Use?
 
 You know the answer: it depends (you'll find the details in the [SDN Deployment Considerations](http://www.ipspace.net/SDN_Deployment_Considerations) webinar).
 

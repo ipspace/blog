@@ -95,7 +95,7 @@ It also turned out that the address-family configuration at the `protocols bgp` 
 
 Alternatively, you could just configure the L3VPN address family at the `protocols bgp` level, and it would be activated for all BGP neighbors.
 
-### A Note On Route Distinguishers and Route Targets
+### A Note on Route Distinguishers and Route Targets
 
 The SR Linux IP-VPN recipe I keep mentioning glosses over an important detail: if you don't set the route distinguisher and route targets in the `protocols bgp-vpn` configuration of a VRF network instance, the system uses EVPN auto-derived RD/RT values, which might not be the best solution for an MPLS/VPN network.
 

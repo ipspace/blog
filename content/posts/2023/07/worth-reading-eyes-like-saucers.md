@@ -1,5 +1,5 @@
 ---
-title: "Worth Reading: Eyes Like Saucers"
+title: "Worth Reading: Eyes like Saucers"
 series_title: Eyes that glaze over. Eyes like saucers. Eyes that narrow.
 date: 2023-07-20 07:36:00
 tags: [ worth reading, AI ]

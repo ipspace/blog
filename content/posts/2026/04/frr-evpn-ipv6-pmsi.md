@@ -90,7 +90,7 @@ router bgp 65000
 exit
 ```
 
-### Want To Try It Out?
+### Want to Try It Out?
 
 Here's the lab topology I used (just in case you want to reproduce or fix the behavior):
 

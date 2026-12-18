@@ -13,7 +13,7 @@ _netlab_ uses two different mechanisms to configure FRR containers:
 
 I wanted to replace both with Linux scripts that could be started with the **docker exec** command.
 <!--more-->
-### Shebang To The Rescue
+### Shebang to the Rescue
 
 We used an [Ansible task list](https://github.com/ipspace/netlab/blob/0f6c98ba9cff8585b42469bbe947f2a8f5b11eb2/netsim/ansible/tasks/deploy-config/frr.yml) to solve the script-or-config challenge. The task list:
 

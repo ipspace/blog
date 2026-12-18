@@ -1,5 +1,5 @@
 ---
-title: "BGP Labs: a Year Later"
+title: "BGP Labs: A Year Later"
 date: 2024-07-08 06:57:00+0200
 tags: [ BGP, netlab ]
 netlab_tag: bgplab

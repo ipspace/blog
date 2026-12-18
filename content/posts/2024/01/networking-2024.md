@@ -1,5 +1,5 @@
 ---
-title: "Is It The End, Or Can You Do Something in 2024?"
+title: "Is It the End, or Can You Do Something in 2024?"
 date: 2024-01-12 07:47:00+0100
 tags: [ video, certifications ]
 ---

@@ -82,7 +82,7 @@ IP-EIGRP (AS 1): Topology entry for 10.0.1.2/32
         Hop count is 2
 ```
 
-## NBMA Network with Disabled EIGRP next-hop-self
+## NBMA Network with Disabled EIGRP Next-Hop-Self
 
 EIGRP next hop calculations are enabled with the **no ip next-hop-self eigrp _as_** interface configuration command. After the WAN interface configuration on R1 has been modified (see the following printout)...
 

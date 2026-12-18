@@ -48,7 +48,7 @@ The SDN controller in our network could decide to split the traffic between A an
 
 You can get even fancier results if you run MPLS in your network (hint: read the [IETF draft on remote LFA](http://tools.ietf.org/html/draft-ietf-rtgwg-remote-lfa-02) to get a few crazy ideas).
 
-#### More information
+#### More Information
 
 -   [Routing Design for Large-Scale Data Centers](http://www.nanog.org/meetings/nanog55/presentations/Monday/Lapukhov.pdf) (Petr's presentation @ NANOG 55)
 -   [Use of BGP for Routing in Large-Scale Data Centers](http://tools.ietf.org/html/draft-lapukhov-bgp-routing-large-dc-06) (IETF draft)

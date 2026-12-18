@@ -3,7 +3,7 @@ date: 2013-10-21 11:17:00.001000+02:00
 tags:
 - SDN
 - OpenFlow
-title: Flow Table Explosion With OpenFlow 1.0 (And Why We Need OpenFlow 1.3)
+title: Flow Table Explosion with OpenFlow 1.0 (and Why We Need OpenFlow 1.3)
 url: /2013/10/flow-table-explosion-with-openflow-10/
 ---
 The number of OpenFlow flows you can use in hardware switches is one of the major roadblocks in a large-scale OpenFlow deployment. Vendors often use hardware TCAM tables to match OpenFlow entries, and as those tables are expensive to implement in silicon, they tend to be small. Typical TCAM tables have a few thousand entries. 
@@ -27,7 +27,7 @@ We'll focus on a single layer-2 segment (you really don't want to get me started
 
 {{<note>}}The default gateway could be a firewall, a router, or a load balancer -- it really doesn't matter if we stay focused on layer-2 forwarding.{{</note>}}
 
-### Step 1: Simple MAC-based forwarding
+### Step 1: Simple MAC-Based Forwarding
 
 The OpenFlow controller has to install a few forwarding rules in the switch to get the traffic started. Ignoring the multi-tenancy requirements you need a single flow forwarding rule per destination MAC address:
 

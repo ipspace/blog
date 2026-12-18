@@ -25,7 +25,7 @@ Link-state routing protocols rely on shared topology database flooded between pa
 
 **Conclusion:** don't use link-state routing protocols between mission-critical physical network infrastructure and virtual appliances. BGP is the only safe choice.
 
-### Peer With a Cluster of Route Servers
+### Peer with a Cluster of Route Servers
 
 BGP configuration of a virtual appliance or a physical network device shouldn't have to change when the application stack fronted by the virtual appliance moves into a different subnet. The virtual appliances should therefore peer with route servers using fixed neighbor IP addresses[^MIGT].
 

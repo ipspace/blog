@@ -2,7 +2,7 @@
 index: true
 kb_section: QuantumCrypto
 minimal_sidebar: true
-title: 'Quantum-Safe Cryptography: Hype versus Reality'
+title: 'Quantum-Safe Cryptography: Hype Versus Reality'
 toc_title: Overview
 url: /kb/QuantumCrypto/
 ---

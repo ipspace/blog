@@ -40,7 +40,7 @@ One of the most extreme analogies I’ve heard so far compared OpenFlow to a C c
 
 Moreover, even if OpenFlow were comparable to a C compiler, we haven’t seen an explosion of database packages or spreadsheet programs just because we have a C compiler. A few vendors own the majority of the market in each application segment, and the OpenFlow controller landscape might look very similar in a few years. There will likely be a few makers of commoditized hardware based on common merchant silicon and a few software vendors (probably including Cisco, Juniper and VMware) providing the vast majority of the controller nodes. And just in case you still believe OpenFlow will bring down prices and shrink the fat margins of some internetworking companies, take a brief look at Oracle’s financial reports.
 
-### Still Want to Know More about OpenFlow?
+### Still Want to Know More About OpenFlow?
 
 If you're keen on figuring out how an obsolete protocol worked, you'll find all the gory details in the OpenFlow Deep Dive webinar. If you're more interested in real-life solutions, explore other [SDN](https://www.ipspace.net/SDN) or [network automation](https://www.ipspace.net/Roadmap/Network_Automation_webinars) webinars.
 

@@ -24,7 +24,7 @@ A prefix is assigned to the (physical or virtual[^1]) point-to-point link after 
 
 WiFi hotspots might not care. Most of them don't bother identifying the users anyway[^7]. Guess what most enterprises will do.
 
-### Now what?
+### Now What?
 
 People trying to keep everyone happy[^8] and reach some sort of compromise are always pointing out workarounds. For example, you could periodically scrape ND tables from all edge devices to discover SLAAC-generated addresses and associated MAC addresses. 
 

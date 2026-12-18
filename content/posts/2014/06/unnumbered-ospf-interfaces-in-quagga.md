@@ -13,7 +13,7 @@ url: /2014/06/unnumbered-ospf-interfaces-in-quagga/
 **TL&DR**: Finally someone got it! Kudos for realizing how to use an ancient trick to make data center fabrics easier to deploy (and, BTW, the claims are exaggerated).
 <!--more-->
 {{<note update>}}Since I wrote this blog post, Quagga went extinct ([again](https://en.wikipedia.org/wiki/Quagga)), and was replaced by [Free Range Routing](https://en.wikipedia.org/wiki/FRRouting) (FRR) -- the control plane daemons used in recent Cumulus Linux distributions{{</note>}}
-### Why Am I Excited about Unnumbered Interfaces?
+### Why Am I Excited About Unnumbered Interfaces?
 
 Every data center fabrics vendor claims how easy it is to configure their fabrics. Plug in the cables and the devices almost self-configure the fabric (or you might have to [add a single configuration command](http://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus5000/sw/fabricpath/513_n1_1/N5K_FabricPath_Configuration_Guide/fp_n5k_interfaces.html) like **switchport mode fabric**). Messing up the wiring? No problem, It All Just Works™.
 

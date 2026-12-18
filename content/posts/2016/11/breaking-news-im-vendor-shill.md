@@ -10,7 +10,7 @@ Got this comment on my [Network Automation RFP Requirements](/2016/10/network-au
 
 Hooray, one more accolade to add to my list of accomplishments. And now for a few more details:
 <!--more-->
-### The quote from the blog post
+### The Quote from the Blog Post
 
 When I started putting together the blog post I reached out to people who have more operational experience with certain gear than I do. If you follow them or listen to my podcast it's not hard to guess why I contacted Jason, Nick and David.
 
@@ -33,7 +33,7 @@ Finally, I know I'm usually missing some recently-shipped goodie and always fix 
 
 Make your own conclusions.
 
-### Back to topic
+### Back to Topic
 
 While talking about vendor shills... you might have noticed that I stopped doing sponsored webinars, probably at least 2 years ago (too lazy to check). They were too much hassle (until you tried it, you have no idea how annoying it is to get registered as a \$vendor's supplier), and I always had a bit of integrity problem -- while I tried to stay as neutral as possible, it was hard to stay completely unbiased.
 

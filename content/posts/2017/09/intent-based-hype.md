@@ -46,7 +46,7 @@ You probably know that David [got so frustrated dealing with so many broken devi
 
 Is intent-based networking just the capability to apply new device configuration without worrying how to get from the old to the new one? That would make sense, but it's not flashy enough for vendor marketing.
 
-### It's All about the Policy
+### It's All About the Policy
 
 Next attempt in the *automation vs. orchestration* discussion I mentioned in the beginning of the blog post.
 
@@ -54,7 +54,7 @@ Next attempt in the *automation vs. orchestration* discussion I mentioned in the
 
 I still fail to see how that's different from configuring OSPF on all interfaces ;) After all, that's my routing policy. Likewise, isn't my ACL expression of my security policy?
 
-### Or Maybe It's All about Abstraction Layers
+### Or Maybe It's All About Abstraction Layers
 
 Before you start telling me how stupid I am not to appreciate all the wizardry done by whatever startup... I agree we're doing lots of things at the wrong level of abstraction, I've been preaching the need for automation and network-centric (as opposed to device-centric) data models, and I agree that an end-user shouldn't know about VLANs when all she needs is connectivity between two VMs.
 

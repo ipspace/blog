@@ -4,7 +4,7 @@ netlab_tag: podcast
 tags:
 - podcast
 - netlab
-title: netsim-tools (now netlab) on the Modem Podcast
+title: netsim-tools (Now netlab) on the Modem Podcast
 ---
 A few weeks ago, [Nick Buraglio](https://www.ipspace.net/Expert:Nick_Buraglio) and Chris Cummings invited me for an [hour-long chat about netlab on the Modem Podcast](https://www.modem.show/post/s02e01/)[^NL].
 

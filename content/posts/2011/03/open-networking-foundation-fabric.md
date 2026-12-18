@@ -46,7 +46,7 @@ However, there are plenty of open standards in the networking industry (includin
 
 The main problems we're facing today arise primarily from *non-scalable application architectures* and [*broken TCP/IP stack*](/2009/08/what-went-wrong-tcpip-lacks-session/). In a world with scale-out applications you don't need fancy combinations of routing, bridging and whatever-else; you just need fast L3 transport between endpoints. In an Internet with decent session layer or a multipath transport layer (be it SCTP, Multipath TCP or something else) you don't need load balancers, BGP sessions with end-customers to support multihoming, or LISP. All these kludges were invented to support OS/App people firmly believing in [fallacies of distributed computing](https://en.wikipedia.org/wiki/Fallacies_of_Distributed_Computing). How is SDN supposed to change that? I'm anxiously waiting to see an answer beyond marketing/positioning/negotiating bullshit bingo.
 
-### Prefer to Hear about Real-Life Technologies and Products?
+### Prefer to Hear About Real-Life Technologies and Products?
 
 If you want to learn more about [real-life SDN](https://www.ipspace.net/SDN) or [network automation](https://www.ipspace.net/Roadmap/Network_Automation_webinars), check out the [related ipSpace.net webinars](https://www.ipspace.net/Webinar_roadmaps).
 

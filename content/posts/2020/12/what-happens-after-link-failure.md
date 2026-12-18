@@ -7,7 +7,7 @@ tags:
 - networking fundamentals
 - IP routing
 - OSPF
-title: What Exactly Happens after a Link Failure?
+title: What Exactly Happens After a Link Failure?
 short_summary: |
   After discussing fast failover concepts, technologies, and implementations, let's look at a more traditional process: how does a routing protocol deal with a link failure?
 sidebar_diagram: /2020/12/igp-failover-topology.png

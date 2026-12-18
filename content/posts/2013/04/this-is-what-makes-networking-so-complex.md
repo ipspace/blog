@@ -23,7 +23,7 @@ Before writing a heated response telling me how I'll become extinct together wit
 
 It would be so easy to start ranting about [virtualization vendors who used VLANs](/2011/12/vmware-vswitch-baseline-of-simplicity/) because [they couldn't figure out](/2013/04/vlans-are-wrong-abstraction-for-virtual/) a more appropriate abstraction, [storage vendors who require long-distance layer-2 domains](/2013/03/does-dedicated-iscsi-infrastructure/) because they were too lazy to implement iSCSI checksums, application architects who pretend [VMware HA](/2011/08/high-availability-fallacies/) or [stretched clusters](/2011/06/stretched-clusters-almost-as-good-as/) solve their [high-availability requirements](/2011/02/what-exactly-makes-something-mission/), virtualization consultants who [propose stretched VMware HA clusters](/2013/01/long-distance-vmotion-stretched-ha/) not because the [business needs justify them](/2013/01/long-distance-vmotion-stretched-ha/) but to make their lives easier (and shift the problem into another team), or [networking vendors selling snake oil](/2011/09/trill-goes-to-wan-bridging-craze/). Instead of that, let's focus on systemic problems.
 
-#### Systemic problems
+#### Systemic Problems
 
 [**Socket API is broken**](/2009/08/what-went-wrong-socket-api/) to the point where it's impossible to add IPv6 support to the network without rewriting old applications. Let me reiterate that: you have to change your applications if you want to introduce a new network-layer protocol (IPv6) or transport-layer protocol (SCTP). How stupid is that?
 

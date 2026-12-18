@@ -10,7 +10,7 @@ tags:
 - data center
 - cloud
 - high availability
-title: The Myth of Scaling From On-Premises Data Center into a Public Cloud
+title: The Myth of Scaling from On-Premises Data Center into a Public Cloud
 url: /2020/02/the-myth-of-scaling-from-on-premises/
 ---
 Every now and then someone tries to justify the "wisdom" of [migrating VMs from on-premises data center into a public cloud](/2020/02/live-vmotion-into-vmware-on-aws-cloud/) (without renumbering them) with the idea of "scaling out into the public cloud" aka "cloud bursting". My usual response: this is another vendor marketing myth that [works only in PowerPoint](/2011/09/long-distance-irf-fabric-works-best-in/).

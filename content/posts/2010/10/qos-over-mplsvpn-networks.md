@@ -30,7 +30,7 @@ Finally, if at least one of the access links uses DSL, you have an [entirely dif
 
 And what can you do to influence the whole process? Not much -- you can remark your traffic on the CE-router to map your QoS schema into DSCP values that the service provider recognizes. You can also shape (and [queue within the shaping queue](/kb/tag/QoS/Traffic_Shaping/)) your traffic to ensure it's not randomly policed on SW-A or PE-A. Apart from that, you're solely at mercy of the service provider.
 
-## Lessons learned
+## Lessons Learned
 
 -   Don't expect the service provider to understand or honor your DSCP values;
 -   Start from the core network: figure out the QoS features your service provider supports (often: none);

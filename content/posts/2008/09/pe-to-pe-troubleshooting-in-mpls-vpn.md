@@ -32,7 +32,7 @@ Perform these steps to verify PE-to-PE connectivity for the new VRF:
 2.  Perform **traceroute** within the VRF with the **traceroute vrf _name destination_ source _source_** command. The **traceroute vrf** command will either display hop-by-hop path through the network or fail at the first hop regardless of the actual location of the problem.
 3.  If the **traceroute** command fails, use the BGP table in the new VRF to find the next-hop addresses of the remote PE-routers. Perform [MPLS traceroute](/2007/06/mpls-ping-and-traceroute/) toward the next-hop addresses to identify the actual location of the broken end-to-end LSP.
 
-### Sample troubleshooting session
+### Sample Troubleshooting Session
 
 Sample MPLS VPN troubleshooting illustrated in this section is performed between the routers PE-A and PE-C in the following network.
 

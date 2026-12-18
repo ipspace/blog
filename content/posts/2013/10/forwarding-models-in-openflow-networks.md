@@ -49,7 +49,7 @@ Unfortunately I haven't seen a data center switch that would implement OpenFlow 
 
 If an OpenFlow controller using hop-by-hop forwarding paradigm implements proactive flow installation (install N-tuples based on configuration and topology), it just might work in small deployments. If it uses [reactive flow installation](https://networkstatic.net/openflow-proactive-vs-reactive-flows/) ([punts new flows to the controller](/2013/03/controller-based-packet-forwarding-in/), and installs [microflow entries on every hop for each new flow](/2012/08/openstackquantum-sdn-based-virtual/)), it deserves a nomination for Darwin Award.
 
-### Why does it matter?
+### Why Does It Matter?
 
 Would you buy a core router that only supports RIPv1? Would you use a solution that uses static routes, PBR, and NAT instead of routing protocols? Would you use NetFlow-based forwarding with flows being instantiated by a central router (remember Multi-Layer Switching on Cat5000)? Probably not -- we've learned the hard way which protocols and architectures work and which ones don't.
 

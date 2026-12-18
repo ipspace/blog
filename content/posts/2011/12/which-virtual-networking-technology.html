@@ -5,7 +5,7 @@ tags:
 - data center
 - overlay networks
 - virtualization
-title: Which virtual networking technology should I use?
+title: Which Virtual Networking Technology Should I Use?
 url: /2011/12/which-virtual-networking-technology/
 ---
 
@@ -18,6 +18,6 @@ url: /2011/12/which-virtual-networking-technology/
 <p><strong>Compute pools distributed </strong><strong>across a data center</strong> for redundancy/maintenance reasons are a perfect use case for <a href="/2011/08/finally-mac-over-ip-based-vcloud/">VXLAN</a>. Instead of implementing large-scale bridged domains with FabricPath, TRILL or 802.1aq, you could build virtual segments across L3 infrastructure. </p>
 <p><strong>GRE</strong><strong>-based solution</strong><strong>s with OpenFlow control plane </strong>are a good fit for large-scale operations (public IaaS clouds). They might eventually trickle down to enterprise data centers, but might not be worth the added complexity if you only have a few hundred physical servers.</p>
 <p class="warn">Everything I write about Open vSwitch (which uses GRE tunnels) and Nicira’s semi-stealth solutions (which add the control plane to OVS) is pure speculation. You want to know more – go talk to them.</p>
-<h4>Anything else?</h4><p>All the other solutions I mentioned are not production-ready. The only shipping <a href="/2011/05/edge-virtual-bridging-evb-8021qbg-eases/">EVB</a> implementation seems to be in programmed in PowerPoint, and the Q-in-Q/PBB/VPLS solutions, while interesting, require significant amount of integration/orchestration development efforts.</p>
-<h4>More information</h4><p>If you’re new to virtualized networking, consider my <a href="http://www.ipspace.net/Introduction_to_Virtualized_Networking">Introduction to Virtualized Networking</a> webinar. Check out the <a href="http://www.ipspace.net/VMware_Networking_Deep_Dive">VMware Networking Deep Dive webinar</a> for in-depth information on networking in VMware’s ecosystem.</p>
+<h4>Anything Else?</h4><p>All the other solutions I mentioned are not production-ready. The only shipping <a href="/2011/05/edge-virtual-bridging-evb-8021qbg-eases/">EVB</a> implementation seems to be in programmed in PowerPoint, and the Q-in-Q/PBB/VPLS solutions, while interesting, require significant amount of integration/orchestration development efforts.</p>
+<h4>More Information</h4><p>If you’re new to virtualized networking, consider my <a href="http://www.ipspace.net/Introduction_to_Virtualized_Networking">Introduction to Virtualized Networking</a> webinar. Check out the <a href="http://www.ipspace.net/VMware_Networking_Deep_Dive">VMware Networking Deep Dive webinar</a> for in-depth information on networking in VMware’s ecosystem.</p>
 <p>You’ll get more details on scalability issues, VXLAN, NVGRE and OpenFlow-based virtual networking solutions in my <a href="http://www.ipspace.net/Cloud_Computing_Networking:_Under_the_Hood">Cloud Computing Networking – Under the Hood</a> webinar.</p>

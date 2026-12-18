@@ -28,7 +28,7 @@ You might easily reverse-engineer the behavior of your current IOS release, but 
 
 Each routing protocol used on your router must have a different set of AD values if you want to have deterministic behavior (assuming they try to insert the same information into the routing table -- you don't have to worry if there's no overlap between the routing protocols). Fortunately, Cisco IOS supports different AD values for different OSPF route types since IOS release 11.1(14). You can set values for intra-area, inter-area and external routes with **distance ospf** router configuration command (for historical reasons, the Cisco IOS uses 110 as the default value for all OSPF route types).
 
-### How To Use It?
+### How to Use It?
 
 If you want to prefer intra-area OSPF routes from any OSPF routing process over inter-area or external OSPF routes from any other routing process, use something like **distance ospf intra-area 110 inter-area 112 external 114** (ensuring that OSPF routes remain more preferred than IS-IS, RIP or external EIGRP routes) -- but keep in mind that it's somewhat unpredictable what happens if two OSPF routing protocols have the same intra-area route; Cisco IOS most probably won't use OSPF cost as the tie-breaker.
 

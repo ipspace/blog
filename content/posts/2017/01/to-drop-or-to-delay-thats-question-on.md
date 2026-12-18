@@ -5,7 +5,7 @@ tags:
 - podcast
 - QoS
 - Software Gone Wild
-title: To Drop or To Delay, That’s the Question on Software Gone Wild
+title: To Drop or to Delay, That’s the Question on Software Gone Wild
 url: /2017/01/to-drop-or-to-delay-thats-question-on/
 ---
 A while ago I decided it\'s time to figure out [whether it\'s better to drop or to delay TCP packets](/2016/09/policing-or-shaping-it-depends/), and quickly figured out you get 12 opinions (usually with no real arguments supporting them) if you ask 10 people. Fortunately, I know someone who deals with TCP performance for living, and [Juho Snellman](https://www.snellman.net/blog/) was kind enough to agree to record another podcast.
@@ -20,7 +20,7 @@ The answer is surprising: while you might get better results responding to incre
 
 For more details, listen to [Episode 70](http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_70-To_Drop_or_Not_to_Drop.mp3) of [Software Gone Wild](https://www.ipspace.net/Podcast/Software_Gone_Wild).
 
-### More information
+### More Information
 
 -   [TIMELY article by Google researchers](https://research.google.com/pubs/pub43840.html)
 -   [ACM queue article on BBR](http://queue.acm.org/detail.cfm?id=3022184)

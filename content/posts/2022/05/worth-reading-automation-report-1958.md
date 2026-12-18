@@ -1,5 +1,5 @@
 ---
-title: "Worth Reading: Automation Report From 1958"
+title: "Worth Reading: Automation Report from 1958"
 date: 2022-05-28 07:02:00
 tags: [ automation ]
 ---

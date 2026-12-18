@@ -4,7 +4,7 @@ dmvpn_tag: routing
 tags:
 - DMVPN
 - BGP
-title: Using BGP in Phase 1 DMVPN network
+title: Using BGP in Phase 1 DMVPN Network
 url: /2011/01/using-bgp-in-phase-1-dmvpn-network/
 series: bgp-vpn
 bgp-vpn_tag: dmvpn

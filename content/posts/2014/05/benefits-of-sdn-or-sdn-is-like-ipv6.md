@@ -11,7 +11,7 @@ series_weight: 170
 tags:
 - IPv6
 - SDN
-title: 'Benefits of SDN (or: SDN is like IPv6)'
+title: 'Benefits of SDN (Or: SDN Is like IPv6)'
 url: /2014/05/benefits-of-sdn-or-sdn-is-like-ipv6/
 ---
 A while ago [Paul Stewart wrote a fantastic blog post](https://web.archive.org/web/20140704214845/http://www.packetu.com/2014/05/02/one-cares-sdn/) listing the potential business benefits of SDN (as promoted by SDN evangelists and SDN-washing vendors).

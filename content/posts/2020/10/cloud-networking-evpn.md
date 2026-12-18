@@ -45,7 +45,7 @@ EVPN is neither of those. Without information filtering in place, BGP is an even
 
 **Long story short**: EVPN is an interesting bit of technology, but probably the wrong tool to implement control plane of an infrastructure cloud that has to provide tenant virtual networks. It does get used as the gateway technology between such a cloud and physical devices though. Juniper Contrail was the first one (I'm aware of) that used it that way, and even VMware gave up their attempts to push everyone else to adopt the  odd baby they got with the Nicira acquisition (OVSDB) and switched to EVPN in NSX-T 3.0.
 
-### More information
+### More Information
 
 Want to know how networking in public clouds works? 
 

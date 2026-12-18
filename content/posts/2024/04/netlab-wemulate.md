@@ -1,5 +1,5 @@
 ---
-title: "Using wemulate with netlab"
+title: "Using Wemulate with netlab"
 date: 2024-04-02 07:49:00+0200
 tags: [ netlab ]
 netlab_tag: use

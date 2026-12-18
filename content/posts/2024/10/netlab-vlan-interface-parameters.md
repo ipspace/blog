@@ -1,5 +1,5 @@
 ---
-title: "netlab: How do I Specify VLAN Interface Parameters"
+title: "netlab: How Do I Specify VLAN Interface Parameters"
 series_title: "Specifying VLAN Interface Parameters"
 date: 2024-10-28 07:53:00+0200
 tags: [ netlab ]

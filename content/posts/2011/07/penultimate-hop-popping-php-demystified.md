@@ -3,7 +3,7 @@ date: 2011-07-27T06:32:00.000+02:00
 tags:
 - MPLS
 - workshop
-title: Penultimate Hop Popping (PHP) demystified
+title: Penultimate Hop Popping (PHP) Demystified
 url: /2011/07/penultimate-hop-popping-php-demystified/
 lastmod: 2020-11-18 06:28:00
 ---
@@ -131,7 +131,7 @@ Last step: the connected interfaces. Obviously, there’s no next hop associated
 
 A directly connected subnet could also be considered a summary route for a bunch of host routes. In fact, that’s exactly how L3 switching for directly connected subnets is implemented in many hardware-based L3 switches.
 
-#### More information
+#### More Information
 
 You’ll find in-depth description of MPLS/VPN technology and enterprise network deployment hints in [Enterprise MPLS/VPN Deployment](https://www.ipspace.net/EntMPLS) webinar.
 

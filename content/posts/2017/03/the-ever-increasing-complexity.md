@@ -27,7 +27,7 @@ It's also easier to start from scratch and implement a clean bare-bones solution
 
 Is it fair to make fun of the complexity-ridden legacy vendors? Well, it definitely makes for fun reading, but maybe we should just respect old age while at the same time telling the dinosaurs it's time to change by voting with our wallet.
 
-### Can You Get away from the Complexity?
+### Can You Get Away from the Complexity?
 
 You do know you don't have to use all the complexity the vendors are throwing at you, right? It's possible to design simple and robust large-scale networks if you understand how technology works, and select the best tools for each job at hand.
 

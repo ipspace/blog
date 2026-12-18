@@ -27,7 +27,7 @@ To make matters even more confusing, vendors use different names for their MLAG 
 
 To further confuse the innocent, some vendors call centralized control plane *stacking*, while getting the same results with the distributed control plane is called *MLAG*. Go figure.
 
-#### Want to know more?
+#### Want to Know More?
 
 MLAG is covered in numerous webinars:
 
@@ -36,7 +36,7 @@ MLAG is covered in numerous webinars:
 -   Standard way of implementing MLAG with EVPN is described in [EVPN Technical Deep Dive](http://www.ipspace.net/EVPN_Technical_Deep_Dive) webinar.
 -   I think I have the "SDN = stackable switches" pun in the [SDN 101](http://www.ipspace.net/Introduction_to_Software_Defined_Networking_(SDN)) webinar.
 
-#### Need more than just technology discussion?
+#### Need More Than Just Technology Discussion?
 
 -   Want to get fluent with data center fabrics? Check out the [Designing and Building Data Center Fabrics](http://www.ipspace.net/Designing_and_Building_Data_Center_Fabrics) online course.
 -   Want to master all aspects of data center infrastructure while still remaining focused on networking infrastructure? It's time for [Building Next-Generation Data Center](http://www.ipspace.net/Building_Next-Generation_Data_Center) online course.

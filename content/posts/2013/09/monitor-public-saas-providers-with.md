@@ -9,7 +9,7 @@ url: /2013/09/monitor-public-saas-providers-with/
 ---
 If you've ever tried to troubleshoot web application performance issues, you've probably seen it all -- browser waterfall diagrams, visual traceroute tools, network topologies produced by network management systems ... but I haven't seen them packaged in a comprehensive, easy-to-use and visually compelling package before. Welcome to [ThousandEyes](http://www.thousandeyes.com).
 <!--more-->
-### What is it?
+### What Is It?
 
 **Short summary**: cloud-based application performance monitoring system. Nothing new.
 
@@ -30,7 +30,7 @@ Sounds boring, right? We've been doing all this one way or another. You have to 
 -   [Use cases: SaaS provides and financial institutions](https://www.youtube.com/watch?v=MK8CvrGp7ts&list=PLObjX_zORJMCT_E1iKhvw1FzSr2hQnaY-&index=10) (cool use cases!)
 -   [Enterprise use cases](https://www.youtube.com/watch?v=y_XsRuGRCIs&list=PLObjX_zORJMCT_E1iKhvw1FzSr2hQnaY-&index=11)
 
-### And now for the crazy ideas
+### And Now for the Crazy Ideas
 
 We've been mentioning several obvious ideas (monitor internal web servers) and a few crazy ones when talking with ThousandEyes during NFD6 (so go watch the videos). Most of them would require additional functionality, so if you find them interesting (and you're big enough), go talk with ThousandEyes and push them in this direction.
 
@@ -39,7 +39,7 @@ We've been mentioning several obvious ideas (monitor internal web servers) and a
 -   It would be really cool if they could (somehow) import data from your xVPN-over-Internet configurations to get the transport endpoints and then map those into their BGP-based visualization to give you true hop-by-hop path analysis.
 -   Implement an automatic baselining system. You can configure absolute HTTP connection and page load timeouts, but it would be great to be able to get reasonable thresholds (per agent location) automatically.
 
-### Would I use them?
+### Would I Use Them?
 
 Absolutely. If you're a business heavily relying on SaaS products (Salesforce, Dropbox, Google Docs, Gmail ...) something like ThousandEyes is a must-have. Even if you can't do a thing when an ISP two hops down the road scrambles their BGP configs, you'll have at least an insurance policy when unhappy users start shouting at you ... and a plausible reason why it might be a good idea to switch ISPs and pay someone else a bit more for a more reliable service.
 

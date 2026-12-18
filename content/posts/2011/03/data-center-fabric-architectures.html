@@ -4,13 +4,13 @@ tags:
 - link aggregation
 - switching
 - data center
-title: The Data Center Fabric architectures
+title: The Data Center Fabric Architectures
 url: /2011/03/data-center-fabric-architectures/
 needs_fix: true
 ---
 
 <p>Have you noticed how quickly <em>fabric </em>got as meaningless as <em>switching </em>and <em>cloud</em>? Everyone is selling you <em>data center fabric </em>and no two vendors have something remotely similar in mind. You know it’s always more fun to look beyond white papers and marketectures and figure out what’s really going on behind the scenes (warning: you might be <a href="http://en.wikipedia.org/wiki/The_Wizard_of_Oz_(1939_film)">as disappointed as Dorothy was</a>). I was able to identify three major architectures (at least two of them claiming to be omnipotent fabrics).</p>
-<h4>Business as usual</h4><p>Each networking device (let’s confuse everyone and call them <a href="/2011/02/how-did-we-ever-get-into-this-switching/"><em>switches</em></a>)<em> </em>works independently and remains a separate management and configuration entity. This approach has been used for decades in building the global Internet and thus has proven scalability. It also has well-known drawbacks (large number of managed devices) and usually requires thorough design to scale well.</p>
+<h4>Business as Usual</h4><p>Each networking device (let’s confuse everyone and call them <a href="/2011/02/how-did-we-ever-get-into-this-switching/"><em>switches</em></a>)<em> </em>works independently and remains a separate management and configuration entity. This approach has been used for decades in building the global Internet and thus has proven scalability. It also has well-known drawbacks (large number of managed devices) and usually requires thorough design to scale well.</p>
 <!--more--><p>As the long-distance bridging fever spreads across data centers, <em>business-as-usual </em>approach has to replace STP with a more scalable protocol. TRILL and SPB (802.1aq) are the standard candidates; Cisco’s FabricPath is a proprietary alternative.</p>
 <p>As long as access-layer switches are not TRILL/SPB-enabled, we need multi-chassis link aggregation (<a href="/series/mlag">MLAG</a>) to optimize bandwidth utilization. Those of you that worked with multichassis multilink PPP (MMP) in the past would probably agree with me that MLAG is also <em>business as usual</em>.</p>
 <p><strong>Example</strong>: Cisco’s Nexus 7000 with FabricPath and VPC, Brocade’s VCS</p>
@@ -22,5 +22,5 @@ needs_fix: true
 <p>At the moment, all Borg-like implementations are proprietary. </p>
 <h4>The Big Brother</h4><p>Also known as <em>controller-based fabric</em>, this architecture uses dumb(er) switches that perform packet forwarding based on instructions downloaded from the central controller(s). The instructions might be control-plane driven (L3 routing tables downloaded into the switches) or data-plane driven (5-tuples downloaded into the switches to enable per-flow forwarding).</p>
 <p>The controller-based approach is ideal for protocol- and architecture prototyping (which is the primary use case for <a href="http://www.openflow.org/">OpenFlow</a>) and architectures with hub-and-spoke traffic flow (wireless controllers), but has yet to be seen to scale in large any-to-any networks.</p>
-<h4>Anything else?</h4><p>Is there an architecture that you cannot easily categorize as one of the above? Is there a standard in development for <em>Borg</em> architecture? Have you seen a scalable <em>Big Brother </em>architecture? Please write a comment!</p>
+<h4>Anything Else?</h4><p>Is there an architecture that you cannot easily categorize as one of the above? Is there a standard in development for <em>Borg</em> architecture? Have you seen a scalable <em>Big Brother </em>architecture? Please write a comment!</p>
 

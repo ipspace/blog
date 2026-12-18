@@ -1,5 +1,5 @@
 ---
-title: "MUST READ: Machine Learning is a Marvelously Executed Scam"
+title: "MUST READ: Machine Learning Is a Marvelously Executed Scam"
 date: 2021-04-17 07:06:00
 tags: [ worth reading ]
 ---

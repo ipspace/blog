@@ -1,5 +1,5 @@
 ---
-title: "Cumulus Linux (As We Know It) Is Gone"
+title: "Cumulus Linux (as We Know It) Is Gone"
 date: 2025-06-02 08:36:00+0200
 lastmod: 2026-03-29 18:20:00+0200
 tags: [ data center ]

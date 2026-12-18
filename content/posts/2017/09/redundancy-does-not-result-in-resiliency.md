@@ -34,7 +34,7 @@ Finally, do keep in mind that what I was talking about so far are ideal circumst
 
 Need more details? You might find some useful ideas in my [Designing Active-Active and Disaster Recovery Data Centers](http://www.ipspace.net/Designing_Active-Active_and_Disaster_Recovery_Data_Centers) webinar... or you might go read a vendor whitepaper. [The choice](https://en.wikipedia.org/wiki/Red_pill_and_blue_pill) is yours.
 
-### Revision history
+### Revision History
 
 2021-11-02
 : Added links to a list of AWS outages and AWS Fault Injection Simulator.

@@ -32,7 +32,7 @@ An even better solution would be a central BGP route server where you could do s
 
 This twist on the original idea makes the virtual application stack totally portable between compatible infrastructures. It doesn't matter what VLAN the target data center is using, it doesn't matter what IP subnet is configured on that VLAN, when you move the application stack the client-facing router gets an outside address, establishes a BGP session with someone, and starts advertising the public-facing address range of the application.
 
-### More information
+### More Information
 
 I described the basics of overlay networks in [Cloud Computing Networking](http://www.ipspace.net/Cloud_Computing_Networking) and [Overlay Virtual Networking](https://www.ipspace.net/Overlay_Virtual_Networking)_ webinars.
 

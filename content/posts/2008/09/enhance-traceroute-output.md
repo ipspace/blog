@@ -40,7 +40,7 @@ Tracing the route to PE-C (10.0.1.5)
   5 Serial1-0.PE-C (10.0.7.17) 16 msec *  64 msec
 ```
 
-### Perl script
+### Perl Script
 
 ```
 #!/usr/bin/perl

@@ -1,5 +1,5 @@
 ---
-title: "Worth Reading: The Making of an RFC in today’s IETF"
+title: "Worth Reading: The Making of an RFC in Today’s IETF"
 date: 2020-09-12 08:15:00
 tags: [ worth reading ]
 ---

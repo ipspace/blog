@@ -1,5 +1,5 @@
 ---
-title: "Grasp the Fundamentals before Spreading Opinions"
+title: "Grasp the Fundamentals Before Spreading Opinions"
 date: 2020-10-27 06:18:00
 tags: [ networking fundamentals, IP routing, LISP ]
 networking-fundamentals_tag: important

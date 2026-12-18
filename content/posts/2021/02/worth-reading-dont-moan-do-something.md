@@ -1,5 +1,5 @@
 ---
-title: "Worth Reading: How To Put Faith in $someTechnique"
+title: "Worth Reading: How to Put Faith in $someTechnique"
 date: 2021-02-20 10:38:00
 tags: [ worth reading ]
 ---

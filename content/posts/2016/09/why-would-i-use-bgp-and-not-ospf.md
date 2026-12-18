@@ -11,7 +11,7 @@ tags:
 - data center
 - fabric
 - BGP
-title: Why Would I Use BGP and not OSPF between Servers and the Network?
+title: Why Would I Use BGP and Not OSPF Between Servers and the Network?
 url: /2016/09/why-would-i-use-bgp-and-not-ospf/
 ---
 While we were preparing for the Cumulus Networks' [Routing on Hosts](https://vimeo.com/171631723) webinar [Dinesh Dutt](https://www.linkedin.com/in/ddutt) sent me a message along these lines:

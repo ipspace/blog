@@ -25,7 +25,7 @@ In larger environments with lots of intra-site traffic you might decide to do th
 
 Last question: how do you deploy per-user ACLs on the network edge? RADIUS is one of the popular options (assuming your device supports RADIUS and downloadable per-user ACLs), or you could use [OpenFlow the way HP uses it in their campus solutions](/2015/05/openflow-in-hp-campus-solutions-on/).
 
-## Want to know more?
+## Want to Know More?
 
 -   Watch my [Troopers 15 IPv6 Microsegmentation](/2015/04/video-ipv6-microsegmentation/) presentation;
 -   Want even more details? You'll find them in the [IPv6 Microsegmentation](http://www.ipspace.net/IPv6_Microsegmentation) webinar.

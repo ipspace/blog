@@ -6,7 +6,7 @@ series_weight: 1000
 tags:
 - MPLS VPN
 - netlab
-title: Creating MPLS/VPN Labs With netlab
+title: Creating MPLS/VPN Labs with netlab
 ---
 Two week ago I described how to create a simple VRF Lite lab with *netlab* [VRF configuration module](https://netlab.tools/module/vrf/). Adding MPLS/VPN to the mix and creating a full-blown MPLS/VPN lab is a piece of cake. In this blog post we'll build a simple topology with two VRFs (*red* and *blue*) and two PE-routers:
 

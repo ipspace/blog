@@ -22,13 +22,13 @@ Thirdly, the researchers found that [there is no authentication between the Silv
 
 According to the researchers, the vulnerabilities are severe: "In our view, these vulnerabilities completely compromise the current EdgeConnect software. The vulnerabilities show that the cryptographic layer of the product is broken; the quality of the security mechanisms is very low," says [Denis Kolegov](https://www.linkedin.com/in/dnkolegov/), Ph.D., for 14 years associate professor of computer security at Tomsk University.
 
-## All you need is a hacker with script kiddy skills
+## All You Need Is a Hacker with Script Kiddy Skills
 
 And how hard was it to find the vulnerabilities? Denis Kolegov explains: "To be honest, some of the vulnerabilities we found are 'low hanging fruits' and it is very easy to find and exploit them. You don't need to hire people with skills like Google's Project Zero team. All you need is a hacker with script kiddy skills. Other vulnerabilities require cryptographic expertise. We spent about two weeks trying to find the vulnerability in the proprietary IPsec because we had to reverse-engineer some parts of the code and reconstruct the logic, but then found two more vulnerabilities within 2 or 3 hours".
 
 Kolegov adds, "In my opinion, these vulnerabilities could completely compromise the security of any Silver Peak customer. Furthermore, the third vulnerability has shown that an attacker can compromise the Silver Peak network and its Silver Peak portal and then attack customers or provide a fake portal on the Internet (as we did), change the EdgeConnect configuration, and then route all customer network traffic through the attacker's network". This means "that Silver Peak does not understand or does want to understand how to develop secure software in 2020," writes the security researcher.
 
-## There shouldn't be any vulnerabilities of this severity
+## There Shouldn't Be Any Vulnerabilities of This Severity
 
 [Martin Leuthold](https://www.linkedin.com/in/martinleuthold/), head of the "Security & Network" business unit at [Switch](https://www.switch.ch/about/foundation/), does not know the case in detail, but expresses his personal view: "If a manufacturer in software development really does work systematically 'secure' in the sense of DevSecOps, then there should not be any such serious vulnerabilities."
 
@@ -42,7 +42,7 @@ Only after several days did Silver Peak react. According to Kolegov, those respo
 
 This would indicate a general communication problem Silver Peak has with security researchers. "This is not true," Kristian Thyregod, VP & GM, EMEA of the manufacturer, defends himself on request of inside-it.ch. "Silver Peak appreciates the ongoing efforts of the SD-WAN New Hop team to alert us to potential security vulnerabilities, and we have an established process for reviewing, fixing, and communicating such discoveries."
 
-## Questionable vulnerabilities resolved
+## Questionable Vulnerabilities Resolved
 
 In the context of _Responsible Disclosure_, security researchers disclose a weakness or problem after a certain period of time, giving the manufacturer sufficient time to fix the problem or provide a patch. For example, Google Project Zero respects a 90-day disclosure period, which begins after the vendor is notified of the vulnerability. "Specifically for this investigation, Silver Peak has fixed the vulnerabilities in question in its latest software version," Silver Peak said on request without explaining when this was done.
 
@@ -50,7 +50,7 @@ The process for security vulnerabilities includes a vendor requesting a CVE numb
 
 When did Silver Peak respond by requesting CVE numbers? Apparently, not until three months after the warning from Tomsk, as evidenced by an email we received. Now, as of April 23rd, the vendor is a CVE Numbering Authority and can assign CVE numbers itself. "So there is no excuse for not having published a number for the first Security Advisory," a Swiss security expert tells us. He doesn't want to be named but has taken a detailed look at the three current Silver Peak vulnerabilities.
 
-## When were customers informed?
+## When Were Customers Informed?
 
 Has the company informed all its customers about these deficiencies? Including all affected Swiss clients? At what exact time? Silver Peak replies that it "communicated directly with EdgeConnect customers, including service provider partners serving customers over managed SD-WAN services."
 
@@ -72,7 +72,7 @@ He cannot evaluate Silver Peak's general approach to security, he says, because 
 
 Security experts agree that many manufacturers have made significant progress in recent years: Leuthold cites Microsoft as one example, and Kolegov says Citrix is open to the community.
 
-## Is the FIPS cryptography certification worthless?
+## Is the FIPS Cryptography Certification Worthless?
 
 Leuthold adds that "the longer the more" one can expect ICT manufacturers to proactively establish a bug bounty program. The SD-Wan-New Hope researchers did not even aim for a bug bounty, since Silver Peak, to their knowledge, does not have one.
 

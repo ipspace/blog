@@ -1,5 +1,5 @@
 ---
-title: "blog.ipspace.net Is On Cloudflare Pages"
+title: "blog.ipspace.net Is on Cloudflare Pages"
 date: 2024-07-07 14:51:00+0200
 tags: [  ]
 ---

@@ -29,7 +29,7 @@ Coming back to BGP example:
 
 In case you're wondering what's wrong with the BGP world, [Russ White](https://www.ipspace.net/Author:Russ_White) nicely explained it in [*BGP Security: A Gentle Reminder that Networking Is Business*](https://rule11.tech/bgp-security-a-gentle-reminder-that-networking-is-business/). Have fun!
 
-### Revision history
+### Revision History
 
 2021-01-15
 : Updated the RPKI status - it's now used by large ISPs and content providers.

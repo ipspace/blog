@@ -115,7 +115,7 @@ RPKI validation codes: V valid, I invalid, N Not found
  *>  192.168.0.3/32   0.0.0.0                  0         32768 i
  ```
 
-## Troubleshooting AS-path Prepending
+## Troubleshooting AS-Path Prepending
 
 Outbound AS-path prepending can be reliably observed only in the BGP table of the EBGP peers. The **show ip bgp neighbor _address_ advertised-routes** command does not display the results of the outbound route-map; it displays the routes in the local BGP table that are advertised to the specified neighbor.
 
@@ -136,11 +136,11 @@ RPKI validation codes: V valid, I invalid, N Not found
 
 The **debug ip bgp updates** command is also useless, as it displays the contents of the local BGP table, not the output of the outbound **route-map**.
 
-## AS-path Prepending and AS-path Filters
+## AS-Path Prepending and AS-Path Filters
 
 The prepended portion of the AS-path is not used in inbound or outbound AS-path filters; either in the **match as-path** conditions or in the per-neighbor filter lists. The AS-path filters always match the actual AS-path received from the BGP neighbor (when applied in the inbound direction) or the AS-path of the entry in the BGP table (when applied in the outbound direction).
 
-### Outbound Prepending and AS-path Tests within the Route Map
+### Outbound Prepending and AS-Path Tests Within the Route Map
 
 The AS-path prepending does not influence the AS-path filters used within the **route-map** in the **match as-path** command. These filters are always matched against the original BGP entry in the BGP table. AS numbers specified with the **set as-path prepend** commands are accumulated and prepended to the AS-path attribute after the route map processing is completed.
 
