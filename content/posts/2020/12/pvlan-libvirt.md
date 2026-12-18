@@ -122,6 +122,6 @@ done
 
 * I covered fact gathering on network devices in the *[Getting Operational Data](https://my.ipspace.net/bin/list?id=Ansible#NET_DATA)* part of *[Ansible for Networking Engineers](https://www.ipspace.net/Ansible_for_Networking_Engineers)* webinar.
 * Dinesh Dutt covered network simulation with Vagrant in [*Network Simulation Tools*](https://my.ipspace.net/bin/list?id=NetTools#SIMULATE) part of [*Network Automation Tools*](https://www.ipspace.net/Network_Automation_Tools) webinar.
-* [Brad Searle](https://www.linkedin.com/in/bradleysearle/) published a large collections of useful [Vagrant-with-libvirt tricks](https://codingpackets.com/blog/tag/libvirt/).
+* [Brad Searle](https://www.linkedin.com/in/bradleysearle/) published a large collections of useful [Vagrant-with-libvirt tricks](https://web.archive.org/web/20210120125256/https://codingpackets.com/blog/tag/libvirt/) (archived).
 
 Finally, there's no better way to master network automation than enrolling in [Building Network Automation Solutions online course](https://www.ipspace.net/Building_Network_Automation_Solutions).

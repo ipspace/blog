@@ -5,7 +5,7 @@ date: "2014-09-09T07:40:00.000+02:00"
 tags: [ vMotion ]
 ---
 
-<p>VMware <a href="http://wahlnetwork.com/2014/08/26/vmotion-enhancements-vsphere-6-announced/">announced several vMotion enhancements in vSphere 6</a>, ranging from “finally” to “interesting”.</p>
+<p>VMware <a href="https://web.archive.org/web/20140831013605/http://wahlnetwork.com/2014/08/26/vmotion-enhancements-vsphere-6-announced/">announced several vMotion enhancements in vSphere 6</a> (archived), ranging from “finally” to “interesting”.</p>
 <p><strong>vMotion across virtual switches</strong>. Finally. The tricks you had to use previous were absolutely bizarre.<!--more--></p>
 <p><strong>vMotion across routed networks</strong>. Finally someone learned how to spell <em>routing</em>. What really bothers me about this one is that vMotion across routed networks worked forever (probably relying on proxy ARP), it just wasn't supported. I was always wondering what the real reason for the lack of support was – maybe they had to implement VRF-like functionality to ensure vMotion traffic uses a different routing table than iSCSI or NFS traffic.</p>
 <p><strong>vMotion across vCenter servers</strong>. This one is a clear illustration of how stupid the <a href="/2013/01/long-distance-vmotion-stretched-ha/">long-distance vMotion ideas were</a>. If you wanted to do vMotion across multiple data centers, they had to use a single vCenter, making them a single management-plane failure domain (not to mention the minor challenge of losing control of all but one data center if the <a href="/2012/10/if-something-can-fail-it-will/">DCI link fails</a>).</p>

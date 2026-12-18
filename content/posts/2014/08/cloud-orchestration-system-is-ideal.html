@@ -9,7 +9,7 @@ title: Cloud Orchestration System Is an Ideal Controller Use Case
 url: /2014/08/cloud-orchestration-system-is-ideal/
 ---
 
-<p>A while ago I explained why <a href="/2014/06/is-openflow-best-tool-for-overlay/">OpenFlow might be a wrong tool for some jobs</a>, and why <a href="/2014/05/does-centralized-control-plane-make/">centralized control plane might not make sense</a>, and <a href="http://cyberpunkture.net/2014/06/on-centralized-sdn-and-openflow/">quickly got misquoted as saying “controllers don’t scale”</a>. Nothing could be further from the truth, properly architected controller-based architectures can reach enormous scale – Amazon VPC is the best possible example.<!--more--></p>
+<p>A while ago I explained why <a href="/2014/06/is-openflow-best-tool-for-overlay/">OpenFlow might be a wrong tool for some jobs</a>, and why <a href="/2014/05/does-centralized-control-plane-make/">centralized control plane might not make sense</a>, and <a href="https://web.archive.org/web/20140816075216/http://cyberpunkture.net/2014/06/on-centralized-sdn-and-openflow/">quickly got misquoted as saying “controllers don’t scale”</a> (archived). Nothing could be further from the truth, properly architected controller-based architectures can reach enormous scale – Amazon VPC is the best possible example.<!--more--></p>
 <p class="note">Totally unrelated note to bloggers: please don’t use marketing whitepapers disguised as technical documents as counterarguments in technology-focused discussions. </p>
 <h4>Cloud Orchestration System as Overlay Virtual Networking Controller</h4><p>The orchestration system in an IP-aware IaaS cloud architecture has <a href="/2013/11/layer-2-and-layer-3-switching-in-vmware/">all the information we need to set up forwarding entries</a> in an overlay virtual networking implementation:</p>
 <ul class="ListParagraph"><li>Hypervisor-to-VTEP (transport IP address) mapping</li>
@@ -25,7 +25,7 @@ url: /2014/08/cloud-orchestration-system-is-ideal/
 <h4>A Few Data Points</h4><p>What I wrote above should be common sense to anyone who spent time researching or implementing large-scale networking architectures. Do we see the same trend in real-life implementations? Here are some data points from well-known commercial products.</p>
 <p>Products that stay out of the control- and data plane:</p>
 <ul class="ListParagraph"><li>A <a href="http://networkheresy.com/2013/05/30/scale-sdn-and-network-virtualization/">cluster of three NSX controllers can manage up to 3000 hosts</a>, a cluster of five controllers up to 5000 hosts (supported numbers given in NSX release notes are lower, but you get the idea);</li>
-<li>A single System Center Virtual Machine Manager (using Hyper-V Powershell API) <a href="http://social.technet.microsoft.com/Forums/systemcenter/en-US/a02b3ab0-64d1-4cad-805d-943023c53a9c/scvmm-scale-numbers?forum=virtualmachingmgrhyperv">can manage up to 400 hosts</a> (this is not a hard number);</li>
+<li>A single System Center Virtual Machine Manager (using Hyper-V Powershell API) <a href="https://web.archive.org/web/20140826142648/http://social.technet.microsoft.com/Forums/systemcenter/en-US/a02b3ab0-64d1-4cad-805d-943023c53a9c/scvmm-scale-numbers?forum=virtualmachingmgrhyperv">can manage up to 400 hosts</a> (archived) (this is not a hard number);</li>
 <li>VMware virtual distributed switch (vDS) can span 1000 hosts with vSphere 5.5 (350 in vSphere 5.1);</li>
 </ul>
 <p>Products with centralized control plane:</p>

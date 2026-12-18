@@ -12,7 +12,7 @@ bgp-rr_tag: design
 ---
 TL&DR Summary: Yes (if you're clumsy enough).
 
-A while ago I read [*Impact of Graceful IGP Operations on BGP*](http://inl.info.ucl.ac.be/system/files/igpmig_bgp_tr.pdf) -- an article that described how changes in IGP topology result in temporary (or sometimes even permanent) forwarding loops in networks using BGP route reflectors.
+A while ago I read [*Impact of Graceful IGP Operations on BGP*](https://web.archive.org/web/20170922003727/http://inl.info.ucl.ac.be/system/files/igpmig_bgp_tr.pdf) (archived) -- an article that described how changes in IGP topology result in temporary (or sometimes even permanent) forwarding loops in networks using BGP route reflectors.
 
 Is the problem real? Yes, it is. Could you generate a BGP RR topology that results in a permanent forwarding loop? Yes. It's not that hard.
 <!--more-->

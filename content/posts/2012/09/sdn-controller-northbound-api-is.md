@@ -43,11 +43,11 @@ I have some bad news for you: nobody is working on standardizing such an API (re
 
 Are you old enough to remember the video games for early IBM PC? None of them used MS-DOS. They were embedded software solutions that you had to boot off a floppy disk (remember those?) and then they took over all the hardware you had. That's exactly what we have in the SDN land today.
 
-Don't try to tell me I've missed [Flowvisor](https://openflow.stanford.edu/display/DOCS/Flowvisor) -- an OpenFlow controller that allocates slices of actual hardware to individual OpenFlow controllers. I haven't; but using Flowvisor to solve this problem is like using Xen (or KVM or ESXi) to boot multiple embedded video games in separate VMs. Not highly useful for a regular guy trying to steer some traffic around the network (or [any one of the other small things that bother us](/2011/11/openflow-enterprise-use-cases/)), is it?
+Don't try to tell me I've missed [Flowvisor](https://web.archive.org/web/20140811231907/https://openflow.stanford.edu/display/DOCS/Flowvisor) (archived) -- an OpenFlow controller that allocates slices of actual hardware to individual OpenFlow controllers. I haven't; but using Flowvisor to solve this problem is like using Xen (or KVM or ESXi) to boot multiple embedded video games in separate VMs. Not highly useful for a regular guy trying to steer some traffic around the network (or [any one of the other small things that bother us](/2011/11/openflow-enterprise-use-cases/)), is it?
 
 Also, don't tell me each SDN controller has an API. While NEC and startups like Big Switch Networks are creating something akin to a network operating system that we could use to program our network (no, I really don't want to deal with the topology discovery and fast failover myself), and each one of them has an API, no two APIs are even remotely similar.
 
-I still remember the days when there were at least a [dozen operating systems running on top of 8088 processor](http://www.csee.wvu.edu/~jdm/classes/cs258/OScat/micros.html), and it was a mission impossible to write a meaningful application that would run on only a few of them without major porting efforts.
+I still remember the days when there were at least a [dozen operating systems running on top of 8088 processor](https://web.archive.org/web/20121019121504/http://www.csee.wvu.edu/~jdm/classes/cs258/OScat/micros.html) (archived), and it was a mission impossible to write a meaningful application that would run on only a few of them without major porting efforts.
 
 ### Let's Speculate
 

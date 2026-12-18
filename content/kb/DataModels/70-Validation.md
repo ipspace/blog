@@ -99,7 +99,7 @@ As mentioned above, the JSON Schema enables us to validate the data model gramma
 
 ## A Word on JSON Schema
 
-Data modeling languages are not for the faint-hearted, and JSON Schema is no exception. The cryptic way the specifications are written doesn't help either (I had more fun reading ISO or IEEE standards). Fortunately, the [Understanding JSON Schema](http://json-schema.org/understanding-json-schema/index.html) online book does a pretty good job explaining the intricacies.
+Data modeling languages are not for the faint-hearted, and JSON Schema is no exception. The cryptic way the specifications are written doesn't help either (I had more fun reading ISO or IEEE standards).
 
 Just to give you a taste of how JSON schema works: here's the JSON document describing the expected data structure of host variables derived from Ansible inventory:
 

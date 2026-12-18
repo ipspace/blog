@@ -28,7 +28,7 @@ Unfortunately you'll always find ISPs (including some so-called Tier-1 providers
 
 The "only" problem of getting things done is that like in any dysfunctional family the kids (= customers) could go shopping around for someone more permissive, and they'll always find another ISP with lower prices, more relaxed rules, and connectivity to a dysfunctional transit provider.
 
-Even worse than individual sloppy ISPs -- there are Internet Exchange Points running route servers with no filters. Job Snijders got so sick-and-tired of them that he added a public column-of-shame to his [IXP overview spreadsheet](http://peering.exposed/). Not that it would help much; Geoff Huston has been producing [deaggregation](https://www.cidr-report.org/as2.0/) and [excessive BGP updates](http://bgpupdates.potaroo.net/instability/bgpupd.html) reports for years with absolutely no visible effect.
+Even worse than individual sloppy ISPs -- there are Internet Exchange Points running route servers with no filters. Job Snijders got so sick-and-tired of them that he added a public column-of-shame to his [IXP overview spreadsheet](http://peering.exposed/). Not that it would help much; Geoff Huston has been producing [deaggregation](https://www.cidr-report.org/as2.0/) and [excessive BGP updates](https://web.archive.org/web/20171204060446/http://bgpupdates.potaroo.net/instability/bgpupd.html) (archived) reports for years with absolutely no visible effect.
 
 Being good engineers who hate confrontations, we're trying to sneak our way around those problems with various cryptographic tools (like RPKI) instead of fixing the source of the problem: chaotic (or non-existent) operational practices of some major players.
 

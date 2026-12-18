@@ -38,6 +38,6 @@ Long story short:
 
 -   Try to make your solution [*as simple as possible, but not simpler*](https://quoteinvestigator.com/2011/05/13/einstein-simple/);
 -   Solve the complexity on the application layer considering all potential failure scenarios (including *user can see DC-A and DC-B, but they can't see each other*)
--   Recognize that distributed systems always involve [byzantine failures](https://en.wikipedia.org/wiki/Byzantine_fault_tolerance) (see also [this NASA document](https://c3.nasa.gov/dashlink/static/media/other/ObservedFailures1.html)) and that sometimes the best thing you can do is to admit the failure to the user and ask her to recover instead of failing in obscure and undocumented ways.
+-   Recognize that distributed systems always involve [byzantine failures](https://en.wikipedia.org/wiki/Byzantine_fault_tolerance) (see also [this NASA document](https://web.archive.org/web/20170713223212/https://c3.nasa.gov/dashlink/static/media/other/ObservedFailures1.html) (archived)) and that sometimes the best thing you can do is to admit the failure to the user and ask her to recover instead of failing in obscure and undocumented ways.
 
 Have you learned something new? Guess how much more you'd learn in [Building Next-Generation Data Center](http://www.ipspace.net/Building_Next-Generation_Data_Center) online course ;)

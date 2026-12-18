@@ -7,7 +7,7 @@ tags:
 title: Spanning Tree Protocol (STP) and Bridging Loops
 url: /2016/03/spanning-tree-protocol-stp-and-bridging/
 ---
-Continuing our [bridging loops](/2016/02/vlans-and-failure-domains-revisited/) discussion [Christoph Jaggi](http://uebermeister.com/about.html) sent me another question:
+Continuing our [bridging loops](/2016/02/vlans-and-failure-domains-revisited/) discussion [Christoph Jaggi](https://web.archive.org/web/20160311185939/http://uebermeister.com/about.html) (archived) sent me another question:
 
 > Theoretically STP should avoid bridging loops, and yet you claim they cause data center meltdowns. What am I missing?
 

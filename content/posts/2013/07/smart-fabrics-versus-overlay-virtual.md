@@ -14,11 +14,11 @@ They say a picture is worth a thousand words -- here are a few slides from my In
 <!--more-->
 This is how most enterprise data centers provision virtual networks these days (if you're working for a cloud provider and still doing something similar, run away as fast as you can).
 
-{{<figure src="http://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Offutt_Air_Force_Base_operator.jpg/315px-Offutt_Air_Force_Base_operator.jpg" caption="Good morning! To which VLAN would you like to connect today?">}}
+{{<figure src="http://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Offutt_Air_Force_Base_operator.jpg/330px-Offutt_Air_Force_Base_operator.jpg" caption="Good morning! To which VLAN would you like to connect today?" width="315">}}
 
 The networking industry would love to keep the complexity (and related margins) in the network, keeping the edge (hypervisors) approximately as smart as the following device:
 
-{{<figure src="http://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Telefon_BW_2012-02-18_13-44-32.JPG/305px-Telefon_BW_2012-02-18_13-44-32.JPG" caption="Which VLAN would you like to dial today?">}}
+{{<figure src="http://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Telefon_BW_2012-02-18_13-44-32.JPG/330px-Telefon_BW_2012-02-18_13-44-32.JPG" caption="Which VLAN would you like to dial today?" width="305">}}
 
 With the edge being mostly stupid (and 802.1Qbg playing the role of rotary dialing), you need loads of technologies in the network to compensate for the edge stupidity, just like the voice exchanges needed more and more complex technologies and protocols to establish voice circuits.
 

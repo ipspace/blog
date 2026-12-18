@@ -30,7 +30,7 @@ The situation is no different in the programming world – anyone can write a cl
 
 HTTP(S) client is usually included with modern programming languages and available (at least as a library) in every single language I’ve tried to use in the last decade (before you ask: there was no HTTP client in Turbo Pascal, PL/I or Fortran IV when I was still using them), and a lot more programmers were exposed to HTTP than to SNMP, some of them probably never realizing where the HTTP part of the [XMLHttpRequest object](https://en.wikipedia.org/wiki/XMLHttpRequest) comes from.
 
-Amazingly, there’s an [SNMP library for PHP](http://php.net/manual/en/book.snmp.php) and [Ruby](http://snmplib.rubyforge.org) … or [you could use Erlang](https://www.erlang.org/doc/apps/snmp/index.html) (although I still can't figure out whether that's a joke as the manual was published on April 1st).
+Amazingly, there’s an [SNMP library for PHP](http://php.net/manual/en/book.snmp.php) and [Ruby](https://web.archive.org/web/20120803211728/http://snmplib.rubyforge.org) (archived) … or [you could use Erlang](https://www.erlang.org/doc/apps/snmp/index.html) (although I still can't figure out whether that's a joke as the manual was published on April 1st).
 
 The situation is no different on the server side. You can implement a RESTful server in any programming language using any open-source web server, from [standalone PERL scripts](https://perldancer.org) and [lightweight options](http://www.lighttpd.net) to full-blown web servers. SNMPv3 server? Not so easy.
 

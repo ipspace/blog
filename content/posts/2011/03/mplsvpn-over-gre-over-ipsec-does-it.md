@@ -11,7 +11,7 @@ url: /2011/03/mplsvpn-over-gre-over-ipsec-does-it/
 ---
 **Short answer**: yes, it does.
 
-During the geeky chat we had just after we'd finished recording the [Data Center Fabric Packet Pushers](http://packetpushers.net/show-38-comparing-switch-fabrics-juniper-brocade-cisco/) podcast, Kurt (\@networkjanitor) Bales asked me whether the MPLS/VPN-over-DMVPN scenarios I'm describing in [Enterprise MPLS/VPN Deployment](http://www.ipspace.net/EnterpriseMPLS) webinar really work (they do seem a bit complex).
+During the geeky chat we had just after we'd finished recording the [Data Center Fabric Packet Pushers](https://web.archive.org/web/20110401132058/http://packetpushers.net/show-38-comparing-switch-fabrics-juniper-brocade-cisco/) (archived) podcast, Kurt (\@networkjanitor) Bales asked me whether the MPLS/VPN-over-DMVPN scenarios I'm describing in [Enterprise MPLS/VPN Deployment](http://www.ipspace.net/EnterpriseMPLS) webinar really work (they do seem a bit complex).
 
 I always test the router configurations I use in my webinars and I usually share them with the attendees. [Enterprise MPLS/VPN Deployment](http://www.ipspace.net/EnterpriseMPLS) webinar includes a complete sets of router configurations covering 10 scenarios, including five different MPLS/VPN-over-DMVPN designs, so you can easily test them in your lab and verify that they do work. But what about a live deployment?
 <!--more-->

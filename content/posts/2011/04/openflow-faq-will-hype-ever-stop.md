@@ -26,7 +26,7 @@ Network World has published another masterpiece last week: [*FAQ: What is OpenFl
 
 NW: "*OpenFlow is a programmable network protocol designed to manage and direct traffic among routers and switches from various vendors.*" This one is just a tad misleading. OpenFlow is actually a [protocol that allows a controller to download forwarding tables into one or more switches](/2011/04/what-is-openflow/). Whether that manages or directs traffic depends on what controller is programmed to do.
 <!--more-->
-NW: "*The technology consists of three parts: \[\...\] and a proprietary OpenFlow protocol for the controller to talk securely with switches.*" Please do decide what you think *proprietary* means. All parts of the OpenFlow technology are defined in publicly available documents [under BSD-like license](http://www.openflow.org/wp/legal/).
+NW: "*The technology consists of three parts: \[\...\] and a proprietary OpenFlow protocol for the controller to talk securely with switches.*" Please do decide what you think *proprietary* means. All parts of the OpenFlow technology are defined in publicly available documents [under BSD-like license](https://web.archive.org/web/20110407025704/http://www.openflow.org/wp/legal/) (archived).
 
 NW: "*OpenFlow is designed to provide consistency in traffic management and engineering by making this control function independent of the hardware it\'s intended to control.*" How can a low-level flow-table-control API provide what this statement claims it does? It all depends on the controller implementation.
 

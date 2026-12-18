@@ -35,6 +35,6 @@ Ethan Banks and Bob Plankers wrote a few blog posts on similar topics:
 
 -   [Calling The Call Center: We're All In This Together](http://packetpushers.net/were-all-in-this-together/)
 -   [Crisis Calls: Stereotyping Useless Participants](http://packetpushers.net/crisis-calls-stereotyping-useless-participants/)
--   [Blame](http://lonesysadmin.net/2011/02/08/blame/)
--   [Understanding Blame](http://lonesysadmin.net/2011/02/11/understanding-blame/)
--   [Preventing Blame](http://lonesysadmin.net/2011/02/15/preventing-blame/)
+-   [Blame](https://web.archive.org/web/20110505024459/http://lonesysadmin.net/2011/02/08/blame/) (archived)
+-   [Understanding Blame](https://web.archive.org/web/20111201150531/http://lonesysadmin.net/2011/02/11/understanding-blame/) (archived)
+-   [Preventing Blame](https://web.archive.org/web/20110709225057/http://lonesysadmin.net/2011/02/15/preventing-blame/) (archived)

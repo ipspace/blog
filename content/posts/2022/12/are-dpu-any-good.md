@@ -25,7 +25,7 @@ What else is there? Improved performance and reduced power utilization are the u
 
 [^NA]: I have yet to see a vendor with a magic unicorn-smelling bit of silicon that is not packaged in every possible form factor.
 
--   The networking stack of the host operating system sucks so badly[^OVS], that it makes sense to offload packet processing to a more streamlined implementation. Please note we're talking about bloatware not hardware limitations -- when done right, a 2-socket Xeon server can handle 1 Tbps of encrypted traffic (or so [fd.io claims](https://fd.io/latest/news/terabit_ipsec/)).
+-   The networking stack of the host operating system sucks so badly[^OVS], that it makes sense to offload packet processing to a more streamlined implementation. Please note we're talking about bloatware not hardware limitations -- when done right, a 2-socket Xeon server can handle 1 Tbps of encrypted traffic (or so [fd.io claims](https://web.archive.org/web/20221128092043/https://fd.io/latest/news/terabit_ipsec/) (archived)).
 -   The ARM CPU used in the DPU can do the same amount of work while transforming less electricity into heat than the host x86 CPU. While that might be true, I wouldn't expect drastic savings assuming the comparable quality of software packet forwarding implementations.
 -   You're hitting the bandwidth limitations of the server PCI/memory bus, and reducing the number of times the main CPU has to look at a byte in transit (for example, offload encryption to DPU) helps you reach the 700 Gbps-per-server goal. Offloading encryption to DPU is thus a fantastic feature if you're Netflix ([talk](https://www.youtube.com/watch?v=36qZYL5RlgY), [slides](https://people.freebsd.org/~gallatin/talks/euro2022.pdf)); everyone else probably doesn't care.
 

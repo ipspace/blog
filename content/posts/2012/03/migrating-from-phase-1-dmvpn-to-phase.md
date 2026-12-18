@@ -13,7 +13,7 @@ While it might be theoretically possible to have a mixed Phase-1/Phase-2 DMVPN t
 <!--more-->
 I would prefer to create a second Phase-2/3 DMVPN tunnel on the hub router(s) and migrate spoke sites that need any-to-any connectivity to this new Phase-2/3 DMVPN tunnel. The new tunnel would be used in parallel with the old one, and you could keep both of them running in parallel, or shut and remove the old one after all the spokes have been migrated to Phase 2/3 DMVPN.
 
-{{<figure src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Waders_in_flight_Roebuck_Bay.jpg/800px-Waders_in_flight_Roebuck_Bay.jpg" caption="Unfortunately you can\'t migrate DMVPN spokes in flocks">}}
+{{<figure src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Waders_in_flight_Roebuck_Bay.jpg/960px-Waders_in_flight_Roebuck_Bay.jpg" caption="Unfortunately you can\'t migrate DMVPN spokes in flocks" width="800">}}
 
 Interestingly, the second tunnel does not diminish the network performance. In a Phase-1 DMVPN network all the traffic goes through the hub anyway, so it doesn't matter if you have one or more tunnels on the hub router -- changing the tunnel interface while forwarding an IP packet does not impact the forwarding performance. Creating a new DMVPN tunnel on the hub router thus doesn't cause any change in performance or traffic flow.
 

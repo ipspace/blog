@@ -19,13 +19,13 @@ Obviously, this approach doesn't scale well, particularly if implemented with a 
 
 Furthermore, the original problem Mobile ARP was trying to solve did not involve moving nodes or fast topology changes. It allowed a stationary node to appear in a foreign IP subnet and still receive traffic for its IP address, but did not allow fast moves between IP subnets.
 
-{{<figure src="/2012/08/s1600-Snail.jpg" caption="The expected pace of Mobile ARP-driven IP address mobility (source: [openphoto.net](http://openphoto.net/gallery/image.html?image_id=10035))">}}
+{{<figure src="/2012/08/s1600-Snail.jpg" caption="The expected pace of Mobile ARP-driven IP address mobility (source: [openphoto.net](https://web.archive.org/web/20140704230943/http://openphoto.net/gallery/image.html?image_id=10035) (archived))">}}
 
 ### Campus Networks
 
 Problems with host route scalability prompted IETF to design Mobile IP for IPv4 and IPv6 years ago. If you have to support mobile IP nodes moving across L3 subnets in your campus network, you're better off enabling Mobile IP support on them.
 
-{{<note>}}A [friend of mine](http://www.pragma.si/resume/index.html) was [working on 3G/4G Mobile IPv6 deployment for emergency response teams with Nokia](http://translate.google.com/translate?sl=sl&tl=en&u=http%3A%2F%2Fgo6.si%2F2010%2F12%2Fhome-agent-server-za-mobile-ipv6-postavljen-tudi-sloveniji%2F&act=url). They got the whole thing up and running in a semi-production environment; contact him for more details.{{</note>}}
+{{<note>}}A [friend of mine](https://web.archive.org/web/20120828222920/http://www.pragma.si/resume/index.html) (archived) was [working on 3G/4G Mobile IPv6 deployment for emergency response teams with Nokia](http://translate.google.com/translate?sl=sl&tl=en&u=http%3A%2F%2Fgo6.si%2F2010%2F12%2Fhome-agent-server-za-mobile-ipv6-postavljen-tudi-sloveniji%2F&act=url). They got the whole thing up and running in a semi-production environment; contact him for more details.{{</note>}}
 
 ### Data Centers
 

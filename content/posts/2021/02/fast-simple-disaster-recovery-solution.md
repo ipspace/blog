@@ -40,4 +40,4 @@ Because these scenarios don't fulfill two requirements:
 
 Very very far. More in an upcoming blog post.
 
-{{<jump>}}[Keep reading](https://adriangiacometti.net/index.php/2020/12/18/fast-and-basic-drp-solution/){{</jump>}}
+{{<jump>}}[Keep reading](https://web.archive.org/web/20210218115458/https://adriangiacometti.net/index.php/2020/12/18/fast-and-basic-drp-solution/) (archived){{</jump>}}

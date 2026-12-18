@@ -9,7 +9,7 @@ url: /2012/07/is-it-safe-to-run-internet-in-vrf/
 series: bgp-vpn
 bgp-vpn_tag: mplsvpn
 ---
-During the [February Packet Party](http://packetpushers.net/show-91-packet-party-feb-2012/), someone asked the evergreen question: "*Is it safe to run Internet services in a VRF?*" and my off-the-cuff answer was (as always) "*Doing that will definitely consume more memory than having the Internet routes in the global routing table.*" After a few moments, [Derick Winkworth](http://packetpushers.net/author/dwinkworth/) looked into one of his routers and confirmed the difference is huge \... but then [he has a very special setup](http://packetpushers.net/virtualizing-network-services-part-1-the-beginning/), so I decided to do a somewhat controlled test.
+During the [February Packet Party](https://web.archive.org/web/20120718170520/http://packetpushers.net/show-91-packet-party-feb-2012/) (archived), someone asked the evergreen question: "*Is it safe to run Internet services in a VRF?*" and my off-the-cuff answer was (as always) "*Doing that will definitely consume more memory than having the Internet routes in the global routing table.*" After a few moments, [Derick Winkworth](http://packetpushers.net/author/dwinkworth/) looked into one of his routers and confirmed the difference is huge \... but then [he has a very special setup](http://packetpushers.net/virtualizing-network-services-part-1-the-beginning/), so I decided to do a somewhat controlled test.
 <!--more-->
 ### Results Summary
 

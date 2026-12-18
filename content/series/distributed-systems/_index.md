@@ -7,7 +7,7 @@ sidebar_box: HA
 Regardless of what anyone is telling you, reliable distributed systems aren't simple. I would strongly recommend you take time and read at least some of these documents first:
 
 * [Fallacies of Distributed Computing](https://en.wikipedia.org/wiki/Fallacies_of_distributed_computing)
-* [Fallacies of Distributed Computing Explained](http://www.rgoarchitects.com/Files/fallacies.pdf)
+* [Fallacies of Distributed Computing Explained](https://arnon.me/wp-content/uploads/Files/fallacies.pdf)
 * [Notes on Distributed Systems for Young Bloods](https://www.somethingsimilar.com/2013/01/14/notes-on-distributed-systems-for-young-bloods/)
 * [CAP Theorem](https://web.archive.org/web/20141218205200/https://codahale.com/you-cant-sacrifice-partition-tolerance/) (archived)
 * [Byzantine Fault Tolerance](https://en.wikipedia.org/wiki/Byzantine_fault)

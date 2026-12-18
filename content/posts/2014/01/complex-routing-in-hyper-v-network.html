@@ -25,10 +25,10 @@ url: /2014/01/complex-routing-in-hyper-v-network/
 </ul>
 <h4>Distributed routing in Hyper-V Network Virtualization</h4><p>Hyper-V Network Virtualization (HNV) doesn’t have layer-2 segments. Every VM is directly connected to the distributed layer-3 switch (implemented in all hypervisors). The virtual network topology thus looks like this:</p>
 <div class="separator"><a href="/2014/01/s1600-HNV_L3_Distributed.png" imageanchor="1"><img border="0" src="/2014/01/s400-HNV_L3_Distributed.png"/></a></div>
-<p class="info">Even though HNV documentation talks about subnets and prefixes, that’s not how the forwarding works. HNV forwarding works like a router with the same IP address on all interfaces (in the same subnet) having an equivalent of a host route (<em><a href="http://technet.microsoft.com/en-us/library/jj884243.aspx">NetVirtualizationLookupRecord</a></em>)for every connected VM.</p>
+<p class="info">Even though HNV documentation talks about subnets and prefixes, that’s not how the forwarding works. HNV forwarding works like a router with the same IP address on all interfaces (in the same subnet) having an equivalent of a host route (<em><a href="https://web.archive.org/web/20140404204510/http://technet.microsoft.com/en-us/library/jj884243.aspx">NetVirtualizationLookupRecord</a> (archived)</em>)for every connected VM.</p>
 <p>After redrawing the diagram it’s obvious what needs to be configured to get the desired connectivity:</p>
 <ul class="ListParagraph"><li>Set the default gateway to the distributed router (.1) on all VMs;</li>
-<li>Configure a default route in the HNV environment with the <a href="http://technet.microsoft.com/en-us/library/jj884249.aspx">New-NetVirtualizationCustomerRoute PowerShell cmdlet</a>.</li>
+<li>Configure a default route in the HNV environment with the <a href="https://web.archive.org/web/20140404204923/http://technet.microsoft.com/en-us/library/jj884249.aspx">New-NetVirtualizationCustomerRoute PowerShell cmdlet</a> (archived).</li>
 </ul>
 <p>Furthermore, Windows Server 2012 R2 requires the external gateway to be in a separate subnet. The GW VM should be moved from 10.0.1.0/24 into a different subnet (for example, 10.0.2.0/24), resulting in the following Hyper-V network virtualization routing table: <style>.fmtTable td p { margin: 0.1em 0.1em; }</style><table class="fmtTable"><tr class="TRFirst"><th class="TDHead" valign="top">Prefix</th><th class="TDHead" valign="top">Next-hop</th></tr><tr><td valign="top"><p>10.0.1.0/24</p>
 </td><td valign="top"><p>On-link</p>

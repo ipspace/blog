@@ -9,7 +9,7 @@ tags:
 title: Intelligent Redundant Framework (IRF) – Stacking as Usual
 url: /2011/01/intelligent-redundant-framework-irf/
 ---
-When I was listening to the Intelligent Redundant Framework (IRF) presentation from HP during the Tech Field Day 2010 and read the [HP/H3C IRF 2.0 whitepaper](http://www.h3c.com/portal/download.do?id=1027834) afterwards, IRF looked like a technology sent straight from Data Center heavens: you could build a single unified fabric with optimal L2 and L3 forwarding that spans the whole data center (I was somewhat skeptical about their multi-DC vision) and behaves like a single managed entity.
+When I was listening to the Intelligent Redundant Framework (IRF) presentation from HP during the Tech Field Day 2010 and read the [HP/H3C IRF 2.0 whitepaper](https://web.archive.org/web/20110721110144/http://www.h3c.com/portal/download.do?id=1027834) (archived) afterwards, IRF looked like a technology sent straight from Data Center heavens: you could build a single unified fabric with optimal L2 and L3 forwarding that spans the whole data center (I was somewhat skeptical about their multi-DC vision) and behaves like a single managed entity.
 
 No wonder I started drawing the following highly optimistic diagram when creating materials for the [Data Center 3.0](https://www.ipspace.net/Data_Center_3.0_for_Networking_Engineers) webinar, which includes information on Multi-Chassis Link Aggregation (MLAG) technologies from numerous vendors.
 <!--more-->

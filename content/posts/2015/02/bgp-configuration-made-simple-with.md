@@ -67,7 +67,7 @@ The **remote-as internal** part of the **neighbor** statement is obvious -- use 
 The **remote-as external** feature is where Cumulus engineers got slightly creative. BGP speakers advertise their AS number in the BGP OPEN message, and the usual behavior is to close the session if the AS number in the incoming OPEN message doesn't match the number configured on the BGP **neighbor** statement. Instead of that, the new code they wrote for Quagga ignores the strict AS check, accepts the AS number advertised by the neighbor, and uses it later on in the same way as if it would have been configured in the router configuration.
 
 {{<note warn>}}
-Do I have to tell you not to use this feature with untrusted neighbors? It's OK to trust an adjacent switch in your data center (or use [Prescriptive Topology Manager](http://docs.cumulusnetworks.com/display/CL25/Prescriptive+Topology+Manager+-+PTM) if you want to be sure your data center is wired correctly), but definitely *NOT* OK to trust your customers or peering partners. See [RFC 7454](/2015/02/rfc-7454-bgp-operations-and-security/) for more details on what not to do with BGP.
+Do I have to tell you not to use this feature with untrusted neighbors? It's OK to trust an adjacent switch in your data center (or use [Prescriptive Topology Manager](https://web.archive.org/web/20150414032840/http://docs.cumulusnetworks.com/display/CL25/Prescriptive+Topology+Manager+-+PTM) (archived) if you want to be sure your data center is wired correctly), but definitely *NOT* OK to trust your customers or peering partners. See [RFC 7454](/2015/02/rfc-7454-bgp-operations-and-security/) for more details on what not to do with BGP.
 {{</note>}}
 
 ### Summary

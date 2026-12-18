@@ -11,7 +11,7 @@ url: /2019/06/device-configuration-synthesis-with/
 ---
 When I was still at university the [fourth-generation programming languages](https://en.wikipedia.org/wiki/Fourth-generation_programming_language) were all the hype, prompting us to make jokes along the lines "fifth generation will implement *do what I don't know how*"
 
-The [research team working in Networked Systems Group](https://nsg.ee.ethz.ch/home/) at ETH Zurich headed by prof. [Laurent Vanbever](https://www.vanbever.eu/) got pretty close. The [description of their tool](https://netcomplete.ethz.ch/) says:
+The [research team working in Networked Systems Group](https://web.archive.org/web/20190615010440/https://nsg.ee.ethz.ch/home/) (archived) at ETH Zurich headed by prof. [Laurent Vanbever](https://www.vanbever.eu/) got pretty close. The [description of their tool](https://netcomplete.ethz.ch/) says:
 <!--more-->
 > NetComplete automatically autocompletes configurations for routers running multiple interacting protocols, including policy-based protocols (BGP) and shortest-path protocols (OSPF), and it also supports static routes. NetComplete takes as input configurations with "holes" that identify the parameters to be completed and "autocompletes" these with concrete values.
 

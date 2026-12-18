@@ -7,7 +7,7 @@ tags:
 title: I Don’t Need no Stinking Firewall ... or Do I?
 url: /2010/08/i-dont-need-no-stinking-firewall-or-do/
 ---
-Brian Johnson started a lively "[*I don't need no stinking firewall*](http://markmail.org/thread/fvordsbnuc74fuu2)" discussion on NANOG mailing list in January 2010. I wanted to write about the topic then, but somehow the post slipped through the cracks... and I'm glad it did, as I've learned a few things in the meantime, including the (now obvious) fact that no two data centers are equal (the original debate had to do with protecting servers in large-scale data center).
+Brian Johnson started a lively "[*I don't need no stinking firewall*](https://web.archive.org/web/20100902093244/http://markmail.org/thread/fvordsbnuc74fuu2) (archived)" discussion on NANOG mailing list in January 2010. I wanted to write about the topic then, but somehow the post slipped through the cracks... and I'm glad it did, as I've learned a few things in the meantime, including the (now obvious) fact that no two data centers are equal (the original debate had to do with protecting servers in large-scale data center).
 
 First let's rephrase the provocative headline from the discussion. The real question is: do I need a stateful firewall or is a stateless one enough?
 <!--more-->

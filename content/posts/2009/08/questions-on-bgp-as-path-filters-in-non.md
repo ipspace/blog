@@ -29,4 +29,4 @@ If I understood correctly, you\'re using a default route toward AS Y, which mean
 > \
 > Would this have any affect at all, or would my pipe from my upstream still be congested with garbage traffic?
 
-No. You cannot influence the inbound traffic apart from not advertising some of your prefixes to some of your neighbors or giving them hints with BGP communities or AS-path prepending. Whatever you do with BGP on your routers influences only the paths the outbound traffic is taking. What you\'d actually need is remote-triggered black hole. Frank Bulk provided a number of links in [this message](http://www.merit.edu/mail.archives/nanog/msg19969.html).
+No. You cannot influence the inbound traffic apart from not advertising some of your prefixes to some of your neighbors or giving them hints with BGP communities or AS-path prepending. Whatever you do with BGP on your routers influences only the paths the outbound traffic is taking. What you\'d actually need is remote-triggered black hole. Frank Bulk provided a number of links in [this message](https://web.archive.org/web/20090813093222/http://www.merit.edu/mail.archives/nanog/msg19969.html) (archived).

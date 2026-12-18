@@ -14,7 +14,7 @@ I could solve the problem in a few ways:
 * Start the lab topology without BGP and configure BGP manually;
 * Define a new device and tell _netlab_ it supports BGP.
 
-However, there's [another neat trick](https://github.com/bgplab/bgplab/blob/master/basic/1-session/topology.1.6.4.yml) (that I [used in the very first BGP lab exercise](https://bgplabs.net/basic/1-session/)): define **bgp** to be a generic node attribute without any data validation. That allows me to configure BGP AS on a device that does not support BGP, tricking _netlab_ into configuring the BGP neighbors on adjacent devices.
+However, there's another neat trick (that I [used in the very first BGP lab exercise](https://bgplabs.net/basic/1-session/)): define **bgp** to be a generic node attribute without any data validation. That allows me to configure BGP AS on a device that does not support BGP, tricking _netlab_ into configuring the BGP neighbors on adjacent devices.
 
 Here's the [lab topology I used](https://github.com/ipspace/netlab-examples/blob/master/BGP/bgpipe/topology.yml):
 

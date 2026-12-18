@@ -6,7 +6,7 @@ tags:
 title: You MUST Take Control of IPv6 in Your Network
 url: /2012/10/you-must-take-control-of-ipv6-in-your/
 ---
-I'm positive most of you are way too busy dealing with operational issues to start thinking about IPv6 deployment (particularly if you're working in the enterprise world; European service providers using the same "strategy" just [got a rude wake-up call](http://www.ripe.net/internet-coordination/ipv4-exhaustion)). Bad idea -- if you ignore IPv6, it will eventually blow up in your face. Here's how:
+I'm positive most of you are way too busy dealing with operational issues to start thinking about IPv6 deployment (particularly if you're working in the enterprise world; European service providers using the same "strategy" just [got a rude wake-up call](https://web.archive.org/web/20121015195252/http://www.ripe.net/internet-coordination/ipv4-exhaustion) (archived)). Bad idea -- if you ignore IPv6, it will eventually blow up in your face. Here's how:
 <!--more-->
 I was writing about the fun you could have [enabling IPv6 on an unprotected wireless network](/2011/11/ipv6-security-getting-bored-bru-airport/) (or campus LAN) a while ago. The same thing can happen in your data center. Most recently-released operating systems have IPv6 enabled by default; the moment someone accidentally (or on purpose) starts sending RA messages, all the servers on the same LAN get auto-configured IPv6 addresses.
 
@@ -20,7 +20,7 @@ What happens next depends on your firewall strategy and the operating system you
 
 {{<note update>}}**Update 2020-12-25**: Recent hypervisor-based firewalls (oops, microsegmentation) like VMware NSX-T or cloud security groups in AWS or Azure are fully IPv6-aware{{</note>}}
 
-So are you safe if you're running Windows on your servers? Actually not, this was just the appetizer. When I was asking [Mrs. Y](http://packetpushers.net/author/securityprincess/), the host of the [excellent Healthy Paranoia security podcast](http://packetpushers.net/category/podcast-post/healthy-paranoia/) whether my ramblings make sense, she immediately got creative:
+So are you safe if you're running Windows on your servers? Actually not, this was just the appetizer. When I was asking [Mrs. Y](http://packetpushers.net/author/securityprincess/), the host of the [excellent Healthy Paranoia security podcast](https://web.archive.org/web/20121006070504/http://packetpushers.net/category/podcast-post/healthy-paranoia/) (archived) whether my ramblings make sense, she immediately got creative:
 
 > But I could see far worse scenarios. I could use a dual stack server environment to exploit trust between hosts, MITM attacks, DNS cache poisoning. I could set up a DHCPv6 stateless server, just setting bogus RDNS options. Or, some hosts will actually get their RDNS options from SLAAC, because they run an RDNSS.
 >

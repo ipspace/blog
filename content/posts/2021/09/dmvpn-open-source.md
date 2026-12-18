@@ -30,8 +30,8 @@ Here's what I learned:
 * [Nebula](https://github.com/slackhq/nebula/blob/master/README.md) -- seems to be a host-based implementation of an overlay subnet. However, you should be able to add a routing protocol on top of it and route between Linux interfaces. 
 * [Tinc-VPN](https://www.tinc-vpn.org/) is another host-based overlay VPN solution with the ability to bridge Ethernet segments over VPN. What could possibly go wrong with that? Being a bit more creative, one could use it the same was as Nebula to route between LAN segments and overlay network.
 * [Innernet](https://blog.tonari.no/introducing-innernet) is a configuration system on top of WireGuard. It looks like I'll have to figure out what WireGuard does as well ;)
-* [Netmaker](https://netmaker.readthedocs.io/en/master/) is another WireGuard management system.
-* [OpenOverlayRouter](https://openoverlayrouter.org/) is a LISP+VXLAN implementation. In theory you should be able to run IP routing on Linux nodes to implement something like DMVPN.
+* [Netmaker](https://web.archive.org/web/20220122093230/https://netmaker.readthedocs.io/en/master/) (archived) is another WireGuard management system.
+* [OpenOverlayRouter](https://web.archive.org/web/20210916152240/https://openoverlayrouter.org/) (archived) is a LISP+VXLAN implementation. In theory you should be able to run IP routing on Linux nodes to implement something like DMVPN.
 
 Have we missed something? Would you like to add more details? Please write a comment (and yes, it's perfectly fine to post links to product documentation ;).
 

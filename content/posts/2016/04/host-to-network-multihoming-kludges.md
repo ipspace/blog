@@ -15,7 +15,7 @@ tags:
 title: Host-to-Network Multihoming Kludges
 url: /2016/04/host-to-network-multihoming-kludges/
 ---
-Continuing our [routing-on-hosts](/2016/03/sysadmins-shouldnt-be-involved-with/) discussions, [Enno Rey](https://twitter.com/Enno_Insinuator) (of the [Troopers](https://www.troopers.de/troopers16/) and [IPv6 security](https://www.insinuator.net/tag/ipv6/) fame) made another interesting remark "*years ago we were so happy when we finally got rid of gated on Solaris*" and I countered with "*there are still people who fondly remember the days of running gated on Solaris*" because it's a nice solution to host-to-network multihoming problem.
+Continuing our [routing-on-hosts](/2016/03/sysadmins-shouldnt-be-involved-with/) discussions, [Enno Rey](https://twitter.com/Enno_Insinuator) (of the [Troopers](https://www.troopers.de/troopers16/) and [IPv6 security](https://web.archive.org/web/20160414155838/https://www.insinuator.net/tag/ipv6/) (archived) fame) made another interesting remark "*years ago we were so happy when we finally got rid of gated on Solaris*" and I countered with "*there are still people who fondly remember the days of running gated on Solaris*" because it's a nice solution to host-to-network multihoming problem.
 
 {{<note info>}}Quoting RFC1925, "*It's easier to move a problem around than to solve it*" and people have been extremely good at moving this particular problem around for decades.{{</note>}}
 <!--more-->

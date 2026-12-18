@@ -54,7 +54,7 @@ Finally, change the bandwidth constraints between the components of the applicat
 
 Reduced bandwidth between application- and database server results in increased response time (increased total height of all orange bars). For whatever reason, this result occasionally surprises some people.
 
-Usable bandwidth between application tiers might be lower than the maximum available bandwidth due to TCP constraints - see [TCP throughput calculator](https://www.switch.ch/network/tools/tcp_throughput/) (based on [Mathis formula](http://www.netcraftsmen.com/tcp-performance-and-the-mathis-equation/)) for more details (/HT to [Julien Goodwin](https://twitter.com/LapTop006/status/523073849915494400))
+Usable bandwidth between application tiers might be lower than the maximum available bandwidth due to TCP constraints - see [TCP throughput calculator](https://www.switch.ch/network/tools/tcp_throughput/) (based on [Mathis formula](https://web.archive.org/web/20141225015134/http://www.netcraftsmen.com/tcp-performance-and-the-mathis-equation/) (archived)) for more details (/HT to [Julien Goodwin](https://twitter.com/LapTop006/status/523073849915494400))
 
 ![](/2014/10/s400-16+-+Increased+Transfer+Time.jpg)
 

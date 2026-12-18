@@ -42,7 +42,7 @@ Servers that are not reachable from the Internet don't have to have static publi
 
 But what about publicly reachable servers? Technology doesn't provide a good answer here and so we enter the realms of layer-10 (religious layer). Some people claim it makes perfect sense to have your own public servers even in networks that are so small they can't justify paying for their own IPv6 address space \... and thus invoke the magic of NPT66 to avoid server renumbering (because it's so hard to renumber the only server you have in your organization after manually changing its public DNS entry whenever you decide to change your ISP).
 
-I would rather [spend \$4.95 a month](http://myhosting.com/personal-website-hosting/) and have a server hosted by someone with reliable infrastructure, which might also increase my web site availability, but that's just me.
+I would rather [spend \$4.95 a month](https://web.archive.org/web/20120417170340/http://myhosting.com/personal-website-hosting/) (archived) and have a server hosted by someone with reliable infrastructure, which might also increase my web site availability, but that's just me.
 
 ### Summary
 

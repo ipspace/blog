@@ -17,7 +17,7 @@ Please note:
 <!--more-->
 - If you feel confident in your Python or sysadmin skills, it's perfectly fine to install Ansible and NAPALM on your OSX machine. I would use [homebrew](https://brew.sh/) to do it.
 - If you’re running Windows you have no options anyway – Ansible doesn’t run on Windows.
-- An alternative if you're trying to solve the *Ansible platform* problem not the *build the lab* problem is to run [Ansible in a Docker container](https://github.com/cidrblock/ansible-docker) ([[another recipe](https://packetpushers.net/building-a-docker-network-automation-container/)). Docker containers run on Linux, OSX and Windows.
+- An alternative if you're trying to solve the *Ansible platform* problem not the *build the lab* problem is to run Ansible in a Docker container ([[another recipe](https://packetpushers.net/building-a-docker-network-automation-container/)). Docker containers run on Linux, OSX and Windows.
 
 ## Selecting the Virtualization Environment
 
@@ -37,7 +37,6 @@ To use Vagrant you have to create a *Vagrantfile* (it has to have *exactly that 
 
 ## Installing Ansible
 
-Ansible is easy to install on most Linux distributions (I use Ubuntu). Follow the [instructions on Ansible web site](http://docs.ansible.com/ansible/intro_installation.html) or use [my installation scripts](https://github.com/ipspace/NetOpsWorkshop/tree/master/install).
+Ansible is easy to install on most Linux distributions (I use Ubuntu); just follow the instructions on the Ansible website or use [my installation scripts](https://github.com/ipspace/NetOpsWorkshop/tree/master/install).
 
-When you’re done you should be able to SSH from your Ansible virtual machine to external network devices (example: your home router) and execute **show** ***something*** on them using Ansible **raw** module (see *Using Ansible* section of the [Ansible for Networking Engineers webinar](https://my.ipspace.net/bin/list?id=Ansible) for details).
-
+When you’re done, you should be able to SSH from your Ansible virtual machine to external network devices (example: your home router) and execute **show** ***something*** on them using the Ansible **raw** module (see the *Using Ansible* section of the [Ansible for Networking Engineers webinar](https://my.ipspace.net/bin/list?id=Ansible) for details).

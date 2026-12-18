@@ -9,7 +9,7 @@ One of the attendees in our [Building Network Automation Solutions](https://www.
 
 The golden rule of software development should be "_don't reinvent the wheel_"... but then maybe you need [tracks](https://en.wikipedia.org/wiki/Continuous_track) to navigate in the mud and all you can get are [racing slicks](https://en.wikipedia.org/wiki/Racing_slick), and it might not make sense to try to force-fit them into your use case, so we're back to "_it depends_".
 <!--more-->
-{{<note info>}}Nick Buraglio wrote a great blog post [explaining how you should deal with wheels that don't exactly fit your needs](https://forwardingplane.net/2018/02/19/strategy-series-build-vs-buy-sorta/).{{</note>}}
+{{<note info>}}Nick Buraglio wrote a great blog post [explaining how you should deal with wheels that don't exactly fit your needs](https://web.archive.org/web/20210116083608/https://forwardingplane.net/2018/02/19/strategy-series-build-vs-buy-sorta/) (archived).{{</note>}}
 
 In this particular case, the target was a multi-vendor automation platform:
 

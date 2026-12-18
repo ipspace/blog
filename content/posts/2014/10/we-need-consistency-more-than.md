@@ -9,7 +9,7 @@ tags:
 title: We Need Consistency more than Controllers
 url: /2014/10/we-need-consistency-more-than/
 ---
-I was listening to the [I2RS Packet Pushers podcast](http://packetpushers.net/show-181-intro-to-i2rs-with-joel-halpern-russ-white/) a while ago and was more than glad that when Greg Ferro yet again mentioned the complexity of OSPF, someone simply pointed out that controllers would not reduce the complexity; if anything they would increase it.
+I was listening to the [I2RS Packet Pushers podcast](https://web.archive.org/web/20140908192336/http://packetpushers.net/show-181-intro-to-i2rs-with-joel-halpern-russ-white/) (archived) a while ago and was more than glad that when Greg Ferro yet again mentioned the complexity of OSPF, someone simply pointed out that controllers would not reduce the complexity; if anything they would increase it.
 <!--more-->
 While the controllers might give you the appearance that things are simple (particularly when you're looking at a glitzy GUI that looks amazingly good on PowerPoint slides), you're effectively trading the explicit complexity for implicit complexity that you're not aware of that will eventually haunt you (more so when you start dealing with [leaky abstractions](https://en.wikipedia.org/wiki/Leaky_abstraction) -- see also [The Law of Leaky Abstractions](http://www.joelonsoftware.com/articles/LeakyAbstractions.html)).
 

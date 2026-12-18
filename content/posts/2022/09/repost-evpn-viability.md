@@ -35,7 +35,7 @@ There's so much to unpack here, and I'd love to hear your feedback on some of th
 
 **Vendor bugs** have been a huge nuisance in the early days of EVPN -- I knew a customer that needed an extra year to roll out a data center hardware upgrade because they insisted on using VXLAN with EVPN multihoming instead of head-end replication with MLAG cluster -- but that was years ago. Are the bugs still haunting you?
 
-Vendors claim they solved the **interoperability** issues, and proudly point to [interoperability test reports](https://eantc.de/fileadmin/eantc/downloads/events/2022/EANTC-InteropTest2022-TestReport.pdf) to prove that life in the EPVN land is beautiful and rosy.
+Vendors claim they solved the **interoperability** issues, and proudly point to [interoperability test reports](https://web.archive.org/web/20220901050445/https://eantc.de/fileadmin/eantc/downloads/events/2022/EANTC-InteropTest2022-TestReport.pdf) (archived) to prove that life in the EPVN land is beautiful and rosy.
 
 The reality is a bit different. As Dinesh Dutt pointed out in the *[Multivendor Data Center EVPN](https://my.ipspace.net/bin/list?id=EVPN#MULTIVENDOR)* part of *[EVPN Technical Deep Dive](https://www.ipspace.net/EVPN_Technical_Deep_Dive)* webinar, things usually work if you're using IBGP EVPN on top of IGP (OSPF or IS-IS) -- the design promoted by almost no vendor[^BIW].
 

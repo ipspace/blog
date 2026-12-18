@@ -24,7 +24,7 @@ Does that mean the overlay virtual networks are a perfect solution? Far from it 
 
 In the meantime, I'm positive that numerous network-focused startups and traditional vendors trying to solve the network virtualization challenges in ToR switches or in the network core will launch great products trying to capture the legacy enterprise market (because the cloud providers already moved on). Some of those products will be well executed and highly profitable, but in the end all of them will go down the same path as X.25, ATM and LANE went a decade ago, because they're architecturally suboptimal.
 
-Finally, if you're wondering why I mentioned the spaghetti wall in the title -- [that's how I feel](http://archive.psg.com/051000.sigcomm-ivtf.pdf) when being faced with a barrage of competing (and incompatible) ToR-based network virtualization solutions.
+Finally, if you're wondering why I mentioned the spaghetti wall in the title -- [that's how I feel](https://web.archive.org/web/20131205060304/http://archive.psg.com/051000.sigcomm-ivtf.pdf) (archived) when being faced with a barrage of competing (and incompatible) ToR-based network virtualization solutions.
 
 ### Revision History
 

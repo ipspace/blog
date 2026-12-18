@@ -32,7 +32,7 @@ Physical layer failure detection is the easiest one, assuming it's reasonably re
 
 Data link layer mechanisms might be able to detect transceiver failures (although I'm still wondering where 10GE signaling is done -- pointers are highly appreciated). LACP introduces unnecessary complexity on point-to-point router links, and UDLD is vendor-specific. Furthermore, data link layer mechanisms cannot detect end-to-end failures across a layer-2 network.
 
-BFD is perfectly positioned to solve the network path element failure detection challenge. It sits at the [waist of the protocol hourglass](https://www.iab.org/wp-content/IAB-uploads/2010/11/hourglass-london-ietf.pdf), is standardized, and is simple enough to be easy to implement.
+BFD is perfectly positioned to solve the network path element failure detection challenge. It sits at the [waist of the protocol hourglass](https://web.archive.org/web/20160813062037/https://www.iab.org/wp-content/IAB-uploads/2010/11/hourglass-london-ietf.pdf) (archived), is standardized, and is simple enough to be easy to implement.
 
 **What's the worst thing that could happen if I use BFD?** Aggressive BFD timers might trigger false positives due to packet loss and bring down perfectly good links.
 
@@ -40,7 +40,7 @@ BFD is perfectly positioned to solve the network path element failure detection 
 
 Most other platforms implement BFD in software -- a major consideration on platforms that use the same general-purpose CPU for packet forwarding. If higher-priority processes use all the CPU, BFD starves and might be unable to send packets or process them fast enough.
 
-{{<note info>}}The problem is not limited to routers and switches -- Booking.com [experienced it on their load balancers](https://blog.booking.com/troubleshooting-a-journey-into-the-unknown.html).{{</note>}}
+{{<note info>}}The problem is not limited to routers and switches -- Booking.com experienced it on their load balancers.{{</note>}}
 
 You might think that the switches performing packet forwarding in hardware wouldn't be susceptible to the same problems. They are -- unless you protect your infrastructure with strict ACLs at all the edges, it's always possible to attack it with a DoS flood. A long while ago, I could hose a Catalyst 6500 using nothing more aggressive than ARP requests.
 
