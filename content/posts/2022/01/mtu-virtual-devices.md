@@ -19,7 +19,7 @@ In our particular case, Cumulus VX and FRR running in containers had MTU set to 
 
 Next question: why would SR Linux and SR OS have a different default MTU sizes? SR Linux is a real container while SR OS is not available in container format (as of January 2022); what you're running in *containerlab* is really a VM packaged in a container file together with QEMU ([see vrnetlab for details](https://github.com/vrnetlab/vrnetlab)). As a VM, SR OS uses the Ethernet default MTU size (1500) while SR Linux uses whatever the container orchestration system (*containerlab* in my case) sets us, and it happens to be 9500.
 
-Finally, where did the high default MTU come from? It's not Linux default, and it's definitely not set that way in other container orchestration systems like Docker. Turns out that *containerlab* [sets the MTU to 9500](https://containerlab.srlinux.dev/manual/network/#point-to-point-links) on vEth links. Mystery solved ;)
+Finally, where did the high default MTU come from? It's not Linux default, and it's definitely not set that way in other container orchestration systems like Docker. Turns out that *containerlab* [sets the MTU to 9500](https://web.archive.org/web/20220119101432/https://containerlab.srlinux.dev/manual/network/#point-to-point-links) (archived) on vEth links. Mystery solved ;)
 
 So how did we get Cumulus VX and SR Linux to work together? We had to implement MTU parameter (on interface, link, node, and lab level) in *netlab*, and set the default to 1500 for container-based network devices.
 

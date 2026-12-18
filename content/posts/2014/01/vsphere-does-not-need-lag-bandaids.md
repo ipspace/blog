@@ -10,7 +10,7 @@ tags:
 title: vSphere Does Not Need LAG Bandaids – the Network Might
 url: /2014/01/vsphere-does-not-need-lag-bandaids/
 ---
-Chris Wahl [claimed in one of his recent blog posts](http://wahlnetwork.com/2014/01/13/vsphere-need-lag-bandaids/) that *vSphere doesn\'t need LAG band-aids*. He\'s absolutely right -- [vSphere's loop prevention logic alleviates the need for STP-blocked links](/2010/11/vmware-virtual-switch-no-need-for-stp/), allowing you to use full server uplink bandwidth without the complexity of link aggregation. Now let's consider the networking perspective.
+Chris Wahl [claimed in one of his recent blog posts](https://web.archive.org/web/20140123034013/http://wahlnetwork.com/2014/01/13/vsphere-need-lag-bandaids/) (archived) that *vSphere doesn\'t need LAG band-aids*. He\'s absolutely right -- [vSphere's loop prevention logic alleviates the need for STP-blocked links](/2010/11/vmware-virtual-switch-no-need-for-stp/), allowing you to use full server uplink bandwidth without the complexity of link aggregation. Now let's consider the networking perspective.
 <!--more-->
 The conclusions Chris reached are perfectly valid in a classic data center or VDI environment with majority of the VM-generated traffic leaving the data center; the situation is drastically different in data centers with predominantly east-west traffic (be it inter-server or IP-based storage traffic).
 

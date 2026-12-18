@@ -25,8 +25,6 @@ Overlay virtual networking vendors chose a plethora of solutions to solve this p
 
 **Nicira NVP** (part of VMware NSX) uses OpenFlow to install forwarding entries in the hypervisor switches and [Open vSwitch Database Management Protocol](http://tools.ietf.org/html/draft-pfaff-ovsdb-proto-02) to configure the hypervisor switches. NVP uses OpenFlow to implement L2 forwarding and VM NIC reflexive ACLs (L3 forwarding uses another agent in every hypervisor host).
 
-**Midokura Midonet** doesn't have a central controller or control-plane protocols. Midonet agents residing in individual hypervisors use [shared database to store control- and data-plane state](/2012/08/midokuras-midonet-layer-2-4-virtual/).
-
 **Contrail** (now [Juniper JunosV Contrail](http://www.juniper.net/us/en/dm/junos-v-contrail/)) seems to be using MP-BGP to pass MPLS/VPN information between controllers and [XMPP to connect hypervisor switches to the controllers](http://tools.ietf.org/html/draft-ietf-l3vpn-end-system).
 
 **IBM SDN-VE** (SDN for Virtual Environments) uses a hierarchy of controllers and appliances to implement NVP-like control plane for L2 and L3 forwarding using VXLAN encapsulation. I wasn't able to figure out what protocols they use from their whitepapers and user guides.

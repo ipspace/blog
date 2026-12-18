@@ -11,7 +11,7 @@ One of my readers sent me a question about his favorite annoyance:
 
 There are two aspects to this:
 <!--more-->
--   Why does it take so long to validate a new software release, and why are they still monolithic blobs, and why are they always full of fresh bugs? Let's postpone this one for another blog post ;), in the meantime read [this blog post](http://gestaltit.com/exclusive/tom/vendors-vars-enemy) by Tom Hollingsworth (in particular the *I Feel the Need for Speed* section).
+-   Why does it take so long to validate a new software release, and why are they still monolithic blobs, and why are they always full of fresh bugs? Let's postpone this one for another blog post ;), in the meantime read [this blog post](https://web.archive.org/web/20171118055027/http://gestaltit.com/exclusive/tom/vendors-vars-enemy) (archived) by Tom Hollingsworth (in particular the *I Feel the Need for Speed* section).
 -   Why does it take so long to roll out new software?
 
 The second aspect is entirely our fault. We were so keen on being CLI heroes that we ignored what was happening around us. The leading $vendor having ancient software that can barely spell API and never got _configuration commit_ capability didn't help either -- the code base for their enterprise routing platform is almost four decades old, and their switching platform [got configure replace in 2017](/2017/11/update-cisco-nexus-switches/).

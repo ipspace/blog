@@ -81,8 +81,8 @@ And finally, today you're complaining that the network devices do only what vend
 
 Here are a few interesting blog posts I collected on this topic:
 
--   Russ White has [mostly the same reservations](https://rule11.tech/is-intent-all-that/) I do (if only he would write them down, so I could read his thoughts in 5 minutes instead of listening to him speak for 15);
--   Terry Slattery is a [bit more optimistic](https://www.netcraftsmen.com/cisco-live-2017-simplifying-the-network/);
+-   Russ White has [mostly the same reservations](https://web.archive.org/web/20171013035242/https://rule11.tech/is-intent-all-that/) (archived) I do (if only he would write them down, so I could read his thoughts in 5 minutes instead of listening to him speak for 15);
+-   Terry Slattery is a [bit more optimistic](https://web.archive.org/web/20170813014506/https://www.netcraftsmen.com/cisco-live-2017-simplifying-the-network/) (archived);
 -   Andrew Lerner is yet again [trying to introduce some order into the marketing mess created by the vendors](http://blogs.gartner.com/andrew-lerner/2017/07/11/intent-based-networking-faq/).
 
 I also covered [intent-based networking](https://my.ipspace.net/bin/list?id=AutConcepts#INTENT) details in the [Network Automation Concepts](https://www.ipspace.net/Network_Automation_Concepts) webinar.

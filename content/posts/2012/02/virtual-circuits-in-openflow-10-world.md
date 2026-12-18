@@ -13,7 +13,7 @@ Two days ago I described how you can [use tunneling or labeling to reduce the fo
 <!--more-->
 ### OpenFlow 1.0 does not support tunneling of any sort
 
-Open vSwitch (OpenFlow-capable soft switch running on Linux/Xen/KVM) can use GRE tunnels to exchange MAC frames between hypervisor hosts across an IP backbone, but cannot use OpenFlow to provision those tunnels -- it uses [Open vSwitch Database](http://manpages.ubuntu.com/manpages/natty/man1/ovsdb-server.1.html) to get its configuration information (including GRE tunnel definitions).
+Open vSwitch (OpenFlow-capable soft switch running on Linux/Xen/KVM) can use GRE tunnels to exchange MAC frames between hypervisor hosts across an IP backbone, but cannot use OpenFlow to provision those tunnels -- it uses [Open vSwitch Database](https://web.archive.org/web/20130614002010/http://manpages.ubuntu.com/manpages/natty/man1/ovsdb-server.1.html) (archived) to get its configuration information (including GRE tunnel definitions).
 
 After the GRE tunnels have been created, they appear as regular interfaces within the Open vSwitch; an [OpenFlow controller](/2011/10/what-is-nicira-really-up-to/) can use them in flow entries to push user packets across GRE tunnels to other hypervisor hosts.
 
@@ -44,7 +44,7 @@ I had the *virtual circuits* discussion with multiple vendors during the [OpenFl
 
 Someone was also kind enough to give me a hint that solved the *secret awesomesauce* riddle: "*We can use any field in the frame header in any way we like.*"
 
-Looking at the [OpenFlow 1.0 specs](http://www.openflow.org/documents/openflow-spec-v1.0.0.pdf) (assuming no proprietary extensions are used) you can rewrite source and destination MAC addresses to indicate whatever you wish -- you have 96 bits to work with. Assuming the hardware devices support wildcard matches on MAC addresses (either by supporting OpenFlow 1.1 or a proprietary extension to OpenFlow 1.0), you could use the 48 bits of the destination MAC address to indicate egress node, egress port, and egress MAC address.
+Looking at the [OpenFlow 1.0 specs](https://web.archive.org/web/20111215190746/http://www.openflow.org/documents/openflow-spec-v1.0.0.pdf) (archived) (assuming no proprietary extensions are used) you can rewrite source and destination MAC addresses to indicate whatever you wish -- you have 96 bits to work with. Assuming the hardware devices support wildcard matches on MAC addresses (either by supporting OpenFlow 1.1 or a proprietary extension to OpenFlow 1.0), you could use the 48 bits of the destination MAC address to indicate egress node, egress port, and egress MAC address.
 
 I might have doubts about the *VLAN translation* mechanism described in the previous paragraph (I am positive many security-focused engineers *will* have doubts), but the *reuse header fields* approach is even more interesting to support. How can you troubleshoot a network if you never know what the source/destination MAC addresses really mean?
 

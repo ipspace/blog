@@ -20,18 +20,18 @@ Whatever you do, you'll need a virtualization environment, and images for networ
 
 If you decide to build a virtual networking lab on your laptop, consider Vagrant. Building a networking lab with Vagrant has never been easier - Arista, Cumulus and Juniper provide their software in Vagrant box format ready to be deployed within a Vagrant environment:
 
-- [Juniper Vagrant boxes](https://app.vagrantup.com/juniper/)
+- [Juniper Vagrant boxes](https://web.archive.org/web/20210307173326/https://app.vagrantup.com/juniper/) (archived)
 - [Using vEOS with Vagrant and VirtualBox](https://eos.arista.com/using-veos-with-vagrant-and-virtualbox/)
-- [Using Cumulus VX with Vagrant](https://docs.cumulusnetworks.com/display/VX/Using+Cumulus+VX+with+Vagrant)
+- [Using Cumulus VX with Vagrant](https://web.archive.org/web/20150806025207/https://docs.cumulusnetworks.com/display/VX/Using+Cumulus+VX+with+Vagrant) (archived)
 
-Cisco is still a bit skittish - [IOS-XRv Vagrant box seems to be in private beta](https://xrdocs.io/application-hosting/tutorials/iosxr-vagrant-quickstart) and you have to [use a pretty convoluted process](http://binarynature.blogspot.si/2016/04/cisco-iosv-vagrant-box-for-vmware-fusion.html) to create your own Vagrant box from IOSv image or [CSR 1000v](https://codingpackets.com/blog/cisco-csr-vagrant-box-install/). To be fair, Juniper is no better when it comes to vMX.
+Cisco is still a bit skittish - [IOS-XRv Vagrant box seems to be in private beta](https://xrdocs.io/application-hosting/tutorials/iosxr-vagrant-quickstart) and you have to [use a pretty convoluted process](http://binarynature.blogspot.si/2016/04/cisco-iosv-vagrant-box-for-vmware-fusion.html) to create your own Vagrant box from IOSv image or [CSR 1000v](https://web.archive.org/web/20190823235704/https://codingpackets.com/blog/cisco-csr-vagrant-box-install/) (archived). To be fair, Juniper is no better when it comes to vMX.
 
 ## Building Your Own Vagrantfile
 
 Building a Vagrantfile describing your lab topology is the biggest hurdle you'll face when building a networking lab with Vagrant. Vagrantfile is really Ruby source code and thus a bit hard to create/modify if you're not at least vaguely familiar with programming languages. Here are two approaches that you might find easier to work with:
 
 - Specify your topology in a YAML file - use the Vagrantfile from [YAML-with-Vagrant](https://github.com/ipspace/NetOpsWorkshop/tree/master/topologies/YAML-with-Vagrant) directory.
-- Specify your topology as a graph in a DOT file - Cumulus Networks provides a [DOT-to-Vagrant conversion tool](https://github.com/cumulusnetworks/topology_converter).
+- Specify your topology as a graph in a DOT file - Cumulus Networks provides a [DOT-to-Vagrant conversion tool](https://web.archive.org/web/20201021025256/https://github.com/cumulusnetworks/topology_converter) (archived).
 
 I also [created several sample topologies](https://github.com/ipspace/NetOpsWorkshop/tree/master/topologies) to help you get started. They include:
 

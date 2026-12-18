@@ -3,7 +3,7 @@ title: "Microsegmentation Terminology"
 date: 2022-01-04 08:43:00
 tags: [ security, firewalls ]
 ---
-While I liked reading the *[Where to Stick the Firewall](https://netcraftsmen.com/where-to-stick-the-firewall-part-1/)* blog post by Peter Welcher, it bothered me a bit that he used *microsegmentation* to mean *security groups*.
+While I liked reading the *[Where to Stick the Firewall](https://web.archive.org/web/20220118015659/https://netcraftsmen.com/where-to-stick-the-firewall-part-1/) (archived)* blog post by Peter Welcher, it bothered me a bit that he used *microsegmentation* to mean *security groups*.
 
 I know that *microsegmentation* became approximately as well-defined as *cloud* or *SDN*[^MSG], but let's aim our shiny lance [^SL] at the nearest windmill and gallop away...
 <!--more-->

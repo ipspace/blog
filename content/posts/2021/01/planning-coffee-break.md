@@ -35,7 +35,7 @@ On a totally unrelated topic, it's almost exactly 10 years since I launched the 
 
 **What will happen to ipSpace.net blog?** How long do you think I'd be able to keep quiet? Of course I'll keep ranting, and there are thousands of old blog posts that need to be cleaned up and refreshed.
 
-**What will happen to Software Gone Wild podcast?** [Nick Buraglio](https://www.ipspace.net/Expert:Nick_Buraglio) decided to [start his own podcast](https://forwardingplane.net/2021/01/21/modemcast-podcast/), so we wrapped up Software Gone Wild.  The last episode was published in April 2021.
+**What will happen to Software Gone Wild podcast?** [Nick Buraglio](https://www.ipspace.net/Expert:Nick_Buraglio) decided to [start his own podcast](https://web.archive.org/web/20210121103927/https://forwardingplane.net/2021/01/21/modemcast-podcast/) (archived), so we wrapped up Software Gone Wild.  The last episode was published in April 2021.
 
 We've probably missed numerous details when preparing this wall of text. Please let us know what we've missed in the comments.
 

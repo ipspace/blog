@@ -6,7 +6,7 @@ tags: [ security, Internet, BGP ]
 title: 'Rant: Some Internet Service Providers Should Really Know Better...'
 url: /2019/07/rant-some-internet-service-providers/
 ---
-I was listening to a [nice podcast with Nick Buraglio](https://thenetworkcollective.com/2019/06/bgp-blunder/) discussing the recent BGP hijack SNAFU impacting Cloudflare (and [their reaction](https://blog.cloudflare.com/how-verizon-and-a-bgp-optimizer-knocked-large-parts-of-the-internet-offline-today/)) and while I usually totally agree with Nick, I think that he tried to be way too nice when saying (paraphrasing) "I think Cloudflare was a bit harsh - I would prefer a more community-oriented approach along the lines of *how could we help you do your job better*"
+I was listening to a [nice podcast with Nick Buraglio](https://web.archive.org/web/20190719020842/https://thenetworkcollective.com/2019/06/bgp-blunder/) (archived) discussing the recent BGP hijack SNAFU impacting Cloudflare (and [their reaction](https://blog.cloudflare.com/how-verizon-and-a-bgp-optimizer-knocked-large-parts-of-the-internet-offline-today/)) and while I usually totally agree with Nick, I think that he tried to be way too nice when saying (paraphrasing) "I think Cloudflare was a bit harsh - I would prefer a more community-oriented approach along the lines of *how could we help you do your job better*"
 <!--more-->
 That response would be totally appropriate for a small customer who cobbled their BGP configuration from google-and-paste results (don't get me started), or for a small ISP that can barely keep afloat, but the SNAFU generator in this particular instance was Verizon, a NYSE-traded ISP with decades of experience.
 

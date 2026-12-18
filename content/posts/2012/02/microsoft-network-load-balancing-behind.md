@@ -16,7 +16,7 @@ I figured out I wrote a lot about Microsoft Network Load Balancing (NLB) without
 -   Microsoft NLB can use IGMP, which can be used with IGMP snooping configured on the switches to limit the inbound traffic flooding to the servers that are actually interested in the traffic.
 -   [Network Load Balancing Technical Overview](http://technet.microsoft.com/en-us/library/bb742455.aspx), which includes this gem: "Experience has shown that Cisco routers currently do not accept an ARP response from the cluster that resolves unicast IP addresses to multicast MAC addresses." (because Cisco's engineers actually read RFCs before writing the code).
 -   [Catalyst Switches for Microsoft NLB Configuration Example](http://www.cisco.com/en/US/products/hw/switches/ps708/products_configuration_example09186a0080a07203.shtml) (including the famous static ARP hack).
--   If you want to use NLB unicast mode within vSphere, you have to [disable RARP packets that are automatically sent after the vMotion events](http://www.vmware.com/files/pdf/implmenting_ms_network_load_balancing.pdf) \... because even vSwitch hates being a hub.
+-   If you want to use NLB unicast mode within vSphere, you have to [disable RARP packets that are automatically sent after the vMotion events](https://web.archive.org/web/20120119055920/http://www.vmware.com/files/pdf/implmenting_ms_network_load_balancing.pdf) (archived) \... because even vSwitch hates being a hub.
 
 ### More Information
 

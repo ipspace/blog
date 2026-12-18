@@ -52,7 +52,7 @@ You could do something similar at a much smaller scale with a cluster of firewal
 
 There are at least some open-source software solutions out there that you can use to build large-scale anycast TCP services. If you don't feel comfortable using the hot-off-the-press gizmos like XDP, there's [Demonware's BalanceD](https://github.com/Demonware/balanced) using Linux IPVS.
 
-On the more academic side, there's [Cheetah](https://www.usenix.org/system/files/nsdi20-paper-barbette.pdf)... and in a rosy future we might eventually get a [pretty optimal solution](https://inl.info.ucl.ac.be/publications/making-multipath-tcp-friendlier-load-balancers-and-anycast.html) resembling a session layer with [Multipath TCP v1](https://datatracker.ietf.org/doc/html/rfc8684).
+On the more academic side, there's [Cheetah](https://www.usenix.org/system/files/nsdi20-paper-barbette.pdf)... and in a rosy future we might eventually get a [pretty optimal solution](https://web.archive.org/web/20220126112046/https://inl.info.ucl.ac.be/publications/making-multipath-tcp-friendlier-load-balancers-and-anycast.html) (archived) resembling a session layer with [Multipath TCP v1](https://datatracker.ietf.org/doc/html/rfc8684).
 
 ### More to Explore
 

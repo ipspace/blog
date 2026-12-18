@@ -9,7 +9,7 @@ Julian is faced with an interesting challenge:
 
 > In the real world, many customers using DSL solutions have their Internet connection disrupted by one internal user performing a large download. On a typical DSL solution, implementing quality of service on outbound traffic is trivial (you can use PQ, CBWFQ, policing or shaping). However, how does one rate-limit inbound traffic in a sensible fashion? Turnkey solutions like packeteer allow inbound classes of traffic like HTTP to be rate limited per flow by dynamically changing window sizes.
 
-Cisco IOS has three basic QoS mechanisms: queuing, shaping and policing. It cannot intercept a TCP session and slow it down by reducing its window size (like [PacketShaper](http://www.bluecoat.com/products/packetshaper)).
+Cisco IOS has three basic QoS mechanisms: queuing, shaping and policing. It cannot intercept a TCP session and slow it down by reducing its window size (like [PacketShaper](https://web.archive.org/web/20090321083047/http://www.bluecoat.com/products/packetshaper) (archived)).
 <!--more-->
 A queuing mechanism works only if the (temporary) [packet arrival rate is higher than the interface transmission rate and thus an output queue forms](/kb/tag/QoS/Queuing_Principles/). When the router receives packets from a DSL link and sends them to an Ethernet link, the output queue remains almost empty and thus you cannot use any queuing mechanism.
 

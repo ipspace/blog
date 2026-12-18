@@ -28,7 +28,7 @@ Also, since they worked on weekends, I don't understand the need for live VM mob
 
 > \... and then gradually moved over 250 systems during the next three weeks.
 
-Here the [press release](http://www.emc.com/about/news/press/2012/20120709-01.htm) is getting imprecise. Is it 250 application stacks, 250 servers or 250 virtual machines? Assuming they moved 250 virtual machines, that's less than 15 physical servers, or two UCS chassis (= half a rack).
+Here the [press release](https://web.archive.org/web/20120712120950/http://www.emc.com/about/news/press/2012/20120709-01.htm) (archived) is getting imprecise. Is it 250 application stacks, 250 servers or 250 virtual machines? Assuming they moved 250 virtual machines, that's less than 15 physical servers, or two UCS chassis (= half a rack).
 
 Anyhow, I hope they cleaned the network configuration afterwards -- having two data centers in a [single failure domain](/2012/05/layer-2-network-is-single-failure/) is usually a bad idea.
 

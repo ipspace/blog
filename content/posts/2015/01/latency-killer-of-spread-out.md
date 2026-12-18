@@ -30,7 +30,7 @@ Most applications stacks deployed today have components residing in more than tw
 
 {{<note>}}Obvious exceptions: [Single-host web applications](/2012/08/pvlan-vxlan-and-cloud-application/) have a client (browser) and a server component, and unless you started using foggy version of Microsoft Office your word processor has a single component.{{</note>}}
 
-The interactions between a browser and one or more web servers are usually very well understood -- this part of the application stack tends to have the lowest bandwidth and highest latency and is thus heavily optimized in well-performing web applications. For more details, watch excellent [video](https://www.youtube.com/watch?v=I4vX-twze9I) by [Ilya Grigorik](https://www.youtube.com/user/igrigorik), and [read his book](http://chimera.labs.oreilly.com/books/1230000000545).
+The interactions between a browser and one or more web servers are usually very well understood -- this part of the application stack tends to have the lowest bandwidth and highest latency and is thus heavily optimized in well-performing web applications. For more details, watch excellent [video](https://www.youtube.com/watch?v=I4vX-twze9I) by [Ilya Grigorik](https://www.youtube.com/user/igrigorik), and [read his book](https://web.archive.org/web/20150117041752/http://chimera.labs.oreilly.com/books/1230000000545) (archived).
 
 The other parts of the application stack usually get no scrutiny: latency within a data center is measured in microseconds, and is easy to ignore when things like compiling PHP scripts every time a web request is made take hundreds of milliseconds.
 

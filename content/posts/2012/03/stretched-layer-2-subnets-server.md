@@ -36,7 +36,7 @@ Apart from [stretched clusters](/2011/06/stretched-clusters-almost-as-good-as/) 
 
 > Is it Ethernet broadcasts for DHCP? Is it the fact that when geo-distributed hosts are under the same administrative domain (my hosts in dc and my hosts in cloud, vs my hosts in dc and my partner\'s hosts in the cloud) that\'s driving this?
 
-The only sensible explanation I got so far is the [inability to change IP addresses while moving cold virtual machines](/2012/01/ip-renumbering-in-disaster-avoidance/) from one data center to another (example: disaster recovery). While we might be able to solve that problem with routing protocols (and that's how [it's been done forever](http://www-03.ibm.com/support/techdocs/atsmastr.nsf/WebIndex/PRS1708) \... but those skills got lost in the mists of times), it's easier to request a stretched layer-2 segment and push the problem into another team's lap.
+The only sensible explanation I got so far is the [inability to change IP addresses while moving cold virtual machines](/2012/01/ip-renumbering-in-disaster-avoidance/) from one data center to another (example: disaster recovery). While we might be able to solve that problem with routing protocols (and that's how [it's been done forever](https://web.archive.org/web/20131205203411/http://www-03.ibm.com/support/techdocs/atsmastr.nsf/WebIndex/PRS1708) (archived) \... but those skills got lost in the mists of times), it's easier to request a stretched layer-2 segment and push the problem into another team's lap.
 
 > Also I am wondering why geo-distributed L2 segments are so important to network engineers, which is a conclusion I made from your posts.
 

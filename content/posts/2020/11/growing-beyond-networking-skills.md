@@ -29,7 +29,7 @@ Making network automation even more attractive (from career perspective) is our 
 
 Also, more and more network devices use Linux as the underlying operating system, and some vendors (Arista, NVIDIA, to a lesser extent Juniper and Cisco) allow you to install your own software directly on the network devices. Understanding how to do either of these things can't hurt, can it?
 
-**Data centers and virtual networking** (like VMware NSX) skills will be highly marketable for a long time in some geographies (but so is COBOL programming knowledge). You might decide to start here if you want a [gradual change in what you're doing](/2015/01/should-i-go-for-ccde-or-vcix-nv/) as opposed to doing something a bit more radical like Linux networking.
+**Data centers and virtual networking** (like VMware NSX) skills will be highly marketable for a long time in some geographies (but so is COBOL programming knowledge). You might decide to start here if you want a gradual change in what you're doing as opposed to doing something a bit more radical like Linux networking.
 
 However, you have to be careful how you approach the [next S-curve in your career](/2016/02/full-stacks-and-s-curves/). Here's what my subscriber sent me on his approach to mastering network automation:
 

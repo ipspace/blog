@@ -13,7 +13,7 @@ lastmod: 2020-11-19 12:17:00
 <!--more-->
 {{<note update>}}2020-11-19: Seems like there's no good answer to this question; see below{{</note>}}
 
-Let's rephrase the question using the terminology Fred Baker used in his [Bufferbloat Masterclass](http://staff.science.uva.nl/~delaat/news/2012-09-27/Bufferbloat_Masterclass.pdf): does it make sense to use lossless transport for elephant flows or is it better to drop packets and let TCP cope with packet loss?
+Let's rephrase the question using the terminology Fred Baker used in his Bufferbloat Masterclass: does it make sense to use lossless transport for elephant flows or is it better to drop packets and let TCP cope with packet loss?
 
 It's definitely not bad to randomly drop an occasional TCP packet of a mouse session -- if you have thousands of TCP sessions on the same link and drop a single packet of one or two sessions to slow them down, the overall throughput won't be affected too much \... and if you randomly hit different sessions at different times, you're pretty close to effective management of a mice aggregate.
 

@@ -36,7 +36,7 @@ Finally, assuming server virtualization is the most common use case in a SMB dat
 
 If you decide to use GE-attached servers, and run virtual machines on them, it would be wise to use four to six uplinks per hypervisor host (two for VM data, two for kernel activities, optionally additional two for iSCSI or NFS storage traffic).
 
-You could easily build a GE Clos fabric using switches from NEC America: [PF5240](http://www.necam.com/PFlow/doc.cfm?t=PFlowPF5240Switch) (ToR switch) as leaf nodes (you'd have almost no oversubscription with 48 GE ports and 4 x 10GE uplinks), and [PF5820](http://www.necam.com/Docs/?id=ba0dadc4-f253-4a8a-b27a-a791378f9acf) (10 GE switch) as spine nodes and interconnection point with the rest of the network.
+You could easily build a GE Clos fabric using switches from NEC America: [PF5240](https://web.archive.org/web/20120506210946/http://www.necam.com/PFlow/doc.cfm?t=PFlowPF5240Switch) (archived) (ToR switch) as leaf nodes (you'd have almost no oversubscription with 48 GE ports and 4 x 10GE uplinks), and [PF5820](http://www.necam.com/Docs/?id=ba0dadc4-f253-4a8a-b27a-a791378f9acf) (10 GE switch) as spine nodes and interconnection point with the rest of the network.
 
 Using just two PF5820 spine switches you could get over 1200 1GE server ports -- enough to connect 200 to 300 servers (around 5000 VMs).
 
@@ -56,7 +56,7 @@ Anyhow, assuming all the bumps eventually do get ironed out, you could have a ve
 
 I remain skeptical, mostly because every vendor seems obsessed with cloud computing and [zettascale](/2011/04/new-data-center-switches-from-force10/) data centers, ignoring [mid-scale market](https://telecomoccasionally.wordpress.com/2012/02/20/mid-market-innovators-dilemma/) ... but there might be silver lining. This idea would make most sense if you'd be able to buy a prepackaged data center (think VCE block) at a reasonably low price (to make it attractive to SMB customers).
 
-A few companies have all the components one would need in a SMB data center (Dell, HP, IBM), and Dell just might be able to pull it off (while HP is telling everyone how they'll [forever change the networking industry](http://searchnetworking.techtarget.com/news/2240037298/HP-Discover-Wheres-the-core-networking-evolution)). And now that I've mentioned Dell: how about configuring your data center through a user-friendly web interface, and have it shipped to your location in a few weeks.
+A few companies have all the components one would need in a SMB data center (Dell, HP, IBM), and Dell just might be able to pull it off (while HP is telling everyone how they'll [forever change the networking industry](https://web.archive.org/web/20120312121624/http://searchnetworking.techtarget.com/news/2240037298/HP-Discover-Wheres-the-core-networking-evolution) (archived)). And now that I've mentioned Dell: how about configuring your data center through a user-friendly web interface, and have it shipped to your location in a few weeks.
 
 ### More information
 

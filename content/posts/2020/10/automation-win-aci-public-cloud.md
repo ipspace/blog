@@ -21,6 +21,6 @@ The hard part of Adrian's job was mapping ACI constructs into public cloud const
 * Write a data munging module that transforms Cisco ACI configuration into data structures usable by public cloud API;
 * Use public cloud REST API to recreate the environment, or use a templating tool to create a Terraform configuration file from the target data structure.
 
-End result: the migration process took a few minutes instead of months of painstaking error-prone GUI hunting. For more details, [read Adrian's blog post](https://adriangiacometti.net/index.php/2020/09/25/aci-to-oci-with-terraform/), [explore the source code he published on GitHub](https://github.com/aegiacometti/cloud-automation), and [contact him](https://www.linkedin.com/in/adrian-giacometti/) if you have a similar project – he's an independent consultant, and I'm sure he would appreciate some extra work.
+End result: the migration process took a few minutes instead of months of painstaking error-prone GUI hunting. For more details, [read Adrian's blog post](https://web.archive.org/web/20201025223552/https://adriangiacometti.net/index.php/2020/09/25/aci-to-oci-with-terraform/) (archived), [explore the source code he published on GitHub](https://github.com/aegiacometti/cloud-automation), and [contact him](https://www.linkedin.com/in/adrian-giacometti/) if you have a similar project – he's an independent consultant, and I'm sure he would appreciate some extra work.
 
 Have you encountered a challenge that could be automated as successfully as this one? Managed to make it work? Leave a comment!

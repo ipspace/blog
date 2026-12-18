@@ -24,7 +24,7 @@ On a more serious note...
 
 Whenever someone proposes a stupidity like "*let's turn our L3 DCI into L2 DCI so we can run stretched firewall cluster on top of it*", politely ask "*and what happens* [*when (not if) the DCI link fails*](/2012/10/if-something-can-fail-it-will/)*?*" because asking "*what were you smoking*" might sound offensive.
 
-Fortunately for everyone who has to work with real-life networks, Cisco engineers (even those working in marketing) tend to be pretty honest when it comes to how things really work, so it was really easy to answer that question by reading the documentation, [design guides](http://www.cisco.com/c/en/us/td/docs/solutions/Enterprise/Data_Center/VMDC/ASA_Cluster/ASA_Cluster/ASA_Cluster.html), and [ASA Clustering Deep Dive](https://www.ciscolive.com/online/connect/sessionDetail.ww?SESSION_ID=76601) Cisco Live session:
+Fortunately for everyone who has to work with real-life networks, Cisco engineers (even those working in marketing) tend to be pretty honest when it comes to how things really work, so it was really easy to answer that question by reading the documentation, [design guides](http://www.cisco.com/c/en/us/td/docs/solutions/Enterprise/Data_Center/VMDC/ASA_Cluster/ASA_Cluster/ASA_Cluster.html), and [ASA Clustering Deep Dive](https://web.archive.org/web/20170630070235/https://www.ciscolive.com/online/connect/sessionDetail.ww?SESSION_ID=76601) (archived) Cisco Live session:
 
 -   A failure in communication between different members of the cluster will result in ejection of that firewall from the cluster;
 -   CCL (Cluster Communication Link) loss forces the member out of the cluster

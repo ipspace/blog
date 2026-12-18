@@ -23,7 +23,7 @@ In this particular case, you have to figure out what the [Recovery Point Objecti
 
 With well-designed applications that store data in the database and not on local disk, it's good enough to copy VM images every night or so, and have database replication enabled between data centers. Alternatively, you can use database log shipping and recover original data from backups if that's acceptable from RTO standpoint.
 
-There are plenty of backup solutions that allow you to ship VM images to a standby location every night; you can also use [vSphere Replication](http://www.vmware.com/files/pdf/vsphere/VMW-vSPHR-Replication-6-0.pdf) to run continuous data synchronization in the background.
+There are plenty of backup solutions that allow you to ship VM images to a standby location every night; you can also use [vSphere Replication](https://web.archive.org/web/20150924085654/http://www.vmware.com/files/pdf/vsphere/VMW-vSPHR-Replication-6-0.pdf) (archived) to run continuous data synchronization in the background.
 
 In any case, almost anything is way better (from bandwidth utilization or [goodput](https://en.wikipedia.org/wiki/Goodput) perspective) than dumb block-level disk replication promoted by storage vendors -- database replication or vSphere Replication is aware of the actual content, and can ship the modifications in optimized format, whereas disk replication transfers any change to the disk when it happens (including continuous updates to database indices as records are changed).
 

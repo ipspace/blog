@@ -13,11 +13,11 @@ ASIC programming guides would be the natural places to find the definitive answe
 
 I was infinitely surprised by the high-quality answers I got. Thanks a million to everyone who took time to reply!!!
 
-[Andrew Zonenberg](https://twitter.com/azonenberg) implemented a gigabit switch with FPGA and [open-sourced its design](https://github.com/azonenberg/latentpacket/tree/master/latentred). In his design, the [FPGA autonomously updates the MAC table](https://twitter.com/azonenberg/status/1631347089736372225):
+[Andrew Zonenberg](https://twitter.com/azonenberg) implemented a gigabit switch with FPGA and open-sourced its design. In his design, the [FPGA autonomously updates the MAC table](https://twitter.com/azonenberg/status/1631347089736372225):
 
 > The MAC address table in my (WIP) open hardware switch manages all learning and lookups in gateware. No CPU interaction is required whatsoever during normal operation; all it does is translate ASCII text CLI commands to register writes when you change VLAN settings etc.
 
-I know nothing about FPGA design languages, but [his extensive comments](https://github.com/azonenberg/latentpacket/blob/master/latentred/rtl/fabric/MACAddressTable.sv?ts=4#L34) made it easier to figure out what's going on:
+I know nothing about FPGA design languages, but [his extensive comments](https://web.archive.org/web/20230306233056/https://github.com/azonenberg/latentpacket/blob/master/latentred/rtl/fabric/MACAddressTable.sv?ts=4#L34) (archived) made it easier to figure out what's going on:
 
 * MAC hash table is used primarily for packet lookups. Updating the hash table (dynamic MAC learning) is thus a background activity;
 * If the source MAC address is not in the MAC table, it's added to a FIFO queue of addresses-to-be-learned;

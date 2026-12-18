@@ -63,7 +63,7 @@ There are a few tricks you can use to make this work:
 
 -   If you don't run EVPN on the spine switches but use virtual routers as IBGP route reflectors, use the same AS number on all leaf switches, and disable the AS-path checks. If I got it right you'd need to use **loops** on leaf switches and **advertise-peer-as** on spine switches.
 -   Alternatively, the leaf switches could pretend to be in a different AS number. You could use **local-as** to achieve that... but that would result in weird AS-paths containing both local AS number (65001) and global AS number (65000). Needless to say, you'd need **loops** configured on remote leaf switch to get the BGP path accepted (because the local AS is already in the AS-path).
--   Krzysztof used another trick: **no-prepend-global-as** removes the global AS number (65000) from the advertised AS-path, resulting in what seems to be a perfect EBGP underlay... until you have to troubleshoot it at 2AM on a Sunday morning (see also: [troubleshooting models](https://rule11.tech/troubleshooting-models/) by Russ White).
+-   Krzysztof used another trick: **no-prepend-global-as** removes the global AS number (65000) from the advertised AS-path, resulting in what seems to be a perfect EBGP underlay... until you have to troubleshoot it at 2AM on a Sunday morning (see also: [troubleshooting models](https://web.archive.org/web/20170517013259/https://rule11.tech/troubleshooting-models/) (archived) by Russ White).
 
 Last question: is this capability unique to Junos? Of course not. You have to use **local-as \<asn\> no-prepend replace-as** on Nexus OS (and something very similar on Cisco IOS) to get exactly the same behavior.
 

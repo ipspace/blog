@@ -22,7 +22,7 @@ Next steps:
 -   Selecting the tools;
 -   Building the toolchain.
 
-Gian Paolo Boarina [documented an interesting toolchain he built](https://www.ifconfig.it/hugo/post/monitoringmvp/):
+Gian Paolo Boarina documented an interesting toolchain he built:
 
 -   Device discovery with LibreNMS;
 -   Inventory and source-of-truth in NetBox;

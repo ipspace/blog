@@ -9,7 +9,7 @@ netlab_tag: archive
 
 **Why does it matter?** Lab setup is blindingly fast, and it's easier to integrate your network devices with other containers, not to mention the crazy idea of running your network automation CI pipeline on Gitlab CPU cycles. Also, you could use the same netsim-tools topology file and provisioning scripts to set up container-based or VM-based lab.
 
-**What is containerlab?** A [cool project](https://containerlab.srlinux.dev/) that builds realistic virtual network topologies with containers. [More details...](https://netdevops.me/2021/containerlab-your-network-centric-labs-with-a-docker-ux/)
+**What is containerlab?** A [cool project](https://containerlab.srlinux.dev/) that builds realistic virtual network topologies with containers. [More details...](https://web.archive.org/web/20210417020330/https://netdevops.me/2021/containerlab-your-network-centric-labs-with-a-docker-ux/) (archived)
 <!--more-->
 This is a simple topology file (let's call it *topology.yml*) I used to test the setup; it creates a two-switch lab with a link between the switches.
 
@@ -26,7 +26,7 @@ links:
 - s1-s2
 ```
 
-Next steps after installing Docker, [containerlab](https://containerlab.srlinux.dev/install/) and [netsim-tools](https://netlab.tools/install/):
+Next steps after installing Docker, [containerlab](https://web.archive.org/web/20210415040339/https://containerlab.srlinux.dev/install/) (archived) and [netsim-tools](https://netlab.tools/install/):
 
 * [Create the containerlab topology file](https://netlab.tools/netlab/create/) (*clab.yml*), Ansible inventory (*hosts.yml*), *host_vars*, *group_vars*, and *ansible.cfg* with **netlab create** 
 * Start the lab with **sudo containerlab deploy -t clab.yml**

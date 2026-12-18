@@ -20,7 +20,7 @@ I admit I was a bit imprecise (wasn't the first time), but is it really that har
 
 Having redundant links (or routers or switches) [doesn't mean that your setup cannot fail](/2012/10/if-something-can-fail-it-will/), it only means that *you might have reduced* the probability of the failure. In practice, you might have *reduced the reliability* of your system because you made it more complex and thus harder to understand, configure and monitor.
 
-{{<note info>}}Terry Slattery is an unending source of war stories about people who thought they had a redundant system but didn't... like [running HSRP on only one of the redundant routers](http://www.netcraftsmen.com/what-are-critical-network-problems/).{{</note>}}
+{{<note info>}}Terry Slattery is an unending source of war stories about people who thought they had a redundant system but didn't... like [running HSRP on only one of the redundant routers](https://web.archive.org/web/20160521204737/http://www.netcraftsmen.com/what-are-critical-network-problems/) (archived).{{</note>}}
 
 Anyway, assuming that we agree there's a non-zero chance of a DCI link failure, let's consider the next question: what happens in the distributed NSX deployment described above when the DCI link fails? The ESXi hosts in the remote data center lose connectivity to the controller cluster, which means that they can no longer adapt to any topology change, VM adds or moves being the most trivial ones.
 

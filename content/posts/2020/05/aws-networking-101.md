@@ -24,7 +24,7 @@ Although you [REALLY SHOULD](https://tools.ietf.org/html/rfc6919) watch my [AWS 
 
 ## VPC Packet Forwarding Overview
 
-Even though AWS networking is just networking (as my [friend Nicola Arnoldi wrote a few days ago](https://toolr.io/2020/05/02/my-journey-into-cloud-networking/)), it's different enough from what you'd expect to make you feel like [Alice in Wonderland](/2019/10/master-alternate-public-cloud/).
+Even though AWS networking is just networking (as my [friend Nicola Arnoldi wrote a few days ago](https://web.archive.org/web/20200517020752/https://toolr.io/2020/05/02/my-journey-into-cloud-networking/) (archived)), it's different enough from what you'd expect to make you feel like [Alice in Wonderland](/2019/10/master-alternate-public-cloud/).
 
 A few speculations first:
 

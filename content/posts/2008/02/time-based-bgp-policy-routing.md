@@ -6,13 +6,13 @@ tags: [ BGP, EEM ]
 title: Time-Based BGP Policy Routing
 url: /2008/02/time-based-bgp-policy-routing/
 ---
-Petr Lapukhov describes an interesting scenario in his post [BGP Time-Based Policy Routing](http://blog.internetworkexpert.com/2008/01/25/bgp-time-based-policy-routing/): a multi-homed customer that uses one upstream link (for example, more reliable but slower one) during the work hours, switching to the other upstream link (faster, less reliable) after that.
+Petr Lapukhov describes an interesting scenario in his post [BGP Time-Based Policy Routing](https://web.archive.org/web/20080127070442/http://blog.internetworkexpert.com/2008/01/25/bgp-time-based-policy-routing/) (archived): a multi-homed customer that uses one upstream link (for example, more reliable but slower one) during the work hours, switching to the other upstream link (faster, less reliable) after that.
 
-He uses BGP communities to achieve the switch (perfect solution if your ISP supports them) and time-based ACL in a **route-map** to set the community based on time-of-day. As Cisco changed the way BGP imports local routes in IOS release 12.3T, he then devises an ingenious solution based on [reliable static routing](/2007/02/reliable-static-routing/) to trigger a change in the IP routing table.
+He uses BGP communities to achieve the switch (a perfect solution if your ISP supports them) and a time-based ACL in a **route-map** to set the community based on time of day. As Cisco changed the way BGP imports local routes in IOS release 12.3T, he then devised an ingenious solution based on [reliable static routing](/2007/02/reliable-static-routing/) to trigger a change in the IP routing table.
 
 The optimum solution is way simpler: you just configure two EEM applets to perform **clear ip route *network*** command at appropriate times.
 <!--more-->
-Here is a tested configuration that changes BGP community of a locally sourced route one minute after the **time-range** changes state:
+Here is a tested configuration that changes the BGP community of a locally sourced route one minute after the **time-range** changes state:
 
 ``` code
 router bgp 65001

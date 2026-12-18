@@ -8,7 +8,7 @@ url: /2014/08/do-you-really-need-to-see-all-512k/
 series: vagg
 vagg_tag: vagg
 ---
-Last week the global routing table (as seen from some perspectives) [supposedly exceeded 512K routes](http://www.bgpmon.net/what-caused-todays-internet-hiccup/), and weird things started to happen to some people that are using [old platforms](http://www.cisco.com/c/en/us/products/collateral/switches/catalyst-6500-series-switches/product_data_sheet09186a0080159856.pdf) that by default support 512K IPv4 routes in the switching hardware.
+Last week the global routing table (as seen from some perspectives) [supposedly exceeded 512K routes](https://web.archive.org/web/20140816170031/http://www.bgpmon.net/what-caused-todays-internet-hiccup/) (archived), and weird things started to happen to some people that are using [old platforms](http://www.cisco.com/c/en/us/products/collateral/switches/catalyst-6500-series-switches/product_data_sheet09186a0080159856.pdf) that by default support 512K IPv4 routes in the switching hardware.
 
 {{<note warn>}}
 I'm still wondering whether the BGP table size was the root cause of the observed outages. Cisco's documentation (at least [this document](http://www.cisco.com/c/en/us/support/docs/switches/catalyst-6500-series-switches/116132-problem-catalyst6500-00.html)) is pretty sloppy when it comes to the fact that usually 1K = 1024, not 1000 -- I'd expect the hard limit to be @ 524.288 routes ... but then maybe Cisco's hardware works with decimal arithmetic.

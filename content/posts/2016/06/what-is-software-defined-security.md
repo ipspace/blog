@@ -8,7 +8,7 @@ title: What Is Software-Defined Security?
 url: /2016/06/what-is-software-defined-security/
 sd-wan_tag: rant
 ---
-Gabi Gerber is organizing a [Software-Defined Security event](http://www.digs.ch/de/digs-special-interest-group-sdn/) in Zurich next week in which I'll talk about real-life security solutions that could be called *software defined* for whatever reason, and my friend [Christoph Jaggi](http://uebermeister.com/about.html) sent me a few questions trying to explore this particular blob of hype.
+Gabi Gerber is organizing a [Software-Defined Security event](http://www.digs.ch/de/digs-special-interest-group-sdn/) in Zurich next week in which I'll talk about real-life security solutions that could be called *software defined* for whatever reason, and my friend [Christoph Jaggi](https://web.archive.org/web/20160405181417/http://uebermeister.com/about.html) (archived) sent me a few questions trying to explore this particular blob of hype.
 
 For obvious reasons he started with "*Isn't it all just marketing?*"
 <!--more-->

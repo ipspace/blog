@@ -37,4 +37,4 @@ You'll find plenty of information on the overlay approach in the [DMVPN webinars
 
 If you're excessively brave, augment the DMVPN solution with PFRv3 (the combo known under the marketing name Intelligent WAN) . It's also worth considering startups working in this space: [Border6 if you need a BGP-only solution](/2014/10/border6-non-stop-internet-commercial/) or [Viptela if you need end-to-end private WAN](/2014/11/viptela-sen-hybrid-wan-connectivity/) load balanced across both SPs.
 
-And finally -- don't forget to read [Radia Perlman's take on routing with byzantine robustness](https://gnunet.org/sites/default/files/smli_tr-2005-146.pdf)
+And finally -- don't forget to read [Radia Perlman's take on routing with byzantine robustness](https://web.archive.org/web/20141119173130/https://gnunet.org/sites/default/files/smli_tr-2005-146.pdf) (archived)

@@ -22,4 +22,4 @@ Apart from storing on-premises security rules in a third-party cloud (assuming y
 If you happen to be at the opposite end of the spectrum from Noël and have to use on-premises solutions you could get the same job done with:
 
 * On-premises GitLab deployment, or GitLab CI/CD runners deployed on a host within your organization. Pete Lumbis [described the idea](https://my.ipspace.net/bin/list?id=NetAutSol&module=5#M5S3A) in [Building Network Automation Solutions](https://www.ipspace.net/Building_Network_Automation_Solutions) online course, and I'm using it for most of my CI/CD pipelines.
-* On-premises [Terraform backend](https://www.terraform.io/docs/language/settings/backends/) using Consul, etcd, Kubernetes, Postgres (relational database), or Swift (OpenStack object storage).
+* On-premises [Terraform backend](https://web.archive.org/web/20210918145038/https://www.terraform.io/docs/language/settings/backends/) (archived) using Consul, etcd, Kubernetes, Postgres (relational database), or Swift (OpenStack object storage).

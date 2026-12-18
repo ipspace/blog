@@ -22,7 +22,7 @@ An OpenFlow-based switch can do only whatever the underlying hardware can do and
 
 > TTP does this by allowing the NOS to access all of the ASIC's memory tables  \--VLAN, MAC, and IP along with ternary content-addressable memory (TCAM) tables \-- to store flow forwarding information.
 
-More of the same. Every network operating system could access whatever hardware capabilities of the ASIC... at least as long as the NOS developers had access to hardware documentation (see above) and were willing to read it. Or maybe the author is really trying to say that with [Broadcom's OF-DPA](https://www.broadcom.com/docs/support/OF-DPA-Specs_v2.pdf) you could finally get the most out of Broadcom hardware without having to read the documentation (or deal with hardware intricacies)?
+More of the same. Every network operating system could access whatever hardware capabilities of the ASIC... at least as long as the NOS developers had access to hardware documentation (see above) and were willing to read it. Or maybe the author is really trying to say that with Broadcom's OF-DPA you could finally get the most out of Broadcom hardware without having to read the documentation (or deal with hardware intricacies)?
 
 > Prior to the advent of TTP, OpenFlow scalability was limited by the size of the TCAM, since only the TCAM could be used for storing flow forwarding information. 
 
