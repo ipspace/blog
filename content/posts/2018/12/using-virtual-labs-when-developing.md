@@ -15,7 +15,7 @@ However, there's a "small" glitch. While it's perfectly possible to test most so
 <!--more-->
 Using virtual labs seems like the only viable approach in most cases, and while we covered all sorts of [error handling, data validation, testing and CI/CD topics](https://my.ipspace.net/bin/list?id=NetAutSol&module=5) in the network automation course, we never focused on virtual labs.
 
-We'll fix that in Spring 2019 course in which two guest speakers ([Matt Oswalt](https://www.ipspace.net/Building_Network_Automation_Solutions#MO19) and [Kristian Larsson](https://www.ipspace.net/Building_Network_Automation_Solutions#KL19)) will focus on using virtual labs. This is what Matt had to say about the topic in an interview with [Christoph Jaggi](https://web.archive.org/web/20190515102647/http://uebermeister.com/about.html) (archived):
+We'll fix that in Spring 2019 course in which two guest speakers ([Matt Oswalt](https://www.ipspace.net/Building_Network_Automation_Solutions#MO19) and [Kristian Larsson](https://www.ipspace.net/Building_Network_Automation_Solutions#KL19)) will focus on using virtual labs. This is what Matt had to say about the topic in an interview with Christoph Jaggi:
 
 > What is the main purpose of building a virtual lab instead of a physical one?
 

@@ -8,7 +8,7 @@ cicd_tag: principles
 url: /2019/01/what-is-continuous-integration/
 series_weight: 500
 ---
-In spring 2019 [Building Network Automation Solutions](https://www.ipspace.net/Building_Network_Automation_Solutions) course we'll have [Kristian Larsson diving into continuous integration and his virtual networking lab product](https://www.ipspace.net/Building_Network_Automation_Solutions#KL19) (you might want to listen to the [Software Gone Wild episode we did with him](/2017/05/network-testing-on-software-gone-wild/) to get a taste of what he'll be talking about). [Christoph Jaggi](https://web.archive.org/web/20190515102647/http://uebermeister.com/about.html) (archived) did a short interview with him starting with the obvious question:
+In spring 2019 [Building Network Automation Solutions](https://www.ipspace.net/Building_Network_Automation_Solutions) course we'll have [Kristian Larsson diving into continuous integration and his virtual networking lab product](https://www.ipspace.net/Building_Network_Automation_Solutions#KL19) (you might want to listen to the [Software Gone Wild episode we did with him](/2017/05/network-testing-on-software-gone-wild/) to get a taste of what he'll be talking about). Christoph Jaggi did a short interview with him starting with the obvious question:
 
 > What is CI testing and how does it differ from other testing methods?
 
