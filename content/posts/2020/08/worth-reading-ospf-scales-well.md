@@ -6,7 +6,7 @@ tags:
 - OSPF
 - design
 - worth reading
-title: "MUST READ: What I've learned about scaling OSPF in Datacenters"
+title: "MUST READ: What I've Learned About Scaling OSPF in Datacenters"
 ---
 Justin Pietsch published a fantastic 
 [recap of his experience running OSPF in AWS infrastructure](https://elegantnetwork.github.io/posts/What-Ive-learned-about-OSPF/). You MUST read what he wrote, here's the TL&DR summary:

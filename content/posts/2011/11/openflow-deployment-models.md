@@ -41,7 +41,7 @@ This model has at least two serious drawbacks even if we ignore the load placed 
 
 [NEC was using this approach](https://networkingnerd.net/2011/11/01/nec-network-field-day-2/) (with a few OpenFlow extensions), but quickly encountered inherent scaling limitations: a single controller can control up to \~50 switches and rerouting around failed links takes around 200 msec (depending on the network size). For more details, [watch their Networking Tech Field Day presentation](https://web.archive.org/web/20111029160644/http://techfieldday.com/2011/nec-presents-networking-tech-field-day-2/) (archived).
 
-### Native OpenFlow with extensions
+### Native OpenFlow with Extensions
 
 A switch controlled entirely by the OpenFlow controller could perform some of the low-level control-plane functions independently. For example, it could run LLDP and LACP, and bundle physical links into port channels (link aggregation groups). Likewise, it could perform load balancing across multiple links without involvement of the controller.
 
@@ -51,7 +51,7 @@ Some controller vendors went down that route and significantly extended OpenFlow
 
 Needless to say, the moment you start using OpenFlow extensions or functionality implemented locally on the switch, you destroy the mirage of the nirvana described at the beginning of the article -- we're back in the muddy waters of incompatible extensions and hardware compatibility lists. The specter of Fiber Channel looms large.
 
-### Ships in the night {#of_ships}
+### Ships in the Night {#of_ships}
 
 Switches have traditional control plane; OpenFlow controller manages only certain ports or VLANs on trunked links. The local control plane (or linecards) can perform the tedious periodic tasks like running LACP, LLDP and BFD, passing only the link status to the OpenFlow controller. The controller-to-switch communication problem is also solved: the TCP session between them traverses the non-OpenFlow part of the network.
 

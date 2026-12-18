@@ -1,5 +1,5 @@
 ---
-title: video
+title: Video
 description: "Hundreds of free ipSpace.net videos covering networking technologies, from routing protocols and data center fabrics to automation and security."
 page_title: Public Videos on ipSpace.net
 layout: custom

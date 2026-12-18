@@ -5,7 +5,7 @@ tags:
 - data center
 - service providers
 - WAN
-title: The Difference between Metro Ethernet and Stretched Data Center Subnets
+title: The Difference Between Metro Ethernet and Stretched Data Center Subnets
 url: /2012/07/the-difference-between-metro-ethernet/
 ---
 Every time I rant about [large-scale bridging](/2012/05/layer-2-network-is-single-failure/) and [stretched L2 subnets](/2011/11/busting-layer-2-data-center/), someone inevitably points out that Carrier (or Metro) Ethernet works perfectly fine using the same technologies and principles.

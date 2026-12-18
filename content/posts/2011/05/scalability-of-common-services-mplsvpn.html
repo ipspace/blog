@@ -3,7 +3,7 @@ date: 2011-05-24T07:23:00.001+02:00
 tags:
 - workshop
 - MPLS VPN
-title: Scalability of Common Services MPLS/VPN topology
+title: Scalability of Common Services MPLS/VPN Topology
 url: /2011/05/scalability-of-common-services-mplsvpn/
 ---
 
@@ -15,6 +15,6 @@ url: /2011/05/scalability-of-common-services-mplsvpn/
 <pre class="code">%BGP-6-BIGCHUNK: Big chunk pool request (832) for extcommunity. Replenishing <br/>with malloc</pre><p>Around 500 route targets, the BGP path attributes (primarily the extended community attribute) will get larger than the maximum size of the BGP UPDATE message (4096 bytes, specified in the RFC). At that moment, the originating router will refuse to send the update and every other PE-router will lose the routes to the common services VRF:</p>
 <pre class="code">%BGP-5-BGP_MAX_MSG_LIMIT: BGP failed to send update message because the <br/>message size reached bgp maximum message size 4096.</pre><p class="warn">I’ve tested the limits with IOS release 15.0M. Not sure whether older releases would degrade as gracefully as 15.0M does.</p>
 <p><strong>Conclusion</strong>: the theoretical limit of the “<em>add customer RT to CS VRF</em>” design is 500 customers.</p>
-<h4>Does it matter?</h4><p>Common Services VPN topology is hard to use in typical service provider networks as it requires non-overlapping customer address space (as <em>Nosx </em>said: “<em>It created far more problems than it solved, and better solutions (more secure, more scalable, more managable) are available now</em>”).</p>
+<h4>Does It Matter?</h4><p>Common Services VPN topology is hard to use in typical service provider networks as it requires non-overlapping customer address space (as <em>Nosx </em>said: “<em>It created far more problems than it solved, and better solutions (more secure, more scalable, more managable) are available now</em>”).</p>
 <p>It still has some utility in environments with coordinated address space (large enterprise/governmental networks) as described in my <a href="https://www.ipspace.net/EntMPLS">Enterprise MPLS/VPN Deployment</a> webinar.</p>
 

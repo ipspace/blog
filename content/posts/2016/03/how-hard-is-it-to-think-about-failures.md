@@ -7,7 +7,7 @@ tags:
 - IP routing
 - virtualization
 - high availability
-title: How Hard Is It to Think about Failures?
+title: How Hard Is It to Think About Failures?
 url: /2016/03/how-hard-is-it-to-think-about-failures/
 ---
 Mr. A. Anonymous, frequent contributor to my blog posts left this ~~bit of wisdom~~ comment on the VMware NSX Update blog post:

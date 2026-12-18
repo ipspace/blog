@@ -29,7 +29,7 @@ The networking vendors obviously tried to cover all the SP needs and introduced 
 
 With all the building blocks in place, it was inevitable that someone would try to replicate the Local Area Network Emulation (LANE) idea from the ATM world and build a technology that would dynamically create MPLS pseudowires to offer any-to-any bridged LAN service … and thus VPLS was born.
 
-### What is VPLS?
+### What Is VPLS?
 
 VPLS is a technology that provides any-to-any bridged Ethernet transport between a number of customer sites across a Service Provider infrastructure. All the sites (of the same VPN) connected to a VPLS service offering belong to the same LAN (bridging domain) and the frames sent by workstations attached to the site LANs are forwarded according to the 802.1 bridging standards. VPLS offers none of the layer-3 security or isolation features offered by layer-3 VPN technologies (including MPLS VPN and IPSec).
 

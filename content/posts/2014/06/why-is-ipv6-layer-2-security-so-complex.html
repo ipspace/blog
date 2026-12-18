@@ -4,19 +4,19 @@ tags:
 - IPv6
 - security
 - data center
-title: Why is IPv6 layer-2 security so complex (and how to fix it)
+title: Why Is IPv6 Layer-2 Security So Complex (and How to Fix It)
 url: /2014/06/why-is-ipv6-layer-2-security-so-complex/
 ---
 
 <p>After the excellent IPv6 security presentation Eric Vyncke had @ 9th Slovenian IPv6 summit someone asked me: “<em>Why is IPv6 first-hop security so complex? It looks like the developers of IPv6 protocol stack tried to make users anonymous and made everyone’s life complex while doing that.</em>”</p>
 <p>Well, he was totally surprised by my answer: “<em>The real reason IPv6 first-hop security is so complex is the total mess we made of L2/L3 boundary</em>.”<!--more--></p>
-<h4>In the ideal world…</h4><p>Imagine a perfect world in which we use layer-2 connectivity only between the adjacent nodes (the way it was designed to be used) – the first switch your host is connected to is thus already a layer-3 switch. The security implications are staggering:</p>
+<h4>In the Ideal world…</h4><p>Imagine a perfect world in which we use layer-2 connectivity only between the adjacent nodes (the way it was designed to be used) – the first switch your host is connected to is thus already a layer-3 switch. The security implications are staggering:</p>
 <ul class="ListParagraph"><li>A layer-3 switch (a device formerly known as a router) does not listen to Router Advertisements  no RA spoofing;</li>
 <li>Neighbor discovery works across a layer-2 segment, not across layer-3 switches  no ND spoofing;</li>
 <li>With every host being on a dedicate layer-2 segment, it’s impossible to reply to DHCPv6 requests (because a host doesn’t ever see requests from other hosts)  no DHCPv6 spoofing;</li>
 <li>The layer-3 switch has authoritative forwarding information and can perform unicast Reverse Path Forwarding (uRPF) checks to verify source IPv6 addresses  no IPv6 address spoofing.</li>
 </ul>
-<h4>Won’t that explode the routing tables?</h4><p>Am I advocating using a /64 for every host? Do I look that stupid? It’s time to get creative and start using host routes:</p>
+<h4>Won’t That Explode the Routing Tables?</h4><p>Am I advocating using a /64 for every host? Do I look that stupid? It’s time to get creative and start using host routes:</p>
 <ul class="ListParagraph"><li>A single /64 prefix is advertised to all hosts in a “subnet”;</li>
 <li>The prefix is advertised as <a href="/2012/11/ipv6-router-advertisements-deep-dive/">available for autoconfiguration</a> (if you want to have autoconfiguration);</li>
 <li>If the <a href="/2012/11/ipv6-on-link-determination-what-is-it/">layer-3 switch advertises the prefix as off-net</a>, the hosts don’t even try to use Neighbor Discovery mechanism to find the MAC addresses of other hosts, but go straight to the layer-3 switch when they have to send a packet to someone else;</li>
@@ -26,5 +26,5 @@ url: /2014/06/why-is-ipv6-layer-2-security-so-complex/
 </ul>
 <p>Most of the above functionality is already available in layer-3 switches with reasonably good IPv6 support (read: not many of them), the only missing bit is the host route creation based on DAD messages (effectively reinventing <a href="/2012/08/mobile-arp-in-enterprise-networks/">Mobile ARP</a> or <a href="/2013/08/enterasys-host-routing-optimal-l3/">Enterasys’ Host Routing</a>).</p>
 <p>Will we see a daring switch vendor who’ll break the ancient bad habits and start using the hardware they already have (most high-speed switches already have L3 hardware) in a slightly more creative way, or will <a href="/2013/12/hyper-v-network-virtualization-packet/">Microsoft remain the only one with the guts to say “<em>stop the layer-2 stupidities</em>”</a>? Being the pessimist that I am, I’d bet Microsoft will be very lonely in the IPv6 L3-only world for quite a while, but do prove me wrong in the comments!</p>
-<h4>Speaking of IPv6 security</h4><p>I did an <a href="http://www.ipspace.net/IPv6_security">IPv6 security webinar</a> with Eric Vyncke 18 months ago, and it’s as relevant as ever (particularly considering the dismal level of first-hop IPv6 security support in hardware- or virtual switches).</p>
+<h4>Speaking of IPv6 Security</h4><p>I did an <a href="http://www.ipspace.net/IPv6_security">IPv6 security webinar</a> with Eric Vyncke 18 months ago, and it’s as relevant as ever (particularly considering the dismal level of first-hop IPv6 security support in hardware- or virtual switches).</p>
 

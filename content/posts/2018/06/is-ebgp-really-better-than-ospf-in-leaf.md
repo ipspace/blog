@@ -8,7 +8,7 @@ tags:
 - fabric
 - BGP
 - IP routing
-title: Is EBGP Really Better than OSPF in Leaf-and-Spine Fabrics?
+title: Is EBGP Really Better Than OSPF in Leaf-and-Spine Fabrics?
 url: /2018/06/is-ebgp-really-better-than-ospf-in-leaf/
 ---
 Using EBGP instead of an IGP (OSPF or IS-IS) in leaf-and-spine data center fabrics is becoming a best practice (read: thing to do when you have no clue what you're doing).
@@ -72,7 +72,7 @@ The effectiveness of default AS-path-based filtering depends on the BGP implemen
 
 Finally, it's interesting to note that using IBGP without IGP, with spine switches being BGP route reflectors tweaking BGP next hops in outbound updates, results in exactly the same behavior -- another exercise for the reader if you happen to be so inclined.
 
-### Want to know more?
+### Want to Know More?
 
 -   Start with [Using BGP in Data Center Leaf-and-Spine Fabrics](http://www.ipspace.net/Data_Center_BGP) document;
 -   Watch [Leaf-and-Spine Fabric Architectures](http://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) webinar;

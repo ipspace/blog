@@ -1,5 +1,5 @@
 ---
-title: "ITNOG 7 Wrap-up"
+title: "ITNOG 7 Wrap-Up"
 date: 2023-05-16 06:25:00
 tags: [ worth reading ]
 ---

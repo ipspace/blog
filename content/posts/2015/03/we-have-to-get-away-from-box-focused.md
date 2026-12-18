@@ -10,7 +10,7 @@ url: /2015/03/we-have-to-get-away-from-box-focused/
 ---
 I had a great SDN-focused conversation with Terry Slattery during last Interop New York, ago and of course we came to the argument that the CLI is the root of all evil, which started my [usual rant](/2014/02/is-cli-in-my-way-or-is-it-just-symptom/). Guess what: not surprisingly that wasn't what Terry had in mind. He was using the "CLI mentality is bad" as a synonym for "we're used to configuring our networks one box at a time" (so we should really be talking about box-focused mentality).
 <!--more-->
-### How Did We Ever Get to this Point?
+### How Did We Ever Get to This Point?
 
 What we're doing is not so much different from the way server people were configuring servers 10 years ago, and we know that today they use totally different tools that allow them to configure hundreds or [thousands of servers simultaneously](https://twitter.com/devops_borat/status/41587168870797312). What has changed in the server world that we're failing to reproduce in the networking world?
 

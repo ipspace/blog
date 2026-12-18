@@ -38,7 +38,7 @@ Then there are solutions provisioning group policies and network services across
 
 Finally, you might encounter someone rebranding a traditional device-focused network management system into an SDN controller, proving that the marketing shenanigans are indeed limitless.
 
-### Have I missed something?
+### Have I Missed Something?
 
 Your comments (preferably including links to documentation) would be most welcome, including further examples of products in each category.
 

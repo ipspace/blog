@@ -18,7 +18,7 @@ Cisco IOS implements policing/marking functionality with two unrelated mechanism
 
 **Rate-limit** commands and QoS **policy-maps** containing the **police** command can measure inbound or outbound packets on physical or logical interfaces (tunnels, subinterfaces). They introduce no delay (apart from slightly increased CPU load on the router) in the packet forwarding mechanism.
 
-### Rate-limit Command
+### Rate-Limit Command
 
 The **rate-limit** interface configuration command can match packets based on IP access lists, IP precedence settings, DSCP settings, QoS groups or source MAC addresses. It can set the IP precedence, DSCP or MPLS QoS bits in the measured packets, or group the packets into QoS groups.
 

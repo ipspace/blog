@@ -7,7 +7,7 @@ tags:
 - link aggregation
 - switching
 - virtualization
-title: vSwitch in Multi-chassis Link Aggregation (MLAG) environment
+title: vSwitch in Multi-Chassis Link Aggregation (MLAG) Environment
 url: /2011/01/vswitch-in-multi-chassis-link/
 ---
 Yesterday I described how the [lack of LACP support in VMware's vSwitch and vDS can limit the load balancing options offered by the upstream switches](/2011/01/vmware-vswitch-does-not-support-lacp/). The situation gets totally out-of-hand when you connect an ESX server with two uplinks to two (or more) switches that are part of a Multi-chassis Link Aggregation (MLAG) cluster.
@@ -35,7 +35,7 @@ When you use servers connected to a pair of edge switches[^REDUNDANCY] *and use 
 
 [^LICENSE]: And yes, I know VMware charges you extra (enterprise license) for the privilege of having a working LACP implementation on ESXi hosts.
 
-### More information
+### More Information
 
 Interaction of vSwitch with link aggregation is just one of many LAG-related topics covered in the _[Data Center 3.0 for Networking Engineers](https://www.ipspace.net/DC30)_ webinar. 
 

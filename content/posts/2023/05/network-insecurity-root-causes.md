@@ -1,5 +1,5 @@
 ---
-title: "Network Security Vulnerabilities: the Root Causes"
+title: "Network Security Vulnerabilities: The Root Causes"
 date: 2023-05-26 06:31:00
 tags: [ security, switching, video ]
 ---

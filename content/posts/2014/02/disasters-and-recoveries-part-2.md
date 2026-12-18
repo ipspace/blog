@@ -34,7 +34,7 @@ Eventually I gave up -- there was simply no way to untangle the mess, and get th
 
 **Lesson#5:** Know when to give up. Implementing untested ideas under time pressure might be worse in the long run than not doing anything.
 
-### Learn From Your Mistakes
+### Learn from Your Mistakes
 
 After the heating season is over, I'll definitely rewire the whole thing in a way that will make it easy to disconnect the heating unit from the power grid and plug it into a generator.
 

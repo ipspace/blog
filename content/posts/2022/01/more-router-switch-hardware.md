@@ -1,5 +1,5 @@
 ---
-title: "More: Hardware Differences between Routers and Switches"
+title: "More: Hardware Differences Between Routers and Switches"
 date: 2022-01-25 08:47:00
 tags: [ switching ]
 ---

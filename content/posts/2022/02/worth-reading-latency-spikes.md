@@ -1,5 +1,5 @@
 ---
-title: "Worth Reading: End-to-end Congestion Control Cannot Avoid Latency Spikes"
+title: "Worth Reading: End-to-End Congestion Control Cannot Avoid Latency Spikes"
 date: 2022-02-13 06:11:00
 tags: [ QoS, worth reading ]
 ---

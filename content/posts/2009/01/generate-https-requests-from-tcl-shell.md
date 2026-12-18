@@ -1,6 +1,6 @@
 ---
 url: /2009/01/generate-https-requests-from-tcl-shell/
-title: "Generate HTTP(S) requests from Tcl shell"
+title: "Generate HTTP(S) Requests from Tcl Shell"
 date: "2009-01-19T06:40:00.002+01:00"
 tags: [ Tcl ]
 ---

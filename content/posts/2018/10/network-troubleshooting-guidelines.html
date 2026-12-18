@@ -9,16 +9,16 @@ url: /2018/10/network-troubleshooting-guidelines/
 <p>It all started with an interesting <em>weird MLAG bugs</em> discussion during our last <a href="https://www.ipspace.net/Building_Next-Generation_Data_Center">Building Next-Generation Data Center</a> online course. The discussion almost devolved into “<em>when in doubt reload</em>” yammering when Mark Horsfield stepped in saying “<em>while that may be true, make sure to check and collect these things before reloading”</em>.</p>
 <p>I loved what he wrote so much that I asked him to turn it into a blog post… and he made it even better by expanding it into generic network troubleshooting guidelines. Enjoy!<!--more--></p>
 <hr/><style>  .post__content h4 { font-size: 16px !important; }   .post__author { display: none; } </style><p><em>This is a guest blog post by </em><a href="https://www.linkedin.com/in/mark-cumulusnetworks/"><em>Mark Horsfield</em></a><em>, CCIE#52702, Technical Support Engineer at Cumulus Networks.</em></p>
-<h3>Tech Debt is real</h3><p>Operations teams are tasked to support production environments that comprise of a wide array of technologies, old and new. Technical debt is real — and it applies to all of us. </p>
+<h3>Tech Debt Is Real</h3><p>Operations teams are tasked to support production environments that comprise of a wide array of technologies, old and new. Technical debt is real — and it applies to all of us. </p>
 <p>A lot of moving parts means opportunity for things to stop working (Murphy’s Law: "Anything that can go wrong will go wrong"). </p>
-<h3>So what can we do?</h3><p>Approach a problem with an open mind, distill the “signal from the noise”, and test your hypothesis. A well-defined problem description is essential to moving forward towards final resolution.</p>
+<h3>So What Can We Do?</h3><p>Approach a problem with an open mind, distill the “signal from the noise”, and test your hypothesis. A well-defined problem description is essential to moving forward towards final resolution.</p>
 <p>When a sports team wins the championship (you pick your favorite activity), it is not by accident. Behind every team is a coach, who leads by experience — with a game plan. Plans are built upon communication between team members.</p>
 <p>Troubleshooting is a lot like storytelling, as it can be rewarding when you unravel the tangled mess. Start by outlining observations in a list; there will be gaps between the starting point (current state) and the ending point (final resolution).  </p>
 <h3>Define the Problem</h3><p>A problem definition begins with a comparative analysis, using what, when, where, to what extent.</p>
-<h4>What is not working</h4><ul><li>What is the observed behavior?</li>
+<h4>What Is Not Working</h4><ul><li>What is the observed behavior?</li>
 <li>How is this different than expected behavior?</li>
 </ul>
-<h4>When does it happen</h4><ul><li>When was the first occurrence? Are there multiple occurrences?</li>
+<h4>When Does It Happen</h4><ul><li>When was the first occurrence? Are there multiple occurrences?</li>
 <li>Any pattern? Any clear trigger event?</li>
 <li>Skim log files for the same time period. </li>
 <li>Does it happen continuously or intermittently?</li>
@@ -28,7 +28,7 @@ url: /2018/10/network-troubleshooting-guidelines/
 <li>Does it clear after some time?</li>
 <li>Does some impacting event reset the environment (crash or reboot event)?</li>
 </ul>
-<h4>Where in the life-cycle</h4><ul><li>Where in the object life-cycle does the problem-state show itself? </li>
+<h4>Where in the Life-Cycle</h4><ul><li>Where in the object life-cycle does the problem-state show itself? </li>
 <li>Day-1 issues are usually mis-configurations, design-related, or bugs (hardware or software related)</li>
 <li>Day-2 issues are usually seen after some “change” has taken place. This might be a link flap, or a memory leak over a long time. </li>
 </ul>
@@ -73,7 +73,7 @@ url: /2018/10/network-troubleshooting-guidelines/
 </ul>
 <p>Use a traffic generator if necessary. <a href="https://iperf.fr/">iperf</a>, <a href="https://manpages.ubuntu.com/manpages/trusty/man8/nuttcp.8.html">nuttcp</a>, and <a href="https://manpages.debian.org/jessie/mz/mz.1.en.html">mz</a> are just some of the open-source tools. Be careful, some of them are better suited for particular traffic characteristic. Get involved in the community and help make the tools better.</p>
 <h3>OODA Loop</h3><p>I found the OODA loop to be insightful —<a href="https://rule11.tech/skills/ooda-loop/">Russ White wrote a series of blog posts about it</a>. Go and read them all.</p>
-<h4>Focus on what you can see</h4><p>From a comment to a blog post Matt Schmitz wrote on <em><a href="https://0x2142.com/?p=697">Tips for Working with Vendor Support</a></em>:</p>
+<h4>Focus on What You Can See</h4><p>From a comment to a blog post Matt Schmitz wrote on <em><a href="https://0x2142.com/?p=697">Tips for Working with Vendor Support</a></em>:</p>
 <blockquote class="cite">Focus on data points that rely on the presence of something, rather than the absence of something, because there are usually multiple reasons why something might be missing. If something is missing, then usually you can take a look at the same problem from a different viewpoint to find something present that is out-of-place / not right — triage here.</blockquote>
 <p><strong>Verify the Hypothesis</strong></p>
 <p>Do not skip the verification process — you are here because there is a complex problem in front of you. Problems have a tendency to return if you do not reveal the underlying cause. </p>

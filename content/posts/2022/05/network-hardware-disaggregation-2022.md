@@ -113,6 +113,6 @@ Some vendors went a step further and offered their control plane in a container.
 * Added a pointer to DANOS, DriveNets and a podcast mentioning *switchdev*
 * Added the _Proprietary Control Plane in a VM or Container_ section
 
-### Have I missed something?
+### Have I Missed Something?
 
 Your comments (preferably including links to documentation) would be most welcome. In case you want to send me a private message, you already have my email address if you have an [ipSpace.net subscription](https://www.ipspace.net/Subscription/), and there's the [Contact Us form](https://www.ipspace.net/Contact) for everyone else.

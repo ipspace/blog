@@ -1,5 +1,5 @@
 ---
-title: "Sunsetting netlab Vagrant/libvirt provider"
+title: "Sunsetting netlab Vagrant/libvirt Provider"
 date: 2026-09-17 07:51:00+0200
 tags: [ netlab ]
 netlab_tag: release

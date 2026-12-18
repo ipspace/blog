@@ -7,7 +7,7 @@ tags:
 - SDN
 - data center
 - OpenFlow
-title: OpenFlow Fabric Controllers Are Light-years Away from Wireless Ones
+title: OpenFlow Fabric Controllers Are Light-Years Away from Wireless Ones
 url: /2013/09/openflow-fabric-controllers-are-light/
 ---
 When talking about OpenFlow and the whole idea of controller-based networking, people usually say "well, it's nothing radically new, we've been using wireless controllers for years and they work well, so the OpenFlow ones will work as well."
@@ -44,7 +44,7 @@ Furthermore, smart OpenFlow controllers build forwarding information in a way th
 
 The functionality of a good OpenFlow controller that proactively pre-programs backup forwarding entries (example: NEC ProgrammableFlow) is very similar to MPLS Traffic Engineering with Fast Reroute; you cannot expect its complexity to be significantly lower than that.
 
-### Real-time Events
+### Real-Time Events
 
 User roaming is the only real-time event in a controller-based wireless network (remember: access point uplink failure is not handled by the controller). Access points do most of the work on their own (the expected behavior is specified in IEEE standards anyway), and the controller just updates the MAC forwarding information. The worst thing that can happen if the controller is too slow is a slight delay experienced by the user (noticeable only on voice calls and by players of WoW sessions running around large buildings).
 

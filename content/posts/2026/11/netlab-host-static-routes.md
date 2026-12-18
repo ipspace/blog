@@ -93,7 +93,7 @@ Gateway of last resort:
 
 OK, now that we know what's going on, how do we make H1 reach H2 in our initial topology? Apart from creating a management VRF on Linux hosts (which _netlab_ doesn't do at the moment), we have three options:
 
-### Option A: Use the routing Module
+### Option A: Use the Routing Module
 
 You can use the *[routing](https://netlab.tools/module/routing/)* module on H1 and H2 and add user-defined [static routes](https://netlab.tools/module/routing/#static-routes). I created a *[node group](https://netlab.tools/groups/)* (to make the same settings apply to both hosts) and defined a static route for a supersubnet (if that's a word) of the two IP prefixes [pointing](https://netlab.tools/module/routing/#configuring-static-routes) to whatever the default gateway is:
 

@@ -1,5 +1,5 @@
 ---
-title: "Interesting: an MCP Agent for Link-State Routing Protocols"
+title: "Interesting: An MCP Agent for Link-State Routing Protocols"
 date: 2025-11-19 07:15:00+0100
 tags: [ AI ]
 ai_tag: uses

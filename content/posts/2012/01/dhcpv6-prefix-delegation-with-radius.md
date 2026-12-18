@@ -46,6 +46,6 @@ Cisco IOS release 15.1(3)S that I used in the tests also supports a fallback mec
 
 According to Cisco's documentation, you get the same functionality (RFC 4818 support) in IOS XE release 3S.
 
-## More information
+## More Information
 
 You'll get more IPv6 access network design and configuration guidelines in [*Building Large IPv6 Service Provider Networks*](http://www.ipspace.net/IPv6SPCore) webinar.

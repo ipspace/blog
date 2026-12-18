@@ -23,7 +23,7 @@ Just in case you're wondering how existing L2 networks work at all -- their data
 
 Is there another option? Sure -- it's called *forwarding state abstraction*, or for those more familiar with MPLS terminology *Forwarding Equivalence Class (FEC)*. While you might have thousands of servers or VMs in your network, you have only hundreds of possible paths between switches. The trick every single OpenFlow controller vendor has to use is to replace endpoint-based forwarding entries in the core switches with path-indicating forwarding entries. Welcome back to [virtual circuits](/2011/10/mpls-is-not-tunneling/) and [BGP-free MPLS core](/2012/01/bgp-free-service-provider-core-in/). It's amazing how the old tricks keep resurfacing in new disguises every few years.
 
-#### Need more information?
+#### Need More Information?
 
 You might want to read a few other OpenFlow posts I wrote:
 

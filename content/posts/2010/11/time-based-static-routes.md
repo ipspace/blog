@@ -35,7 +35,7 @@ event manager applet EnableBackup
 
 You might wonder why you should use this slightly convoluted solution when you could simply modify the router configuration in EEM applets. The answer is simple: if your EEM applets are modifying the configuration, you never know whether you should save configuration changes before reloading the router... and if you use a configuration monitoring tool, you might get lots of unnecessary alerts.
 
-## More information
+## More Information
 
 Related solutions:
 

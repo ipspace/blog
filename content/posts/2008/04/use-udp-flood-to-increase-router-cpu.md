@@ -3,7 +3,7 @@ date: 2008-04-03 06:34:00.001000+02:00
 tags:
 - network management
 - ERM
-title: Use UDP flood to increase router's CPU load
+title: Use UDP Flood to Increase Router's CPU Load
 url: /2008/04/use-udp-flood-to-increase-router-cpu/
 ---
 If you want to test the [ERM policies](/2008/03/detect-routers-operating-in-process/) in a controlled environment, it\'s almost mandatory to have tools that allow you to overload the router. One way to overload a router is to flood it with UDP packets. Flooding a router\'s IP address, you\'re guaranteed to raise the CPU to 100%, with majority of the *process* CPU being used by the *IP Input* process (the *interrupt* CPU load will also be significant).

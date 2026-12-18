@@ -1,5 +1,5 @@
 ---
-title: "Projects to Work On – the AI Recommendations"
+title: "Projects to Work On – The AI Recommendations"
 date: 2025-02-13 07:49:00+0100
 tags: [ worth reading ]
 ---

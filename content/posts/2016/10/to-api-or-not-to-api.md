@@ -6,7 +6,7 @@ series:
 tags:
 - automation
 - SDN
-title: To API or Not To API
+title: To API or Not to API
 url: /2016/10/to-api-or-not-to-api/
 ---
 One of my readers left this comment (slightly rephrased) on my [Network Automation RFP Requirements](/2016/10/network-automation-rfp-requirements/) blog post:

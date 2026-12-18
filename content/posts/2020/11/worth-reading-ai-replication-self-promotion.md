@@ -1,5 +1,5 @@
 ---
-title: "Self-promotion Disguised as Research Paper"
+title: "Self-Promotion Disguised as Research Paper"
 date: 2020-11-14 07:16:00
 tags: [ worth reading ]
 ---

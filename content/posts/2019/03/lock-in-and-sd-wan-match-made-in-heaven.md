@@ -3,7 +3,7 @@ date: 2019-03-20 10:03:00+01:00
 tags:
 - SD-WAN
 - SDN
-title: 'Lock-In and SD-WAN: a Match Made in Heaven'
+title: 'Lock-In and SD-WAN: A Match Made in Heaven'
 url: /2019/03/lock-in-and-sd-wan-match-made-in-heaven/
 sd-wan_tag: myth
 ---

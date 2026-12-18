@@ -1,5 +1,5 @@
 ---
-title: "MUST WATCH: BGP: the First 18 Years"
+title: "MUST WATCH: BGP: The First 18 Years"
 series_title: "BGP: the First 18 Years"
 date: 2026-01-23 08:17:00+0100
 tags: [ worth reading, BGP ]

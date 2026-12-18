@@ -11,7 +11,7 @@ Two days ago I described how you can [use tunneling or labeling to reduce the fo
 
 {{<note warn>}}OpenFlow 1.0 is obsolete, but it's still worth noting some of the underlying technical limitations -- see also RFC 1925 Rule 11.{{</note>}}
 <!--more-->
-### OpenFlow 1.0 does not support tunneling of any sort
+### OpenFlow 1.0 Does Not Support Tunneling of Any Sort
 
 Open vSwitch (OpenFlow-capable soft switch running on Linux/Xen/KVM) can use GRE tunnels to exchange MAC frames between hypervisor hosts across an IP backbone, but cannot use OpenFlow to provision those tunnels -- it uses [Open vSwitch Database](https://web.archive.org/web/20130614002010/http://manpages.ubuntu.com/manpages/natty/man1/ovsdb-server.1.html) (archived) to get its configuration information (including GRE tunnel definitions).
 
@@ -25,7 +25,7 @@ Cisco already has VXLAN-capable chipset in the M-series linecards; [believers in
 
 {{<note info>}}As of February 2022, most data center switching silicon supports VXLAN, and Nexus 7000 is mostly obsolete.{{</note>}}
 
-### OpenFlow 1.0 has limited labeling functionality
+### OpenFlow 1.0 Has Limited Labeling Functionality
 
 MPLS support was added to OpenFlow in release 1.1 and while MPLS-capable hardware devices could use MPLS labeling with OpenFlow, there aren't many devices that would support both MPLS and OpenFlow today (yet again, talk to Juniper). Forget MPLS for the moment.
 
@@ -33,7 +33,7 @@ VLAN stacking was also introduced in OpenFlow 1.1. While it would be a convenien
 
 The only standard labeling mechanism left to OpenFlow-enabled switches is thus VLAN tagging (OpenFlow 1.0 supports VLAN tagging, VLAN translation and tag stripping). You could use VLAN tags to build virtual circuits across the network core (similar to what MPLS labels do) and the source-destination-MAC combination at the egress node to recreate the original VLAN tag, but the solution is messy, hard to troubleshoot, and immense fun to audit. But wait, it gets worse.
 
-### The reality
+### The Reality
 
 I had the *virtual circuits* discussion with multiple vendors during the [OpenFlow symposium](http://techfieldday.com/2011/openflow-symposium/) and [Networking Tech Field Day](http://techfieldday.com/2011/nfd2/) and we always came to the same conclusions:
 

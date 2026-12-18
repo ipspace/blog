@@ -11,7 +11,7 @@ tags:
 - cloud
 - WAN
 - high availability
-title: 'Latency: the Killer of Spread-Out Application Stack Ideas'
+title: 'Latency: The Killer of Spread-Out Application Stack Ideas'
 url: /2015/01/latency-killer-of-spread-out/
 ---
 A few months ago I described how [bandwidth limitations shatter the dreams of spread-out application stacks](/2014/10/workload-mobility-and-reality-bandwidth/) with elements residing (or being [dynamically migrated](/2011/09/long-distance-vmotion-for-disaster/)) between data centers. Today let's focus on bandwidth's ugly cousin: latency.

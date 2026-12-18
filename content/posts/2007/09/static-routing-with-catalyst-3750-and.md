@@ -3,7 +3,7 @@ date: 2007-09-08 06:55:00+02:00
 tags:
 - IP routing
 - LAN
-title: 'Static routing with Catalyst 3750: and the winner is …'
+title: 'Static Routing with Catalyst 3750: And the Winner Is …'
 url: /2007/09/static-routing-with-catalyst-3750-and/
 ---
 The [Static routing with Catalyst 3750](/2007/09/get-creative-static-routing-with/) post has generated a lot of good, creative ideas. Some of the proposed solutions were better than the others and some were simply not implementable (but nonetheless, had great creative potential :). Here is my list of the favorites:

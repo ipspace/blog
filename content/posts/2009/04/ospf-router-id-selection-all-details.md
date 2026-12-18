@@ -4,7 +4,7 @@ lastmod: 2020-11-18 13:37:00
 ospf_tag: details
 tags:
 - OSPF
-title: 'OSPF Router ID Selection: the Gory Details'
+title: 'OSPF Router ID Selection: The Gory Details'
 url: /2009/04/ospf-router-id-selection-all-details/
 ---
 After I wrote the [OSPF router ID selection trivia](/2009/04/ospf-router-id-selection-trivia/) post, I wanted to figure out all the details of the OSPF router ID selection algorithm. As I’ve expected, the [common wisdoms are mostly correct](/2007/10/ospf-router-id-does-not-change-when/), but they fail to cover the [interesting border cases](/2008/08/ospf-in-vrf-requires-box-unique-router/). 
@@ -37,7 +37,7 @@ The following algorithm is used to select an interface IP address as the OSPF ro
 
 An OSPF process that failed to select a router ID retries the selection process every time an IP address becomes available (an applicable interface changes its state to *up* or an IP address is configured on an applicable interface).
 
-### Changing the OSPF router ID
+### Changing the OSPF Router ID
 
 Once an OSPF router ID is selected, it is not changed even if the interface that was used to select it changes its operational state or its IP address.
 

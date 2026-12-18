@@ -1,6 +1,6 @@
 ---
 url: /2007/11/can-i-combine-eem-applets-with-tcl/
-title: "Can I combine EEM applets with Tcl shell?"
+title: "Can I Combine EEM Applets with Tcl Shell?"
 date: "2007-11-26T07:27:00.002+01:00"
 tags: [ Tcl,EEM ]
 ---

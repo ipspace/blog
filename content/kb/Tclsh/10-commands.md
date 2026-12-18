@@ -10,7 +10,7 @@ Cisco IOS provides three mechanisms to execute CLI and configuration commands fr
 -   *exec* and *ios\_config* commands are used in Tcl scripts executed with **tclsh** command.
 -   You can also mix IOS CLI commands with regular Tcl commands in **tclsh** scripts (but not in EEM Tcl policies). 
 
-## Executing CLI commands in Tclsh
+## Executing CLI Commands in Tclsh
 
 When you execute a CLI command in a **tclsh** script, the command is executed on the line on which the **tclsh** script was started. Results of the command are sent directly to the terminal (line) and cannot be captured in a Tcl variable for further processing. Invalid IOS CLI commands raise Tcl errors that can be caught with the **catch** command.
 <!--more-->
@@ -55,7 +55,7 @@ invalid command name "show"
     (file "http://www/tcl/nativeExec.tcl" line 10)
 ```
 
-## Executing CLI commands with the Tcl **exec** command
+## Executing CLI Commands with the Tcl **exec** Command
 
 The **exec** Tcl command executes a single IOS CLI command on another line (VTY) of the same router. The remote execution allows Tcl to collect the command output which can be stored in a Tcl variable and processed further.
 
@@ -115,7 +115,7 @@ The printout illustrates two important points:
 
 -   When the IOS CLI command executed with the **exec** command fails, the **exec** command fails (as expected), but the IOS error message is not returned to the **catch** command.
 
-## Routing configuration with **ios\_config** command
+## Routing Configuration with **ios\_config** Command
 
 The Tcl **ios\_config** command can be used in **tclsh** scripts to change the router configuration. The command accepts multiple arguments, they are evaluated sequentially like they would be entered line-by-line in the configuration mode.
 

@@ -45,7 +45,7 @@ In the end, an IPv6 host could have information about numerous *on-link* IPv6 pr
 
 {{<note>}}The host behavior in environments with multiple first-hop routers is "somewhat" undefined and depends on the host's TCP stack.{{</note>}}
 
-### More information
+### More Information
 
 If you want to know more, you MUST read [RFC 5942](http://tools.ietf.org/html/rfc5942) (IPv6 Subnet Model: The Relationship between Links and Subnet Prefixes) and you SHOULD read [RFC 4943](http://tools.ietf.org/html/rfc4943). You might also be interested in how things work in mobile world, in which case read [RFC 6459](http://tools.ietf.org/html/rfc6459) (IPv6 in 3GPP EPS) and [RFC 7066](https://datatracker.ietf.org/doc/html/rfc7066) (IPv6 for 3GPP Cellular Hosts).
 

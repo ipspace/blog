@@ -1,5 +1,5 @@
 ---
-title: "Molly-Guard: a Lifesaver on a Ubuntu Server"
+title: "Molly-Guard: A Lifesaver on a Ubuntu Server"
 date: 2025-07-02 08:18:00+0200
 tags: [  ]
 ---

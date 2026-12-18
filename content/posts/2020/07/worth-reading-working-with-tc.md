@@ -1,5 +1,5 @@
 ---
-title: "Worth Reading: Working with TC on Linux systems"
+title: "Worth Reading: Working with TC on Linux Systems"
 date: 2020-07-15 07:09:00
 tags: [ switching, worth reading ]
 ---

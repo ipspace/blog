@@ -126,7 +126,7 @@ Network        Next Hop    Metric LocPrf Weight Path
 *> 10.0.1.0/24 192.168.2.1                    0 123i
 ```
 
-### BGP routing with PI addresses and registered AS number
+### BGP Routing with PI Addresses and Registered AS Number
 
 This is a classic multi-homed scenario and will not be described any further.
 

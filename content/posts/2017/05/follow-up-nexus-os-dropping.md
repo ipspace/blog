@@ -3,7 +3,7 @@ cli_tag: challenge
 date: 2017-05-08 09:30:00+02:00
 series:
 - cli
-title: 'Follow-up: Nexus-OS Dropping Configuration Commands'
+title: 'Follow-Up: Nexus-OS Dropping Configuration Commands'
 url: /2017/05/follow-up-nexus-os-dropping/
 tags: [ automation ]
 ---

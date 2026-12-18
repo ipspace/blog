@@ -31,7 +31,7 @@ Contextual Config Diffs:
 * The **show archive config differences** command will not accept **startup-config** or **running-config** as filenames but requires full file path (**nvram:startup-config** and **system:running-config**).
 {{</note>}}
 
-## Warm-up Tests
+## Warm-Up Tests
 
 I started testing this feature with a few simple test cases. As expected, IOS generated correct differences in all of them:
 

@@ -1,5 +1,5 @@
 ---
-title: Podcast Episodes about BGP
+title: Podcast Episodes About BGP
 description: "Podcast episodes about BGP: BGP in data center fabrics, Internet and cloud routing, BGP protocol design, and open-source BGP implementations."
 sidebar_box: skip
 layout: custom

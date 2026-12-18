@@ -2,7 +2,7 @@
 date: 2009-03-27 07:23:00.007000+01:00
 tags:
 - QoS
-title: Rate-limiting Inbound Traffic on DSL
+title: Rate-Limiting Inbound Traffic on DSL
 url: /2009/03/rate-limiting-inbound-traffic-on-dsl/
 ---
 Julian is faced with an interesting challenge:

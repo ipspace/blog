@@ -51,7 +51,7 @@ To be realistic: those days are long gone, I'm too old for that **** and use hos
 
 Finally, consider the amount of DNS traffic any member of the FAANG club must be getting (Facebook claims to have 2.9 billion active users). Highly distributed anycast is the only sane way to survive that onslaught.
 
-### Want to know more? 
+### Want to Know More? 
 
 * [Best Practices in DNS Service-Provision Architecture](https://web.archive.org/web/20211102145338/https://meetings.icann.org/en/marrakech55/schedule/mon-tech/presentation-dns-service-provision-07mar16-en.pdf) (archived) is a must-read classic[^8]
 * [RFC 9199](https://www.rfc-editor.org/rfc/rfc9199.html) will tell you way more than you ever wanted to know about large-scale DNS deployments.
@@ -62,7 +62,7 @@ Finally, consider the amount of DNS traffic any member of the FAANG club must be
 
 [^8]: Found in a LinkedIn post by Jeff Tantsura
 
-### Lessons learned
+### Lessons Learned
 
 * Anycast DNS is used in most large-scale environments to provide resilience, scalability, improved reliability, and other features like geographic load balancing (for more details, listen to the [podcast I did with NS1 in 2015](/2015/04/nsone-data-driven-dns-on-software-gone/)).
 * Your network or DNS traffic is not remotely similar to Facebook's (or root name servers).

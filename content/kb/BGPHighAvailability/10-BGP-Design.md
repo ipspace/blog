@@ -6,7 +6,7 @@ url: /kb/BGPHighAvailability/10-BGP-Design/
 ---
 The [first part of this article](index.html) outlined the advantages of using a routing protocol to implement high availability of a firewall cluster solution. Now it’s time to identify the key design points to realize a simple, reliable, and maintainable solution.
 
-## eBGP versus iBGP
+## eBGP Versus iBGP
 
 The role of BGP in this context is to get a symmetrical traffic flow through firewall nodes in an Active-Standby fashion, and to provide a fast failover in case of a fault of any component of the active chain. BGP is a network border protocol designed to achieve a uniform convergence of traffic entering and leaving the Autonomous System (AS), rather than the path it uses within the AS. The ideal solution is to use EBGP, dedicating an AS different from the external backbone and from the data center to the firewall cluster.
 <!--more-->

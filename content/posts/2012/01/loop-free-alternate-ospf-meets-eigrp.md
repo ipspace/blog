@@ -44,12 +44,12 @@ There's no reason OSPF couldn't have reacted faster -- every single router knows
 -   After the network has converged, OSPF runs SPF algorithm from the perspective of its neighbors. If a neighbor's SPF tree doesn't use current router as the next hop for a specific destination, it's safe to use that neighbor as a feasible successor.
 -   The feasible successor information calculated by OSPF is downloaded in RIB and FIB, where it can be used immediately after the link failure.
 
-### Can I use it?
+### Can I Use It?
 
 Loop Free Alternate Fast Reroute is available in Cisco IOS ([OSPF](http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_ospf/configuration/xe-3s/iro-lfa-frr-xe.html), [IS-IS](http://www.cisco.com/en/US/docs/ios/iproute_isis/configuration/guide/irs_ipv4_lfafrr.pdf)), Junos ([OSPF](http://www.juniper.net/techpubs/en_US/junos10.0/information-products/topic-collections/config-guide-routing/ospf-loop-free-alternate-routes-overview.html), [IS-IS](https://www.juniper.net/techpubs/software/junos/junos95/swconfig-routing/jd0e44501.html)), IOS XR  ([OSPF](http://www.cisco.com/en/US/docs/routers/crs/software/crs_r4.2/routing/configuration/guide/b_routing_cg42crs_chapter_0100.html), [IS-IS](http://www.cisco.com/en/US/docs/routers/crs/software/crs_r4.2/routing/configuration/guide/b_routing_cg42crs_chapter_011.html)) and other network operating systems.
 
 
-### More information
+### More Information
 
 - [Fast Failover](https://my.ipspace.net/bin/list?id=Net101#FRR) section in [How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work) webinar
 - [Basic Specification for IP Fast Reroute: Loop-Free Alternates](http://tools.ietf.org/html/rfc5286) (RFC 5286)

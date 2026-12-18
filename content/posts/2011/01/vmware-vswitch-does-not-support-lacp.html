@@ -5,7 +5,7 @@ tags:
 - data center
 - workshop
 - virtualization
-title: VMware vSwitch does not support LACP
+title: VMware vSwitch Does Not Support LACP
 url: /2011/01/vmware-vswitch-does-not-support-lacp/
 ---
 
@@ -16,12 +16,12 @@ url: /2011/01/vmware-vswitch-does-not-support-lacp/
 <p>The upstream switch is not aware that the two parallel links terminate in the same physical device. It considers them connected to two separate hosts (or switches) and uses the standard source-MAC-address-based learning to figure out how to forward data to virtual machines A-D. Assuming that the VMs A and B use the first uplink and C and D use the second one, the switch builds the following view of the network in its MAC address table:</p>
 <div class="separator" style="clear: both; text-align: center;"><a href="/2011/01/s1600-vSwitch_LB_Log.png" imageanchor="1" style="margin-left:1em; margin-right:1em"><img border="0" height="250" src="/2011/01/s320-vSwitch_LB_Log.png"/></a></div>
 <p>The split view of the ESX server is not a bad idea as long as the vSwitch performs per-VM load balancing – MAC address table is stable and all traffic flows are symmetrical; the only drawback is limited load balancing capability – a single VM can never use both links.</p>
-<h4>Do we really need static LAG?</h4><p>The behavior of our small network becomes more erratic if we enable IP-hash-based load balancing on the vSwitch. All of a sudden the same source MAC address starts appearing on both links (the same VM can use both links for different TCP or UDP sessions) and the MAC address table on the switch becomes “somewhat” more dynamic.</p>
+<h4>Do We Really Need Static LAG?</h4><p>The behavior of our small network becomes more erratic if we enable IP-hash-based load balancing on the vSwitch. All of a sudden the same source MAC address starts appearing on both links (the same VM can use both links for different TCP or UDP sessions) and the MAC address table on the switch becomes “somewhat” more dynamic.</p>
 <p>VMware recommends enabling static LAG on the switch in combination with per-session vSwitch load balancing. This recommendation makes perfect sense, as it prevents MAC address table trashing, but it also disables detection of LAG wiring/configuration errors.</p>
 <p><strong>Update 2011-01-26 (based on readers’ comments)</strong></p>
 <p>Without synchronized ESX-switch configuration you can experience one of the following two symptoms:</p>
 <ul class="ListParagraph"><li>Enabling static LAG on the physical switch (pSwitch), but not using IP-hash-based load balancing on vSwitch: frames from the pSwitch will arrive to ESX through an unexpected interface and will be ignored by vSwitch. Definitely true if you use <a href="https://web.archive.org/web/20101125172552/http://frankdenneman.nl/2009/11/nfs-and-ip-hash-loadbalancing/">active/standby NIC configuration in vSwitch</a> (archived), probably also true in active/active per-VM-load-balancing configuration (need to test it, but I suspect loop prevention checks in vSwitch might kick in).</li>
 <li>Enabling IP-hash-based load balancing in vSwitch without corresponding static LAG on the pSwitch: pSwitch will go crazy with MACFLAP messages and might experience performance issues and/or block traffic from the offending MAC addresses (Duncan Epping has <a href="https://www.yellow-bricks.com/2009/10/12/active-standby-etherchannels/">experienced a nice network meltdown in a similar situation</a>).</li>
 </ul>
-<h4>More information</h4><p>Interaction of vSwitch with link aggregation is just one of many LAG-related topics covered in my <a href="https://www.ipspace.net/DC30">Data Center 3.0 for Networking Engineers</a> webinar.</p>
+<h4>More Information</h4><p>Interaction of vSwitch with link aggregation is just one of many LAG-related topics covered in my <a href="https://www.ipspace.net/DC30">Data Center 3.0 for Networking Engineers</a> webinar.</p>
 

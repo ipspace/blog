@@ -7,7 +7,7 @@ tags:
 - data center
 - BGP
 - design
-title: Questions about BGP in the Data Center (with a Whiff of SRv6)
+title: Questions About BGP in the Data Center (with a Whiff of SRv6)
 ---
 Henk Smit left numerous questions in a comment referring to the [Rethinking BGP in the Data Center](/2021/05/worth-reading-rethinking-bgp-data-center/) presentation by Russ White:
 

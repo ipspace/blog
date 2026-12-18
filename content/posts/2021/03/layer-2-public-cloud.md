@@ -21,7 +21,7 @@ I hope Oracle is not "brave" enough to let virtual network flooding ride on top 
 
 Not a big deal if we're dealing with ARP (and they implemented ARP proxy anyway), but if someone happens to use [Microsoft NLB](/2012/02/microsoft-network-load-balancing-behind/) or something similarly stupid (remember: it's all about migrating existing \*\*\*\* into the cloud), it's going to get nasty... or maybe Oracle charges extra for replicated traffic, in which case the worst offenders might decide it's cheaper to get rid of Microsoft NLB?
 
-### Dynamic Learning of MAC addresses
+### Dynamic Learning of MAC Addresses
 
 Public cloud providers focused on fast delivery of scalable services make their orchestration systems as streamlined as possible, and as static as possible.
 

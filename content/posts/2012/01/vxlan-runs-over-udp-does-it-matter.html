@@ -6,7 +6,7 @@ tags:
 - workshop
 - overlay networks
 - virtualization
-title: VXLAN runs over UDP – does it matter?
+title: VXLAN Runs over UDP – Does It Matter?
 url: /2012/01/vxlan-runs-over-udp-does-it-matter/
 ---
 
@@ -21,7 +21,7 @@ url: /2012/01/vxlan-runs-over-udp-does-it-matter/
 <p><strong>Getting academic</strong>: Running TCP over TCP (which would happen in the end if one would want to run VXLAN over TCP) is a really bad idea. <a href="http://www.ispl.jp/~oosaki/papers/Honda05_ITCom.pdf">This paper</a> describes some of the nitty-gritty details, or you could just google for TCP-over-TCP.</p>
 <p><strong>S</strong><strong>ome history: </strong>The last protocol stacks that had reliable layer-2 transport were SNA and X.25. SDLC or LAPB (for WAN links) and LLC2 (for LAN connections) were truly reliable – LLC2 peers acknowledged every L2 packet ... but even LLC2 was running across Token Ring or Ethernet bridges that were never truly reliable. We used reliable SNA-over-TCP/IP WAN transport (RSRB and later DLSW+) simply because the higher error rates experienced on WAN links (transmission errors and packet drops) caused LLC2 performance problems if we used plain source-route bridging.</p>
 <p><strong>And finally storage digression</strong>: Some people think Fiber Channel (FC) offers reliable transport. It doesn’t ... it just <a href="https://web.archive.org/web/20100725150913/http://etherealmind.com/myth-fibrechannel-over-token-ring/">tries to minimize the packet loss by over-provisioning every device in the path</a> (archived) because its primary application (SCSI) lacks fast retransmission/recovery mechanisms. We use FCIP (FC-over-TCP) on WAN links to reduce the packet drop rate, not to retain the end-to-end reliable transport.</p>
-<h4>Does it all matter?</h4><p>Still not sure whether you should care about VXLAN? These blog posts might help you:</p>
+<h4>Does It All Matter?</h4><p>Still not sure whether you should care about VXLAN? These blog posts might help you:</p>
 <ul class="ListParagraph"><li><a href="/2011/12/decouple-virtual-networking-from/">Decouple virtual networking from the physical world</a></li>
 <li><a href="/2011/12/which-virtual-networking-technology/">Which virtual networking technology should I use?</a></li>
 <li><a href="/2011/12/vxlan-ip-multicast-openflow-and-control/">VXLAN, IP Multicast, OpenFlow and control planes</a></li>

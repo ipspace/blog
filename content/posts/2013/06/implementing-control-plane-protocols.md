@@ -13,13 +13,13 @@ The true OpenFlow zealots would love you to believe that you can drop whatever y
 
 In real world, your shiny new network has to communicate with the outside world ... or you could take the approach most controller vendors did, decide to pretend STP is irrelevant, and ask people to configure static LAGs because you're also not supporting LACP.
 <!--more-->
-### Hybrid-mode OpenFlow with traditional control plane
+### Hybrid-Mode OpenFlow with Traditional Control Plane
 
 If you're implementing [hybrid-mode OpenFlow](/2012/06/hybrid-openflow-brocade-way/), you'll probably rely on the traditional software running in the switches to handle the boring details of [control-plane protocols](/2013/08/management-control-and-data-planes-in/) and use OpenFlow only to add new functionality (example: [edge access lists](/2011/11/openflow-enterprise-use-cases/)).
 
 Needless to say, this approach usually won't result in better forwarding behavior. For example, it would be hard to implement layer-2 multipathing in hybrid OpenFlow network if the switches rely on STP to detect and break the loops.
 
-### OpenFlow-based control plane
+### OpenFlow-Based Control Plane
 
 In an OpenFlow-only network, the switches have no standalone control plane logic, and thus the OpenFlow controller (or a cluster of controllers) has to implement the control plane and control-plane protocols. This is the approach [Google used in their OpenFlow deployment](/2012/05/openflow-google-brilliant-but-not/) -- the OpenFlow controllers run IS-IS and BGP with the outside world.
 
@@ -43,6 +43,6 @@ If the OpenFlow product you're interested in uses hybrid-mode OpenFlow (where th
 
 If, however, someone tries to sell you software that's supposed to control your physical switches, and does not support the usual set of protocols you need to integrate the OpenFlow-controlled switches with the rest of your network (example: STP, LACP, LLDP on L2 and some routing protocol on L3), think twice. If you use the OpenFlow-controlled part of the network in an isolated fabric or [small-scale environment](/2012/03/openflow-perfect-tool-to-build-smb-data/), you probably don't care whether the new toy supports STP or OSPF; if you want to integrate it with the rest of your existing data center network, be very careful.
 
-### More information
+### More Information
 
 To find more about OpenFlow, watch our [OpenFlow Deep Dive](https://www.ipspace.net/OpenFlow_Deep_Dive) webinar; you might also be interested in *[How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work)*.

@@ -1,7 +1,7 @@
 ---
 kb_section: MH_SOHO
 minimal_sidebar: true
-title: Not-so-Very-Static Routes
+title: Not-So-Very-Static Routes
 alt_section: posts
 ---
 Numerous network devices can combine static routes with Bidirectional Forwarding Detection (BFD) and remove them from the routing table if the BFD session with the next-hop router fails. Unfortunately, that works only if the upstream network supports BFD on its customer-facing interfaces[^UBFD]; we need a more generic solution that does not rely on the functionality of the upstream router[^ECHO].

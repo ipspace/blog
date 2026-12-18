@@ -6,7 +6,7 @@ tags:
 - OSPF
 - IP routing
 - networking fundamentals
-title: Why Is OSPF not Using TCP?
+title: Why Is OSPF Not Using TCP?
 ---
 [A Network Artist](https://duckduckgo.com/?q=a+network+artist&sites=ipspace.net) sent me a long list of OSPF-related questions after watching the *[Routing Protocols](https://my.ipspace.net/bin/list?id=Net101#ROUTING)* section of our *[How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work)* webinar. Starting with an easy one:
 

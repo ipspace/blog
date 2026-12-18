@@ -4,7 +4,7 @@ tags:
 - security
 - data center
 - WAN
-title: Data Center Interconnect (DCI) encryption
+title: Data Center Interconnect (DCI) Encryption
 url: /2010/10/data-center-interconnect-dci-encryption/
 more_blurb: True
 ---
@@ -22,7 +22,7 @@ more_blurb: True
 </ul>
 </ol>
 <p>Their hardware is clearly using a proprietary encryption technology that looks like bump-in-the-wire at layer-2, so they can only work over L2 VPN offered by a Service Provider (VPLS or pseudowire). Fortunately, Brad is actually buying a L2 VPN (over which he runs L3 with EIGRP), so everything worked out just fine.</p>
-<h4>Lessons learned</h4><ol class="ListParagraph"><li>When you buy standalone encryption devices, check whether they support IPSec or not.</li>
+<h4>Lessons Learned</h4><ol class="ListParagraph"><li>When you buy standalone encryption devices, check whether they support IPSec or not.</li>
 <li>If the encryption device does not support IPSec, it might work as a layer-3 device (router) or as a layer-2 device (bump-in-the-wire).</li>
 <li>In both cases, using MPLS/VPN services from the service provider could be questionable, as you need to run PE-CE routing protocol across the encryption device.</li>
 <li>It’s easiest to combine external encryptors with layer-2 VPN services (VPLS, pseudowire) or dark fiber, regardless of whether you run L2 or L3 transport across the link.</li>

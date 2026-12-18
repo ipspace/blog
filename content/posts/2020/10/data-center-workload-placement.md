@@ -1,5 +1,5 @@
 ---
-title: "Must Watch: Fault Tolerance through Optimal Workload Placement"
+title: "Must Watch: Fault Tolerance Through Optimal Workload Placement"
 date: 2020-10-04 07:45:00
 tags: [ data center, design ]
 ---

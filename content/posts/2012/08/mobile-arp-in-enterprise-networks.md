@@ -50,6 +50,6 @@ LISP for VM Mobility won't pollute the core IP routing tables with VM host route
 
 {{<note>}}LISP on Nexus 1000V could have been a great solution (because Nexus 1000V knows exactly what's going on with VMs, and could update LISP mapping database accordingly), but that code mysteriously disappeared almost two years ago.{{</note>}}
 
-### Short summary
+### Short Summary
 
 Mobile ARP was an ancient technology that was solving a now-extinct problem. Please don't try to resurrect it; you might experience a zombie apocalypse.

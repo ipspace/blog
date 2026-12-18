@@ -1,7 +1,7 @@
 ---
 kb_section: EventDampening
 minimal_sidebar: true
-title: Increase the Stability of your Network
+title: Increase the Stability of Your Network
 toc_title: Introduction
 tags: [ IP routing ]
 date: 2025-01-08 08:18:00+0100

@@ -3,7 +3,7 @@ date: 2007-04-18 11:56:00+02:00
 eigrp_tag: details
 tags:
 - EIGRP
-title: Changes in EIGRP Summary Address Are no Longer Disruptive
+title: Changes in EIGRP Summary Address Are No Longer Disruptive
 url: /2007/04/changes-in-eigrp-summary-address-are-no/
 pre_scroll: True
 ---

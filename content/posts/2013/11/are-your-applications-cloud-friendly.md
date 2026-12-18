@@ -56,11 +56,11 @@ If you have a similar list for compute/storage components, or if you feel I've m
 -   Traditional (inter-subnet) firewalls MAY be used between security zones in the application stack.
 -   Inter-subnet firewalls MUST be implemented with virtual appliances to make them easy to migrate.
 
-### How realistic are these requirements?
+### How Realistic Are These Requirements?
 
 It's obviously impossible to fix an existing application to adhere to all the above requirements, but do try to use them when starting new projects. Also, share them with your application developers -- the more they adhere to them, the easier everyone's life will be in the long term (it's really not THAT hard to use a DNS name instead of an IP address in a high-level language like Java, ASP.NET, P\*, R\*...).
 
-### Anything else?
+### Anything Else?
 
 I'm positive I missed a few things (I always do, and getting your comments telling me what I overlooked is the best part of my blogging experience) -- please list them in your comments.
 

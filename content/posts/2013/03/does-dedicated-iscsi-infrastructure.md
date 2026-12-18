@@ -5,7 +5,7 @@ tags:
 - SAN
 - FCoE
 - high availability
-title: Does dedicated iSCSI infrastructure make sense?
+title: Does Dedicated iSCSI Infrastructure Make Sense?
 url: /2013/03/does-dedicated-iscsi-infrastructure/
 ---
 [Chris Marget](https://www.fragmentationneeded.net) recently asked a really interesting question:

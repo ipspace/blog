@@ -28,7 +28,7 @@ The maximum sensible length of the AS-path attribute depends on your position wi
 
 Configuring the **bgp maxas-limit** command does not impact the regular BGP operation. The **maxas-limit** is checked during the inbound update processing. Prefixes with oversized AS-path length are simply ignored; BGP sessions are not disrupted.
 
-## Test bed description
+## Test Bed Description
 
 The **bgp maxas-limit** functionality can be easily demonstrated in a test bed consisting of only two routers.
 
@@ -111,7 +111,7 @@ ntp logging
 end 
 ```
 
-## Exception logging
+## Exception Logging
 
 The **bgp maxas-limit** functionality does not impact the regular BGP operation. Whenever an inbound BGP update is received with an oversized AS-path attribute, the router logs a warning message and ignores the update.
 

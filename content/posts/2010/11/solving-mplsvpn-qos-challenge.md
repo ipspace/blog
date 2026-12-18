@@ -17,7 +17,7 @@ The only workable solution to the QoS-across-MPLS/VPN problem I found (and belie
 
 The only task left to you is to shape your outbound traffic to the contractual rate (and [queue within the shaping queue](/kb/tag/QoS/Traffic_Shaping/) if necessary) and the rest is now purely the Service Provider's responsibility. Make sure you have enforceable SLA violation penalties in your contract, deploy SLA-measurement tools, show your SP account manager the graphs (just to let them know you might have supporting documentation to enforce the penalties) \... and watch the QoS miraculously work as expected (OK, it helps if you're big enough and if they know what they're doing).
 
-### More information
+### More Information
 
 If you'd like to get an overview of numerous VPN services, their benefits, drawbacks, and challenges you might encounter deploying them, check out the [*Choose the Optimal VPN Service*](http://www.ipspace.net/Choose_the_optimal_VPN_service) webinar.
 

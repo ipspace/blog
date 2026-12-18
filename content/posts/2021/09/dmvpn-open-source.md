@@ -12,7 +12,7 @@ I had no idea and posted the question on Twitter, resulting in numerous response
 
 Here's what I learned:
 <!--more-->
-## As Close As You Can Get to DMVPN
+## As Close as You Can Get to DMVPN
 
 * VyOS implemented DMVPN, and you can [run a DMVPN network without Cisco routers](https://github.com/nirinarisantatra/DMVPN).
 * OpenNHRP is a compliant open-source implementation available for (at least) Alpine Linux, VyOS, OpenWrt, and Ubuntu.

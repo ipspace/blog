@@ -27,7 +27,7 @@ Based on the readers' feedback, I tried the same query using three AI tools:
 * [ChatGPT using GPT-4](#G4)
 * [Phind search engine](#phind) including the [benefits of FCoTR](#fcotr)
 
-### ChatGPT using GPT-3.5{#35}
+### ChatGPT Using GPT-3.5{#35}
 
 > Why is there an application-level checksum in iSCSI?
 
@@ -148,7 +148,7 @@ In summary, the iSCSI protocol uses an application-level checksum to perform dat
 * Way too verbose, including stuff I never asked about.
 * Bonus points for [quoting my blog post](/2015/11/ethernet-checksums-are-not-good-enough/) several times ;)
 
-#### phind on the Benefits of FCoTR{#fcotr}
+#### Phind on the Benefits of FCoTR{#fcotr}
 
 Obviously the _AI-augmented search engine_ approach suffers the everyday GIGO problem: can you trust the stuff written on the Internet? For example, it gladly explained the benefits and drawbacks of FCoTR (also note that the link it provided is broken):
 

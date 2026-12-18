@@ -5,7 +5,7 @@ tags:
 - MPLS
 - OSPF
 - LDP
-title: Use Slow IGP Startup in LDP-only MPLS Environments
+title: Use Slow IGP Startup in LDP-Only MPLS Environments
 url: /2008/02/use-slow-igp-startup-in-ldp-only-mpls/
 ---
 If you use LDP-based MPLS as the only means of transporting data across your network core (for example, in MPLS VPN networks or in BGP-free ISP core), a router startup might disrupt your Label Switched Paths (remember: they are always based on IGP best paths) leading to a temporary disruption in service.

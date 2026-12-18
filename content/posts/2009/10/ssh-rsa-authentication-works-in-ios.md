@@ -3,7 +3,7 @@ date: 2009-10-05 07:11:00.002000+02:00
 tags:
 - security
 - SSH
-title: SSH RSA authentication works in IOS release 15.0M
+title: SSH RSA Authentication Works in IOS Release 15.0M
 url: /2009/10/ssh-rsa-authentication-works-in-ios/
 ---
 The feature we've begged, prayed, sobbed, yelled, screamed for has finally been implemented in Cisco IOS: public key SSH authentication works in IOS release 15.0M (and is surprisingly easy to use).

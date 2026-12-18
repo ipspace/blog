@@ -1,5 +1,5 @@
 ---
-title: "Hardware Differences between Routers and Switches"
+title: "Hardware Differences Between Routers and Switches"
 date: 2021-11-18 07:35:00
 tags: [ switching ]
 ---

@@ -41,7 +41,7 @@ BGP implementations don't always behave the way the documentation (or the RFCs) 
 
 {{<series-listing tag="quirks" year="sure">}}
 
-### Hands-on
+### Hands-On
 
 Want to practice what you've read? These lab exercises cover BGP session protection, routing policy safeguards, and route leaks:
 

@@ -1,5 +1,5 @@
 ---
-title: "Opinion: Do You Care about MPLS in 2022?"
+title: "Opinion: Do You Care About MPLS in 2022?"
 date: 2022-04-06 07:11:00
 tags: [ MPLS ]
 ---

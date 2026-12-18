@@ -6,7 +6,7 @@ url: /kb/AutomationLab/10-Ansible_Environment/
 ---
 Looking for a quick recipe? [Read this document](https://my.ipspace.net/bin/get/Ansible/Create%20a%20Simple%20Ansible%20Test%20Environment.pdf). Still here? Let's go
 
-## Where will you run Ansible playbooks?
+## Where Will You Run Ansible Playbooks?
 
 Ansible runs on Linux and Mac OSX. While some people install Ansible on their Macs (potentially using Python virtual environments), I’d strongly recommend installing it in a Linux virtual machine for these reasons:
 

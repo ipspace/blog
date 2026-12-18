@@ -9,7 +9,7 @@ tags:
 - data center
 - WAN
 - high availability
-title: Stretched Firewalls across Layer-3 DCI? Will the Madness Ever Stop?
+title: Stretched Firewalls Across Layer-3 DCI? Will the Madness Ever Stop?
 url: /2015/11/stretched-firewalls-across-layer-3-dci/
 ---
 I got this question from one of my readers (and based on [these comments](/2015/10/sometimes-you-have-to-decide-how-badly/#c3913979959302428031) he's not the only one facing this challenge):

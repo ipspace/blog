@@ -1,5 +1,5 @@
 ---
-title: Deploying IPv6 in Public Clouds is Easy
+title: Deploying IPv6 in Public Clouds Is Easy
 date: 2020-04-22 07:55:00
 tags: [ cloud, IPv6 ]
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Running BGP between Virtual Machines and Data Center Fabric"
+title: "Running BGP Between Virtual Machines and Data Center Fabric"
 date: 2022-02-16 09:03:00
 tags: [ BGP, data center, virtualization, design ]
 dcbgp_tag: server

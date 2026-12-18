@@ -17,7 +17,7 @@ Some people have "solved" the problem by installing numerous NICs (Network Inter
 
 {{<figure src="/2010/07/s1600-SV_Nic_Per_VM.png" caption="NIC-per-VM design">}}
 
-### Virtual switches
+### Virtual Switches
 
 Obviously this is an ugly solution wasting money on NIC cards and switch ports (just imagine making it truly redundant). Virtualization vendors have solved the problem in an elegant (in their opinion) way: they've implemented a switch inside the virtualization software. All of a sudden, all virtual machines in the same physical server can communicate with each other and the outside world.
 
@@ -27,7 +27,7 @@ The communication between the VMs and the outside worlds seems to be solved, but
 
 The VMware implementation of the switch cannot generate a forwarding loop. It strictly separates *uplink* and *host* ports, never forwards a packet from one *uplink* port to another and drops packets sent from local MAC addresses if they arrive through the *uplink* port (indicating a bridging loop somewhere else). Hyper-V is not so picky; it's quite easy to generate a nice network meltdown if you enable bridging between two *uplink* interfaces.
 
-### Security concerns
+### Security Concerns
 
 An extra (virtual) switch in the physical server should make the security engineers nervous; after all, sometimes the VMs running in the same physical server belong to different security zones (I leave it up to you to decide whether that's a good idea or not). No problem, the vendors will tell you, you just have to implement VLANs in your VMware switch and assign virtual machines to different VLANs.
 

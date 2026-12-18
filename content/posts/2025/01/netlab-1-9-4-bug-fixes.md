@@ -5,7 +5,7 @@ netlab_tag: archive
 series_title: Bug fixes, VRRPv3 on Junos (Release 1.9.4)
 tags:
 - netlab
-title: 'netlab 1.9.4: Bug fixes, VRRPv3 on Junos'
+title: 'netlab 1.9.4: Bug Fixes, VRRPv3 on Junos'
 ---
 During the last three weeks, we were busy squashing bugs ([device configuration fixes](https://netlab.tools/release/1.9/#release-1-9-4-device-fixes), [other bug fixes](https://netlab.tools/release/1.9/#bug-fixes-1-9-4)). Some were recent; others were ancient pests uncovered by better integration tests. The end result: [_netlab_ release 1.9.4](https://netlab.tools/release/1.9/#release-1-9-4).
 

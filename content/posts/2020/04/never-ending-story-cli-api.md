@@ -38,7 +38,7 @@ Finally:
 * You MUST listen to [Terry Slattery remembering the history of Cisco IOS CLI](/2019/04/must-watch-history-of-cisco-ios-cli/)
 * You might also love what [David Barroso had to say on the topic](https://twitter.com/dbarrosop/status/1246551526581157889).
 
-### For those of you still loving Bash CLI
+### For Those of You Still Loving Bash CLI
 
 Fun fact: It took me less than 10 minutes to put together the above list using Bash on OSX (including figuring out the pipelines to get it done). Maybe there's some value to using CLI after all ;)
 

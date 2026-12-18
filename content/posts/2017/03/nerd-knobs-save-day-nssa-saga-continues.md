@@ -209,7 +209,7 @@ O E1  192.168.1.0/24 [110/31] via 10.0.0.13, 00:03:32, GigabitEthernet0/
 
 You might fix networks using OSPF NSSA areas with nerd knobs that violate OSPF standards. They might come in handy if you have to fix an existing network, but just because they are there, you **SHOULD NOT** use them when designing a network. Try to stay away from OSPF areas, and don't use NSSA areas -- even though OSPF looks like a Swiss Army Knife, there are better tools to get the job done.
 
-### Initial router configurations
+### Initial Router Configurations
 
 Here are the relevant parts of router configurations in case you  want to rebuild the scenario in a test lab:
 

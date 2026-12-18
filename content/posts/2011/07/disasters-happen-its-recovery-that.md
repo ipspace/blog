@@ -6,7 +6,7 @@ series:
 - dr
 tags:
 - high availability
-title: Disasters Happen ... It’s the Recovery that Matters
+title: Disasters Happen ... It’s the Recovery That Matters
 url: /2011/07/disasters-happen-its-recovery-that/
 ---
 My recent vacation included a few perfect lessons in disaster recovery. Fortunately the disasters were handled by total pros that managed them perfectly. It all started when we were already packed and driving -- my travel agent called me to tell me someone mixed up the dates and shifted them by two months; we were expected to arrive in late August. Not good when you have small kids all excited about going to the seaside sitting in the car.
@@ -29,7 +29,7 @@ A hint for ~~both~~[all three]{.underline} Slovenian readers of my blog: [this t
 
 **Lesson#5 -- create goodwill**. Lots of people are affected by every major disaster or get involved in the recovery process. Even though you didn't cause the disaster, it never hurts to create goodwill after the situation returns back to normal. Buying a few beers for the whole team is the easiest thing to do (remember: if you're the team leader, it's your job to do it).
 
-### More information
+### More Information
 
 Ethan Banks and Bob Plankers wrote a few blog posts on similar topics:
 

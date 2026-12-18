@@ -43,7 +43,7 @@ Looks like we got to a bit of an absurd situation, and the only way to resolve i
 
 Obviously that won't stop the vendor marketers from proudly creating slides claiming their product uses *declarative API*. Make sure to make fun of them whenever you see one -- it probably won't do any more harm than mr. Quixote did to the windmills, but it might feel good (he wasn't so lucky).
 
-### A note to marketers
+### A Note to Marketers
 
 I [wrote this in 2015](/2015/07/some-ridiculous-sd-wan-claims/) but of course nobody ever listens:
 

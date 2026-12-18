@@ -3,7 +3,7 @@ date: 2011-11-10 16:45:00+01:00
 tags:
 - security
 - virtualization
-title: Juniper’s Virtual Gateway – a Virtual Firewall Done Right
+title: Juniper’s Virtual Gateway – A Virtual Firewall Done Right
 url: /2011/11/junipers-virtual-gateway-virtual/
 ---
 {{<note warn>}}VMsafe Network API is obsolete, which made Juniper's Virtual Gateway obsolete (EOL: 2016). This blog post thus has only historical value documenting different architectural approaches. For up-to-date information on firewall service insertion in vSphere environments watch *[Firewalling and Security](https://my.ipspace.net/bin/list?id=NSX#FW)* section of the _[VMware NSX Technical Deep Dive](https://www.ipspace.net/VMware_NSX_Technical_Deep_Dive)_ webinar.{{</note>}}

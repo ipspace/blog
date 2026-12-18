@@ -7,7 +7,7 @@ series:
 - bgp-rr
 tags:
 - BGP
-title: Mixed Feelings about BGP Route Reflector Cluster ID
+title: Mixed Feelings About BGP Route Reflector Cluster ID
 bgp-rr_tag: basics
 ---
 Here's another BGP Route Reflector myth:
@@ -131,7 +131,7 @@ BGP(0): (base) 10.0.0.2 send unreachable (format) 10.0.0.3/32
 BGP(0): (base) 10.0.0.4 send unreachable (format) 10.0.0.3/32
 ```
 
-### To Cluster or Not To Cluster?
+### To Cluster or Not to Cluster?
 
 Based on the above, it seems like we should be using *cluster ID* on route reflectors to reduce the amount of BGP updates. On the other hand, similar to [removing IBGP session between route reflectors](/2022/02/bgp-rr-myths/), setting the *cluster ID* on route reflectors reduces the resilience of the design -- a misbehaving BGP session combined with a route reflector crash (or two lost BGP sessions) could result in connectivity loss similar to the [impact of valley-free routing](/2018/09/valley-free-routing-in-data-center/).
 

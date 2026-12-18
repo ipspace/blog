@@ -2,7 +2,7 @@
 date: 2017-12-20 09:38:00+01:00
 tags:
 - IPv6
-title: Unique IPv6 Prefix Per Host – How Complex Do You Want IPv6 to Be?
+title: Unique IPv6 Prefix per Host – How Complex Do You Want IPv6 to Be?
 url: /2017/12/unique-ipv6-prefix-per-host-how-complex/
 ---
 In December 2017, IETF published [RFC 8273](https://tools.ietf.org/html/rfc8273) created by the v6ops working group (which means there must have been significant consensus within the working group that we need the solution and that it makes at least marginal sense).

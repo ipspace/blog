@@ -53,7 +53,7 @@ Obviously, no list of caveats ever stopped marketers from promoting a feature as
 
 Finally, no technology can ever resist the siren song of ever more nerd knobs. For example, [RFC 9494](https://datatracker.ietf.org/doc/html/rfc9494) describes long-lived BGP Graceful Restart that uses BGP communities to allow you to delay the convergence process for even longer.
 
-### Need Hands-on Practice?
+### Need Hands-On Practice?
 
 Try out these BGP lab exercises:
 

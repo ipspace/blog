@@ -1,6 +1,6 @@
 ---
 url: /2008/09/mpls-essentials-implicit-and-explicit/
-title: "MPLS Essentials: Implicit and explicit NULL"
+title: "MPLS Essentials: Implicit and Explicit NULL"
 date: "2008-09-17T06:51:00.001+02:00"
 tags: [ MPLS ]
 ---

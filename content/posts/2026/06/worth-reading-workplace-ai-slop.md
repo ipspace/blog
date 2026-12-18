@@ -1,5 +1,5 @@
 ---
-title: "Worth Reading: Appearing Productive in The Workplace"
+title: "Worth Reading: Appearing Productive in the Workplace"
 date: 2026-06-25 07:25:00+0200
 tags: [ worth reading, AI ]
 ai_tag: read

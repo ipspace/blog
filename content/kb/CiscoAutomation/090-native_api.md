@@ -38,7 +38,7 @@ Using this approach every interaction is translated to and from REST API which i
 
 Cisco ACI is an example of product built around REST API. In fact REST API is the preferred way to build automation around "complete API" products. GUI or WEB-UI should be used only for deep troubleshooting by humans. Personally this is the approach I follow when I'm asked to automate large Cisco ACI installations.
 
-### More to explore
+### More to Explore
 
 * We discussed the same dilemma in [Network Automation 101](https://www.ipspace.net/Network_Automation_101) webinar
 * Phil Shafer described the history of one of the first API-based network operating systems (Junos) in [Episode 85](/2017/12/how-did-netconf-start-on-software-gone/) of [Software Gone Wild](https://www.ipspace.net/Podcast/Software_Gone_Wild/) podcast.

@@ -1,5 +1,5 @@
 ---
-title: "Network Automation: a Service Provider Perspective"
+title: "Network Automation: A Service Provider Perspective"
 date: 2022-11-22 07:59:00
 tags: [ automation ]
 ---

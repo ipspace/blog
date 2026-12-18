@@ -13,13 +13,13 @@ The *autoroute* functionality configured with the **tunnel mpls autoroute ann
 <!--more-->
 {{<ct3_rescue>}}
 
-### Theory of operation
+### Theory of Operation
 
 *Autoroute* is an extra step in the intra-area (or intra-level) best route selection process in OSPF or IS-IS. Without the *autoroute*-enabled MPLS TE tunnels, the SPF algorithm builds the shortest path tree (ignoring stub network IP prefixes) to compute the minimum cost to all other routers in the area and then selects the best routes based on the minimum cost toward individual IP prefixes. The *autoroute* computation modifies the shortest path tree on the tunnel head-end LSR before the best routes are selected: the path toward the tunnel tail-end LSR is replaced by a direct link (MPLS TE tunnel) in the SPF tree.
 
 The modification of the SPF tree is local to the head-end router and does not affect the topology database or the SPF trees built by other routers.
 
-### Step-by-step autoroute example
+### Step-by-Step Autoroute Example
 
 The *auroute* functionality will be illustrated in a simple Service Provider network. The network has five core routers connected in a ring and two access routers connected to two of the core routers:
 
@@ -27,13 +27,13 @@ The *auroute* functionality will be illustrated in a simple Service Provider n
 
 IS-IS is used as the routing protocol in the network and the IS-IS circuit costs have been set to 10 on the core links and to 50 on the access links.
 
-### Link state database
+### Link State Database
 
 Once the IS-IS adjacencies have been established and the link state information distributed between the routers, the information stored in the IS-IS topology database of router A represents the following graph:
 
 {{<figure src="/2010/03/MPLSTE_AR_Graph.png" caption="Link state topology graph">}}
 
-### SPF tree built on router A
+### SPF Tree Built on Router A
 
 When the router A runs the SPF algorithm, the link between nodes C and D is not used in the shortest-path tree; all the traffic from router A to router Y flows through routers E and D.
 
@@ -41,7 +41,7 @@ When the router A runs the SPF algorithm, the link between nodes C and D is not 
 
 The traffic from router X to router Y also flows through routers E and D. A is the downstream router of router X; whatever routing decisions router X makes, once the packet arrives at router A, it’s forwarded using the CEF tables in router A.
 
-### Creation of an MPLS TE tunnel
+### Creation of an MPLS TE Tunnel
 
 The network operator might decide to create an MPLS TE tunnel between routers A and D to utilize the alternate path A-B-C-D.
 
@@ -53,7 +53,7 @@ After the tunnel is created and the LSP from A to D is established, the tunnel i
 
 {{<note>}}You cannot establish a routing protocol adjacency across an MPLS TE tunnel as it’s a unidirectional path; the tail-end router has no means of sending the hello packets across the same LSP-based point-to-point link. You can, however, add the MPLS TE tunnel as a link in the IGP topology database with the *MPLS TE Forwarding Adjacency* functionality.{{</note>}}
 
-### MPLS TE tunnel with *autoroute*
+### MPLS TE Tunnel with *autoroute*
 
 However, once the network operator enables *autoroute* functionality on the newly-created MPLS TE tunnel, the SPF algorithm uses the MPLS TE tunnel in its path calculation. After the SPF tree is built on router A, the path A-E-D is replaced by a direct link (MPLS TE tunnel) from A to D. From the perspective of router A, router D and all destinations beyond it reachable solely through the MPLS TE tunnel.
 

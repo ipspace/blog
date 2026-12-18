@@ -3,7 +3,7 @@ date: 2017-02-02 08:24:00+01:00
 ospf_tag: fa
 tags:
 - OSPF
-title: Why OSPF Needs Forwarding Address With NSSA Areas
+title: Why OSPF Needs Forwarding Address with NSSA Areas
 url: /2017/02/why-ospf-needs-forwarding-address-with/
 ---
 In the previous blog posts I described how [OSPF tries to solve some broken designs](/2017/01/ospf-forwarding-address-yet-another/) with Forwarding Address field in Type-5 LSA -- a [kludge that unnecessarily increases the already too-high complexity of OSPF](/2017/01/ospf-forwarding-address-yak-take-2/).

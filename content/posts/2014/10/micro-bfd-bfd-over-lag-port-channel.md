@@ -10,7 +10,7 @@ The discussion in the comments to my [*LAG versus ECMP*](/2014/10/lag-versus-ecm
 
 What's the big deal?
 <!--more-->
-### What is BFD
+### What Is BFD
 
 Bidirectional Forwarding Detection (BFD) is a lightweight protocol that "*provides low-overhead, short-duration detection of failures in the path between adjacent forwarding engines*" (straight from [RFC 5880](http://tools.ietf.org/html/rfc5880)).
 
@@ -34,6 +34,6 @@ The only solution to this problem is to run BFD across *every* LAG member link -
 
 {{<figure src="/2014/10/s1600-MicroBFD+Sessions.png" caption="Micro BFD sessions over LAG">}}
 
-## More information
+## More Information
 
 I discussed the role of BFD in fast convergence in the *[Advanced Routing Protocol Topics](https://my.ipspace.net/bin/list?id=Net101#ADV_ROUTING)* part of *[How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work)* webinar.

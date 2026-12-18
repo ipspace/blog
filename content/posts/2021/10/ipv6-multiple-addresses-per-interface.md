@@ -1,5 +1,5 @@
 ---
-title: "Do We Need Multiple Global IPv6 Addresses Per Interface (RFC 7934)"
+title: "Do We Need Multiple Global IPv6 Addresses per Interface (RFC 7934)"
 date: 2021-10-20 06:21:00
 tags: [ IPv6, DHCP ]
 ---

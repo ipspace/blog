@@ -16,5 +16,5 @@ tags: [ MPLS,traffic engineering ]
 <p>Managing manual backup tunnels is obviously a major pain; not surprisingly I haven’t seen them widely deployed.</p>
 <h4>Fast Reroute</h4><p>Fast reroute (usually using <a href="http://tools.ietf.org/html/rfc4090#section-3.2"><em>facility backup</em></a><em> </em>defined in <a href="http://tools.ietf.org/html/rfc4090">RFC 4090</a>) provides a temporary detour around a link or node failure. The tunnel headends get a PathErr notification when the backup path becomes active, but the tunnels are not torn down.</p>
 <p>With the traffic flowing over a local detour, the head-end LSRs have enough time to recompute an optimal alternate path, and change the MPLS TE tunnel path with make-before-break RSVP signaling.</p>
-<h4>Do we still need backup tunnels?</h4><p>There might be corner cases where the backup tunnels would still be useful. Do you have one? Write a comment!</p>
+<h4>Do We Still Need Backup Tunnels?</h4><p>There might be corner cases where the backup tunnels would still be useful. Do you have one? Write a comment!</p>
 

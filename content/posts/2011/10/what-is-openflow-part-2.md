@@ -49,7 +49,7 @@ There’s no reason you couldn’t control [a virtual switch](/2011/08/soft-swit
 
 **Summary**: OpenFlow is like C++. You can use it to implement all sorts of interesting solutions, but it’s just a tool.
 
-### More information
+### More Information
 
 Start with [What is OpenFlow](/2011/04/what-is-openflow/), and then check out these webinars:
 

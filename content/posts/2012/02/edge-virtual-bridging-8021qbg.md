@@ -4,7 +4,7 @@ tags:
 - switching
 - data center
 - virtualization
-title: Edge Virtual Bridging (802.1Qbg) – a Technology Refusing to Die
+title: Edge Virtual Bridging (802.1Qbg) – A Technology Refusing to Die
 url: /2012/02/edge-virtual-bridging-8021qbg/
 ---
 I thought Edge Virtual Bridging (EVB) would be the technology transforming the [kludgy vendor-specific VM-aware networking solutions](/2011/12/vm-aware-networking-improves-iaas-cloud/) into a properly designed architecture, but the launch of L2-over-IP solutions for VMware and Xen hypervisors is making EVB obsolete before it ever made it through the IEEE doors.

@@ -5,7 +5,7 @@ tags:
 - data center
 - network management
 - fabric
-title: Configure physical firewalls based on VM groups? Sure, use DSE from Plexxi
+title: Configure Physical Firewalls Based on VM Groups? Sure, Use DSE from Plexxi
 url: /2013/09/configure-physical-firewalls-based-on/
 ---
 
@@ -14,7 +14,7 @@ url: /2013/09/configure-physical-firewalls-based-on/
 <p>Before going on, you might want to <a href="http://youtu.be/-2DO_R_MRok">watch the Plexxi DSE video</a> from <a href="http://www.youtube.com/playlist?list=PLObjX_zORJMCT_E1iKhvw1FzSr2hQnaY-&amp;feature=view_all">Networking Field Day 6</a>.</p>
 <p>Done? OK, here's a brief summary of what DSE is: it's a message bus (a glorified name for a chat room) with plenty of data normalization modules (think regexp-based scraper, but better) that allows whatever existing systems you have to exchange data. Obviously someone has to write the integration modules, but it's much simpler to do that than to develop several almost-identical 1:1 solutions without an underlying common architecture.</p>
 <p>Having a unified architecture for data collection is cool. Having a message bus is cooler - it allows anyone on the message bus to hear the messages sent by anyone else (a fact commonly exploited by IRC trolls). Plexxi has given us generic orchestration architecture while solving their data collection problem … and following the great examples of <a href="https://web.archive.org/web/20131023082450/https://developers.facebook.com/opensource/">Facebook</a> (archived), <a href="https://developers.google.com/open-source/projects">Google</a> and <a href="https://netflix.github.io/">Netflix</a> decided to open-source it.</p>
-<h4>Why am I writing about it?</h4><p>You did get the idea that any module could listen to any other module, right? Here are just a few things you could do with that functionality:</p>
+<h4>Why Am I Writing About It?</h4><p>You did get the idea that any module could listen to any other module, right? Here are just a few things you could do with that functionality:</p>
 <ul class="ListParagraph"><li>Collect data from your cloud management platform (or vCenter/System Center) to change load balancer pool definitions;</li>
 <li>Use that same data to change access restrictions in your database server;</li>
 <li>Use that same data to provision your firewall (read also <a href="https://web.archive.org/web/20131006000716/http://globalconfig.net/plexxi-data-services-engine-and-sdn/">Brandon’s post on the same topic</a> (archived));</li>
@@ -26,5 +26,5 @@ url: /2013/09/configure-physical-firewalls-based-on/
 <p class="note">I know you can do any (or all) of the above with whatever set of incompatible point solutions that don't talk to each other, but here we have an architecture that allows us to do it in a clean and somewhat manageable way.</p>
 <h4>Disclosure</h4><p>Plexxi was a sponsor of Networking Tech Field Day.</p>
 <p>Also, <a href="/2013/09/dizzy-from-kool-aid/">I might be a bit biased</a>, so <a href="/2013/09/do-you-really-want-to-program-your/">think twice before you jump into SDN waters</a>.</p>
-<h4>More information</h4><p>I would highly recommend that you <a href="http://www.plexxi.com/blog/">start reading Plexxi blog</a> (although <a href="/2013/09/the-plexxi-challenge-or-dont-blame-tools/">I don’t necessarily agree with everything they write</a>). You can also <a href="http://demo.ipspace.net/get/5.20%20-%20Plexxi%20Affinity%20Networking.mp4">watch Plexxi presentation</a> from <a href="http://www.ipspace.net/Data_Center_Fabrics">Data Center Fabrics</a> webinar.</p>
+<h4>More Information</h4><p>I would highly recommend that you <a href="http://www.plexxi.com/blog/">start reading Plexxi blog</a> (although <a href="/2013/09/the-plexxi-challenge-or-dont-blame-tools/">I don’t necessarily agree with everything they write</a>). You can also <a href="http://demo.ipspace.net/get/5.20%20-%20Plexxi%20Affinity%20Networking.mp4">watch Plexxi presentation</a> from <a href="http://www.ipspace.net/Data_Center_Fabrics">Data Center Fabrics</a> webinar.</p>
 

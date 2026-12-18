@@ -16,7 +16,7 @@ tags:
 - NAT
 - Internet
 - high availability
-title: 'IPv6 Multihoming Without NAT: the Problem'
+title: 'IPv6 Multihoming Without NAT: The Problem'
 url: /2011/12/ipv6-multihoming-without-nat-problem/
 ---
 Every time I write about [IPv6 multihoming issues](/2010/12/small-site-multihoming-in-ipv6-mission/) and the [need for NPT66](/2011/12/we-just-might-need-nat66/), I get a comment or two saying:

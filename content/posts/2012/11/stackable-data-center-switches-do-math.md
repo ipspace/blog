@@ -50,6 +50,6 @@ Furthermore, by using 10GE or 40GE ports to connect the ToR switches in a ring o
 
 **Conclusion:** daisy-chained stackable switches were probably a great idea in campus networks and 1GE world; be careful when using switch stacks in data centers. You might have to look elsewhere if you want to reduce the management overhead of your ToR switches.
 
-### More information
+### More Information
 
 Leaf-and-spine architecture is just the simplest example of the Clos architecture. You'll find fabric designs guidelines (including numerous L2- and L3-designs) in the [Leaf-and-Spine Fabric Architectures](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures).

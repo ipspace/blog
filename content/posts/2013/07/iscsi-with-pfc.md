@@ -32,6 +32,6 @@ I never found an authoritative answer to this question, and if you ask a dozen e
 * Google introduced a [totally new TCP congestion control (BBR)](https://blog.acolyer.org/2017/03/31/bbr-congestion-based-congestion-control/) in 2016
 * JR Rivers addressed the question of data center buffering in an excellent (and free) *[Networks, Buffers and Drops](https://www.ipspace.net/Networks,_Buffers,_and_Drops)* webinar.
 
-#### More information
+#### More Information
 
 Storage networks, iSCSI, FCoE and Data Center Bridging (including PFC) are described in the [Data Center 3.0 for Networking Engineers](http://www.ipspace.net/Data_Center_3.0_for_Networking_Engineers) webinar.

@@ -4,7 +4,7 @@ tags:
 - BGP
 - load balancing
 - MPLS VPN
-title: BGP Route Replication in MPLS/VPN PE-routers
+title: BGP Route Replication in MPLS/VPN PE-Routers
 url: /2012/07/bgp-route-replication-in-mplsvpn-pe/
 series: bgp-vpn
 bgp-vpn_tag: mplsvpn
@@ -187,7 +187,7 @@ If you offer a simple VPN service, the *use a single RD and RT value for a simpl
 2023-01-18
 : Point out the alternative: BGP Add Paths
 
-### More information
+### More Information
 
 * The basics of MPLS/VPN technology are described in the [MPLS Essentials](https://www.ipspace.net/MPLS_Essentials) webinar
 * MPLS/VPN enterprise use cases are described in the [Enterprise MPLS/VPN Deployments](http://www.ipspace.net/Enterprise_MPLS_VPN_Deployment) webinar.

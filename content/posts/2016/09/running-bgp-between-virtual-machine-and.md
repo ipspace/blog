@@ -8,7 +8,7 @@ tags:
 - data center
 - BGP
 - virtualization
-title: Running BGP between Virtual Machine and ToR Switch
+title: Running BGP Between Virtual Machine and ToR Switch
 url: /2016/09/running-bgp-between-virtual-machine-and/
 ---
 One of my readers left this question on the blog post [resurfacing the idea of running BGP between servers and ToR switches](/2016/03/sysadmins-shouldnt-be-involved-with/):
@@ -42,6 +42,6 @@ Running BGP between the virtual machines and the network [simplifies disaster re
 -   Use the same IP addresses and AS numbers across route servers in all data centers to enable VMs to connect to the route server in the local data center;
 -   Don't advertise the shared IP addresses between data centers (you don't want the VMs to connect to a route server in another data center due to a crazy routing glitch).
 
-### Need even more details?
+### Need Even More Details?
 
 We discussed them in the [Leaf-and-Spine Fabric Designs](http://www.ipspace.net/Leaf-and-Spine_Fabric_Designs) webinar and in the [Building Next-Generation Data Center](http://www.ipspace.net/Building_Next-Generation_Data_Center) online course.

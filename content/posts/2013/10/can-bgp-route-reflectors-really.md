@@ -53,7 +53,7 @@ Can you prevent the forwarding loop? You can avoid most of them with a good desi
 
 Alternatively, if you're OK with a slightly slower convergence, you could establish IBGP sessions across physical links (so they're guaranteed to follow the forwarding topology) and turn every single router into a BGP route reflector \... effectively turning BGP into RIP.
 
-### MPLS is the answer. What was the question?
+### MPLS Is the Answer. What Was the Question?
 
 OK, good design clearly helps. But can you **prevent** the forwarding loops? Sure -- MPLS is always the right answer (these days it might be LISP, but I'm digressing).
 

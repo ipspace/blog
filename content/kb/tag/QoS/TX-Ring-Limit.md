@@ -2,7 +2,7 @@
 kb_section: QoS
 minimal_sidebar: true
 pre_scroll: true
-title: Impact of Transmit Ring Size (tx-ring-limit)
+title: Impact of Transmit Ring Size (tx-Ring-Limit)
 url: /kb/tag/QoS/TX-Ring-Limit/
 ---
 Output interface queues in most software switching platforms contain a software-only component and a FIFO queue shared between the CPU and the outgoing interface. That FIFO queue is usually organized as a ring structure, and its maximum size can be controlled with the **tx-ring-limit** parameter in Cisco IOS.

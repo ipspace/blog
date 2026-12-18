@@ -1,7 +1,7 @@
 ---
 date: 2013-11-20T07:00:00.000+01:00
 tags: [ data center, overlay networks, virtualization ]
-title: Typical Enterprise Application Deployment Process is Broken
+title: Typical Enterprise Application Deployment Process Is Broken
 ---
 As one of their early marketing moves, VMware started promoting VMware NSX with a catchy “fact” – you can deploy a new VM or virtual disk in minutes, but it usually takes days or more before you can get a new VLAN or a firewall or load balancer rule from the networking team.
 
@@ -23,7 +23,7 @@ The only way to fix the application deployment process is to include the network
 
 Obviously it’s hard to change the application development process while being tied to physical appliances – it’s usually hard to get dedicated appliances for Dev/QA/UAT environments, and it’s always fun to merge changes and additions to firewall or load balancer configurations. The only reasonably straightforward solution is to dump physical appliances and use [per-application virtual ones](/2013/11/make-every-application-independent/). Throw overlay virtual networks into the mix (they can be provisioned in seconds without touching the physical gear) and you get an environment that just might work.
 
-#### More information
+#### More Information
 
 [Network virtualization webinars](http://www.ipspace.net/Roadmap/Virtualization_webinars) describing the concepts mentioned in this post include:
 

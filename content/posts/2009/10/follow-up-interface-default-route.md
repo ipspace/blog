@@ -3,7 +3,7 @@ date: 2009-10-12 06:25:00.005000+02:00
 tags:
 - ARP
 - IP routing
-title: 'Follow-up: Interface Default Route'
+title: 'Follow-Up: Interface Default Route'
 url: /2009/10/follow-up-interface-default-route/
 ---
 Judging by your comments, some of you have already faced a stupidity [similar to the one I've described on Friday](/2009/10/my-stupid-moments-interface-default/). The symptoms are well described in the comments: the CPU utilization of the ARP process increases, packet forwarding becomes sluggish and the router runs out of memory, potentially resulting in a router crash. Now let's analyze what's going on.

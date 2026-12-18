@@ -49,6 +49,6 @@ NHRP spokes usually use a single hub router for NHRP resolution and interim inte
 
 These entries are tied to *specific NBMA address* (of the selected hub router), not to the hub router and do not disappear when the spoke router discovers hub router failure (via NHRP registration failure). To make matters worse, the fake entries use a 3-minute expiration timer that cannot be adjusted with any publicly available DMVPN configuration command that I could find. A hub router failure can thus disrupt the spoke-to-spoke traffic for up to three minutes (until the fake NHRP entry expires).
 
-### More information
+### More Information
 
 You'll find tons of details in our [DMVPN webinars](https://www.ipspace.net/Roadmap/VPN_webinars).

@@ -43,6 +43,6 @@ VMware is solving the same problem with vShield Zones/App that has ["slightly" l
 
 Finally, it's just a step from what [NEC demonstrated at last Networking Tech Field Day](/2012/01/fib-update-challenges-in-openflow/) to a [fully-automated data center network setup](/2012/03/openflow-perfect-tool-to-build-smb-data/) that uses vCenter data to auto-provision VLANs needed by VMs. When will we see a tool like that? Who knows, it might not be sexy enough to get funding, even though it would be extremely useful to mid-range customers (but they are [usually the ones getting ignored by the vendors](https://telecomoccasionally.wordpress.com/2012/02/20/mid-market-innovators-dilemma/)).
 
-## More information
+## More Information
 
 I talked about these topics in a [CloudCast Episode 34](https://www.thecloudcast.net/2012/03/cloudcast-eps34-new-networks-for-cloud.html), and you can find more details in ipSpace.net [virtualization](http://www.ipspace.net/Roadmap/Virtualization_webinars) and [data center](http://www.ipspace.net/Roadmap/Data_center_webinars) webinars.

@@ -26,7 +26,7 @@ The following limitations apply to QPPB used in MPLS VPN environment:
 
 -   QPPB was developed before MPLS VPN functionality and its route-map processing was never upgraded to support extended BGP communities. The **match extcommunity** statement cannot be used in the **route-map** specified in the **table-map** BGP router configuration command; you have to use standard BGP communities.
 
-## Configure QPPB in MPLS VPN environment
+## Configure QPPB in MPLS VPN Environment
 
 To configure QPPB in MPLS VPN environment, perform the following steps:
 

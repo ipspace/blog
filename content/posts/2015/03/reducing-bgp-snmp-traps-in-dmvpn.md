@@ -19,6 +19,6 @@ The easiest way to eliminate this nuisance is to use dynamic BGP neighbors on th
 
 Fortunately, there's always yet another nerd knob to turn, in this case, the **neighbor transport connection-mode passive** BGP configuration command. Once you configure a passive transport connection on a neighbor, a BGP router stops the attempts to establish a BGP session with the neighbor (and stops cycling between ACTIVE and IDLE session state); when the BGP neighbor reestablishes the TCP session, the BGP session state goes straight from IDLE to CONNECT.
 
-### More about DMVPN
+### More About DMVPN
 
 I wrote [dozens of blog posts on various aspects of DMVPN](/tag/dmvpn/), created [three webinars](http://www.ipspace.net/DMVPN_trilogy) (one of them completely free), and included DMVPN in [ExpertExpress case studies](http://www.ipspace.net/ExpertExpress_Case_Studies). Happy exploring!

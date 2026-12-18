@@ -4,7 +4,7 @@ tags:
 - switching
 - workshop
 - virtualization
-title: VLANs used by Nexus 1000V
+title: VLANs Used by Nexus 1000V
 url: /2011/08/vlans-used-by-nexus-1000v/
 ---
 
@@ -15,7 +15,7 @@ Chris sent me an interesting question:
 <!--more-->
 {{<figure src="/2011/08/s320-NX1K_VLAN.png" caption="VLANs used by Nexus 1000V">}}
 
-#### Digression into Nexus 1000V VLAN usage
+#### Digression into Nexus 1000V VLAN Usage
 
 Nexus 1000V uses up to three VLANs for its communication needs:
 
@@ -33,7 +33,7 @@ You can’t configure the management VLAN in VSM. You connect the management por
 
 You can use the same VLAN for all three purposes; you can also replace *packet* and *control* VLAN with layer-3 communication (using UDP). Using a separate management VLAN sounds like a good idea, but I fail to see why it would be a good idea to use separate *Packet* and *Control* VLANs.
 
-#### Back to the original question
+#### Back to the Original Question
 
 Have you noticed that I haven’t mentioned VM traffic in the previous section? VM traffic does not use the Nexus 1000V-specific VLANs; it gets a VLAN tag specified in the associated port profile (and reflected in the corresponding vCenter port group) and is sent toward the physical network using whatever load balancing mechanism you’ve configured.
 

@@ -17,7 +17,7 @@ series:
 tags:
 - SDN
 - OpenFlow
-title: OpenFlow Is Like IPv6
+title: OpenFlow Is like IPv6
 url: /2011/05/openflow-is-like-ipv6/
 ---
 Frequent eruptions of OpenFlow-related hype (example: [Being Open about Virtualization and Cloud Interoperability](https://web.archive.org/web/20120505055833/http://community.brocade.com/community/brocadeblogs/wingspan/blog/2011/05/03/being-open-about-virtualization-and-cloud-interoperability) published after Brocade Technology Day Summit) call for a continuous myth-busting efforts. Let’s start with a [widely-quoted](http://bit.ly/iQW55Y) (and immediately glossed-over) fact from [Professor Scott Shenker](http://www.eecs.berkeley.edu/Faculty/Homepages/shenker.html), a founding board member of the Open Networking Foundation: “\[OpenFlow\] doesn't let you do anything you couldn't do on a network before.”

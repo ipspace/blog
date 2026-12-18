@@ -5,7 +5,7 @@ tags:
 - data center
 - vMotion
 - virtualization
-title: Edge Virtual Bridging (EVB; 802.1Qbg) eases VLAN configuration pains
+title: Edge Virtual Bridging (EVB; 802.1Qbg) Eases VLAN Configuration Pains
 url: /2011/05/edge-virtual-bridging-evb-8021qbg-eases/
 ---
 <div class='update'>Update 2021-01-03: IBM implemented EVB in Linux bridge, and Juniper added EVB support to Junos, but I haven't seen (or heard of) a single EVB implementation since I wrote this blog post almost 9 years ago.</div>
@@ -24,11 +24,11 @@ url: /2011/05/edge-virtual-bridging-evb-8021qbg-eases/
 <li><em>Associate</em> phase, when the host activates the association between VSI instance (virtual NIC) and a bridge port.</li>
 </ul>
 <p>Obviously there’s also the <em>De-associate </em>message that is used to tell the EVB bridge that the resource used by the VM are no longer needed (it was moved to another host, disconnected from vSwitch/ER or shut down).</p>
-<h4>Bad news</h4><p>If the previous paragraphs sounded like a description of seventh heaven, here’s some bad news: </p>
+<h4>Bad News</h4><p>If the previous paragraphs sounded like a description of seventh heaven, here’s some bad news: </p>
 <ul class="ListParagraph"><li>Numerous vendors have “embraced” EVB and “expressed support”, but as far as I know, Force10 is the only one that has announced EVB support in an actual shipping product.</li>
 <li>VMware doesn’t seem to be interested ... and <a href="/2011/02/vepa-or-vcloud-networking/">why should they be</a>? However, most of the EVB functionality (at least the ER part and station-side VDP implementation) has to reside in the hypervisor/vSwitch. </li>
 <li>Open vSwitch seems to be doing a bit better; at least they’re <a href="http://kerneltrap.org/mailarchive/linux-netdev/2010/8/31/6284169">discussing the implications of VEPA</a>.</li>
 </ul>
 <p>I hope I’m wrong. If that’s the case, please correct my errors in the comments ;)</p>
-<h4>More information</h4><p>You’ll learn more about modern data center architectures in my <a href="https://www.ipspace.net/DC30">Data Center 3.0 for Networking Engineers</a> webinar. The details of VMware networking (including the limitations of vSwitch mentioned above) are described in <a href="https://www.ipspace.net/VMnet">VMware Networking Deep Dive</a> webinar.</p>
+<h4>More Information</h4><p>You’ll learn more about modern data center architectures in my <a href="https://www.ipspace.net/DC30">Data Center 3.0 for Networking Engineers</a> webinar. The details of VMware networking (including the limitations of vSwitch mentioned above) are described in <a href="https://www.ipspace.net/VMnet">VMware Networking Deep Dive</a> webinar.</p>
 

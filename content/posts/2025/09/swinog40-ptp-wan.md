@@ -1,5 +1,5 @@
 ---
-title: "SwiNOG 40: Deploying Precision Time Protocol across WAN"
+title: "SwiNOG 40: Deploying Precision Time Protocol Across WAN"
 date: 2025-09-23 07:33:00+0200
 tags: [ worth reading ]
 ---

@@ -1,7 +1,7 @@
 ---
 kb_section: MPLS
 minimal_sidebar: true
-title: Implicit and Explicit Null Label in MPLS networks
+title: Implicit and Explicit Null Label in MPLS Networks
 url: /kb/tag/MPLS/Implicit_Explicit_NULL/
 tags: [ MPLS ]
 ---

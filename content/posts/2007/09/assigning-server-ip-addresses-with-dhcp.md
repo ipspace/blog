@@ -2,7 +2,7 @@
 date: 2007-09-19 07:56:00.001000+02:00
 tags:
 - DHCP
-title: Assigning Server IP addresses with DHCP
+title: Assigning Server IP Addresses with DHCP
 url: /2007/09/assigning-server-ip-addresses-with-dhcp/
 ---
 Using DHCP to assign server IP addresses is usually not a wise decision. To start with, you have to define static DHCP mappings, which rely on client-id attribute in the DHCP request (usually the MAC address of the client). For me, the easiest way to find the correct client ID is as follows:

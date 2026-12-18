@@ -14,7 +14,7 @@ It looks like we'll never see updated versions of the books, so I'll try to cove
 <!--more-->
 [![](/2013/05/s320-BGP+Best+External+Sample.png)](https://my.ipspace.net/bin/get/MPLS101/BGP%20Best%20External.mp4?doccode=MPLS101)
 
-### More information
+### More Information
 
 -   [Cisco IOS implementation of BGP Best External](http://www.cisco.com/en/US/docs/ios/iproute_bgp/configuration/guide/irg_best_external.pdf)
 -   [Junos implementation of BGP Best External](http://junos.com/techpubs/en_US/junose13.2/topics/reference/command-summary/bgp-advertise-best-external-to-internal.html)

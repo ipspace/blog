@@ -1,5 +1,5 @@
 ---
-title: CLI versus API
+title: CLI Versus API
 description: "An antidote to the \"we don't need no CLI\" hype: blog posts on CLI, APIs, and why the user interface isn't the real network automation problem."
 layout: custom
 sidebar_box: NetOps

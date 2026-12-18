@@ -19,7 +19,7 @@ Now let's go back to the definition. Does "*managing and provisioning infrastruc
 
 Are device configurations *definition files*? Of course -- they define what the devices we're applying them to should be doing. Are they *machine-readable*? Evidently. Does that mean that we had *network infrastructure as code* since the early days of Cisco software (even before it was called Cisco IOS)... or going even further, when we were still configuring IBM 3745 front-end processors? What do you think?
 
-### A bit of historical trivia
+### A Bit of Historical Trivia
 
 IBM 3745 ran *Network Control Program* operating system, and the configuration file was really a set of assembler macros that were compiled and linked with the rest of the operating system to get a bootable image. Changing device configuration required a reload... not unlike the way you had to do *configuration replace* on Nexus OS until software release 8.1.
 

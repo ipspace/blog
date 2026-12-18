@@ -61,7 +61,7 @@ Readers of my blog sent me pointers to three publicly-known OpenFlow production 
 
 [^TS]: Terastream generated huge amount of publicity when it was [announced in 2012](https://web.archive.org/web/20220516143358/https://www.telekom.com/en/media/media-information/archive/deutsche-telekom-tests-terastream-the-network-of-the-future-in-croatia-358444) (archived). The hype [continued in 2018](https://www.lightreading.com/automation/dts-terastream-a-bigger-splash/d/d-id/746072), but for whatever incomprehensible reason, its demise in 2021 wasn't made public. German journalists had to [pry the information from Deutsche Telekom](https://www.golem.de/news/terastream-telekom-stellt-pilotprojekt-fuer-revolution-von-glasfaser-ein-2103-155159.html).
 
-### Have I missed something?
+### Have I Missed Something?
 
 Is anyone else actively supporting OpenFlow? I'd love to hear from you -- your comments (preferably including links to documentation) would be most welcome. In case you want to send me a private message, you already have my email address if you have an [ipSpace.net subscription](https://www.ipspace.net/Subscription/), and there's the [Contact Us form](https://www.ipspace.net/Contact) for everyone else.
 
