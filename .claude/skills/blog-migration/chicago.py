@@ -143,7 +143,7 @@ def fix_word(w, first, last, ctx, prev=None):
     return cap(w)
   if prev and (prev.lower(), lw) in ADVERB_PHRASES:
     return cap(w)
-  if prev and prev.lower() in COMMAND_WORDS and w[:1].islower():
+  if prev and prev in COMMAND_WORDS and w[:1].islower():   # commands are lowercase (ip, not IP)
     report.append(('after-command', ctx, prev + ' ' + w))
   if prev:
     vb = verb_base(prev)
