@@ -1,5 +1,5 @@
 ---
-title: Growing Beyond Ansible Host_vars and Group_vars
+title: Growing Beyond Ansible host_vars and group_vars
 date: 2020-04-16 6:53:00
 tags: [ Ansible, automation ]
 series: [ ssot ]

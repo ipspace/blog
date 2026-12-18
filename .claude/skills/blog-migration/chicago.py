@@ -42,7 +42,7 @@ PROTECT_LOWER = {
   'netlab', 'netsim-tools', 'containerlab', 'vrnetlab', 'clab', 'netbox',
   'ifconfig', 'tcpdump', 'iptables', 'nftables', 'ip', 'tclsh', 'cron', 'git',
   'pip', 'vagrant-libvirt', 'libvirt', 'bash', 'ssh', 'scp', 'sftp', 'telnet',
-  'ping', 'traceroute', 'debug', 'show', 'sh', 'conf', 'config', 'netconf',
+  'wemulate', 'bgpipe', 'sysctl', 'vtysh', 'debug', 'show', 'sh', 'netconf',
   'restconf', 'gnmi', 'grpc', 'jinja2', 'yaml', 'json', 'e.g.', 'i.e.', 'etc.',
   'et', 'al.', 'de', 'van', 'von', 'der', 'la', 'le', 'du', 'nbsp',
   'x86', 'macos', 'aka', 'a.k.a.', 'ios', 'nx-os', 'junos', 'eos',
@@ -77,8 +77,13 @@ def verb_base(w):
           return cand
   return w
 
+# a lowercase word after these might be part of a command (show interfaces,
+# git config): capitalized, but reported for review
+COMMAND_WORDS = {'show', 'debug', 'ip', 'ipv6', 'no', 'git', 'ssh', 'tclsh', 'vtysh',
+                 'sysctl', 'clear', 'copy', 'sh', 'conf', 'event', 'action'}
+
 VOWEL = re.compile(r'[aeiouyAEIOUY]')
-WORD = re.compile(r"[A-Za-z][\w'’\-\.]*")
+WORD = re.compile(r"[A-Za-z][\w'’\-\.()]*")
 SEP = re.compile(r'[:?!—–]|\s-\s')
 
 report = []
@@ -89,7 +94,7 @@ def protected(w):
     return True
   if core.lower() in PROTECT_LOWER or w.lower() in PROTECT_LOWER:
     return True
-  if any(c.isdigit() for c in w):
+  if any(c.isdigit() for c in w) or '_' in w:
     return True
   if any(c.isupper() for c in core[1:].replace('-', '')):   # iBGP, IPv6, VMware, EVPN
     # but plain hyphenated Title-Case (Multi-Pod) is fine to process
@@ -138,6 +143,8 @@ def fix_word(w, first, last, ctx, prev=None):
     return cap(w)
   if prev and (prev.lower(), lw) in ADVERB_PHRASES:
     return cap(w)
+  if prev and prev.lower() in COMMAND_WORDS and w[:1].islower():
+    report.append(('after-command', ctx, prev + ' ' + w))
   if prev:
     vb = verb_base(prev)
     if (lw in PARTICLE_UP and vb in VERBS_UP) or (lw in PARTICLE_IN and vb in VERBS_IN):
@@ -153,10 +160,38 @@ def fix_word(w, first, last, ctx, prev=None):
     return low(w)
   return cap(w)
 
+KEEP = []    # per-file lowercase phrases formatted as commands in the body
+
+def command_phrases(body):
+  """All-lowercase phrases the post formats as commands/code (backticks, bold,
+  <code>, <strong>, <b>): titles and headings keep them as written."""
+  # single words aren't kept: "interface" or "logging" in bold are still
+  # ordinary title words
+  spans = re.findall(r'`([^`\n]+)`|\*\*([^*\n]+)\*\*|<(?:code|strong|b|kbd)>([^<]+)</', body)
+  out = set()
+  for sp in spans:
+    sp = next(x for x in sp if x).strip()
+    if sp and sp == sp.lower() and re.search(r'[a-z]', sp) and len(sp) <= 40:
+      out.add(sp)
+  # hyphenated/underscore keywords anywhere in commands or code blocks
+  # (ip default-gateway, no ip next-hop-self eigrp, archive download-sw)
+  code = ' '.join(next(x for x in sp if x) for sp in spans)
+  code += ' ' + ' '.join(re.findall(r'(?s)```.*?```|<pre\b.*?</pre>', body))
+  out.update(re.findall(r'(?<![\w-])([a-z][a-z0-9]*(?:[-_][a-z0-9]+)+)(?![\w-])', code))
+  return sorted(out, key=len, reverse=True)
+
+def keep_phrases(old, new):
+  """Restore the original spelling of command phrases (same length: case only)."""
+  for ph in KEEP:
+    for m in re.finditer(r'(?<![\w-])' + re.escape(ph) + r'(?![\w-])', old):
+      if ' ' in ph or '-' in ph or '_' in ph:
+        new = new[:m.start()] + old[m.start():m.end()] + new[m.end():]
+  return new
+
 def chicago(text, ctx=''):
   """Apply title case to a plain-text title (no markup)."""
   # split into segments at subtitle separators; quoted/backticked spans protected
-  tokens = re.split(r'(`[^`]*`|"[^"]*"|“[^”]*”|\'[^\'\s][^\']*\'(?=\W|$)|https?://\S+|\s+|[:?!—–()\[\]/,;])', text)
+  tokens = re.split(r'([A-Za-z]\w*\(\w+\)\w*|`[^`]*`|"[^"]*"|“[^”]*”|\'[^\'\s][^\']*\'(?=\W|$)|https?://\S+|\s+|[:?!—–()\[\]/,;])', text)
   words = [i for i, t in enumerate(tokens) if t and WORD.fullmatch(t.strip(".'’\"“”")) and WORD.match(t)]
   # identify first/last word of each segment; any content token counts
   seg_first, seg_last = set(), set()
@@ -189,7 +224,7 @@ def chicago(text, ctx=''):
       continue
     tokens[i] = pre + fix_word(core, i in seg_first, i in seg_last, ctx, None if i in seg_first else prev) + post
     prev = core
-  return ''.join(tokens)
+  return keep_phrases(text, ''.join(tokens))
 
 def apply_case(raw, old, new):
   """Map case changes old->new onto raw (raw has same letters, maybe escapes)."""
@@ -235,8 +270,10 @@ def fix_mixed(s, prot, ctx):
   return ''.join(parts)
 
 def process(path, dry):
+  global KEEP
   t = open(path, encoding='utf-8').read()
   orig = t
+  KEEP = command_phrases(re.sub(r'\A---\n.*?\n---\n', '', t, flags=re.S))
   changes = []
   m = re.match(r'---\n(.*?\n)---\n', t, re.S)
   if m:

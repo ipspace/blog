@@ -164,11 +164,25 @@ python3 .claude/skills/blog-migration/chicago.py content/posts/YYYY/MM/post.md
 ```
 
 It changes only letter case and prints every change, so check them against the rules in
-step 3. `review:` lines flag what it can't decide reliably: phrasal verbs it capitalized
-(`Set Up`; wrong when the word is a preposition, as in `Switching over VXLAN`) and short
-prepositions it lowercased that might be adverbs. It also can't recognize a lowercase
-acronym (`ospf` becomes `Ospf`) or a product name it doesn't know -- fix those by hand
-and, for product names, add them to `PROTECT_LOWER` in the script.
+step 3. **Commands, identifiers, and tool names keep their spelling** -- title case
+applies to the prose around them (`Enhanced show interfaces Command`, `Fix Bugs in EEM
+action cli Implementation`, `Growing Beyond Ansible host_vars and group_vars`,
+`Testing bgpipe with netlab`). The script keeps words with underscores, lowercase
+phrases the post formats as commands (backticks, bold, `<code>`), and hyphenated keywords
+that appear in commands or code blocks (`running-config`, `next-hop-self`); ordinary
+words used as nouns are capitalized (`Why Is the First Ping Lost?`). `review:` lines flag
+what it can't decide reliably:
+
+* `phrasal`: phrasal verbs it capitalized (`Set Up`; wrong when the word is a
+  preposition, as in `Switching over VXLAN`);
+* `ambiguous`: short prepositions it lowercased that might be adverbs;
+* `after-command`: a word it capitalized after a command word (`show`, `git`, `ip`...)
+  -- restore the lowercase spelling when the two words are a literal command
+  (`git config`, `show interfaces`), keep the capital when it's prose (`show Commands`).
+
+It also can't recognize a lowercase acronym (`ospf` becomes `Ospf`), a command the post
+never formats as one, or a product name it doesn't know -- fix those by hand and, for
+product names, add them to `PROTECT_LOWER` in the script.
 
 ### 5. Verify
 

@@ -1,5 +1,5 @@
 ---
-title: "Testing Bgpipe with netlab"
+title: "Testing bgpipe with netlab"
 date: 2024-08-21 06:46:00+0200
 tags: [ netlab, BGP ]
 netlab_tag: use
