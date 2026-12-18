@@ -5,6 +5,7 @@ date: 2026-12-18 08:12:00+0100
 tags: [ worth reading, EVPN ]
 evpn_tag: read
 series_weight: 1000
+draft: True
 ---
 [Suresh Vinasiththamby](https://www.packetswitch.co.uk/author/suresh/) published a series of introduction to VXLAN/EVPN articles, as always including a test _netlab_ topology, device configurations, printouts, and copious explanations. Definitely worth reading if you're new to VXLAN or EVPN:
 
