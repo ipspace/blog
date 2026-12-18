@@ -19,7 +19,7 @@ The [OSPF and ARP on Unnumbered IPv4 Interfaces](/2023/08/unnumbered-ospf-arp/) 
 <!--more-->
 In the good old days, it would take me forever to find the right boxes to do the tests. A few years ago, I would have to [chase a mouse around a GUI](/2013/10/cisco-modeling-lab-virl-behind-scenes/). This time, it took me 30 seconds (plus the [VM boot time](/2023/02/virtual-device-boot-times/)) to get the answer.
 
-### Step 1: netlab topology
+### Step 1: netlab Topology
 
 * We have two nodes running OSPF
 * We want to have two parallel links between the nodes
@@ -39,11 +39,11 @@ links: [ r1-r2, r1-r2, r1, r2 ]
 
 Save the above YAML configuration into `topology.yml`.
 
-### Step 2: Start the lab
+### Step 2: Start the Lab
 
 Execute `netlab up` (assuming someone already got the [prep work done](https://netlab.tools/install/)), and wait a bit. You'll get a fully-configured lab, and OSPF adjacencies might be established before you manage to log in (IOS XE took a bit longer).
 
-### Step 3: Enjoy the results
+### Step 3: Enjoy the Results
 
 Execute `netlab connect r1 show ip route ospf` and admire the parallel routes pointing to two outgoing interfaces.
 
@@ -71,11 +71,11 @@ Codes: C - connected, S - static, K - kernel,
                                  via 10.0.0.2, Ethernet2
 ```
 
-### Step 4: Repeat the tests with Cisco IOS XE
+### Step 4: Repeat the Tests with Cisco IOS XE
 
 Execute `netlab down` followed by `netlab up --device csr`. Wait a bit longer to get the lab up and running.
 
-### Step 5: Enjoy the results
+### Step 5: Enjoy the Results
 
 Execute `netlab connect r1 show ip route ospf`:
 
@@ -92,7 +92,7 @@ O        172.16.1.0/24 [110/2] via 10.0.0.2, 00:07:09, GigabitEthernet3
                        [110/2] via 10.0.0.2, 00:07:18, GigabitEthernet2
 ```
 
-### Step 6: Repeat the tests with Cisco IOS XR
+### Step 6: Repeat the Tests with Cisco IOS XR
 
 Meh, no. My life is [too short for that](/2023/02/virtual-device-boot-times/) ;)
 

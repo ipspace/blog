@@ -26,6 +26,6 @@ When Spoke-A tries to establish communication with Spoke-B, the following events
 
 And now for the gotcha: Spoke A continues sending traffic toward H1 until the fake NHRP entry expires, regardless of whether H1 fails in the meantime or not. Only after the fake NHRP entry expires will Spoke A send another NHRP request to the hub router(s) alive at that time (H2). End result: traffic between Spoke A and Spoke B will be interrupted for up to three minutes even though you have redundant hubs in the DMVPN network.
 
-### More information
+### More Information
 
 Still using DMVPN? Check out my [DMVPN webinars](http://www.ipspace.net/Roadmap/VPN_webinars).

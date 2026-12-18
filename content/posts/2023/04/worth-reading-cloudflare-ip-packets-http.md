@@ -1,5 +1,5 @@
 ---
-title: "CloudFlare: From IP packets to HTTP"
+title: "CloudFlare: From IP Packets to HTTP"
 date: 2023-04-29 09:02:00
 tags: [ worth reading ]
 ---

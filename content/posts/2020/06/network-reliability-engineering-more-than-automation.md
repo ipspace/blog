@@ -1,5 +1,5 @@
 ---
-title: Network Reliability Engineering Should Be More than Software or Automation
+title: Network Reliability Engineering Should Be More Than Software or Automation
 date: 2020-06-15 06:35:00
 tags: [ automation ]
 series: [ niac ]

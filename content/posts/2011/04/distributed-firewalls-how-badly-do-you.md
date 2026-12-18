@@ -11,7 +11,7 @@ tags:
 - load balancing
 - WAN
 - high availability
-title: 'Distributed Firewalls: a Ticking Bomb'
+title: 'Distributed Firewalls: A Ticking Bomb'
 url: /2011/04/distributed-firewalls-how-badly-do-you/
 ---
 Are you ever asked to use a layer-2 Data Center Interconnect to implement distributed active-active firewalls, supposedly solving all the L3 issues and asymmetrical-traffic-flow-over-stateful-firewalls problems? Don't be surprised; I was stupid enough (or maybe just blinded by the L2 glitter) in 2010 to draw the following diagram illustrating a sample use of VPLS services:
@@ -34,7 +34,7 @@ Unless you believe in the miracles of TCP-based anycasting, it seems the best op
 
 {{<note warn>}}You have to move the firewalls deeper into the data center if you want to avoid session loss following an Internet link failure.{{</note>}}
 
-### More information
+### More Information
 
 The [*Data Center Interconnects*](https://www.ipspace.net/DCI) webinar describes numerous design and implementation aspects of L2 and L3 data center interconnects, but if you want to design a reliable data center multisite architecture, you REALLY SHOULD watch the _[Designing Active-Active and Disaster Recovery Data Centers](https://www.ipspace.net/Designing_Active-Active_and_Disaster_Recovery_Data_Centers)_ webinar.
 

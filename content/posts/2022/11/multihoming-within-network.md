@@ -6,7 +6,7 @@ series:
 tags:
 - networking fundamentals
 - LISP
-title: Multihoming Cannot Be Solved within a Network
+title: Multihoming Cannot Be Solved Within a Network
 ---
 Henk made an [interesting comment](/2022/11/worth-reading-routing-never-solved-problem/#1487) that finally triggered me to organize my thoughts about network-level host multihoming[^SM]:
 

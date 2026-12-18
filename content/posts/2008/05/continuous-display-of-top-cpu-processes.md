@@ -1,6 +1,6 @@
 ---
 url: /2008/05/continuous-display-of-top-cpu-processes/
-title: "Continuous display of top CPU processes"
+title: "Continuous Display of Top CPU Processes"
 date: "2008-05-26T07:35:00.003+02:00"
 tags: [ Tcl ]
 lastmod: 2020-11-17 11:16:00
@@ -16,7 +16,7 @@ When you have to monitor which processes consume router's CPU over a period of t
 -   Configure **alias exec top tclsh flash:top.tcl**.
 -   Invoke with **top**.
 
-### Usage guidelines
+### Usage Guidelines
 
 Usage: **top \[ 5sec | 1min | 5min \]**
 
@@ -24,7 +24,7 @@ The script changes the escape character to Ctrl/C. Use **terminal escape defaul
 
 {{<note>}}If anyone discovered a reliable technique that detects a keypress event (= character available on *stdin*) in the Tcl loop, please let me know. The Ctrl/C solution is a kludge.{{</note>}}
 
-### Source code
+### Source Code
 
 ```
 #

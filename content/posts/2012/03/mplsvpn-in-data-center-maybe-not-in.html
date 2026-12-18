@@ -5,7 +5,7 @@ tags:
 - workshop
 - MPLS VPN
 - virtualization
-title: MPLS/VPN in the Data Center? Maybe not in the hypervisors
+title: MPLS/VPN in the Data Center? Maybe Not in the Hypervisors
 url: /2012/03/mplsvpn-in-data-center-maybe-not-in/
 ---
 
@@ -19,6 +19,6 @@ url: /2012/03/mplsvpn-in-data-center-maybe-not-in/
 <div class="separator"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/NonIntegerMultibrot_-_Breaking_of_Space.jpg/1280px-NonIntegerMultibrot_-_Breaking_of_Space.jpg" style="width: 500px"/><br/>MPLS/VPN requires flat address space, IP offers self-similar<br/>aggregation capabilities (source: <a href="http://en.wikipedia.org/wiki/File:NonIntegerMultibrot_-_Breaking_of_Space.jpg">Wikipedia</a>)</div>
 <p><strong>Eventual consistency of BGP</strong>. BGP was designed to carry humongous amount of routing information (Internet IPv4 routing table has <a href="http://www.cidr-report.org/as2.0/">more than 400000 routes</a>), but it’s not the fastest-converging beast on this planet, and it has no transactional consistency. That might be fine if you’re starting and shutting down VMs (the amount of change is limited, and eventual consistency doesn’t matter for a VM going through the OS boot process), but not if you’re moving thousands of them in order to evacuate racks scheduled for maintenance.</p>
 <p><strong>Summary</strong>: MPLS/VPN was designed for an environment with a large number of routes and limited amount of routing information churn. Large-scale data centers offering “<a href="https://it20.info/2011/04/tcp-clouds-udp-clouds-design-for-fail-and-aws/">TCP clouds</a>” (because some customers think that <a href="/2011/08/high-availability-fallacies/">might result in high availability</a>) just might be too dynamic for that. </p>
-<h4>Do we still need MPLS/VPN in the Data Center?</h4><p>Sure we do, but not in the hypervisors. In many cases, we have to provide <em>path isolation </em>to the applications that don’t actually need L2 connectivity because they were written by people who understood how IP works (example: you might want to keep MySQL database servers strictly isolated from web servers).</p>
+<h4>Do We Still Need MPLS/VPN in the Data Center?</h4><p>Sure we do, but not in the hypervisors. In many cases, we have to provide <em>path isolation </em>to the applications that don’t actually need L2 connectivity because they were written by people who understood how IP works (example: you might want to keep MySQL database servers strictly isolated from web servers).</p>
 <p class="info">Read the excellent <a href="http://packetpushers.net/author/dwinkworth/">blog posts written by Derick Winkworth</a> to see <a href="http://packetpushers.net/secure-mtsz-with-vmware-vgw-and-vlan-normalization/">how far you can push the MPLS/VPN or VRF designs</a>.</p>
 <p>MPLS/VPN is a perfect solution for that problem (<a href="/2012/02/easy-virtual-network-nothing-new-under/">Easy Virtual Networking</a> might also work), but many engineers still use VLANs (even though L2 connectivity is not required) and risk the stability of their network because they’re not familiar with MPLS/VPN or because the gear they use doesn’t support it.</p>

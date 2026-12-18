@@ -27,6 +27,6 @@ I'm positive Brad knows all that, as do a lot of very smart people doing large-s
 
 For example, a few microseconds after VXLAN was launched, someone in his infinite wisdom claimed that VXLAN solves inter-data center VM mobility (no, it doesn't). It seems that every generation of engineers has to [rediscover the fallacies of distributed computing](https://en.wikipedia.org/wiki/Fallacies_of_Distributed_Computing), and the new cycle of discoveries has just begun fueled by the hype surrounding virtual switches and [software-defined networking](/2011/03/open-networking-foundation-fabric/).
 
-## More information
+## More Information
 
 If you're faced with the question "*what is this virtual network stuff all about?*" the [*Introduction to Virtual Networking*](http://www.ipspace.net/VMintro) webinar might give you the answers you need. Clos fabrics and numerous other architectures are described in details in the [*Data Center Fabric Architectures*](http://www.ipspace.net/DCFabric) webinar. If your problem is building a data center to support cloud services, check out the [*Cloud Computing Networking*](http://www.ipspace.net/CloudNet) one.

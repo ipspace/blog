@@ -18,7 +18,7 @@ Unfortunately I don't see the quarantine lifted any time soon, so they might be 
 
 Even though I tried to test the setup as much as possible, there might be other broken bits and pieces. If you find them, please [contact me](https://www.ipspace.net/Contact#Fan) (for obvious reasons you can't write a comment ;).
 
-#### Already fixed
+#### Already Fixed
 
 Of course I missed a few things (or thought they could wait for a bit longer). Here are the fixes already put in place since the blog post was published:
 
@@ -28,7 +28,7 @@ Of course I missed a few things (or thought they could wait for a bit longer). H
 * After being annoyed for years, I finally managed to unify tag capitalization (yes, I'm aware this is textbook OCD behavior, but it felt so good ;)
 * It turns out working with Google Analytics API is much simpler than I expected. Popular posts are back ;) (added 2020-03-23)
 
-## In case you want to know more...
+## In Case You Want to Know More...
 
 It wasn't exactly an easy journey. Being of a slightly masochistic persuasion I used Python (instead of Perl) to develop all the glue I needed, including:
 

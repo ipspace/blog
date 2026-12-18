@@ -6,7 +6,7 @@ series:
 tags:
 - BGP
 - design
-title: Alternatives to IBGP within Multihomed Sites
+title: Alternatives to IBGP Within Multihomed Sites
 ---
 Two weeks ago I explained why you might want to run IBGP between CE-routers on a multihomed site. One of the blog readers [didn't like my ideas](/2023/02/ce-ibgp-multihomed-site/#1669):
 
@@ -18,7 +18,7 @@ Let's see what could possibly go wrong with that design.
 <!--more-->
 {{<figure src="/2023/02/ce-ibgp-l2.png" caption="Network topology">}}
 
-### To IBGP Or Not to IBGP
+### To IBGP or Not to IBGP
 
 Assuming both PE-routers advertise only the default route, a CE-router know where to propagate a packet it receives through the LAN interface if:
 

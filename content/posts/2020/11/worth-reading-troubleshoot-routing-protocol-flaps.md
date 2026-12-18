@@ -1,5 +1,5 @@
 ---
-title: "MUST READ: How to troubleshoot routing protocols session flaps"
+title: "MUST READ: How to Troubleshoot Routing Protocols Session Flaps"
 series_title: "How to troubleshoot routing protocols session flaps"
 date: 2020-11-03 07:23:00
 tags: [ BGP, IP routing, worth reading ]

@@ -3,7 +3,7 @@ date: 2012-08-03 09:36:00+02:00
 eigrp_tag: basic
 tags:
 - EIGRP
-title: 'EIGRP: an MBA-Like Perspective'
+title: 'EIGRP: An MBA-Like Perspective'
 url: /2012/08/eigrp-mba-like-perspective/
 ---
 Ahmed was reading [my EIGRP book](http://www.amazon.com/gp/product/1578701651) (I know it's hard to get, but fortunately he found a well-marked copy) and wanted to check his understanding of how EIGRP works. The first question was as good a summary as I've ever seen:

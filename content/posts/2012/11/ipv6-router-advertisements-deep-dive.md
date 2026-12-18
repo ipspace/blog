@@ -26,7 +26,7 @@ The most common IPv6 address allocation mechanism is SLAAC. If you want the host
 
 The RA messages SHOULD have the O flag set to prompt the end hosts to use DHCPv6 to get DNS server IPv6 address, or you have to use RA RDNSS option ([RFC 6106](http://tools.ietf.org/html/rfc6106) -- [check whether it's supported on your operating system](https://en.wikipedia.org/wiki/Comparison_of_IPv6_support_in_operating_systems)).
 
-### Enforcing DHCPv6-only Address Assignment
+### Enforcing DHCPv6-Only Address Assignment
 
 Setting the M flag in RA messages is not enough to enforce IPv6 address assignment through DHCPv6. Some hosts (example: Windows 7) will use DHCPv6 to get an IPv6 address, but also create a pseudo-random IPv6 address using [SLAAC privacy extensions (RFC 4941)](http://tools.ietf.org/html/rfc4941), and prefer the SLAAC-generated address.
 
@@ -34,7 +34,7 @@ You MUST clear the A flag in the prefixes advertised by the router to enforce DH
 
 {{<note warn>}}Removing the on-link prefix from the RA messages will stop SLAAC, but also enforce PVLAN-like traffic flow.{{</note>}}
 
-### Enforcing PVLAN-like Traffic Flow
+### Enforcing PVLAN-Like Traffic Flow
 
 You can use the [on-link determination functionality](http://tools.ietf.org/html/rfc5942) to force local host-to-host traffic through the first-hop router. IPv6 hosts use RA messages to discover on-link prefixes: all prefixes advertised in RA messages with L bit set are in the same layer-2 domain.
 
@@ -60,6 +60,6 @@ Tore Anderson listed numerous other gotchas in his comment (thank you!). The ita
 2012-11-21
 : Reworded some sections based on feedback from Tore Anderson and copied his list of gotchas into the blog post.
 
-### More information
+### More Information
 
 You'll find detailed description of RA and DHCPv6 functionality, design recommendations and router configurations in the [Building Large IPv6 Service Provider Networks](http://www.ipspace.net/Building_Large_IPv6_Service_Provider_Networks) webinar.

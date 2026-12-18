@@ -18,7 +18,7 @@ Stupid me replied "*SRv6 is NOT an overlay solution but a source routing solutio
 * _[Do We Need Segment Routing?](/2021/10/worth-reading-need-segment-routing/)_
 {{</note>}}
 
-#### So where would I need source routing?
+#### So Where Would I Need Source Routing?
 
 Considering that, where would you need source routing (the ability to specify intermediate hops in the path)? For example, it doesn't work well with service chaining unless your VNFs support it
 
@@ -26,7 +26,7 @@ There are some supposed use cases where you could use your ISP as global transpo
 
 Then there are actual use cases for source routing in WAN edge of large content providers -- they want to send the traffic to from their web proxy servers to some destinations over multiple uplinks. Not surprisingly, every solution along these lines that I'm aware of uses either L2 tricks or MPLS because they work (as opposed to works-with-engineering-code-in-PowerPoint technologies).
 
-#### Back to one-tool-to-rule-them-all
+#### Back to One-Tool-to-Rule-Them-All
 
 I should have known better. Here's what I got back from the same reader:
 

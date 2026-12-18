@@ -1,7 +1,7 @@
 ---
 kb_section: Tclsh
 minimal_sidebar: true
-title: Generating Syslog messages from Tclsh
+title: Generating Syslog Messages from Tclsh
 url: /kb/Tclsh/40-syslog/
 ---
 Tcl policies run within the Embedded Event Manager (EEM) environment can use the **action\_syslog** command to generate logging messages. Other Tcl environments within Cisco IOS (for example, **tclsh**) do not provide a *syslog* message API to Tcl scripts. You can use the **syslog:** opaque write-only file system introduced in IOS release 12.4T in these environments to generate debugging *syslog* messages from the Tcl script.
@@ -20,7 +20,7 @@ close $syslog
 
 If you want to generate numerous debugging messages from the same script, you could use the **flush** ***$syslog*** statement after each **puts** statement and close the ***$syslog*** channel identifier at the end of the script.
 
-## Sample Tclsh script
+## Sample Tclsh Script
 
 The following **tclsh** script generates two debugging messages, one before it starts a **ping** command, the second one after the **ping** command has executed.
 

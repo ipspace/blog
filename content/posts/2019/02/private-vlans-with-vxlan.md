@@ -5,7 +5,7 @@ tags:
 - VXLAN
 - data center
 - EVPN
-title: Private VLANs With VXLAN
+title: Private VLANs with VXLAN
 url: /2019/02/private-vlans-with-vxlan/
 ---
 I got this remark from a reader after he read the [VXLAN and Q-in-Q blog post](/2019/01/q-in-q-support-in-multi-site-evpn/):

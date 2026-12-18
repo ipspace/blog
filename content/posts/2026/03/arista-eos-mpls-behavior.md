@@ -1,5 +1,5 @@
 ---
-title: "Arista EOS MPLS P/PE-router Behavior"
+title: "Arista EOS MPLS P/PE-Router Behavior"
 date: 2026-03-19 08:03:00+0100
 tags: [ MPLS ]
 ---

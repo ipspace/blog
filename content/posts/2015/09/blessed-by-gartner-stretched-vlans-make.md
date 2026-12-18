@@ -27,7 +27,7 @@ Andrew starts by listing two misconceptions...
 
 Finally, he concludes that "*While these approaches may appear as a simple fix, they often increase complexity, reduce performance and availability, and increase the overall cost of your network."* [Yep](/2013/09/sooner-or-later-someone-will-pay-for/).
 
-### Why Am I Writing about This?
+### Why Am I Writing About This?
 
 While it's nice to see someone else coming to the same conclusions (particularly against strong headwind of vendor marketing), what matters most is that "*Gartner Said So*".
 

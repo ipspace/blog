@@ -27,7 +27,7 @@ Anyway, here are a few things I wrote on the topic. You might want to read them 
 -   [CLI or API? Do you really have to ask?](/2014/02/cli-or-api-wait-do-you-really-have-to/) where I went into how trivial it is to implement both if you have the right architecture;
 -   [To API or not to API?](/2016/10/to-api-or-not-to-api/) in which I went into the details of why network device CLI (as opposed to CLI in general) sucks;
 
-### Back to CLI versus API
+### Back to CLI Versus API
 
 Coming back to the comment. Is CLI a living dead and kept alive only because grumpy old men continue to use it? How about this:
 
@@ -38,7 +38,7 @@ In short: a CLI which talks to the API allows humans to tweak and optimize the s
 
 Not surprisingly, having CLI sitting on top of API for operator's convenience is a long-standing (and pretty successful) practice. Why do you think Junos had this option for 15 years, or why there are CLI versions of AWS or OpenStack API?
 
-### For Those Few that Actually Care
+### For Those Few That Actually Care
 
 Nothing I write here will nudge the marketers or social media experts a tiny bit. They live in a different reality. You could continue drinking vendor their KoolAid and enjoying quotes that have no touch with reality, or you could decide to take the red pill: consume some quality structured content that will teach you how things get done.
 

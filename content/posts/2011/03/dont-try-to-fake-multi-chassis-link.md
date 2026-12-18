@@ -6,7 +6,7 @@ series:
 tags:
 - bridging
 - link aggregation
-title: Don’t Try to Fake Multi-chassis Link Aggregation (MLAG)
+title: Don’t Try to Fake Multi-Chassis Link Aggregation (MLAG)
 url: /2011/03/dont-try-to-fake-multi-chassis-link/
 ---
 Martin sent me an interesting challenge: he needs to connect an HP switch in a blade enclosure to a pair of Catalyst 3500G switches. His Catalysts are not stackable and he needs the full bandwidth between the switches, so he decided to fake the multi-chassis link aggregation functionality by configuring static LAG on the HP switch and disabling STP on it (the Catalysts have no idea they're talking to the same switch):
@@ -34,6 +34,6 @@ Last but not least, if B sends a broadcast packet, it will receive a copy of its
 
 **Anything else?** Is there something else that can go wrong? Please let me know in the comments!
 
-#### More information
+#### More Information
 
 Multi-chassis Link Aggregation (MLAG) technologies and data center architectures from Cisco, Juniper and HP are described in my [Data Center 3.0 for Networking Engineers](https://www.ipspace.net/DC30) webinar.

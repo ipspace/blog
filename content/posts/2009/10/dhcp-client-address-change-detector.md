@@ -44,7 +44,7 @@ Connected routes could change after interface flaps or manual configuration chan
 
 The presence of “YES\\s+DHCP” pattern in the **show ip interface brief** command output indicates the interface is operational and got its IP address via DHCP. In this case, the actual IP address is extracted from the **show ip interface brief** command output and sent in an e-mail to the network operator.
 
-## Additional configuration
+## Additional Configuration
 
 The EEM applet expects several EEM environmental variables defining your SMTP environment. A sample configuration is included in the following printout (you could also replace these variables with hardcoded values in the EEM applet).
 

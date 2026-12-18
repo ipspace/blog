@@ -44,7 +44,7 @@ neighbor {{ hostvars[bgp_node].loopback_ip }} remote-as {{ bgp_as }}
 
 You can use the same trick on the RR client side to create a list of IBGP sessions to all route reflectors in your network, and on the reflectors to create a full mesh of IBGP sessions between reflectors.
 
-## More examples
+## More Examples
 
 * I did something very similar in [MPLS Infrastructure](https://github.com/ipspace/mpls-infrastructure) example, but using a slightly different data structure and a data model transformation.
 * Explore another [data model transformation example](/kb/DataModels/)

@@ -8,7 +8,7 @@ A Tcl script executed with the **tclsh** command can receive command line para
 
 The [Tcl list commands](http://www.tcl.tk/man/tcl8.5/tutorial/Tcl14.html) can be used to examine each individual parameter. When used in a scalar context, *$argv* returns the rest of the command line after the script name.
 
-## Scalar context example
+## Scalar Context Example
 
 The following script executes the **show ip interface** command and filters the outputs to include only the relevant lines (the lines with the *address* or *protocol* keywords):
 <!--more-->
@@ -34,7 +34,7 @@ Vlan1 is up, line protocol is up
   Network address translation is enabled, interface in domain inside
 ```
 
-## List context example
+## List Context Example
 
 The following script shuts down the specified interface:
 

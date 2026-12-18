@@ -43,12 +43,12 @@ Like in the layer-2 case, the transport TTL has nothing in common with the VM-ge
 
 {{<note warn>}}Virtual routers used to implement virtual networks in large public clouds usually don't decrement TTL when a packet crosses a virtual subnet boundary. It's impossible to do a traceroute within AWS or Azure environment.{{</note>}} 
 
-### But this is not how MPLS works
+### But This Is Not How MPLS Works
 
 Really? Well, this is EXACTLY how L2VPNs (EoMPLS, VPLS, EVPN) work.
 
 MPLS-based L3VPN (the "original" MPLS/VPN) is a totally different story: it's not supposed to emulate a single virtual router, but a whole WAN. Copying customer TTL into provider TTL (and vice versa) is the most natural thing to do under those circumstances (unless the MPLS provider disables TTL propagation because they want to hide the internal network details).
 
-### More information
+### More Information
 
 Watch the [Cloud Computing Networking](http://www.ipspace.net/Cloud_Computing_Networking) webinar if you need an overview of various virtual network technologies, [Overlay Virtual Networking](https://www.ipspace.net/Overlay_Virtual_Networking) for an overview of what major vendors have to offer, [VXLAN deep dive](http://www.ipspace.net/VXLAN_Technical_Deep_Dive) if you're interested in VXLAN implementation details and [VMware NSX Technical Deep DiveArchitecture](https://www.ipspace.net/VMware_NSX_Technical_Deep_Dive) if you want to know how NSX works.

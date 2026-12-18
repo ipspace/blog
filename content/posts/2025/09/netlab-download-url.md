@@ -1,5 +1,5 @@
 ---
-title: "Start a Lab From a GitHub netlab Topology File"
+title: "Start a Lab from a GitHub netlab Topology File"
 date: 2025-09-24 07:37:00+0200
 tags: [ netlab ]
 netlab_tag: use

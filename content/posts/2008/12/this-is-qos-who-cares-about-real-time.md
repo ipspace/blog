@@ -4,7 +4,7 @@ tags:
 - network management
 - Tcl
 - QoS
-title: This is QoS; Who Cares about Real-Time Response?
+title: This Is QoS; Who Cares About Real-Time Response?
 url: /2008/12/this-is-qos-who-cares-about-real-time/
 ---
 It all started with a innocuous question: can you detect voice traffic with EEM? Looks simple enough: create a QoS class-map that matches voice calls and read the `cbQosClassMapStats` table in the CISCO-CLASS-BASED-QOS-MIB. The first obstacle was finding the correct indexes, but a [Tcl script quickly solved that](/2008/12/most-convoluted-mib-ive-seen/); I was ready to create the EEM applet. The applet failed to work correctly and after lots of debugging I figured out the counters in the `cbQosClassMapStats` table [change only every 10 seconds](/2008/12/update-interval-for-ios-mib-counters/).
@@ -70,7 +70,7 @@ polling cbQosCMPrePolicyByte64.50.10767521 for 10 seconds (10 iterations)
 
 What can I say... apart from expressing my deepest disappointment :(
 
-## Tcl Script Used in this Blog Post
+## Tcl Script Used in This Blog Post
 
 The script continuously polls a MIB variable and prints the value of the specified variable at fixed intervals (default: 500 milliseconds) for the specified amount of time (default: 15 seconds). It can be used to verify whether a MIB variable is changed in real time or periodically.
 
@@ -79,7 +79,7 @@ The script continuously polls a MIB variable and prints the value of the specifi
 -   Download the source file into *flash:pm.tcl*.
 -   Configure **alias exec pm tclsh** ***flash:pm.tcl***
 
-### Usage guidelines
+### Usage Guidelines
 
 Usage: **pm variable \[ community \[ time \[ interval \] \] \]**
 
@@ -90,7 +90,7 @@ Command line parameters:
 -   **Time:** the measurement time in seconds (default: 15 seconds).
 -   **Interval:** interval between MIB polls (default: 500 milliseconds).
 
-### Source code
+### Source Code
 
 ```
 #

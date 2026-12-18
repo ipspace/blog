@@ -2,7 +2,7 @@
 date: 2009-04-02 07:05:00.002000+02:00
 tags:
 - BGP
-title: BGP Route Reflector Update Groups (technical details)
+title: BGP Route Reflector Update Groups (Technical Details)
 url: /2009/04/bgp-route-reflector-update-groups/
 series: [ bgp-rr, bgp-quirks ]
 bgp-rr_tag: quirks
@@ -99,7 +99,7 @@ router bgp 64500
  no auto-summary
 ```
 
-### Test results
+### Test Results
 
 The **show ip bgp update-groups** command executed on RR clearly indicates that the BGP update process computes a single outbound BGP update for both RR clients:
 

@@ -26,6 +26,6 @@ In the ideal case, you'd build a new infrastructure with high-density servers, 1
 
 Obviously you'd want the new infrastructure to be as forward-looking as your organization feels comfortable with. [High-density servers](/2014/09/building-small-cloud-with-ucs-mini/) (each of them hosting 50 -- 100 VMs) are a no-brainer, virtualized [network services appliances](/2013/04/virtual-appliance-performance-is/) are already a harder sell because they might require [changes](/2014/09/youve-been-doing-same-thing-for-last-20/) in [processes](/2013/11/typical-enterprise-application/) and [responsibilities](/2013/12/omg-who-will-manage-all-those-virtual/) if you want to do them right, and distributed file system (like Nutanix or [VSAN](/2014/08/vmware-evorail-one-stop-shopping-for/)) might turn out to be mission impossible, because, you know, [storage](/2010/08/storage-networking-is-different/).
 
-### More details
+### More Details
 
 Design aspects of modern cloud infrastructure are covered in my [*Designing Private Cloud Infrastructure*](http://www.ipspace.net/Designing_Private_Cloud_Infrastructure) webinar and [*Data Center Design Case Studies*](http://www.ipspace.net/Data_Center_Design_Case_Studies) book (included with the webinar); other [Cloud Infrastructure and SDDC](http://www.ipspace.net/Roadmap/Cloud_computing_webinars) webinars give you the technology details you'll need to understand the design tradeoffs.

@@ -4,7 +4,7 @@ evpn_tag: intro
 tags:
 - EVPN
 - MPLS VPN
-title: EVPN Is More than VPLS on Steroids
+title: EVPN Is More Than VPLS on Steroids
 series_weight: 480
 url: /2018/02/evpn-is-more-than-vpls-on-steroids/
 ---

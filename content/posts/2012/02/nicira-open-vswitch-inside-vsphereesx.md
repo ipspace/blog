@@ -12,7 +12,7 @@ I got intrigued when reading [Nicira's white paper](https://web.archive.org/web/
 <!--more-->
 {{<figure src="/2012/02/s1600-Nicira-ESX-API.png" caption="Available ESX APIs">}}
 
-### How relevant is this?
+### How Relevant Is This?
 
 This blog post was written in 2012 (more than 8 years ago). In the meantime Nicira got acquired by VMware resulting in an interesting virtual switching journey:
 
@@ -60,7 +60,7 @@ The VM-facing interface appears as a physical interface to Linux running inside 
 
 {{<figure src="/2012/02/s1600-Nicira-ESX-Inside-VM.png" caption="A looking inside the OVS virtual machine">}}
 
-### Does this make sense?
+### Does This Make Sense?
 
 The switch-inside-a-VM solution has two obvious drawbacks:
 
@@ -73,6 +73,6 @@ Does such a kludge make sense? It just might in (at least) three scenarios:
 -   It allows you to connect VMs that have to run on VMware for whatever reason to Xen/OpenStack/Quantum non-VLAN virtual networks (people [complaining about VLAN limits in certain data center switches](http://www.network-janitor.net/2011/08/wholesale-virtualisation-and-selective-qinq/) might appreciate this).
 -   It makes for a nice test bed. You can test OpenFlow/OVS/NVP without fully committing to a Linux-based hypervisor.
 
-## More information
+## More Information
 
 If you're faced with the question "*what is this virtual network stuff all about?*" the [*Introduction to Virtual Networking*](http://www.ipspace.net/VMintro) webinar might give you the answers you need. [*VMware Networking Deep Dive*](http://www.ipspace.net/VMware_Networking_Deep_Dive) webinar describes distributed switches, port groups, dvFilter API and virtual appliances; the [*Cloud Computing Networking*](http://www.ipspace.net/Cloud_Computing_Networking:_Under_the_Hood) one focuses on large-scale virtual networks needed in IaaS clouds.

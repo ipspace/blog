@@ -19,7 +19,7 @@ series:
 series_weight: 130
 tags:
 - SDN
-title: Is CLI In My Way … or Is It Just a Symptom of a Bigger Problem?
+title: Is CLI in My Way … or Is It Just a Symptom of a Bigger Problem?
 url: /2014/02/is-cli-in-my-way-or-is-it-just-symptom/
 ---
 My good friend Ethan recently published a blog post [rightfully complaining how various vendor CLIs hamper our productivity](https://packetpushers.net/blog/clis-are-in-my-way-abstract-all-the-things/). He's absolutely correct from the productivity standpoint, and I agree with his conclusions (we need a layer of abstraction), but there's more behind the scenes.

@@ -30,7 +30,7 @@ Cisco ACI seems to offer similar experience -- it's extremely easy to operate (a
 
 > Other than assigning a BGP ASN (which has no real world meaning in BGP peering), ACI really isn\'t networking. They made a point several times to explain that you still need networking experts who understand the underlying flows for troubleshooting and such - and I agree with that - but when I stop viewing this like a network architect and start viewing it like a CIO, I could have a staff of entry-level folks learn menus and dropdowns run the whole thing after it\'s set up. As long as the Security team approves what is in the Policies (Contracts) between the EPGs, the rest of it can be automated anyway.
 
-### It's the Same All over the Place
+### It's the Same All Over the Place
 
 Data centers are obviously not the only area facing this problem. We stopped fixing PCs, laptops, or tablets long ago. It's easier to reformat them or replace them with a shinier model.
 

@@ -96,7 +96,7 @@ Multi-FHRP hack, where each router belongs to multiple FHRP groups on each inter
 
 {{<figure src="/2013/06/s320-FHRP_HSRP_AB.png" caption="Multiple FHRP groups are no better than GLBP">}}
 
-### More information
+### More Information
 
 Got so far? Wow, I'm impressed. Here's more:
 

@@ -43,7 +43,7 @@ There are a few things I simply have to update to feel good (last status update 
 
 * I have to add more *recommended design* information to [Designing Active-Active and Disaster Recovery Data Centers](https://www.ipspace.net/Designing_Active-Active_and_Disaster_Recovery_Data_Centers) webinar
 
-### Long-term Projects
+### Long-Term Projects
 
 I will keep working on *[How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work)* webinar. The current plan is to cover the details of routing protocols including fun stuff like LFA, rLFA, TI-LFA, PIC, NSF, SSO.. 
 

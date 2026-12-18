@@ -1,7 +1,7 @@
 ---
 date: 2014-04-30 10:28:00+02:00
 tags: [ SDN, intent-based networking ]
-title: Declarative and Procedural Programming (and How I Got It all Wrong)
+title: Declarative and Procedural Programming (and How I Got It All Wrong)
 url: /2014/04/declarative-and-procedural-programming/
 intent-based-networking_tag: declarative
 series_weight: 300
@@ -10,7 +10,7 @@ During a recent NetOps-focused discussion trying to figure out where Puppet/Chef
 
 {{<note info>}}If you never met Prolog, you might consider yourself lucky. Or you might [want to figure out what it is](http://www.cs.toronto.edu/~sheila/384/w11/simple-prolog-examples.html) (warning: it might make your head explode). Just joking, I actually quite liked it in my programming days.{{</note>}}
 <!--more-->
-### Declarative versus Procedural Programming
+### Declarative Versus Procedural Programming
 
 In a nutshell, [*declarative* programming](https://en.wikipedia.org/wiki/Declarative_programming) languages allow you to tell **what** needs to be done, not **how** to do it (which is what [*procedural* programming](http://en.wikipedia.org/wiki/Procedural_programming) languages are all about).
 

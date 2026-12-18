@@ -1,5 +1,5 @@
 ---
-title: "Worth Reading: Hard Truths about AI-assisted Coding"
+title: "Worth Reading: Hard Truths About AI-Assisted Coding"
 series_title: "Hard Truths about AI-assisted Coding"
 date: 2024-12-14 18:02:00+0100
 tags: [ worth reading, AI ]

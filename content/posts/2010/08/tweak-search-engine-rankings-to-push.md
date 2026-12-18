@@ -2,7 +2,7 @@
 date: 2010-08-24 07:16:00.003000+02:00
 tags:
 - IPv6
-title: Tweak the Search Engine rankings to push IPv6
+title: Tweak the Search Engine Rankings to Push IPv6
 url: /2010/08/tweak-search-engine-rankings-to-push/
 ---
 We all know that IPv6 deployment is a chicken-and-egg problem: Service Providers are slow to adopt IPv6 because they can't charge for it and the content providers don't care because there are no IPv6 customers.

@@ -1,5 +1,5 @@
 ---
-title: "Worth Reading: The Trap of The Premature Senior"
+title: "Worth Reading: The Trap of the Premature Senior"
 date: 2020-11-07 07:07:00
 tags: [ worth reading ]
 ---

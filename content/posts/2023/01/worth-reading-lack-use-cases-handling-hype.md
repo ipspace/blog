@@ -1,5 +1,5 @@
 ---
-title: "Lack of Use Cases: a Lesson about Handling Hype"
+title: "Lack of Use Cases: A Lesson About Handling Hype"
 date: 2023-01-14 07:01:00
 tags: [ worth reading ]
 ---

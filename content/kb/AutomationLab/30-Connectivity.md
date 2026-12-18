@@ -23,7 +23,7 @@ Here are a few topologies to get you started:
 - [Ansible VM with VIRL](https://github.com/ipspace/NetOpsWorkshop/tree/master/topologies/VIRL) running on VMware Fusion or Workstation (you cannot run VIRL on VirtualBox)
 - [Adding vSRX to VIRL](https://github.com/ipspace/NetOpsWorkshop/tree/master/topologies/vSRX%2BVIRL)
 
-## Running With Scissors
+## Running with Scissors
 
 If you're exceedingly brave you can try to set up a Vagrant-based topology without an out-of-band management network. It's quite simple to do if you're using VMware virtualization products with Vagrant: you’ll have to find out the IP addresses configured on the management interfaces of Vagrant-managed devices (use **vagrant ssh-config** to get them) and enter those IP addresses into your Ansible inventory file. See [creating Ansible inventory from Vagrant SSH configuration](/kb/Ansible/Ansible_Inventory_Vagrant/).
 

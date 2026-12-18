@@ -113,7 +113,7 @@ ip dhcp pool p_172.16.0.0
 
 The [final device configurations](https://github.com/ipspace/netlab-examples/tree/master/DHCP/vxlan-redundant-server/config) are available in [netlab-examples GitHub repository](https://github.com/ipspace/netlab-examples).
 
-### What's Going On Behind the Scenes?
+### What's Going on Behind the Scenes?
 
 By now, you should know how the [DHCP relaying process works](/2023/03/dhcp-relay-process/):
 

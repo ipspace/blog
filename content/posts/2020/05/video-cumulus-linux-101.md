@@ -5,7 +5,7 @@ tags:
 - data center
 - switching
 - video
-title: 'Updated: What is Cumulus Linux All About'
+title: 'Updated: What Is Cumulus Linux All About'
 video_tag: cumulus
 ---
 [Pete Lumbis](https://www.ipspace.net/Author:Pete_Lumbis) started his [Cumulus Linux 4.0 update](https://www.ipspace.net/Data_Center_Fabrics#Update_Sessions) with an overview of differences between Cumulus Linux on hardware switches and Cumulus VX, and continued with an in-depth list of ASIC families supported by Cumulus Linux.

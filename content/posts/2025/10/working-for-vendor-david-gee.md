@@ -16,13 +16,13 @@ After recording the podcast, David sent me a long email with more details on som
 
 Chatting with Ivan is always a challenge. There's some history and familiarity with each other, so it's all too easy to slip into "friend rant" mode whilst being recorded, also the second danger is talking about assumed knowledge and assuming that the audience is in on the experience, which invariably they might not be. I made some comments on the podcast which might get you shouting swear words in my general meta-direction and never finished off some of the commentary.
 
-### Create, build experience, and accept you will get a lot wrong
+### Create, Build Experience, and Accept You Will Get a Lot Wrong
 
 Creating anything, is a wonderful experience. But, don't be fooled, some of your babies will be ugly, hairy deformed monstrosities that need to be Sparta kicked over a cliff. Great for learning from and scaring your enemies andI fear due to our socio-economic climate, calling out truth is mislabelled as an act of international terror. It isn't. Your code will be crap, non-idiomatic and will be full of performance and security issues. Get over it, laugh it off and do the next thing, but also save it. I promise, looking back on your creations will make you smile and give you some funny stories to share in the future. I'll give you just one of many to laugh at.
 
 In the early 2000s, I wrote a simple control system for a solid fuel burning boiler system. These burners are in use across the UK and are quite efficient, burning waste food products to about 95% or higher burn efficiency, providing power and heat to buildings and businesses. In the early development work, the code was about 80% in C and 20% in assembly. I had learned C from the infamous K&R book for this project then applied it to some 8 bit MCUs, which talked to each other over UART over different interconnected PCBs, exchanging a very simple form of XML. These CPUs had single cores and I wrote the real-time OS that they ran, which was essentially a control loop with data acquisition and task scheduler. It worked like a charm! The machines ran gloriously well. One day, the phone rang, asking me to visit the development rig in the factory for a meeting. I went to site, to be met by the owner of the manufacturer of the machines and a control system electrical engineer. Turns out, the system had an issue. Under very specific circumstances, there was an odd state. The machine backfired and would turn the cold water head tank into a boiler; the result was it blew the lid off and nearly took the ceiling off. After everyone had stopped laughing, addressing the seriousness of the situation, the fix was one missing exclamation mark on a logical AND condition. Despite my best efforts, countless hours of testing and building, I still nearly managed to burn a factory down.
 
-### Grounding background
+### Grounding Background
 
 Are you prepared not to be the smartest person in the room on a subject? The first time I brought a network online, it was a frame-relay point-to-multipoint system. It took me about three evenings of configuration work reading from a CCNA book. I was ecstatic. I was also living at home with my parents and you couldn't shut me up about it. I was beyond excited.
 
@@ -39,7 +39,7 @@ Knowing what you know and being happy with it is the saddest state and thinking 
 
 On the podcast, I rapidly called Synadia out for having uber skilled engineers, and I did that because it was a career highlight. Most companies are blessed with senior, experienced engineers. Another key lesson I picked up, was to spend time with the experienced engineers and opinionated people. Whilst they might have wonky controls, uncover their journey. I guarantee you'll find a source of knowledge, entertainment and it might build you a solid relationship with covert executors.
 
-### The core rant
+### The Core Rant
 
 Something I've seen a lot is the expert beginner romantic honeymoon, where you're power drunk on new knowledge. I KNOW THE POWER OF FOR LOOPS! A sobering thought is that thousands of people have come before you and thousands will come after. Others have this knowledge and whilst it might be understood in different ways and exposed differently to the outside world, it's the same set of readily discoverable mechanics underneath. Two people can learn the same word and yet, pronounce it audibly uniquely and apply it differently in the written form.
 
@@ -49,11 +49,11 @@ I wish I could say I haven't been a jerk, but at times, I've gone well and truly
 
 Another sin I'm guilty of is assuming that everyone wants to learn the same way, the same content and sacrifice a social life in the pursuit of knowledge. It's not a crime to not want that and I'm thanks to a few people who reminded me that there is a thing called a life outside of networking and software. Who knew.
 
-### Know your audience
+### Know Your Audience
 
 Fortune has smiled down on me. I've been on sales training, marketing training, negotiation, marketing and all sorts of soft skill stuff. I'm a natural waffler (can't you tell?) and talk too much. Some other hard lessons include not hose piping a sales team to death with tech and also not setting up a VP with some terrible panel questions. The higher you go up in a business, the less guidance is provided by their stake holders. Looking up from the bottom, it might appear wishy washy, but the risk that senior leaders carry is significant. Just because they don't share the details it doesn't mean those leaders don't know. Some of the leaders I've worked for are some of the most capable and knowledgeable people I've ever met and that includes tech. They've been there, got the full wardrobe of tshirts and have dealt with an immense amount of risk. They also might be skilled at giving you enough rope to hang yourself with.
 
-### The toolbox, house, town, city, and country
+### The Toolbox, House, Town, City, and Country
 
 I vanished from networking for a few years and came back, surprised to learn that progress has been almost immeasurably slow. Not a whole lot changed in three years. The arguments on tooling is still alive and seems to get recycled with the increasing number of engineers joining the party.
 

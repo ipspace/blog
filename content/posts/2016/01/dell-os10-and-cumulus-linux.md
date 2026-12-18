@@ -13,7 +13,7 @@ Let's get into prognostication mode...
 
 {{<note>}}On a totally unrelated note, I love the picture Dell marketing put on the [OS10 page](https://web.archive.org/web/20160125141829/http://www.dell.com/us/business/p/open-platform-software/pd). Linux distro in a binder? Really? When was the last time they checked the calendar?{{</note>}}
 <!--more-->
-### Who cares?
+### Who Cares?
 
 Dell OS10 runs on data center switches. The question should thus be *who cares about another network operating system within the data center?*
 
@@ -25,13 +25,13 @@ The big guys (Google, Facebook, Microsoft, Amazon) buy enough gear to have direc
 
 Who's left? The huge enterprises and cloud services providers (where every cent counts).
 
-### Why does it matter?
+### Why Does It Matter?
 
 If you decided to go for white- or britebox switches, weren't big enough to get Broadcom's attention, and wanted to have something that resembles a network OS (I've heard enough horror stories about crapware shipping with some of those switches), you had no other option than to put one of the vendor operating systems (Cumulus Linux, Big Switch OpenFlow agent or a few others) on the box because there was no other way to get the mapping between Linux kernel forwarding tables and switching silicon.
 
 Dell OS10 is supposed to remove that obstacle (there's a bit of a path between press release and shipping product), but so does [OpenSwitch](/2016/01/openswitch-deep-dive-on-software-gone/) from HP and a few other options. Effectively, Dell is shipping their hardware with a Linux device driver -- a no-brainer in server world and a novelty obviously worth talking about in networking.
 
-### Who will take what?
+### Who Will Take What?
 
 If you think you need a single throat to choke, you'd better stay with a traditional vendor.
 
@@ -39,7 +39,7 @@ If you want to be your own system integrator (or you already are a system integr
 
 If you're big enough to have a team capable of doing their own stuff, Dell OS10 might make sense to you. On a cynical note, and based on what I've seen in the OpenStack world, I know a lot of service providers who think they're in this category and who'll probably waste a year or two trying to get their homebrewed distro up and running (and throw away way more money than Cumulus license would cost them). For more cynical details, see also [this video](https://www.youtube.com/watch?v=ClKEkCRvWTQ).
 
-### Want even more details?
+### Want Even More Details?
 
 
 

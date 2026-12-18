@@ -176,7 +176,7 @@ Ansible provides **check\_mode** mechanism that enables you to make a dry-run. I
     ansible-playbook -i inv_production --limit SWITCH01 \
       set_managed_configuration.yml -e do_commit=1
 
-## Jinja2 Template that Removes Configuration Section
+## Jinja2 Template That Removes Configuration Section
 
 This template removes configuration section matched by **del\_section\_regex** from **src\_config**:
 

@@ -63,7 +63,7 @@ The architectural approaches used by individual vendors are widely different:
 * Modern implementations use cooperative control planes (Cisco vPC, Arista or Cumulus MLAG)
 * [Centralized control plane](/2015/05/link-aggregation-in-openflow-environment/) was also a popular solution in the heydays of [orthodox SDN](/2014/01/what-exactly-is-sdn-and-does-it-make/).
 
-### More information
+### More Information
 
 You'll get a high-level overview of network virtualization, LAN reference architectures, multi-chassis link aggregation, port extenders and large-scale bridging in [Data Center 3.0 for Networking Engineers](https://www.ipspace.net/DC30) webinar.
 

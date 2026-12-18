@@ -30,7 +30,7 @@ On the other hand, it's amazing how well Internet usually works, so it would be 
 
 **Long story short**: don't ever count on reliability or availability of your Internet uplinks (particularly at remote sites).
 
-### Redundancy is King
+### Redundancy Is King
 
 The usual way of dealing with unreliable components is to use redundancy. Apply the same thinking to your hybrid WAN design.
 

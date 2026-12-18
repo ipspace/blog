@@ -30,7 +30,7 @@ It even allows proportional load-balancing across unequal-bandwidth links and co
 -   Duplicate entries in the BGP table increase memory requirements
 -   Additional BGP session and larger BGP table increases CPU utilization
 
-### Basic configuration
+### Basic Configuration
 
 To implement parallel EBGP sessions, configure multiple **neighbors** on both EBGP routers, one for each IP subnet (parallel link between the EBGP peers) and enable EBGP multipath load balancing with the **maximum-paths** router configuration command. Sample router configurations are shown below:
 
@@ -135,7 +135,7 @@ Routing entry for 10.2.2.0/24
       Route tag 65001
 ```
 
-### Bandwidth-proportional load balancing
+### Bandwidth-Proportional Load Balancing
 
 Configure [DMZ Link Bandwidth](/2008/07/unequal-bandwidth-ebgp-load-balancing/) feature to enable load balancing proportional to the bandwidth of the parallel links:
 

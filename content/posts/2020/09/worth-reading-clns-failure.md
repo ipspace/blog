@@ -1,5 +1,5 @@
 ---
-title: "Duty Calls: Technologies that Didn't: CLNS"
+title: "Duty Calls: Technologies That Didn't: CLNS"
 date: 2020-09-27 07:03:00
 tags: [ CLNP ]
 ---

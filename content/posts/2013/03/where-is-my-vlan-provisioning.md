@@ -4,7 +4,7 @@ tags:
 - data center
 - LAN
 - virtualization
-title: Where Is my VLAN Provisioning Application?
+title: Where Is My VLAN Provisioning Application?
 url: /2013/03/where-is-my-vlan-provisioning/
 ---
 Yesterday I wrote that [it's pretty easy to develop a VLAN provisioning application](/2013/03/what-did-you-do-to-get-rid-of-manual/) (integrating it with vCenter or System Center earns you bonus points, but even that's not too hard), so based on the frequent "I hate using CLI to provision VLANs" rants you might wonder where all the startups developing those applications are. Simple answer: there's no [reasonably-sized market](https://telecomoccasionally.wordpress.com/2012/02/20/mid-market-innovators-dilemma/). How would I know that? We've been there.

@@ -79,7 +79,7 @@ router ospf 1
 
 Cool. The router automatically inverts the subnet mask into wildcard bits, so even if you use the "wrong" format on the CCIE lab, the automatic grading program will get the expected results :)
 
-### Further reading:
+### Further Reading:
 
 -   [Be smart when using the OSPF network statement](/2007/07/be-smart-when-using-ospf-network/)
 -   [Network statements in the OSPF process are no longer order-dependent](/2006/11/network-statements-in-ospf-process-are/)

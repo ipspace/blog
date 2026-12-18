@@ -6,7 +6,7 @@ series:
 series_weight: 1000
 tags:
 - automation
-title: Why Is Network Automation such a Hot Topic?
+title: Why Is Network Automation Such a Hot Topic?
 url: /2018/10/why-is-network-automation-such-hot-topic/
 ---
 One of my readers asked a very valid question when reading the [*Why Is Network Automation So Hard*](/2018/05/why-is-network-automation-so-hard/) blog post:

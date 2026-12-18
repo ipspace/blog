@@ -5,7 +5,7 @@ tags:
 - networking fundamentals
 - Internet
 - video
-title: 'Video: Internet Has More than One Administrator'
+title: 'Video: Internet Has More Than One Administrator'
 video_tag: net101
 networking-fundamentals_tag: v_f
 ---

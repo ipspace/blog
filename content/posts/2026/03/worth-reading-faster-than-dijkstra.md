@@ -1,5 +1,5 @@
 ---
-title: "Worth Reading: Faster than Dijkstra?"
+title: "Worth Reading: Faster Than Dijkstra?"
 date: 2026-03-03 07:43:00+0100
 tags: [ worth reading ]
 ---

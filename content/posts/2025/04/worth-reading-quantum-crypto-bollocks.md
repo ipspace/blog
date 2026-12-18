@@ -1,5 +1,5 @@
 ---
-title: "Worth Reading: Why Quantum Crypto is Bollocks"
+title: "Worth Reading: Why Quantum Crypto Is Bollocks"
 date: 2025-04-01 07:13:00+0100
 tags: [ worth reading, security ]
 ---

@@ -39,7 +39,7 @@ Finally:
 * Using YAML files (or Excel spreadsheets) will get you started, but you'll need something better in the long run.
 * Some people use Excel as a query tool. No problem with that -- after deploying the services (based on YAML files), collect the new configuration/operational state and present it in a read-only Excel spreadsheet.
 
-### More details
+### More Details
 
 * For a hands-on perspective on this dilemma, listen to the [podcast we did with Carl Buchmann more than two years ago](/2018/11/from-excel-to-network-infrastructure-as/) (it's sad how I keep getting the same questions...).
 * I wrote about *transactional* and *eventual* consistency in [State Consistency in Distributed SDN Controller Clusters](/2021/02/state-consistency-distributed-controllers/)

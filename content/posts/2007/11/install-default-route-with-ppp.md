@@ -4,7 +4,7 @@ tags:
 - PPP
 - WAN
 - ADSL
-title: Install default route with PPP
+title: Install Default Route with PPP
 url: /2007/11/install-default-route-with-ppp/
 ---
 In my home office, I\'m using DSL access to the Internet with ISDN backup to another ISP, as shown on the next figure:

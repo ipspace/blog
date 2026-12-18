@@ -4,7 +4,7 @@ ospf_tag: details
 tags:
 - IPv6
 - OSPF
-title: "OSPFv3 Router ID: the Long Shadow of IPv4"
+title: "OSPFv3 Router ID: The Long Shadow of IPv4"
 url: /2008/04/ipv4-forever/
 ---
 One of the obscure facts about IPv6 OSPF (OSPFv3) is that it uses a 32-bit router ID like OSPFv2. It's a reasonable choice; I have yet to see an OSPF network with over a billion routers. However, could you guess how this requirement is implemented in Cisco IOS? [OSPFv3 searches for an IPv4 address](/2007/10/ospf-router-id-does-not-change-when/) (effectively the same algorithm used by OSPFv2) to get the router ID for the IPv6 routing process. Neat, isn't it?

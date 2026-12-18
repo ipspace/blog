@@ -1,5 +1,5 @@
 ---
-title: high availability
+title: High Availability
 description: "High availability: what users need, why redundant infrastructure is no panacea, and how to design highly available applications and networks."
 page_title: High-Availability Solutions
 minimal_sidebar: true

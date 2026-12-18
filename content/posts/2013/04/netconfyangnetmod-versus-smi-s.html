@@ -1,13 +1,13 @@
 ---
 url: /2013/04/netconfyangnetmod-versus-smi-s/
-title: "NETCONF+YANG+NETMOD versus SMI-S"
+title: "NETCONF+YANG+NETMOD Versus SMI-S"
 date: "2013-04-22T06:52:00.000+02:00"
 tags: [ network management,SAN ]
 ---
 
 <p>With all the Puppet buzz I’m hearing and claims that “<em>compute and storage orchestration problems have been solved</em>” I wanted to check the reality of those claims – is it (for example) possible to create a LUN on a storage array using a standard well-defined API.</p>
 <p>Stephen Foskett, Simon Gordon and Scott Lowe quickly pointed me in the right direction: SMI-S. Thank you!<!--more--></p>
-<h4>Reality based on public information</h4><p>You know I had to check whether SMI-S really delivers on its promises. It does; just check all the things you can do on <a href="https://www.snia.org/sites/default/files/SMI-Sv1.6r4-Block.book_.pdf">block devices</a> (and there’s <a href="https://web.archive.org/web/20130524182018/http://www.snia.org/tech_activities/standards/curr_standards/smi">plenty more</a> (archived)). One must wonder how the storage industry got its act together and actually created a full management framework while the networking industry doesn’t even have a standard mechanism to assign an IP address to a router interface (<a href="http://tools.ietf.org/html/draft-ietf-netmod-ip-cfg">draft-ietf-netmod-ip-cfg</a> is still a draft). It looks like the networking experts working in IETF working groups love to reinvent heptagonal wheels.</p>
+<h4>Reality Based on Public Information</h4><p>You know I had to check whether SMI-S really delivers on its promises. It does; just check all the things you can do on <a href="https://www.snia.org/sites/default/files/SMI-Sv1.6r4-Block.book_.pdf">block devices</a> (and there’s <a href="https://web.archive.org/web/20130524182018/http://www.snia.org/tech_activities/standards/curr_standards/smi">plenty more</a> (archived)). One must wonder how the storage industry got its act together and actually created a full management framework while the networking industry doesn’t even have a standard mechanism to assign an IP address to a router interface (<a href="http://tools.ietf.org/html/draft-ietf-netmod-ip-cfg">draft-ietf-netmod-ip-cfg</a> is still a draft). It looks like the networking experts working in IETF working groups love to reinvent heptagonal wheels.</p>
 <p>SMI-S is based on <a href="https://en.wikipedia.org/wiki/Common_Information_Model_(computing)">CIM</a>. All it does is define the CIM objects used to manage storage entities. Problem solved.</p>
 <p>IETF has (so far) created two working groups to solve the device configuration problem:</p>
 <ul class="ListParagraph"><li><a href="http://datatracker.ietf.org/wg/netconf/">NETCONF</a> group, which had to invent an XML-based protocol and a novel way of transmitting XML documents over an SSH session (which took <a href="https://datatracker.ietf.org/doc/draft-ietf-netconf-ssh/history/">three years</a>), because HTTP (that everyone else is using) just wouldn’t be good enough.</li>

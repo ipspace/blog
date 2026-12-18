@@ -47,7 +47,7 @@ However, if you do run routing protocol between SD-WAN appliances and other rout
 
 Or maybe the SD-WAN vendors don't have to care because they're never asked about such mundane details. There must be plenty of customers believing in [magic powers of PowerPoint](/2011/09/long-distance-irf-fabric-works-best-in/) out there...
 
-### Want to know more?
+### Want to Know More?
 
 I covered the basics of SD-WAN in [Choose the Optimal VPN Service](http://www.ipspace.net/Choose_the_Optimal_VPN_Service) and [SDN Use Cases](http://www.ipspace.net/SDN_Use_Cases) webinars.
 

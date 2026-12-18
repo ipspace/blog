@@ -33,7 +33,7 @@ There's just a tiny little problem – the switching ASIC on the WAN edge device
 
 For years, it looked like the only ASIC capable of doing VXLAN-to-VXLAN bridging was Cisco's Cloud Scale ASIC... until Arista decided that's a problem worth solving and figured out how to do it with Broadcom Jericho chipset. According to the [2022 EANTC test report](https://eantc.de/showcases/2022/mpls_sdn_interop.html), the VXLAN-to-VXLAN stitching also works on Juniper QFX10K and Nokia 7750 SR-1.
 
-### More details
+### More Details
 
 * Lukas Krattiger (and myself) talked about [multi-pod and multi-site fabrics](https://my.ipspace.net/bin/list?id=Clos#MULTISITE) in _[Leaf-and-Spine Fabric Architectures](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures)_ webinar.
 * I mentioned VXLAN as a [potential layer-2 DCI transport technology](https://my.ipspace.net/bin/list?id=DCI#L2DCI) in _[Data Center Interconnects](https://www.ipspace.net/Data_Center_Interconnects)_ webinar.

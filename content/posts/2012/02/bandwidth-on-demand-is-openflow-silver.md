@@ -4,7 +4,7 @@ tags:
 - SDN
 - OpenFlow
 - QoS
-title: 'Bandwidth-On-Demand: Is OpenFlow the Silver Bullet?'
+title: 'Bandwidth-on-Demand: Is OpenFlow the Silver Bullet?'
 url: /2012/02/bandwidth-on-demand-is-openflow-silver/
 ---
 Whenever the networking industry invents a new (somewhat radical) technology, bandwidth-on-demand seems to be one of the much-touted use cases. OpenFlow/SDN is no different -- Juniper used its OpenFlow implementation (Open vSwitch sitting on top of Junos SDK) to demonstrate *Bandwidth Calendaring* (see [Dave Ward's presentation @ OpenFlow Symposium](https://player.vimeo.com/video/31205041?title=0&byline=0&portrait=0) for more details), and Dmitri Kalintsev [recently blogged](https://telecomoccasionally.wordpress.com/2012/02/11/should-sdn-and-mpls-kiss-and-make-out/) "*How about an ability for things like Open vSwitch \... to actually signal the transport network its connectivity requirements \... say desired bandwidth*" I have only one problem with these ideas: I've seen them before.
@@ -28,6 +28,6 @@ Similarly, it's not hard to implement bandwidth-on-demand for specific elephant 
 
 So, although I'm the first one to admit OpenFlow is an elegant tool to integrate flow classification (previously done with PBR) with traffic engineering (using MPLS-TE or any of the novel technologies proposed by Juniper) using the [hybrid deployment model](/2011/11/openflow-deployment-models/), being a seasoned skeptic, I just don't believe we'll reach the holy grail of bandwidth-on-demand during this hype cycle. However, being an eternal optimist, I sincerely hope I'm wrong.
 
-#### More information
+#### More Information
 
 To find more about OpenFlow, watch our [OpenFlow Deep Dive](https://www.ipspace.net/OpenFlow_Deep_Dive) webinar; you might also be interested in *[How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work)* webinar.

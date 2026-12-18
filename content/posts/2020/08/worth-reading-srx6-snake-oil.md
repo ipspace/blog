@@ -1,5 +1,5 @@
 ---
-title: "MUST READ: SR(x)6 - Snake Oil Or Salvation?"
+title: "MUST READ: SR(x)6 - Snake Oil or Salvation?"
 series_title: "SR(x)6 - Snake Oil Or Salvation?"
 date: 2020-08-03 07:07:00
 tags: [ SRv6, worth reading ]

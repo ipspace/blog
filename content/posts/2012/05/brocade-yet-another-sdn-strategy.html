@@ -7,7 +7,7 @@ tags: [ SDN,OpenFlow ]
 
 <p>We knew Brocade has OpenFlow support in its devices <a href="http://blogs.wsj.com/digits/2011/05/03/arista-brocade-open-to-networking-apps/">for at least a year</a>; now it’s official: OpenFlow is supported on its MLX-series routers. But wait, there’s more: that’s just the first step in Brocade’s long-term SDN strategy, <a href="http://newsroom.brocade.com/easyir/customrel.do?easyirid=74A6E71C169DEDA9&amp;version=live&amp;prid=890051&amp;releasejsp=custom_184">according to their press release</a>. Let’s take a deeper look at that strategy.<!--more--></p>
 <div class="separator" style="clear: both; text-align: center;"><img src="/2012/05/s200-Unicorns.png" style="border-style: none"/><br/>Please read quietly; a unicorn might<br/>occasionally cross this blog post.</div>
-<h4>The obvious</h4><p>For an easy start ...</p>
+<h4>The Obvious</h4><p>For an easy start ...</p>
 <blockquote class="cite">Brocade will be the industry's first network vendor to deliver OpenFlow in hybrid mode. With Brocade Hybrid Mode, customers can simultaneously deploy traditional Layer 2/3 forwarding with OpenFlow.</blockquote>
 <p>Ships-in-the-night mode (where certain ports use OpenFlow and others use traditional forwarding) has always been a pretty common feature (otherwise it would be impossible to deploy OpenFlow pilots on semi-production gear), and (as I was writing almost nine months ago) <a href="/2011/11/openflow-deployment-models/">Juniper has the ability to use OpenFlow to push traffic into routing tables</a> or other logical entities.</p>
 <p>How about this one?</p>
@@ -16,7 +16,7 @@ tags: [ SDN,OpenFlow ]
 <p>Finally,</p>
 <blockquote class="cite">Brocade products have a tunnel technology-agnostic design that supports overlay technologies such as Network Virtualization using Generic Routing Encapsulation (NVGRE), STT, and VXLAN as well as emerging standards.</blockquote>
 <p>We all know that <a href="/2011/09/nvgre-because-one-standard-just-wouldnt/">NVGRE</a>, <a href="/2011/08/finally-mac-over-ip-based-vcloud/">VXLAN</a> and <a href="/2012/03/do-we-really-need-stateless-transport/">STT</a> use IP as the transport mechanism, so what they’re effectively saying is that their products can bridge or route IP.</p>
-<h4>More interesting ones</h4><p>OpenFlow runs on MLX routers today. How about OpenFlow support on VCS fabric? This is what Brocade’s strategy says about that:</p>
+<h4>More Interesting Ones</h4><p>OpenFlow runs on MLX routers today. How about OpenFlow support on VCS fabric? This is what Brocade’s strategy says about that:</p>
 <blockquote class="cite">Resilient and auto-forming Ethernet fabrics will enhance SDN. Brocade VCS<span style="vertical-align: super; font-size: 80%;">®</span> Fabric technology is optimized […the usual “what is fabric”].</blockquote>
 <p>Reading the rest of their strategy, I understood Brocade considers SDN being tightly coupled with OpenFlow. I would love to see how VCS fabric will enhance OpenFlow; after all, the whole idea of OpenFlow is to remove the intelligence from the switches and concentrate it in a central controller.</p>
 <p>Maybe the answer lies in the following statement:</p>

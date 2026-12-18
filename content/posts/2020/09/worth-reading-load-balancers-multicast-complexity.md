@@ -1,5 +1,5 @@
 ---
-title: "MUST READ: Lessons from load balancers and multicast"
+title: "MUST READ: Lessons from Load Balancers and Multicast"
 date: 2020-09-05 07:35:00
 tags: [ data center, worth reading ]
 ---

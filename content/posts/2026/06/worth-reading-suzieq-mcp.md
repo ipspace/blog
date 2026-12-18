@@ -1,5 +1,5 @@
 ---
-title: "Worth Reading: My Network is Talking Back Thanks to SuzieQ MCP"
+title: "Worth Reading: My Network Is Talking Back Thanks to SuzieQ MCP"
 date: 2026-06-23 08:19:00+0200
 tags: [ worth reading ]
 ---

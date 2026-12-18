@@ -1,5 +1,5 @@
 ---
-title: "Worth Reading: Things We Know about Network Queues"
+title: "Worth Reading: Things We Know About Network Queues"
 date: 2024-03-23 09:41:00+0100
 tags: [ worth reading, QoS ]
 ---

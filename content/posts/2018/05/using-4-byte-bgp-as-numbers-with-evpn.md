@@ -3,7 +3,7 @@ date: 2018-05-07 07:47:00+02:00
 evpn_tag: details
 pre_scroll: true
 tags: [ EVPN ]
-title: Using 4-Byte BGP AS Numbers With EVPN on Junos
+title: Using 4-Byte BGP AS Numbers with EVPN on Junos
 url: /2018/05/using-4-byte-bgp-as-numbers-with-evpn/
 series: [ bgp-quirks, bgp-vpn ]
 bgp-quirks_tag: other

@@ -1,5 +1,5 @@
 ---
-title: "MUST READ: The Future of Everything is Lies, I Guess"
+title: "MUST READ: The Future of Everything Is Lies, I Guess"
 date: 2026-05-12 08:05:00+0200
 tags: [ worth reading, AI ]
 ai_tag: read

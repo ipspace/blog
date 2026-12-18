@@ -1,6 +1,6 @@
 ---
 url: /2011/06/6-to-4-load-balancing-is-not-nat64/
-title: "6-to-4 load balancing is not NAT64"
+title: "6-to-4 Load Balancing Is Not NAT64"
 date: "2011-06-28T06:35:00.000+02:00"
 tags: [ IPv6,NAT,load balancing ]
 ---
@@ -13,7 +13,7 @@ tags: [ IPv6,NAT,load balancing ]
 <p><strong>NAT64</strong> is a totally different beast. It maps <em>the whole IPv4 Internet </em>into a single IPv6 prefix and performs 6-to-4 address translation between IPv6 clients and <em>any IPv4 server</em>. TCP relays would be prohibitively expensive (you have to terminate two TCP sessions for every client session), so a NAT64 device performs much less CPU-intensive (but still quite tricky) IP header translation and ICMP message translation. A stateful NAT64 device also performs TCP/UDP port mapping like well-known IPv4 NAPT devices.</p>
 <p>NAT64 devices could be used instead of 6-to-4 load balancers in data center environments, but a NAT64-only device will not give you the load balancing functionality. You might have to use them in series with load balancers if you’re fortunate enough to be endowed with an ace load balancing device from a visionary vendor that forgot IPv6 exists when designing the hardware. </p>
 <p>However, I expect to see dedicated NAT64 devices primarily in the Service Provider environment where they’ll give IPv6-only clients access to the legacy IPv4 content.</p>
-<h4>More information</h4><p>Check my <a href="http://www.slideshare.net/IOSHints/nat64-and-dns64-in-30-minutes">NAT64 and DNS64 in 30 minutes</a>, <a href="http://www.slideshare.net/IOSHints/getting-ready-for-world-ipv6-day-in-6-days">Getting Ready for World IPv6 Day ... in 6 Days</a> and <a href="http://www.slideshare.net/IOSHints/upcoming-internet-challenges">Upcoming Internet Challenges</a> presentations.</p>
+<h4>More Information</h4><p>Check my <a href="http://www.slideshare.net/IOSHints/nat64-and-dns64-in-30-minutes">NAT64 and DNS64 in 30 minutes</a>, <a href="http://www.slideshare.net/IOSHints/getting-ready-for-world-ipv6-day-in-6-days">Getting Ready for World IPv6 Day ... in 6 Days</a> and <a href="http://www.slideshare.net/IOSHints/upcoming-internet-challenges">Upcoming Internet Challenges</a> presentations.</p>
 <p>The need for rapid IPv6 deployment in Service Provider networks (not that it would be news) is described in my <a href="https://www.ipspace.net/Market_trends_in_Service_Provider_networks">Market Trends in Service Provider Networks</a> and <a href="https://www.ipspace.net/Upcoming_Internet_Challenges">Upcoming Internet Challenges</a> webinars. </p>
 <p>Entry-level information for enterprise engineers considering IPv6 deployment in their networks, including the role NAT64 and 6-to-4 load balancing can play in making your IPv4 content accessible to IPv6 clients, is summarized in my <a href="https://www.ipspace.net/IPv6E101">Enterprise IPv6 – the first steps</a> webinar.</p>
 

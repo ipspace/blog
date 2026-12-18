@@ -27,7 +27,7 @@ I can't tell you how delighted I was when I received this email from one of the 
 
 I can only wish him luck ;)
 
-#### More information
+#### More Information
 
 Want to be like that engineer? Here's one potential path to take:
 

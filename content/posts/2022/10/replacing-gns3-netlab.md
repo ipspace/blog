@@ -4,7 +4,7 @@ netlab_tag: video
 tags:
 - video
 - netlab
-title: Could I Use netlab instead of GNS3?
+title: Could I Use netlab Instead of GNS3?
 video_tag: netlab
 ---
 I'm often getting questions like _"I'm using GNS3. Could I replace it with [netlab](https://netlab.tools/)?"_

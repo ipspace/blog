@@ -1,5 +1,5 @@
 ---
-title: "Worth Reading: The Insider's Guide To Evangelizing Good Design"
+title: "Worth Reading: The Insider's Guide to Evangelizing Good Design"
 date: 2021-04-24 07:19:00
 tags: [ worth reading, design ]
 ---

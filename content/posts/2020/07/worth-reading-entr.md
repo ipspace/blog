@@ -1,5 +1,5 @@
 ---
-title: "Worth Reading: entr: Rerun Your Build when Files Change"
+title: "Worth Reading: Entr: Rerun Your Build When Files Change"
 date: 2020-07-22 07:17:00
 tags: [ worth reading ]
 ---

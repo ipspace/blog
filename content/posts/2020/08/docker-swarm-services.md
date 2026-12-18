@@ -1,5 +1,5 @@
 ---
-title: "Docker Swarm Services behind the Scenes"
+title: "Docker Swarm Services Behind the Scenes"
 date: 2020-08-26 06:54:00
 tags: [ Docker, overlay networks ]
 ---

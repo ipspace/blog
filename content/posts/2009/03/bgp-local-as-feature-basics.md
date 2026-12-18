@@ -44,7 +44,7 @@ Changes in BGP configuration on R1 and R2 might also involve changes in inbound 
 
 4.  A new IBGP session structure must be established between old and new members of AS 64500. In the test network, R1 will be configured as a route reflector and ISPA and R2 as its clients, resulting in no extra IBGP sessions and minimal configuration changes. You can expect significantly more changes in an actual production network.
 
-### BGP Topology before Network Migration
+### BGP Topology Before Network Migration
 
 The following printouts contain the state of the BGP routing tables (RIB) on all test network routers before the network migration. You can use these tables to compare the initial network state with the migration results.
 
@@ -168,7 +168,7 @@ router bgp 64500
 
 No configuration changes are needed on the customers’ CE routers.
 
-### BGP Topology after the Network Migration
+### BGP Topology After the Network Migration
 
 BGP tables on ISPA are the least affected by the network migration. The only noticeable change is a different next-hop for routes received from CustB via R2. Previously, the next-hop was changed by the EBGP session between ISPA and R1; now, it’s propagated unchanged across AS 64500. The AS paths for IP prefixes received from the customers are also unchanged: they look like they would still pass through AS 64510 due to inbound prepending of the BGP *Local AS*.
 

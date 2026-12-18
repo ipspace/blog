@@ -31,13 +31,13 @@ Khelil Sator is a Consulting Engineer working for Juniper Networks. You'll find 
 -   [Junos Automation wih Chatops](https://github.com/ksator/junos-automation-with-chatops)
 -   [Ansible Training for Junos Automation](https://github.com/ksator/ansible-training-for-junos-automation)
 
-### Other sources
+### Other Sources
 
 -   [Awesome Network Automation](https://github.com/networktocode/awesome-network-automation/blob/master/README.md) - a long list of network automation tools, trainings, blogs, and other resources
 -   [Network Continuous Integration](https://gitlab.com/plumbis/interop-2016) by Pete Lumbis
 -   [Ansible Junos examples](https://github.com/JNPRAutomate/ansible-junos-examples) by Damien Garros
 
-### Interesting Ansible topics and blog posts
+### Interesting Ansible Topics and Blog Posts
 
 -   [Ansible best practices](https://www.ansible.com/ansible-best-practices)
 -   [Create your own Ansible/Jinja2 filter plugins](http://www.dasblinkenlichten.com/creating-ansible-filter-plugins/)

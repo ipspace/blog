@@ -10,7 +10,7 @@ url: /2019/04/automatic-clean-and-updated-firewall/
 
 <p><em>This is a guest blog post by <a href="https://www.linkedin.com/in/adainese/">Andrea Dainese</a>, senior network and security architect, and author of UNetLab (now <a href="https://www.eve-ng.net/">EVE-NG</a>) and  <a href="http://www.routereflector.com/">Route Reflector Labs</a>. These days you’ll find him busy automating Cisco ACI deployments.</em></p>
 <hr/><p>Following the <a href="/2019/01/firewall-ruleset-automation-with-ci/" title="Firewall Ruleset Automation with CI Pipeline">Ivan’s post about Firewall Ruleset Automation</a>, I decided to take a step forward: can we always have up-to-date and clean firewall policies without stale rules?</p>
-<h4 id="the-problem">The problem</h4><p>We usually configure and manage firewalls using a process like this:<!--more--></p>
+<h4 id="the-problem">The Problem</h4><p>We usually configure and manage firewalls using a process like this:<!--more--></p>
 <ul><li>A developer asks for a new rule;</li>
 <li>A security specialist evaluates the request asking questions like: is it secure? Does it comply with the internal standards? Does it comply with public standards like ISO27001, PCI/DSS…?</li>
 <li>If the request is accepted, a network engineer creates a rule (or updates an existent one) with a comment describing the rule itself.</li>
@@ -18,7 +18,7 @@ url: /2019/04/automatic-clean-and-updated-firewall/
 <p>What happens next?</p>
 <p>Probably nothing and the new rule stays in the firewall configuration forever because no one can say whether an application still requires that rule years after the rule was created. Moreover, things get way worse if security engineers try to optimize rulesets by aggregating rules.</p>
 <p>Any firewall configuration managed directly or indirectly in this way becomes at some point a very long list of rules where no one can say with any level of certainty if any single rule still matters or not. The result is predictable: stale rules remain in the ruleset, the complexity inevitably increases, and the security of the infrastructure decreases.</p>
-<h4 id="the-solution">The solution</h4><p>If we want to have an up-to-date and clean firewall policy we have to tie firewall rules to applications that need them:</p>
+<h4 id="the-solution">The Solution</h4><p>If we want to have an up-to-date and clean firewall policy we have to tie firewall rules to applications that need them:</p>
 <ul><li>A CMDB must describe all connectivity requirements of all running applications (which host is connecting to which other hosts);</li>
 <li>Each firewall rule describes a relationship between two hosts. Rule aggregation (particularly across multiple applications) is forbidden;</li>
 <li>Each rule must be approved by security engineers (you can also <a href="/2013/12/omg-who-will-manage-all-those-virtual/">try to automate this part of the process</a>);</li>

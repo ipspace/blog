@@ -33,7 +33,7 @@ Deploying the probes shouldn't be a big deal. Even if you can't use [RIPE Atlas]
 
 An even better idea is to send probes (example: pings, TCP SYNs) to the target IP address from a globe-spanning anycast network. If the destination is a unicast address, all responses will go to a single probing node (the one closest to the destination), if multiple probes receive the responses, you're almost certainly dealing with an anycast destination. For more details, [read this article](https://blog.apnic.net/2020/12/15/manycast2-using-anycast-to-measure-anycast/) (thanks a million to Alexander Grigorenko for posting the link in the comments).
 
-### Revision history
+### Revision History
 
 2021-03-06
 : Added a link to *‌Towards Passive Analysis of Anycast in Global Routing: Unintended Impact of Remote Peering* article suggested by Andrea di Donato.

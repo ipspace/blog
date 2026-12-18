@@ -28,7 +28,7 @@ So are you safe if you're running Windows on your servers? Actually not, this wa
 
 In any case, you have to take control. You can enable RA guard (you did buy switches with IPv6 support and RA guard, didn't you?), but [even that could by bypassed](http://tools.ietf.org/html/draft-gont-v6ops-ra-guard-evasion-01). You could disable IPv6 on all servers, or filter IPv6 ethertype on layer-2 switches. Regardless of what you decide to do, do not ignore IPv6. It will not go away anytime soon.
 
-## Resources to get you started
+## Resources to Get You Started
 
 -   I [wrote a lot about IPv6](/tag/ipv6/).
 -   Cisco has IPv6 design guides for [campus](http://www.cisco.com/en/US/docs/solutions/Enterprise/Campus/CampIPv6.html) and [branch](http://www.cisco.com/en/US/docs/solutions/Enterprise/Branch/BrchIPv6.html) networks.

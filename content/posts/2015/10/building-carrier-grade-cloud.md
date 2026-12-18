@@ -51,6 +51,6 @@ Numerous large-scale companies have proven that this approach works, but of cour
 
 You could also decide to ignore this trend and continue building [ever](/2014/10/vxlan-and-otv-saga-continues/) [more](/2015/02/before-talking-about-vmotion-across/) [complex](/2015/09/vsan-as-always-latency-is-real-killer/) infrastructure, and [get the results you deserve](/2013/09/sooner-or-later-someone-will-pay-for/).
 
-### Want to know more?
+### Want to Know More?
 
 You might find some answers in my [Designing Private Cloud Infrastructure](http://www.ipspace.net/Designing_Private_Cloud_Infrastructure) or [Designing Active-Active and Disaster Recovery Data Centers](http://www.ipspace.net/Designing_Private_Cloud_Infrastructure) webinars, or maybe what you need is a [more comprehensive overview of data center networking](http://www.ipspace.net/Roadmap/Data_center_webinars).

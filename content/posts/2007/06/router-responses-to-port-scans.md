@@ -16,7 +16,7 @@ Recently I was trying to figure out what the various port states reported by [Nm
 <!--more-->
 Below you\'ll find the debugging outputs for the most common conditions:
 
-#### Successful TCP scan
+#### Successful TCP Scan
 
 Debugged with **debug ip tcp packet**
 
@@ -29,7 +29,7 @@ tcp0: I SYNRCVD 172.16.10.34:49620 172.16.0.1:80 seq 2116160325
 RST WIN 0
 ```
 
-#### TCP scan of a closed port
+#### TCP Scan of a Closed Port
 
 Debugged with **debug ip tcp packet**
 
@@ -39,7 +39,7 @@ OPTS 4 SYN WIN 1024
 TCP: sent RST to 172.16.10.34:50434 from 172.16.0.1:80
 ```
 
-#### TCP scan blocked by an access-list
+#### TCP Scan Blocked by an Access-List
 
 Debugged with **debug ip icmp**
 
@@ -47,7 +47,7 @@ Debugged with **debug ip icmp**
 ICMP: dst (172.16.0.1) administratively prohibited unreachable sent to 172.16.10.34
 ```
 
-#### UDP scan of an unreachable port
+#### UDP Scan of an Unreachable Port
 
 Debugged with **debug ip udp** and **debug ip icmp**
 

@@ -44,7 +44,7 @@ There are a number of other solutions we could use, but they all require changes
 
 As much as I hate to admit it, NPT66 seems to be the most flexible solution for the small-site IPv6 multihoming problem we have today. I would love to see the host IPv6 stacks fixed, but I've learned a sad lesson from the history of NAT: once the networking McGyvers fix other people's problems with layers of duct tape, everyone starts pretending the problem is gone and goes off chasing another squirrel.
 
-### More information
+### More Information
 
 -   [*Enterprise IPv6 -- the first steps*](http://www.ipspace.net/Enterprise_IPv6_-_the_First_Steps) webinar gives you an overview of IPv6 technologies, 4-to-6 migration alternatives and design recommendations.
 -   [*Service Provider IPv6 Introduction*](http://www.ipspace.net/Service_Provider_IPv6_Introduction) is an introductory-level webinar targeting ISP environments.

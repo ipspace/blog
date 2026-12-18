@@ -64,7 +64,7 @@ Oct 22 11:50:12 s1 Ospf: Instance 1: %OSPF-4-OSPF_ADJACENCY_ESTABLISHED: NGB 10.
 
 Figured it out? Not yet? OK, here we go...
 
-### Just In Case You Gave Up ;)
+### Just in Case You Gave Up ;)
 
 Some of us learned the lesson the hard way[^BN] when building networks transporting weird protocols over GRE tunnels: running the same routing protocol in the underlay and over the tunnel might not be the best idea you ever had.
 

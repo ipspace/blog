@@ -17,7 +17,7 @@ series:
 series_weight: 190
 tags:
 - SDN
-title: What Exactly Is SDN (And Does It Make Sense)?
+title: What Exactly Is SDN (and Does It Make Sense)?
 url: /2014/01/what-exactly-is-sdn-and-does-it-make/
 ---
 When Open Networking Foundation claimed ownership of Software-Defined Networking, they [defined it as separation of control and data plane](https://www.opennetworking.org/sdn-definition):

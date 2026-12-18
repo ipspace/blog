@@ -34,7 +34,7 @@ Route reflector behavior and configuration on individual platforms:
 
 {{<series-listing tag="quirks" year="sure">}}
 
-### Hands-on
+### Hands-On
 
 Want to try out route reflectors, dynamic BGP peers, or BGP additional paths? Use these lab exercises:
 

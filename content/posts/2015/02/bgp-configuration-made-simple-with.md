@@ -16,7 +16,7 @@ BGP is without doubt the most scalable routing protocol, which made it a popular
 <!--more-->
 The Cumulus Networks routing team decided to change that and added numerous BGP configuration enhancements to Quagga (now FRR), the routing daemon used by Cumulus Linux. You might want to watch the [Data Center Architectures](https://vimeo.com/119403106) video from [Cumulus' Network Field Day 9 presentation](https://techfieldday.com/appearance/cumulus-networks-presents-at-networking-field-day-9/) for the introduction to the topic before delving into the details.
 
-### Configure BGP neighbor on an interface
+### Configure BGP Neighbor on an Interface
 
 Here's how you'd usually configure a BGP neighbor:
 
@@ -52,7 +52,7 @@ Final question: how do you get the LLA of your neighbor? Easy: listen to its ND 
 -   If you want to use interface-based BGP neighbors over unnumbered IPv4 interfaces, the BGP neighbor has to support RFC 5549, and I'm not aware of any major vendor doing that;
 -   Obviously this feature works only over point-to-point interface. You'd need something like [dynamic BGP neighbors from Cisco IOS](/2014/03/scaling-bgp-based-dmvpn-networks/) for multi-access (example: mGRE) scenarios.
 
-### Getting rid of AS numbers
+### Getting Rid of AS Numbers
 
 The other major pain of BGP configuration syntax (particularly when you're trying to generate standard configuration templates) is the requirement to specify neighbor AS number in the **neighbor** statement. Here's how Cumulus routing team solved that problem:
 

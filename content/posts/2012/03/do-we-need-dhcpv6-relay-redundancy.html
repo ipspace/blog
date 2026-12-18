@@ -5,12 +5,12 @@ tags:
 - IPv6
 - workshop
 - service providers
-title: Do we need DHCPv6 Relay Redundancy?
+title: Do We Need DHCPv6 Relay Redundancy?
 url: /2012/03/do-we-need-dhcpv6-relay-redundancy/
 ---
 
 <p>Instead of drinking beer and lab-testing vodka during the PLNOG party I enjoyed DHCPv6 discussions with Tomasz Mrugalski, the “master-of-last-resort” for the ISC’s <a href="http://www.isc.org/software/dhcp">DHCPv6 server</a>. I mentioned my favorite DHCPv6 relay problem (relay redundancy) and while we immediately agreed I’m right (from the academic perspective), he brought up an interesting question – is this really an operational problem?<!--more--></p>
-<h4>Some intro first</h4><p>I wrote about DHCPv6 <a href="/2010/10/dhcpv6-relaying-another-trouble-spot/">relaying</a> before, but let’s revisit how it works:</p>
+<h4>Some Intro First</h4><p>I wrote about DHCPv6 <a href="/2010/10/dhcpv6-relaying-another-trouble-spot/">relaying</a> before, but let’s revisit how it works:</p>
 <ol class="ListParagraph"><li>CPE sends DHCPv6 <em>solicit </em>message to figure out who the DHCPv6 server is;</li>
 <li>PE relays the message toward the DHCPv6 server (DHCPv6 relaying is not a simple packet forwarding, DHCPv6 relay wraps the original message into a new envelope);</li>
 <li>DHCPv6 server replies with the <em>advertise </em>message which is relayed to the CPE by the PE-router;</li>
@@ -34,7 +34,7 @@ url: /2012/03/do-we-need-dhcpv6-relay-redundancy/
 <h4>The Problem</h4><p>One of the problems is obvious – you might get suboptimal routing, because one of the PE-routers lacks routes toward destination(s) with next hop in directly connected access network … but we can solve that with routing protocols that support third-party next hops.</p>
 <p>However, matters get much worse if one of the PE-routers crashes. The static routes are lost (they can be <a href="/2011/12/dhcpv6-server-on-cisco-ios-making/">regained with BULK LEASE mechanism once the PE-router completes the reload</a>), but in the meantime the CPE devices served by that PE-router have no connectivity, even though you have a totally redundant access network.</p>
 <h4>The Question</h4><p>Is this scenario relevant? Do you use something like that in your access network? Would you be impacted? Write a comment – Tomasz needs real-life use cases.</p>
-<h4>More information</h4><ul class="ListParagraph"><li><a href="http://www.ipspace.net/Enterprise_IPv6_-_the_First_Steps"><em>Enterprise IPv6 – the first steps</em></a> webinar gives you an overview of IPv6 technologies, 4-to-6 migration alternatives and design recommendations.</li>
+<h4>More Information</h4><ul class="ListParagraph"><li><a href="http://www.ipspace.net/Enterprise_IPv6_-_the_First_Steps"><em>Enterprise IPv6 – the first steps</em></a> webinar gives you an overview of IPv6 technologies, 4-to-6 migration alternatives and design recommendations.</li>
 <li><a href="http://www.ipspace.net/Service_Provider_IPv6_Introduction"><em>Service Provider IPv6 Introduction</em></a> is an introductory-level webinar targeting ISP environments.</li>
 <li><a href="http://www.ipspace.net/Building_IPv6_Service_Provider_Core"><em>Building</em><em> Large IPv6 Service Provider Networks</em></a> webinar describes access- and core-layer technologies and designs.</li>
 </ul>

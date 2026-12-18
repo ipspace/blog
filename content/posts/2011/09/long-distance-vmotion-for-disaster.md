@@ -8,7 +8,7 @@ tags:
 - data center
 - vMotion
 - high availability
-title: Long-distance vMotion for Disaster Avoidance? Do the Math First
+title: Long-Distance vMotion for Disaster Avoidance? Do the Math First
 url: /2011/09/long-distance-vmotion-for-disaster/
 ---
 The proponents of inter-DC layer-2 connectivity (required by long-distance vMotion) inevitably cite *disaster avoidance* (along with buzzword-bingo-winning *business agility*) as one of the primary requirements after they figure out [stretched clusters might not be such a good idea](/2011/06/stretched-clusters-almost-as-good-as/) (and there's no way to explain [the dangers of split subnets](/2011/04/distributed-firewalls-how-badly-do-you/) to some people). When faced with the *disaster avoidance* "requirement", ask them to do some basic math first.

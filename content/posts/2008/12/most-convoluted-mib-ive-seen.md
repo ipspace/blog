@@ -1,6 +1,6 @@
 ---
 url: /2008/12/most-convoluted-mib-ive-seen/
-title: "The most convoluted MIB I’ve seen"
+title: "The Most Convoluted MIB I’ve Seen"
 date: "2008-12-10T10:12:00.002+01:00"
 tags: [ network management,Tcl,QoS ]
 lastmod: 2020-11-17 11:51:00
@@ -19,7 +19,7 @@ This script traverses the Class-based QoS MIB and displays service policies and 
 -   Configure **alias exec cbindex tclsh** ***flash:cbindex.tcl***
 -   Configure persistent CBQoS indexes with the **snmp mib persist cbqos** (otherwise the indexes will change after the router reload).
 
-### Usage guidelines
+### Usage Guidelines
 
 Usage: **cbindex** ***community***
 
@@ -27,7 +27,7 @@ Command line parameters:
 
 -   **Community**: SNMP community with R/O access to the CISCO-CLASS-BASED-QOS-MIB
 
-## Source code
+## Source Code
 
 ```
 #
@@ -142,7 +142,7 @@ if { ! [ snmpInit "cbQosObjectsType" ] } return
 printQosClassIndex
 ```
 
-## Sample usage scenario
+## Sample Usage Scenario
 
 The following QoS classes and policies have been configured on the router:
 

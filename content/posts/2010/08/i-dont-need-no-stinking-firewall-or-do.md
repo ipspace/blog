@@ -4,7 +4,7 @@ tags:
 - firewall
 - data center
 - security
-title: I Don’t Need no Stinking Firewall ... or Do I?
+title: I Don’t Need No Stinking Firewall ... or Do I?
 url: /2010/08/i-dont-need-no-stinking-firewall-or-do/
 ---
 Brian Johnson started a lively "[*I don't need no stinking firewall*](https://web.archive.org/web/20100902093244/http://markmail.org/thread/fvordsbnuc74fuu2) (archived)" discussion on NANOG mailing list in January 2010. I wanted to write about the topic then, but somehow the post slipped through the cracks... and I'm glad it did, as I've learned a few things in the meantime, including the (now obvious) fact that no two data centers are equal (the original debate had to do with protecting servers in large-scale data center).
@@ -19,7 +19,7 @@ Stateless firewalling is implemented quite easily with access lists on routers, 
 
 For more details read also *[The Spectrum of Firewall Statefulness](/2013/03/the-spectrum-of-firewall-statefulness/)*.
 
-### Technology issues
+### Technology Issues
 
 Stateful firewall is the only option if you're trying to tightly protect applications that use dynamic port numbers, including everything from peer-to-peer applications (including SIP) to RPC-based applications (let's try not to call them *broken* \... how about *unpredictable applications*).
 
@@ -33,7 +33,7 @@ However, some stateful firewalls can add value even in *fixed-port* environments
 
 Last but not least, stateful firewall in front of a server can block [TCP fingerprinting](http://en.wikipedia.org/wiki/TCP/IP_stack_fingerprinting) attempts. Sometimes you simply don't want the attacker to know too much about your infrastructure.
 
-### Design choices
+### Design Choices
 
 There are two extremes you can be facing in a data center:
 
@@ -43,6 +43,6 @@ There are two extremes you can be facing in a data center:
 
 For example, I was not able to find anything from Microsoft telling me how to configure my firewall to support OWA for Exchange Server 2010; the cynical response I got from a (non-Microsoft) security engineer a few days ago was "nobody can figure out which ports it uses".
 
-### Now what?
+### Now What?
 
 Obviously you're the only one who can decide where your Data Center environment is and which measures you'd like to implement, but as a generic rule, the more exposed (and the worse managed) a server is, the more you should lean toward a stateful firewall in front of it -- no wonder most enterprise data centers make heavy use of stateful firewalls.

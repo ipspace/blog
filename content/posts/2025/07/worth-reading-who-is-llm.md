@@ -1,5 +1,5 @@
 ---
-title: "Fun Reading: Who is LLM?"
+title: "Fun Reading: Who Is LLM?"
 date: 2025-07-28 07:44:00+0200
 tags: [ worth reading ]
 ---

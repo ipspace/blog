@@ -144,7 +144,7 @@ For more details, explore other graph-related netlab articles and the documentat
 * [D2 styles](https://d2lang.com/tour/style/)
 * **[netlab graph](https://netlab.tools/netlab/graph/)** command
 
-### Kicking The (Free) Tires {#trygraphs}
+### Kicking the (Free) Tires {#trygraphs}
 
 Want to try out the graphs? This is how you can create them in GitHub Codespaces:
 

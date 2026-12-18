@@ -14,7 +14,7 @@ Networking vendors love promoting novel overly complex technologies instead of s
 
 {{<series-listing tag="mechanism">}}
 
-### Interaction With Other Control-Plane Protocols
+### Interaction with Other Control-Plane Protocols
 
 {{<series-listing tag="control">}}
 

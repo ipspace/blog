@@ -12,7 +12,7 @@ John wrote an optimistic comment to my [fashionable designs rant](/2015/12/the-g
 
 Unfortunately many enterprises aren't that prudent -- the last [Expert Express](https://www.ipspace.net/ExpertExpress) engagement I had in 2015 was yet another customer who lost two major data centers due to a [bridging loop](/2012/05/layer-2-network-is-single-failure/) spilling over a [stretched VLAN infrastructure](/2011/06/stretched-clusters-almost-as-good-as/).
 <!--more-->
-### Why oh Why?
+### Why Oh Why?
 
 One has to wonder why reasonable people implement fatally flawed architectures that are bound to explode sooner or later. Sometimes it's due to lack of understanding of how things really work (and what their drawbacks are), sometimes it's a CIO (often prodded by pressure from all other teams) overriding networking team's objections and believing vendor marketectures more than their own employees.
 

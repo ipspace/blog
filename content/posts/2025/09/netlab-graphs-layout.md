@@ -101,7 +101,7 @@ The **graph.rank** node attribute does two things:
 * It generates the **rank=same** directives in the GraphViz graph description file.
 * It rearranges the order of nodes in edge (link) descriptions (this works for GraphViz and D2 graph descriptions).
 
-### Kicking The (Free) Tires
+### Kicking the (Free) Tires
 
 Want to try out these examples? Use the procedure I described in the [Changing Colors and Line Styles in netlab Graphs](/2025/09/netlab-graphs-colors-lines/#trygraphs) blog post using the examples from the `BGP/Route-Leaks` directory.
 

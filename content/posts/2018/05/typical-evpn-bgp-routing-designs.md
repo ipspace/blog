@@ -56,7 +56,7 @@ While recent merchant silicon ASICs implement RIOT (Routing In-and-Out of VXLAN 
 
 {{<note info>}}For more details watch [Implementing true multi-site layer-2 fabrics with Cisco's ASICs](https://my.ipspace.net/bin/list?id=Clos#MULTISITE) in [Leaf-and-Spine Fabric Architectures](http://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) webinar -- Lukas Krattiger did a great job explaining the intricacies of multi-site fabrics with VXLAN-to-VXLAN bridging at the fabric edge.{{</note>}}
 
-### More EVPN information
+### More EVPN Information
 
 -   An [overview of using BGP in data center fabrics](http://www.ipspace.net/Data_Center_BGP) including [EVPN considerations](http://www.ipspace.net/Data_Center_BGP/BGP_in_EVPN-Based_Data_Center_Fabrics).
 -   [EVPN Deep Dive](http://www.ipspace.net/EVPN_Technical_Deep_Dive) (focused on data center fabrics using VXLAN).

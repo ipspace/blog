@@ -1,5 +1,5 @@
 ---
-title: "Configuring BGP Community Propagation is Confusing"
+title: "Configuring BGP Community Propagation Is Confusing"
 date: 2025-08-21 08:02:00+0200
 tags: [ BGP ]
 series: bgp-config

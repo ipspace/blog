@@ -28,6 +28,6 @@ However, the worm of doubt was continuously nagging somewhere deep in my subcons
 
 There might be something novel in the IRF technology that truly sets it apart from other vendors' solutions, but I haven't found it. For the moment, IRF looks like stacking-as-usual to me; if I got it wrong, please chime in with your comments.
 
-### More information
+### More Information
 
 Numerous MLAG technologies, including Cisco's VSS and vPC, Juniper's XRE200 and HP's IRF are described in the [Data Center 3.0 for Networking Engineers](https://www.ipspace.net/DC30) webinar.

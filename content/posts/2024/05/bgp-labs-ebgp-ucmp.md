@@ -1,5 +1,5 @@
 ---
-title: "BGP Labs: Load Balancing across EBGP Paths"
+title: "BGP Labs: Load Balancing Across EBGP Paths"
 series_title: "Load Balancing across EBGP Paths"
 date: 2024-05-21 08:27:00+02:00
 tags: [ BGP, netlab ]

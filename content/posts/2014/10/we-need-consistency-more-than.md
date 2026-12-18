@@ -6,7 +6,7 @@ series:
 series_weight: 1100
 tags:
 - SDN
-title: We Need Consistency more than Controllers
+title: We Need Consistency More Than Controllers
 url: /2014/10/we-need-consistency-more-than/
 ---
 I was listening to the [I2RS Packet Pushers podcast](https://web.archive.org/web/20140908192336/http://packetpushers.net/show-181-intro-to-i2rs-with-joel-halpern-russ-white/) (archived) a while ago and was more than glad that when Greg Ferro yet again mentioned the complexity of OSPF, someone simply pointed out that controllers would not reduce the complexity; if anything they would increase it.

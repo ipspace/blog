@@ -1,5 +1,5 @@
 ---
-title: "Worth Reading: Popular git config options"
+title: "Worth Reading: Popular git config Options"
 date: 2024-02-23 07:07:00+0100
 tags: [ worth reading ]
 ---

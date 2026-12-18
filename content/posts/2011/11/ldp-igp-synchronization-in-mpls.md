@@ -54,13 +54,13 @@ Targeted LDP sessions allow the routers to retain LIB information that can be us
 
 To configure this feature, use the **mpls ldp session protection** global configuration command. You can use an ACL to specify the neighbors you're interested in (it makes more sense to use this feature on core links than on non-redundant access links) and the duration of the session protection (default: 24 hours).
 
-## More background information
+## More Background Information
 
 [Enterprise MPLS/VPN Deployment](http://www.ipspace.net/Enterprise_MPLS_VPN_Deployment) webinar describes the basics of LDP, LSP establishment and packet forwarding across MPLS networks (including label stack used by MPLS/VPN and penultimate hop popping).
 
 If you need a bit more in-depth details, [buy one of the MPLS books](/2007/06/using-mpls-vpn-books-to-study-for-ccip/) (unfortunately none of my books covers the new features like LDP session protection).
 
-## Revision history
+## Revision History
 
 2020-12-26
 : Added information about SR-MPLS making LDP (and LDP/IGP synchronization) obsolete.

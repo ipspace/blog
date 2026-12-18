@@ -4,7 +4,7 @@ tags:
 - MPLS
 - traffic engineering
 - MPLS VPN
-title: Do you need LDP with MPLS TE?
+title: Do You Need LDP with MPLS TE?
 url: /2008/09/do-you-need-ldp-with-mpls-te/
 needs_fix: true
 ---

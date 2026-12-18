@@ -33,6 +33,6 @@ interface FastEthernet0/0.100
  ipv6 dhcp server VLAN_100
 ```
 
-## More information
+## More Information
 
 Many more IPv6 access network hints are described in the [*Building Large IPv6 Service Provider Networks*](https://www.ipspace.net/Building_Large_IPv6_Service_Provider_Networks) webinar.

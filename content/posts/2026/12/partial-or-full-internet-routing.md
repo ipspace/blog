@@ -31,13 +31,13 @@ Not surprisingly (for late 2026 ;), Claude AI generated a long, nuanced response
 
 ---
 
-### Question and short answer
+### Question and Short Answer
 
 An enterprise is consolidating two Internet edges. Environment A has two links to the same ISP and gets a BGP default route. Environment B has two independent ISPs and takes full tables from both. Should the merged design keep full tables or move to partial routes plus a default?
 
 **Short answer:** an enterprise that sells no transit doesn't need the full table. A bare default route from each ISP isn't enough either. The designs ipSpace.net recommends sit in between.
 
-### Core ipSpace.net blog posts
+### Core ipSpace.net Blog Posts
 
 Three posts answer the question almost directly: the 768K post for the design, the single-ISP post for Environment A, and the default-route posts for why a plain default is risky.
 
@@ -63,7 +63,7 @@ Why a plain default is risky.
 - Fix: originate the default locally, based on IP SLA reachability checks (for example Google DNS or root name servers).
 - Health signals suggested for a conditional default: BGP table size, long AS paths, anycast root DNS servers.
 
-### Supporting material
+### Supporting Material
 
 These back up the core posts with the "full table in BGP, small table in hardware" option and background on BGP defaults.
 
@@ -76,7 +76,7 @@ These back up the core posts with the "full table in BGP, small table in hardwar
 | [SDN Router @ Spotify](https://blog.ipspace.net/2015/01/sdn-router-spotify-on-software-gone-wild/) and [SDN Internet Router Is in Production](https://blog.ipspace.net/2015/10/sdn-internet-router-is-in-production-on/) | Software Gone Wild episodes: the real-world "hot prefixes" design. |
 {.fmtTable}
 
-### Design Clinic and webinars
+### Design Clinic and Webinars
 
 The September 2022 Design Clinic session is the closest match, but its videos are subscriber-only and I couldn't check what they say.
 
@@ -86,7 +86,7 @@ The September 2022 Design Clinic session is the closest match, but its videos ar
 
 [^CS]: A blunder: it's a case study
 
-### Counter-argument: partitions
+### Counter-Argument: Partitions
 
 The strongest case for full tables is a partition: one ISP has lost the route to a destination while the other still has it.
 
@@ -94,7 +94,7 @@ In the [2015 NANOG thread on this exact question](https://web.archive.org/web/20
 
 Accepting each ISP's customer prefixes, as the 768K post recommends, covers part of this gap but not all of it.
 
-### Suggested answer framing
+### Suggested Answer Framing
 
 Default to partial routes plus a conditional default; take full tables only for a specific reason.
 

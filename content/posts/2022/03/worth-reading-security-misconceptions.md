@@ -1,5 +1,5 @@
 ---
-title: "Worth Reading: Misconceptions about Route Origin Validation"
+title: "Worth Reading: Misconceptions About Route Origin Validation"
 date: 2022-03-06 08:44:00
 tags: [ worth reading, security ]
 series: bgp-security

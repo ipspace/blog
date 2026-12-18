@@ -15,7 +15,7 @@ tags:
 - fabric
 - OpenFlow
 - high availability
-title: Is Controller-Based Networking More Reliable than Traditional Networking?
+title: Is Controller-Based Networking More Reliable Than Traditional Networking?
 url: /2015/01/is-controller-based-networking-more/
 ---
 Listening to some SDN pundits one gets an impression that SDN brings peace to Earth, solves all networking problems and makes networking engineers obsolete.

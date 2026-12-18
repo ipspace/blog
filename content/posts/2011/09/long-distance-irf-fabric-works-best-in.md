@@ -10,7 +10,7 @@ tags:
 - workshop
 - WAN
 - high availability
-title: 'Long-distance IRF Fabric: Works Best in PowerPoint'
+title: 'Long-Distance IRF Fabric: Works Best in PowerPoint'
 url: /2011/09/long-distance-irf-fabric-works-best-in/
 ---
 HP has commissioned an [IRF network test](https://web.archive.org/web/20170806120331/http://www3.networktest.com/hpirf/hpirf1.pdf) that came to absolutely astonishing conclusions: vMotion runs almost twice as fast across two links bundled in a port channel than across a single link (with the other one being blocked by STP). The test report contains one other gem, this one a result of incredible creativity of HP marketing:

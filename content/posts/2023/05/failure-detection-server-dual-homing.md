@@ -35,7 +35,7 @@ Using LACP/MLAG[^MLON] to detect path failure is a brilliant application of RFC 
 
 [^CLP]: The details are probably described in some Cisco Live presentation, but my Google-Fu is failing me.
 
-### In a World without LAG
+### In a World Without LAG
 
 Now let's assume you got burned by MLAG[^DCMD], want to follow the vendor design guidelines[^VDG], or want to use all uplinks for iSCSI MPIO or vMotion[^VMLG]. What could you do?
 

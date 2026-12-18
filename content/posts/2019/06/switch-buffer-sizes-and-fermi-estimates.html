@@ -26,7 +26,7 @@ url: /2019/06/switch-buffer-sizes-and-fermi-estimates/
 <p>Even under such unrealistic scenario there’s 300.000 bytes of output data sitting in each 10GE output queue, resulting in 240 microseconds of latency, making single-switch queuing latency approaching the SSD access latency. Not exactly what you’d want to have after paying an arm and a leg for an SSD-only disk array (or all-NVMe server farm).</p>
 <p>Another rule-of-thumb approach uses <a href="https://en.wikipedia.org/wiki/Bandwidth-delay_product">bandwidth-delay product</a> estimate. The reasoning is very simple: if you want to keep data flowing, the amount of data in flight has to be at least as large as the end-to-end bandwidth times one-way delay. Using 10GE link speed and 100 microsecond delay we need 125 Kbyte of data in transit, and having more buffer space than that on any single device makes little sense unless you're dealing with a corner case (see above).</p>
 <p><strong>Conclusion</strong>: Assuming the ASIC vendors got their **** together the shallow-buffer switches are more than good enough for intra-data-center traffic. Next time we’ll focus on what happens when we cross the LAN-to-WAN boundary.</p>
-<h4>Want to know more?</h4><p>Check out:</p>
+<h4>Want to Know More?</h4><p>Check out:</p>
 <ul><li><a href="/2017/01/to-drop-or-to-delay-thats-question-on/">To Drop or To Delay</a> with Juho Snellman;</li>
 <li><a href="/2017/03/tcp-in-data-center-and-beyond-on/">TCP in the Data Center</a> with Thomas Graf;</li>
 <li><a href="https://www.ipspace.net/Networks,_Buffers,_and_Drops">Networks, Buffers and Drops</a> free webinar with JR Rivers;</li>

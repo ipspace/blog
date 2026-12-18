@@ -1,5 +1,5 @@
 ---
-title: "Why is RESTful API better than SNMP?"
+title: "Why Is RESTful API Better Than SNMP?"
 date: "2012-08-14T06:23:00.000+02:00"
 tags: [ SNMP,SDN,network management ]
 ---
@@ -12,7 +12,7 @@ Brian Christopher Raaen asked a great question in a comment to my [*OpenStack/Qu
 
 {{<note>}}This post was edited and updated based on readers' comments in September 2020.{{</note>}}
 
-### What is a RESTful service
+### What Is a RESTful Service
 
 If you’re not familiar with the concept of Representation State Transfer (REST) you might want to [read this Wikipedia entry](http://en.wikipedia.org/wiki/Representational_state_transfer) that describes REST as an architectural solution, not a specific protocol or data format.
 
@@ -22,7 +22,7 @@ Moving forward to the [guiding principles of a REST interface](http://en.wikiped
 
 Finally, while you could (in principle) run a RESTful service over an [RFC 1149-based infrastructure](http://tools.ietf.org/html/rfc1149), most real-life implementations run over HTTP(S), reuse existing Web services authentication/authorization mechanisms (HTTP authentication or cookies), and use JSON or XML as the data transfer format.
 
-### Why is REST better than SNMP?
+### Why Is REST Better Than SNMP?
 
 Imagine you’re looking for someone to write detailed technical documentation for your new SDN gizmo. Would it be simpler to find someone fluent in English or in [Elbonian](https://en.wikipedia.org/wiki/Dilbert#Elbonia)?
 

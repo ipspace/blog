@@ -15,7 +15,7 @@ During a recent [vMotion-over-VXLAN](https://www.yellow-bricks.com/2013/01/29/vm
 
 Yeah, it's always worth exploring the actual business needs.
 
-### Based on a true story \...
+### Based on a True Story \...
 
 A while ago I was sitting in a roomful of extremely intelligent engineers working for a large data center company. Unfortunately they had been listening to a wrong group of virtualization consultants and ended up with the picture-perfect disaster-in-waiting: two data centers bridged together to support a [stretched VMware HA cluster](/2011/06/stretched-clusters-almost-as-good-as/).
 <!--more-->

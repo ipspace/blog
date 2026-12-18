@@ -4,7 +4,7 @@ tags:
 - security
 - HTTP
 - Internet
-title: Bufferbloat Killed my HTTP Session… or not?
+title: Bufferbloat Killed My HTTP Session… or Not?
 url: /2014/10/bufferbloat-killed-my-http-session-or/
 ---
 
@@ -18,9 +18,9 @@ url: /2014/10/bufferbloat-killed-my-http-session-or/
 <pre class="code">$ <strong>ack 15 conf*/*</strong><br/>conf/httpd.conf<br/>89:KeepAliveTimeout 15</pre><p>The <em>KeepAliveTimeout </em>specifies how long a web server keeps an idle HTTP session open, so it might be relevant… but why would it kick in during the data transfer?</p>
 <p>I thought the answer could be <a href="https://en.wikipedia.org/wiki/Bufferbloat"><em>bufferbloat</em></a>: excessive buffering performed in various parts of the TCP stack and within the network. It looked like my web server managed to dump the whole video file into some buffers and considered the transfer completed in seconds. When the browser failed to send another command within 15 seconds (because it was still busy receiving the data), the web server decided it was time to close the idle HTTP session.</p>
 <p>Based on that assumption it was easy to implement a workaround: increase the KeepAliveTimeout to 60 seconds. Seems like it solved the problem (I also added “send <em>Connection: close </em>header on long downloads” to my bug list).</p>
-<h4>It’s probably not that simple</h4><p>I’m still trying to understand what exactly Henry experienced. After all, there are plenty of people all around the world accessing my web site over low-speed lines (thus downloading individual files for minutes) and none of them experience the same symptoms. Henry might have accessed my web site through a transparent web proxy that buffered too much data, or it might have been something completely different.</p>
+<h4>It’s Probably Not That Simple</h4><p>I’m still trying to understand what exactly Henry experienced. After all, there are plenty of people all around the world accessing my web site over low-speed lines (thus downloading individual files for minutes) and none of them experience the same symptoms. Henry might have accessed my web site through a transparent web proxy that buffered too much data, or it might have been something completely different.</p>
 <p>Have you experienced something similar? Write a comment!</p>
-<h4>More information</h4><ul class="ListParagraph"><li><a href="http://www.bufferbloat.net/">Bufferbloat projects</a>;</li>
+<h4>More Information</h4><ul class="ListParagraph"><li><a href="http://www.bufferbloat.net/">Bufferbloat projects</a>;</li>
 <li><a href="http://www.ipspace.net/TCP,_HTTP_and_SPDY">TCP, HTTP and SPDY</a></li>
 </ul>
 

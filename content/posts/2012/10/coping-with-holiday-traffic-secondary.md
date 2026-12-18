@@ -13,7 +13,7 @@ When the number of Linux hosts and iGadgets started to grow, I occasionally ran 
 
 Before you tell me IPv6 would be a solution -- I know that, but none of my ISPs managed to configure IPv6 on my uplinks yet, and tunnels are so last millennium.
 
-### Reducing lease time
+### Reducing Lease Time
 
 Some battery-powered gadgets turn off after a while... but the IPv4 address they acquired is still leased to them, preventing some other gadget from getting Internet connectivity. Reducing lease time to a very short interval (30 seconds, for example) solves that problem... as long as the number of *concurrently active* gadgets doesn't exceed the threshold.
 
@@ -29,7 +29,7 @@ ip dhcp pool DHCP
    lease 0 0 30
 ```
 
-#### Adding a secondary subnet
+#### Adding a Secondary Subnet
 
 With the older kids bringing all sorts of fruity gadgets home, and having their smart phones connected to WiFi all the time, the reduced lease time trick collapsed... and you probably know how nervous teenagers might get when they can't connect to Facebook. It was time to add a secondary subnet.
 

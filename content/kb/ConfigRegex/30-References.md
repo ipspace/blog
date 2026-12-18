@@ -20,7 +20,7 @@ I tested the solution with these devices:
 * Cisco Catalyst 2960
 * Cisco Catalyst 6824 &nbsp; (15.5(1)SY2)
 
-## List of files
+## List of Files
 
 ```
 ansible@ubuntu:~/set_managed_configuration_ios (master)*$ tree

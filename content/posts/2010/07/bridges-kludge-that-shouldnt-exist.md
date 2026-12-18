@@ -5,7 +5,7 @@ tags:
 - switching
 - networking fundamentals
 networking-fundamentals_tag: rant
-title: 'Bridges: a Kludge that Shouldn''t Exist'
+title: 'Bridges: A Kludge That Shouldn''t Exist'
 url: /2010/07/bridges-kludge-that-shouldnt-exist/
 ---
 During the last weeks I tried hard to sort out my thoughts on routing and bridging; specifically, what's the difference between them and why you should use routing and not bridging in any large-scale network (regardless of whether it happens to be cramped into a single building called *Data Center*).

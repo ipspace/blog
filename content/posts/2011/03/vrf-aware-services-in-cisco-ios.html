@@ -3,7 +3,7 @@ date: 2011-03-25T09:02:00.003+01:00
 tags:
 - workshop
 - MPLS VPN
-title: VRF-aware services in Cisco IOS
+title: VRF-Aware Services in Cisco IOS
 url: /2011/03/vrf-aware-services-in-cisco-ios/
 ---
 
@@ -15,6 +15,6 @@ url: /2011/03/vrf-aware-services-in-cisco-ios/
 <p><strong>Each client has to be made VRF-aware</strong>. TCP/UDP clients running in Cisco IOS (SNMP traps, AAA, IP SLA ...) must have explicit VRF support, including VRF-aware configuration commands. The client must specify which VRF to use when establishing outgoing sessions (or sending outgoing UDP packets) and they usually have to get that information from router configuration. The same is true for all transport mechanisms (GRE, IPsec, VPDN ...) and forwarding-path functions (NAT).</p>
 <p class="note">Sometimes you can push the outgoing packets through the correct VRF with local policy-based routing. Obviously this “solution” doesn’t scale.</p>
 <p>Many IOS services are already VRF-aware, but I’m positive you have your favorite grudge (for example, SSH client is still not VRF-aware). Please share it in the comments!</p>
-<h4>More information</h4><p>The concept of Virtual Routing and Forwarding (VRF) tables, VRF-aware services, inter-VRF routing leaking and inter-VRF NAT are described in my <a href="https://www.ipspace.net/EnterpriseMPLS"><em>Enterprise MPLS/VPN deployment</em></a><em> </em>webinar.</p>
+<h4>More Information</h4><p>The concept of Virtual Routing and Forwarding (VRF) tables, VRF-aware services, inter-VRF routing leaking and inter-VRF NAT are described in my <a href="https://www.ipspace.net/EnterpriseMPLS"><em>Enterprise MPLS/VPN deployment</em></a><em> </em>webinar.</p>
 <p>The <a href="https://www.ipspace.net/DCI"><em>Data Center Interconnect</em></a> webinar describes how you can use MPLS/VPN between your data centers to ensure end-to-end layer-3 path isolation (or you could join the stretched VLAN craze and implement any of the L2 DCI technologies, which are also documented in the same webinar).</p>
 

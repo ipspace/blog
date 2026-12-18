@@ -1,5 +1,5 @@
 ---
-title: "Worth Reading: Does your hammer own you?"
+title: "Worth Reading: Does Your Hammer Own You?"
 date: 2020-10-18 07:57:00
 tags: [ design, worth reading ]
 ---

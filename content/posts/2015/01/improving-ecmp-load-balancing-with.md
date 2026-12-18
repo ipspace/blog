@@ -51,7 +51,7 @@ It seems the idea of flowlets first appeared in the [Harnessing TCP's Burstiness
 
 Microsoft started using flowlets in [Windows Server 2012 R2](https://web.archive.org/web/20150114204940/http://insidevirtualization.com/windows-server-2012-r2/windows-server-2012-r2-nic-teaming-options/) (archived), and recently Cisco implemented [flowlet-based dynamic load balancing](http://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/1-x/aci-fundamentals/b_ACI-Fundamentals/b_ACI_Fundamentals_BigBook_chapter_0100.html#concept_F280C079790A451ABA76BC5C6427D746) in the ACI leaf-and-spine fabrics. Juniper is doing something similar ([adaptive load balancing](http://www.juniper.net/techpubs/en_US/junos14.1/topics/concept/load-balance-technique-overview.html)) on MX routers in Junos 14.1, and did Adaptive Flowlet Splicing within a Virtual Chassis Fabric ([a nice rehash of the topic](https://cloudnets.wordpress.com/2014/09/08/mice-and-elephants-in-my-data-center/)).
 
-### Need more information?
+### Need More Information?
 
 -   [Data Center Fabrics](http://www.ipspace.net/Data_Center_Fabrics) webinar describes data center solutions from leading networking vendors;
 -   Explore further [data center topics](https://www.ipspace.net/Roadmap/Data_center_webinars), including [leaf-and-spine fabric architectures](http://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) and [design scenarios](http://www.ipspace.net/Data_Center_Design_Case_Studies);
