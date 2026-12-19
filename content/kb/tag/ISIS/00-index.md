@@ -21,7 +21,7 @@ blog:
   - /posts/2021/03/ucmp-link-state-protocols.md
   - /posts/2009/08/do-not-ever-run-ospf-or-is-is-with-your.md
 ---
-Ivan Pepelnjak wrote a few articles describing IS-IS on hub-and-spoke (partially meshed) subnets in 2008 and 2009. They have been rescued from the Internet Archive and migrated to the ipSpace.net website:
+Ivan Pepelnjak wrote a few articles describing IS-IS features and IS-IS on hub-and-spoke (partially meshed) subnets in 2008 and 2009. They have been rescued from the Internet Archive and migrated to the ipSpace.net website:
 
 {{<kb-section-toc>}}
 <!--more-->
