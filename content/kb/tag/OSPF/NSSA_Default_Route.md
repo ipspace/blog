@@ -8,9 +8,9 @@ date: "2009-04-20 07:00:00"
 tags: [ OSPF ]
 ospf_tag: default
 ---
-OSPF NSSA area accepts external routes redistributed into the OSPF domain as NSSA external (LSA type 7) routes that are later translated by an ABR into domain-wide external (LSA type 5) routes. In designs where the default exit from the OSPF domain (for example, Internet connection) resides in an NSSA area, a router in an NSSA area has to insert a default route into the NSSA area (a sample network is displayed in Figure 1).
+OSPF NSSA area accepts external routes redistributed into the OSPF domain as NSSA external (LSA type 7) routes that are later translated by an ABR into domain-wide external (LSA type 5) routes. In designs where the default exit from the OSPF domain (for example, an Internet connection) resides in an NSSA area, a router in an NSSA area has to insert a default route into the NSSA area (a sample network is displayed in Figure 1).
 <!--more-->
-{{<note info>}}The Internet Archive has no copy of the diagram that was included here in the original article (*Figure 1: Sample network with default exit in NSSA area*).{{</note>}}
+{{<figure src="/kb/tag/OSPF/NSSA_Default_Route.png">}}
 
 Cisco IOS uses the **default-information originate** router configuration command to insert a default route into an OSPF domain. The default route could be inserted conditionally (if the router itself has a non-OSPF default route) or unconditionally. You can also change the metric and metric type (External 1 or 2) of the default route.
 
