@@ -34,7 +34,7 @@ OSPF should be used as the intra-site routing protocol as its default route orig
 
 {{<figure src="/2009/05/SOHO_Redundant_Routing.png" caption="Default routing in a redundant multihomed site" width="500">}}
 
-{{<jump>}}[Read more](https://web.archive.org/web/20200808115831/https://learning.nil.com/tips-and-tricks/technical-articles/show/redundant-small-site-multi-homing/) (archived){{</jump>}}
+{{<jump>}}[Read more](/kb/Internet/MH_Redundancy/){{</jump>}}
 
 ### Servers in Multihomed Small Site
 

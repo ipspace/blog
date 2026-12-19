@@ -1,5 +1,6 @@
 ---
 kb_section: ConfigChangeLogging
+kb_parent: Internet
 minimal_sidebar: true
 title: Log Changes to Router Configurations
 toc_title: Introduction

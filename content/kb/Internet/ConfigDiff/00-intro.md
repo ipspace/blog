@@ -1,5 +1,6 @@
 ---
 kb_section: ConfigDiff
+kb_parent: Internet
 minimal_sidebar: true
 title: Identify Changes in Router Configurations
 toc_title: Introduction

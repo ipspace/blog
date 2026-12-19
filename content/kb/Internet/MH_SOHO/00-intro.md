@@ -1,5 +1,6 @@
 ---
 kb_section: MH_SOHO
+kb_parent: Internet
 minimal_sidebar: true
 title: Small-Site Multihoming
 toc_title: Introduction
