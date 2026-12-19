@@ -13,7 +13,7 @@ I also decided to clean up, update and repost some of them on ipSpace.net.
 ### Internetworking Technologies
 
 * [Never-Ending Story of IP Fragmentation](PMTUD/)
-* [Improve the Convergence of Mission-Critical Networks with Bidirectional Forwarding Detection](https://web.archive.org/web/20150117234338/https://learning.nil.com/tips-and-tricks/technical-articles/show/improve-the-convergence-of-mission-critical-networks-with-bidirectional-forwarding-detection-bfd/) (archived)
+* [Improve the Convergence of Mission-Critical Networks with Bidirectional Forwarding Detection](BFD/)
 
 ### Building Scalable Fast-Converging Networks
 
