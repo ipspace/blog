@@ -13,8 +13,9 @@ Word field codes, and converts the result with pandoc. It handles:
 * "Listing N" captions + Courier New paragraphs -> {{<cc>}}Listing N: caption{{</cc>}} + code fence,
   with the column alignment preserved (pandoc would collapse the &nbsp; runs)
 * REF fields (cross-references) -> plain text ("Figure 2")
+* Tables -> pipe tables followed by {.fmtTable}; "Table N" captions -> {{<cc table>}}Table N: caption{{</cc>}}
 * Note/Warning boxes (a bold "Note" or "Warning" paragraph followed by the text) -> {{<note>}}
-* The "by Ivan Pepelnjak" byline and the "Chapter 1, PAGE n" footer are removed
+* The "by Ivan Pepelnjak" byline and page footers ("Chapter 1, PAGE n", "© Copyright ... Page PAGE n") are removed
 
 It can't recover bulleted and numbered lists: textutil gives list items the same
 paragraph style as body text. Rebuild them by hand (see SKILL.md).
@@ -39,7 +40,26 @@ s = re.sub(r'HYPERLINK "([^"]+)" *<span[^>]*>(.*?)</span>', r'<a href="\1">\2</a
 s = re.sub(r'HYPERLINK \\?"([^"\\]+)\\?" *', r'@@LINK \1@@', s)
 s = re.sub(r' *REF _Ref\d+ \\h *', ' ', s)
 s = re.sub(r'(?s)<p class="p\d+">\s*by\s+(<a[^>]*>)?\s*Ivan Pepelnjak.*?</p>', '', s, count=1)
-s = re.sub(r'(?s)<p class="p\d+">Chapter \d+, *PAGE \d+</p>', '', s)
+s = re.sub(r'(?s)<p class="p\d+">[^<]*(?:<span[^>]*>[^<]*</span>[^<]*)*PAGE \d+</p>', '', s)   # page footers
+
+# Tables -> placeholder paragraphs (rendered as Markdown pipe tables after pandoc)
+TABLES = []
+def table(m):
+  rows = []
+  for tr in re.findall(r'(?s)<tr\b[^>]*>(.*?)</tr>', m.group(0)):
+    cells = []
+    for td in re.findall(r'(?s)<td\b[^>]*>(.*?)</td>', tr):
+      inner = ' '.join(re.findall(r'(?s)<p\b[^>]*>(.*?)</p>', td)) or td
+      md = subprocess.run(['pandoc', '-f', 'html', '-t', 'commonmark_x-raw_html', '--wrap=none'],
+                          input=inner, capture_output=True, text=True).stdout.strip()
+      cells.append(md.replace('|', '\\|').replace('\n', ' '))
+    rows.append('| ' + ' | '.join(cells) + ' |')
+  if rows:
+    rows[0] = rows[0].replace('**', '')   # header cells are bold anyway
+    rows.insert(1, '|' + ' --- |' * (rows[0].count(' | ') + 1))
+  TABLES.append('\n'.join(rows))
+  return '<p class="p0">@@TABLE%d@@</p>' % (len(TABLES) - 1)
+s = re.sub(r'(?s)<table\b.*?</table>', table, s)
 
 paras = re.findall(r'(?s)<p class="(p\d+)">(.*?)</p>', s)
 out, code, pending = [], [], None
@@ -64,7 +84,7 @@ while i < len(paras):
     i += 1
     continue
   flush()
-  m = re.match(r'(Figure|Listing)\s+SEQ \w+ \\\* MERGEFORMAT (\d+)$', t)
+  m = re.match(r'(Figure|Listing|Table)\s+SEQ \w+ \\\* MERGEFORMAT (\d+)$', t)
   if m:
     kind, num = m.groups()
     cap = text(paras[i + 1][1]) if i + 1 < len(paras) else ''
@@ -72,13 +92,13 @@ while i < len(paras):
     if kind == 'Figure':
       pic = ''
       if i < len(paras):
-        p = re.search(r'INCLUDEPICTURE "([^"]+)"', paras[i][1])
+        p = re.search(r'INCLUDEPICTURE "?([^"\s\\]+)', paras[i][1])
         if p:
           pic = p.group(1).rsplit('/', 1)[-1].replace('%20', ' ')
           i += 1
       out.append('<p>@@FIGURE %s%s @@CAPTION Figure %s: %s@@</p>' % (prefix, pic, num, cap))
     else:
-      out.append('<p>@@CC Listing %s: %s@@</p>' % (num, cap))
+      out.append('<p>@@CC %s %s: %s@@</p>' % (kind, num, cap))
     continue
   if t in ('Note', 'Warning', 'Info') and i + 1 < len(paras):
     kind = {'Note': '', 'Warning': ' warn', 'Info': ' info'}[t]
@@ -98,12 +118,14 @@ md = re.sub(r'@@FIGURE (\S+) @@CAPTION (.*?)@@',
 md = re.sub(r'@@CC (.*?)@@', r'{{<cc>}}\1{{</cc>}}', md)
 md = re.sub(r'@@NOTE( \w+)?@@', lambda m: '{{<note%s>}}' % (m.group(1) or ''), md).replace('@@/NOTE@@', '{{</note>}}')
 md = re.sub(r'@@CODE(\d+)@@', lambda m: '```\n%s\n```' % CODES[int(m.group(1))], md)
+md = re.sub(r'@@TABLE(\d+)@@', lambda m: TABLES[int(m.group(1))] + '\n{.fmtTable}', md)
+md = md.replace('{{<cc>}}Table ', '{{<cc table>}}Table ')   # table captions have no negative bottom margin
 # a caption followed by its code block: no blank line in between
-md = re.sub(r'(\{\{</cc>\}\})\n\n```', r'\1\n```', md)
+md = re.sub(r'(\{\{</cc>\}\})\n\n(```|\|)', r'\1\n\2', md)
 # italic-only paragraphs are section headings (bold-only ones are subsections)
 md = re.sub(r'(?m)^\*([^*\n]+)\*$', r'## \1', md)
 md = re.sub(r'(?m)^\*\*([^*\n]+)\*\*$', r'### \1', md)
-md = md.replace('---', ' -- ').replace('\\\n', '\n')
+md = re.sub(r'(?<=\S)---(?=\S)', ' -- ', md).replace('\\\n', '\n')
 md = re.sub(r'\( +', '(', md)
 # the first heading is the article title
 md = re.sub(r'^## ', '# ', md.lstrip(), count=1)
