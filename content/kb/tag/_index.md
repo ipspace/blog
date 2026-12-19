@@ -2,12 +2,11 @@
 kb_section: tag
 minimal_sidebar: true
 url: /kb/tag/
-title: Technology Resources
-index_title: Technology Resources
+title: Rescued Technology Articles
+index_title: Rescued Technology Articles
 index: true
 kb_tag: more
-redirect: /series/
 ---
-[This page has moved](/series/) and now serves just as an anchor for migrated short articles:
+This part of the ipSpace.net blog contains rescued articles written by Ivan and published on now-defunct websites.
 
 {{<kb-toc>}}

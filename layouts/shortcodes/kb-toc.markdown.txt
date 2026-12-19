@@ -1,4 +1,5 @@
 {{- $pages := where .Page.Pages "Params.index" "!=" nil -}}
+{{- $pages = where $pages "Params.kb_parent" "==" nil -}}
 {{- if .Get "notag" -}}
 {{-   $pages = where $pages (printf "Params.%s_tag" (.Get "series")) "==" nil -}}
 {{- end }}

@@ -286,9 +286,7 @@ ip local pool PPPoE 172.16.0.20 172.16.0.29
 
 ### Complete Router Configurations
 
-Client configuration
-
-```
+{{<printout caption="Client configuration">}}
 version 12.4
 service timestamps debug uptime
 service timestamps log uptime
@@ -348,11 +346,9 @@ line aux 0
 line vty 0 4
 !
 end 
-```
+{{</printout>}}
 
-Server configuration
-
-```
+{{<printout caption="Server configuration">}}
 version 12.4
 service timestamps debug uptime
 service timestamps log uptime
@@ -408,7 +404,7 @@ line aux 0
 line vty 0 4
 !
 end 
-```
+{{</printout>}}
 
 <!--
 Source code of the PPPoE testbed diagram (SVG generator, recreated in December 2026)
