@@ -1,5 +1,6 @@
 ---
 kb_section: EIGRP_stub
+kb_parent: Internet
 minimal_sidebar: true
 title: Scaling EIGRP Networks with Stub Routers
 toc_title: Introduction

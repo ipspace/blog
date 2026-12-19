@@ -3,7 +3,6 @@ kb_section: MH_Redundancy
 minimal_sidebar: true
 title: Configuring Intra-Site Routing
 alt_section: posts
-index: true
 ---
 The static default route configured on GW-A and GW-B has to be propagated between them to ensure that both routers have the same view of the Internet connectivity. The easiest way to implement this requirement is to redistribute the static default route into a dynamic routing protocol configured between the two routers, as shown in the next listing:
 

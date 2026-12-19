@@ -1,5 +1,6 @@
 ---
 kb_section: EventDampening
+kb_parent: Internet
 minimal_sidebar: true
 title: Increase the Stability of Your Network
 toc_title: Introduction
