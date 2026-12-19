@@ -1,0 +1,149 @@
+---
+name: word-article-migration
+description: Republish an old article the author wrote in Microsoft Word (NIL IP Corner and similar 2006-2010 articles) as a multi-page knowledge-base article in content/kb/Internet/ (or another KB section). Use when the author drops a .doc/.docx file and its diagrams into .git/xfer and asks to migrate, convert, or republish it, or asks to migrate one of the remaining articles listed in /Users/Shared/sv-pipi/nil-articles.md.
+---
+
+# Migrating Word articles into the knowledge base
+
+In 2006-2009 the author wrote a monthly "IP Corner" article for NIL. The NIL website published
+them as PDF attachments that are no longer available; the author still has the Word originals.
+They're republished as multi-page KB articles in `content/kb/Internet/<Name>/`, next to the ones
+migrated earlier (PMTUD, EventDampening, OSPF_DV, NTP, MH_SOHO, BFD...). The inventory with the
+migration status is in `/Users/Shared/sv-pipi/nil-articles.md`.
+
+## Ground rules
+
+* Follow the global branch/commit rules: new branch, never commit, commit message in
+  `.git/CLAUDE_COMMIT_MSG` + `pbcopy`. The author's commit messages look like
+  `Migrated: <article title>`.
+* **Preserve the author's text.** Convert, don't edit. The article will say "as of October 2008"
+  and mention IOS 12.4 and 2800-series routers; the author updates the content himself. Report
+  typos (including typos in command syntax) instead of fixing them.
+* Keep the original title; the author adjusts it (the Word titles tend to be long).
+* Input files are in `.git/xfer` (ignored by Git): the Word document and the diagrams as PNG files.
+
+## 1. Convert the document
+
+```bash
+mkdir -p <scratchpad>/<name>
+python3 .claude/skills/word-article-migration/doc2md.py ".git/xfer/<file>.doc" /kb/Internet/<Name>/ > <scratchpad>/<name>/draft.md
+```
+
+`doc2md.py` uses macOS `textutil` (Word → HTML) and `pandoc` (HTML → Markdown) and fixes what
+these tools get wrong with the old documents (based on the "Electronic Article Template"):
+
+* Word fields leak into the text as literal codes: `HYPERLINK "url" text`, `SEQ Figure \* MERGEFORMAT 1`,
+  `REF _Ref209950282 \h Figure 2`, `INCLUDEPICTURE "../../Local Settings/Temp/.../x.png"`,
+  `PAGE 3`. The script turns hyperlinks into Markdown links, cross-references into plain text,
+  and Figure captions + INCLUDEPICTURE into `{{<figure src="<prefix><file name>" caption="Figure N: ...">}}`.
+  The figure and listing numbers are Word SEQ fields; keep them -- the text refers to them.
+* **Code listings:** paragraphs using a monospaced font (`'Courier New'` in the `textutil` CSS)
+  become code fences. The script takes them from the HTML because pandoc collapses the `&nbsp;`
+  runs that keep printout columns aligned. "Listing N" captions become
+  `{{<cc>}}Listing N: <caption>{{</cc>}}` directly above the fence. Bold commands inside the
+  printouts are lost (accepted, like in the blog-migration skill).
+* A bold `Note`/`Warning` paragraph followed by text becomes `{{<note>}}`/`{{<note warn>}}`.
+* The "by Ivan Pepelnjak" byline and the "Chapter 1, PAGE n" footer are removed.
+* Italic-only paragraphs become `##` headings and bold-only paragraphs `###` headings; the first
+  one (`#`) is the article title.
+
+The script prints a warning on stderr when field codes or placeholders survive.
+
+**What it can't fix -- do it by hand:**
+
+* **Lists are lost.** `textutil` gives bulleted and numbered list items the same paragraph style as
+  body text. Look for a sentence ending with a colon followed by a run of short paragraphs
+  ("...with a few significant differences:", "Configuring BFD is a two-step process:") and turn
+  them into `*` or `1.` lists. When in doubt, ask the author.
+* **Inline command syntax:** pandoc splits bold/italic runs (`**bfd interval** ***send-timer*** **min_rx**`);
+  merge them into one bold run with italic arguments: `**bfd interval *send-timer* min_rx ...**`.
+* Em dashes come out as `--`, which matches the existing kb/Internet articles.
+
+## 2. Build the KB article
+
+Split the article on its top-level sections: the introduction plus the first section on the
+first page, each remaining section on its own page, and the summary last. Use the existing
+articles as the template (`content/kb/Internet/EventDampening/`, `content/kb/Internet/BFD/`).
+
+`00-intro.md`:
+
+```yaml
+---
+kb_section: <Name>            # unique, also the data/kb/<Name>.yaml key if one is ever needed
+kb_parent: Internet           # listed on the Internetworking Articles page, not on /kb/
+minimal_sidebar: true
+title: <original article title>
+toc_title: Introduction
+tags: [ IP routing ]          # use existing tags only
+date: <original publication date>
+alt_section: posts
+index: true
+url: /kb/Internet/<Name>/
+---
+<first paragraph>
+<!--more-->
+<rest of the introduction>
+
+{{<note migrated>}}
+This article was written in <year> and republished on ipSpace.net in <month year>.
+{{</note>}}
+
+## <first section>
+```
+
+Subpages (`10-<slug>.md`, `20-<slug>.md`, ..., `NN-summary.md`) have only `kb_section`,
+`minimal_sidebar: true`, `pre_scroll: true`, `title` (the section heading, which then disappears
+from the text), and `date`. Their headings start at `##`. **Only `00-intro.md` has
+`index: true`** -- subpages with `index: true` show up as separate articles on `/kb/`.
+
+* **Date:** use the date of the original publication, or the date of the blog post that announced
+  it (more precise; the NIL pages show only the first day of the month). All pages get the same date.
+* **Images:** copy the PNG files from `.git/xfer` into the article directory and reference them with
+  absolute paths (`/kb/Internet/<Name>/<file>.png`). Figure captions start with "Figure N:" and
+  listing captions with "Listing N:" (the numbers are Word SEQ fields), matching the references in the text. Look at every diagram; mention any that
+  don't match the text.
+* Run `python3 .claude/skills/blog-migration/chicago.py content/kb/Internet/<Name>/*.md` for the
+  headings (titles and headings use Chicago title case).
+
+## 3. Links
+
+* Old blog links (`blog.ioshints.info/YYYY/MM/slug.html`) → in-site links (`/YYYY/MM/slug/`); check
+  that the post exists (it might have been deleted -- then remove the link and keep the text).
+* External links: keep working ones (http → https only), replace dead ones with an archive.org copy
+  marked "(archived)" -- or, for IETF drafts, the datatracker copy of the same draft version
+  (`https://datatracker.ietf.org/doc/html/draft-...-NN`).
+* Links to other NIL IP Corner articles: point to the migrated KB article if there is one,
+  otherwise to the archive.org copy of the NIL page (the live learning.nil.com URLs redirect to a
+  generic "knowledge library" page).
+
+## 4. Update the rest of the site
+
+* `content/kb/Internet/00-index.md` (hand-written list): point the article's entry to `<Name>/`.
+* The author usually announced the IP Corner article with a short **teaser blog post**. Ask whether
+  to delete it (the BFD teaser was deleted). Before deleting one:
+  * check its comments (`comments/YYYY/MM/<post>.html`) and tell the author if they're valuable;
+  * find links to it (search `content/` for the post URL) and point them to the KB article.
+* Check whether the article's topic is covered in the lab exercises (search the sitemaps:
+  `curl -s https://bgplabs.net/sitemap.xml`, `https://isis.bgplabs.net/sitemap.xml`; blog posts announcing
+  them link to `bgplabs.net` or `isis.bgplabs.net`). If it is, end the summary page with a
+  `## Get Hands-On Experience` section listing the exercises (see `content/kb/Internet/BFD/30-summary.md`).
+* Update the status in `/Users/Shared/sv-pipi/nil-articles.md` (move the row to "Already migrated").
+
+## 5. Verify
+
+```bash
+tools/md-check.py content/kb/Internet/<Name>/*.md content/kb/Internet/00-index.md
+vale content/kb/Internet/<Name>/*.md      # command words (bfd, ip, ospf) are expected
+hugo --quiet -d <scratchpad>/public
+```
+
+In the build, check every page of the article for leftovers (`{{<`, `@@`, `HYPERLINK`,
+`MERGEFORMAT`), the figures, the breadcrumbs ("Articles » Internetworking Articles » <title> »
+<page>"), the sidebar table of contents, the "Next" links (they follow the file names), the
+migration note, and that the article does **not** appear in the "Other Articles" list on `/kb/`.
+
+## 6. Report
+
+Tell the author the branch, the page split, the dates, the link changes, the changes to other
+pages (index, deleted teaser post and its comments), typos you noticed, and anything you weren't
+sure about (lists you rebuilt, diagrams that don't match the text).
