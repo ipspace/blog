@@ -159,6 +159,6 @@ To make things worse, RIPng has no **default metric** configuration command to u
 
 I'm positive someone (buying enough boxes) had a really good use case[^GR] for this behavior, and it *might* make sense to use transparent metric for BGP-to-RIP redistribution *if the MED was set to a low value*, but making that a default is (in my totally biased opinion) asking for trouble (as in: a ranty blog post).
 
-Anyhow, while I was ranting, I figured out the root cause, allowing me to fix the configuration template. I guess blog posts can serve as [rubber ducks](https://en.wikipedia.org/wiki/Rubber_duck_debugging) sometimes.
+Anyhow, while I was ranting, I figured out the root cause, allowing me to [fix the configuration template](https://github.com/ipspace/netlab/pull/4323/). I guess blog posts can serve as [rubber ducks](https://en.wikipedia.org/wiki/Rubber_duck_debugging) sometimes.
 
 [^GR]: Let me guess: two-way RIPng-to-BGP redistribution in an MPLS/VPN network?
