@@ -20,7 +20,7 @@ I also decided to clean up, update and repost some of them on ipSpace.net.
 * [Increase the Stability of your Network](EventDampening/)
 * [Bring your Network Closer to Five Nines with Graceful Shutdown](GracefulShutdown/)
 * [Scalable Policy Routing](ScalablePolicyRouting/)
-* [Designing Fast Converging BGP Networks](https://web.archive.org/web/20150119073517/https://learning.nil.com/tips-and-tricks/technical-articles/show/designing-fast-converging-bgp-networks/) (archived)
+* [Designing Fast Converging BGP Networks](FastBGP/)
 
 ### Load Balancing
 
