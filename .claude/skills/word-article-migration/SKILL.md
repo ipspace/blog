@@ -45,7 +45,9 @@ these tools get wrong with the old documents (based on the "Electronic Article T
 * Tables become pipe tables followed by `{.fmtTable}` (the CSS class used for tables); "Table N"
   captions become `{{<cc table>}}Table N: <caption>{{</cc>}}` above the table (the `table` variant
   drops the negative bottom margin that printout captions need).
-* A bold `Note`/`Warning` paragraph followed by text becomes `{{<note>}}`/`{{<note warn>}}`.
+* A bold `Note`/`Warning` paragraph followed by text becomes `{{<note>}}`/`{{<note warn>}}`; the
+  "Technical detail", "Design tip", and "Debugging hint" boxes become `{{<note info>}}` starting with
+  the bold label (`**Design tip:** ...`). Add new box labels to `BOXES` in the script.
 * The "by Ivan Pepelnjak" byline and the page footers ("Chapter 1, PAGE n", "© Copyright NIL Data
   Communications 2007 Page PAGE n") are removed. Picture names in INCLUDEPICTURE fields can be quoted
   paths or bare file names; both work.
@@ -64,8 +66,9 @@ The script prints a warning on stderr when field codes or placeholders survive.
 * **Inline command syntax:** pandoc splits bold/italic runs (`**bfd interval** ***send-timer*** **min_rx**`);
   merge them into one bold run with italic arguments: `**bfd interval *send-timer* min_rx ...**`.
 * Em dashes come out as `--`, which matches the existing kb/Internet articles.
-* **NIL template leftovers** at the end of the article: remove the unfilled "Related learning
-  solutions: / Please insert ..." headings. Turn the "More to explore:" link paragraphs into a
+* **Unfinished template text:** remove the unfilled "Related learning solutions:" heading (followed
+  by "Please insert ..." or "INSERT"). Placeholder captions ("Listing 10: Caption") need a real
+  caption -- write one based on the printout and tell the author. Turn the "More to explore:" link paragraphs into a
   `## More to Explore` list on the summary page (fix the links, see below) and mention it to the
   author -- the earlier migrations (EventDampening, OSPF_DV) don't have these lists, so he might drop it.
 * **Highlighted lines in printouts** are lost with the rest of the formatting; when the text refers to
@@ -87,7 +90,9 @@ minimal_sidebar: true
 title: <original article title>
 toc_title: Introduction
 tags: [ IP routing ]          # use existing tags only; protocol-specific articles get the protocol tag
-                              # (OSPF + ospf_tag: details for the graceful shutdown article)
+                              # (OSPF + ospf_tag: details for the graceful shutdown article);
+                              # BGP pages need a BGP series + <series>_tag instead of bgp_tag
+                              # (bgp-config / session for the fast-converging BGP article)
 date: <original publication date>
 alt_section: posts
 index: true
