@@ -4,7 +4,7 @@ minimal_sidebar: true
 pre_scroll: true
 title: Running IS-IS over Hub-and-Spoke Subnets
 url: /kb/tag/ISIS/Hub_Spoke/
-date: "2008-12-04 07:00:00"
+date: "2008-12-04 07:03:00"
 tags: [ IS-IS ]
 ---
 IS-IS routing protocol is not well-suited for partially meshed IP subnets. Unlike OSPF, which has evolved into a versatile protocol supporting multiple WAN models (broadcast, non-broadcast, point-to-multipoint), IS-IS supports only two types of inter-router connections: point-to-point links and broadcast multi-access subnets (typically used to model LAN interfaces).

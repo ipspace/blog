@@ -4,6 +4,7 @@ minimal_sidebar: true
 pre_scroll: true
 title: "IS-IS on Hub-and-Spoke Subnets: Sample Configuration"
 url: /kb/tag/ISIS/Hub_Spoke_Example/
+date: "2008-12-04 07:01:00"
 tags: [ IS-IS ]
 ---
 This article contains sample IS-IS configuration on a partially meshed Frame Relay network displayed in the following diagram. The configuration does not use subinterfaces but relies on guidelines described in the IS-IS on multi-access partially meshed Frame Relay interface article.
