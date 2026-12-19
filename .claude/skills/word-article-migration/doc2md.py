@@ -14,7 +14,8 @@ Word field codes, and converts the result with pandoc. It handles:
   with the column alignment preserved (pandoc would collapse the &nbsp; runs)
 * REF fields (cross-references) -> plain text ("Figure 2")
 * Tables -> pipe tables followed by {.fmtTable}; "Table N" captions -> {{<cc table>}}Table N: caption{{</cc>}}
-* Note/Warning boxes (a bold "Note" or "Warning" paragraph followed by the text) -> {{<note>}}
+* Note/Warning boxes (a bold "Note" or "Warning" paragraph followed by the text) -> {{<note>}};
+  "Technical detail", "Design tip", "Debugging hint" boxes -> {{<note info>}} starting with the bold label
 * The "by Ivan Pepelnjak" byline and page footers ("Chapter 1, PAGE n", "© Copyright ... Page PAGE n") are removed
 
 It can't recover bulleted and numbered lists: textutil gives list items the same
@@ -36,7 +37,7 @@ CODE = set(re.findall(r'p\.(p\d+) \{[^}]*(?:Courier|Consolas|Lucida Console|mono
 s = s.replace('\xa0', ' ')
 s = re.sub(r'<span class="Apple-converted-space">( *)</span>', r'\1', s)
 # Word fields
-s = re.sub(r'HYPERLINK "([^"]+)" *<span[^>]*>(.*?)</span>', r'<a href="\1">\2</a>', s)
+s = re.sub(r'HYPERLINK "([^"]+)" *((?:</?[bi]>)*)<span[^>]*>(.*?)</span>', r'\2<a href="\1">\3</a>', s)
 s = re.sub(r'HYPERLINK \\?"([^"\\]+)\\?" *', r'@@LINK \1@@', s)
 s = re.sub(r' *REF _Ref\d+ \\h *', ' ', s)
 s = re.sub(r'(?s)<p class="p\d+">\s*by\s+(<a[^>]*>)?\s*Ivan Pepelnjak.*?</p>', '', s, count=1)
@@ -75,6 +76,10 @@ def flush():
     code = []
 
 CODES = []
+# Sidebar boxes: a bold label paragraph followed by the box text -> (note type, label kept in the text)
+BOXES = {'Note': ('', ''), 'Warning': (' warn', ''), 'Info': (' info', ''),
+         'Technical detail': (' info', 'Technical detail'), 'Design tip': (' info', 'Design tip'),
+         'Debugging hint': (' info', 'Debugging hint')}
 i = 0
 while i < len(paras):
   cls, body = paras[i]
@@ -100,9 +105,10 @@ while i < len(paras):
     else:
       out.append('<p>@@CC %s %s: %s@@</p>' % (kind, num, cap))
     continue
-  if t in ('Note', 'Warning', 'Info') and i + 1 < len(paras):
-    kind = {'Note': '', 'Warning': ' warn', 'Info': ' info'}[t]
-    out.append('<p>@@NOTE%s@@</p><p>%s</p><p>@@/NOTE@@</p>' % (kind, paras[i + 1][1]))
+  if t in BOXES and i + 1 < len(paras):
+    kind, label = BOXES[t]
+    lead = '<b>%s:</b> ' % label if label else ''
+    out.append('<p>@@NOTE%s@@</p><p>%s%s</p><p>@@/NOTE@@</p>' % (kind, lead, paras[i + 1][1]))
     i += 2
     continue
   if t:
