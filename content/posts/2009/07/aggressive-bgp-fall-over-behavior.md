@@ -110,9 +110,7 @@ A network design in which every BGP router has two equal-cost paths into the net
 
 The following configurations were used in the tests. All routers were running IOS release 12.2(33)SRC3.
 
-Configuration of A1
-
-```
+{{<printout caption="Configuration of A1">}}
 version 12.2
 service timestamps debug datetime msec
 service timestamps log datetime msec
@@ -179,11 +177,9 @@ line aux 0
 !
 ntp logging
 end 
-```
+{{</printout>}}
 
-Configuration of R2
-
-```
+{{<printout caption="Configuration of R2">}}
 version 12.2
 service timestamps debug datetime msec
 service timestamps log datetime msec
@@ -246,11 +242,9 @@ line con 0
 !
 ntp logging
 end 
-```
+{{</printout>}}
 
-Configuration of C1
-
-```
+{{<printout caption="Configuration of C1">}}
 version 12.2
 service timestamps debug datetime msec
 service timestamps log datetime msec
@@ -304,11 +298,9 @@ line con 0
 !
 ntp logging
 end 
-```
+{{</printout>}}
 
-Configuration of C2
-
-```
+{{<printout caption="Configuration of C2">}}
 version 12.2
 service timestamps debug datetime msec
 service timestamps log datetime msec
@@ -361,4 +353,4 @@ line con 0
 !
 ntp logging
 end 
-```
+{{</printout>}}

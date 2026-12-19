@@ -1,6 +1,7 @@
 <ul>
 {{ $pages := .Page.Pages }}
 {{ $pages := where $pages "Params.index" "!=" nil }}
+{{ $pages := where $pages "Params.kb_parent" "==" nil }}
 {{ .Page.Scratch.Set "kb_pages" $pages }}
 {{ if (.Get "notag") }}
 {{   .Page.Scratch.Set "kb_pages" (where $pages (printf "Params.%s_tag" (.Get "series")) "==" nil) }}
