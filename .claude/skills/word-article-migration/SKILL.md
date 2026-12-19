@@ -66,8 +66,9 @@ The script prints a warning on stderr when field codes or placeholders survive.
 * **Inline command syntax:** pandoc splits bold/italic runs (`**bfd interval** ***send-timer*** **min_rx**`);
   merge them into one bold run with italic arguments: `**bfd interval *send-timer* min_rx ...**`.
 * Em dashes come out as `--`, which matches the existing kb/Internet articles.
-* **Unfinished template text:** remove the unfilled "Related learning solutions:" heading (followed
-  by "Please insert ..." or "INSERT"). Placeholder captions ("Listing 10: Caption") need a real
+* **Unfinished template text:** the script removes the unfilled "Related learning solutions:" or
+  "Related learning products:" heading (followed by "Please insert ..." or a Wingdings arrow + "INSERT");
+  check that nothing similar survived. Placeholder captions ("Listing 10: Caption") need a real
   caption -- write one based on the printout and tell the author. Turn the "More to explore:" link paragraphs into a
   `## More to Explore` list on the summary page (fix the links, see below) and mention it to the
   author -- the earlier migrations (EventDampening, OSPF_DV) don't have these lists, so he might drop it.
@@ -116,8 +117,10 @@ from the text), and `date`. Their headings start at `##`. **Only `00-intro.md` h
 
 * **Date:** use the date of the original publication, or the date of the blog post that announced
   it (more precise; the NIL pages show only the first day of the month). All pages get the same date.
-* **Images:** copy the PNG files from `.git/xfer` into the article directory and reference them with
-  absolute paths (`/kb/Internet/<Name>/<file>.png`). Figure captions start with "Figure N:" and
+* **Images:** copy the image files (PNG or JPG) from `.git/xfer` into the article directory and reference them with
+  absolute paths (`/kb/Internet/<Name>/<file>.png`). The script replaces spaces in picture names with
+  underscores (`Network Diagram.jpg` -> `Network_Diagram.jpg`); copy the files the same way:
+  `for f in .git/xfer/*.jpg; do b=$(basename "$f"); cp "$f" "<dir>/${b// /_}"; done`. Figure captions start with "Figure N:" and
   listing captions with "Listing N:" (the numbers are Word SEQ fields), matching the references in the text. Look at every diagram; mention any that
   don't match the text.
 * Run `python3 .claude/skills/blog-migration/chicago.py content/kb/Internet/<Name>/*.md` for the
