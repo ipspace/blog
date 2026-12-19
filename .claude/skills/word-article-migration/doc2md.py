@@ -97,9 +97,10 @@ while i < len(paras):
     if kind == 'Figure':
       pic = ''
       if i < len(paras):
-        p = re.search(r'INCLUDEPICTURE "?([^"\s\\]+)', paras[i][1])
+        p = re.search(r'INCLUDEPICTURE (?:"([^"]+)"|([^"\s\\]+))', paras[i][1])
         if p:
-          pic = p.group(1).rsplit('/', 1)[-1].replace('%20', ' ')
+          # web-friendly file name: copy the image as <name with underscores> (see SKILL.md)
+          pic = (p.group(1) or p.group(2)).rsplit('/', 1)[-1].replace('%20', ' ').replace(' ', '_')
           i += 1
       out.append('<p>@@FIGURE %s%s @@CAPTION Figure %s: %s@@</p>' % (prefix, pic, num, cap))
     else:
@@ -131,6 +132,8 @@ md = re.sub(r'(\{\{</cc>\}\})\n\n(```|\|)', r'\1\n\2', md)
 # italic-only paragraphs are section headings (bold-only ones are subsections)
 md = re.sub(r'(?m)^\*([^*\n]+)\*$', r'## \1', md)
 md = re.sub(r'(?m)^\*\*([^*\n]+)\*\*$', r'### \1', md)
+# unfilled NIL template headings ("Related learning solutions/products:" followed by INSERT or Please insert ...)
+md = re.sub(r'(?m)^#+ Related learning \w+:\n+(?:[^\n]*INSERT|#+ Please insert \.\.\.)[^\n]*\n', '', md)
 md = re.sub(r'(?<=\S)---(?=\S)', ' -- ', md).replace('\\\n', '\n')
 md = re.sub(r'\( +', '(', md)
 # the first heading is the article title
