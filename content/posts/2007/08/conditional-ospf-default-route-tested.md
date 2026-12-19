@@ -1,7 +1,6 @@
 ---
 date: 2007-08-01 07:47:00.002000+02:00
 ospf_tag: default
-series_title: tested configuration
 tags:
 - OSPF
 - IP routing
