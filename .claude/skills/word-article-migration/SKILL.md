@@ -42,8 +42,13 @@ these tools get wrong with the old documents (based on the "Electronic Article T
   runs that keep printout columns aligned. "Listing N" captions become
   `{{<cc>}}Listing N: <caption>{{</cc>}}` directly above the fence. Bold commands inside the
   printouts are lost (accepted, like in the blog-migration skill).
+* Tables become pipe tables followed by `{.fmtTable}` (the CSS class used for tables); "Table N"
+  captions become `{{<cc table>}}Table N: <caption>{{</cc>}}` above the table (the `table` variant
+  drops the negative bottom margin that printout captions need).
 * A bold `Note`/`Warning` paragraph followed by text becomes `{{<note>}}`/`{{<note warn>}}`.
-* The "by Ivan Pepelnjak" byline and the "Chapter 1, PAGE n" footer are removed.
+* The "by Ivan Pepelnjak" byline and the page footers ("Chapter 1, PAGE n", "© Copyright NIL Data
+  Communications 2007 Page PAGE n") are removed. Picture names in INCLUDEPICTURE fields can be quoted
+  paths or bare file names; both work.
 * Italic-only paragraphs become `##` headings and bold-only paragraphs `###` headings; the first
   one (`#`) is the article title.
 
@@ -54,10 +59,17 @@ The script prints a warning on stderr when field codes or placeholders survive.
 * **Lists are lost.** `textutil` gives bulleted and numbered list items the same paragraph style as
   body text. Look for a sentence ending with a colon followed by a run of short paragraphs
   ("...with a few significant differences:", "Configuring BFD is a two-step process:") and turn
-  them into `*` or `1.` lists. When in doubt, ask the author.
+  them into `*` or `1.` lists (numbered when the items are steps in a sequence). When in doubt, ask
+  the author.
 * **Inline command syntax:** pandoc splits bold/italic runs (`**bfd interval** ***send-timer*** **min_rx**`);
   merge them into one bold run with italic arguments: `**bfd interval *send-timer* min_rx ...**`.
 * Em dashes come out as `--`, which matches the existing kb/Internet articles.
+* **NIL template leftovers** at the end of the article: remove the unfilled "Related learning
+  solutions: / Please insert ..." headings. Turn the "More to explore:" link paragraphs into a
+  `## More to Explore` list on the summary page (fix the links, see below) and mention it to the
+  author -- the earlier migrations (EventDampening, OSPF_DV) don't have these lists, so he might drop it.
+* **Highlighted lines in printouts** are lost with the rest of the formatting; when the text refers to
+  them ("the triggering event (highlighted in Listing 6)"), tell the author.
 
 ## 2. Build the KB article
 
@@ -74,7 +86,8 @@ kb_parent: Internet           # listed on the Internetworking Articles page, not
 minimal_sidebar: true
 title: <original article title>
 toc_title: Introduction
-tags: [ IP routing ]          # use existing tags only
+tags: [ IP routing ]          # use existing tags only; protocol-specific articles get the protocol tag
+                              # (OSPF + ospf_tag: details for the graceful shutdown article)
 date: <original publication date>
 alt_section: posts
 index: true
@@ -119,13 +132,17 @@ from the text), and `date`. Their headings start at `##`. **Only `00-intro.md` h
 ## 4. Update the rest of the site
 
 * `content/kb/Internet/00-index.md` (hand-written list): point the article's entry to `<Name>/`.
-* The author usually announced the IP Corner article with a short **teaser blog post**. Ask whether
+* The author sometimes announced the IP Corner article with a short **teaser blog post** (search the
+  posts from the publication month and the month before for the article title or topic; a full blog
+  post on the same topic isn't a teaser). Ask whether
   to delete it (the BFD teaser was deleted). Before deleting one:
   * check its comments (`comments/YYYY/MM/<post>.html`) and tell the author if they're valuable;
   * find links to it (search `content/` for the post URL) and point them to the KB article.
 * Check whether the article's topic is covered in the lab exercises (search the sitemaps:
   `curl -s https://bgplabs.net/sitemap.xml`, `https://isis.bgplabs.net/sitemap.xml`; blog posts announcing
-  them link to `bgplabs.net` or `isis.bgplabs.net`). If it is, end the summary page with a
+  them link to `bgplabs.net` or `isis.bgplabs.net`). There are no OSPF labs, but the BGP and IS-IS
+  labs often cover the same concept (BFD, draining traffic before maintenance). If they do, end the
+  summary page with a
   `## Get Hands-On Experience` section listing the exercises (see `content/kb/Internet/BFD/30-summary.md`).
 * Update the status in `/Users/Shared/sv-pipi/nil-articles.md` (move the row to "Already migrated").
 
