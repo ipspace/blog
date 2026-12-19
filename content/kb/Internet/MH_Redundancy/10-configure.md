@@ -3,7 +3,6 @@ kb_section: MH_Redundancy
 minimal_sidebar: true
 title: Configuring Internet Routing
 alt_section: posts
-index: true
 ---
 The gateway routers' configuration follows the principles explained in the [Small Site Multihoming](/kb/Internet/MH_SOHO/) article. IP addressing and NAT are configured on both gateway routers, as shown in the following listing (only the GW-A configuration is included in most examples; the [complete router configurations are on GitHub](https://github.com/ipspace/netlab-examples/tree/master/multihoming/redundant-small-site)).
 

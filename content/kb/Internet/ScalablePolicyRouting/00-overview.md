@@ -1,6 +1,7 @@
 ---
 index: true
 kb_section: ScalablePolicyRouting
+kb_parent: Internet
 minimal_sidebar: true
 title: Scalable Policy Routing
 toc_title: Overview

@@ -1,5 +1,6 @@
 ---
 kb_section: MH_Redundancy
+kb_parent: Internet
 minimal_sidebar: true
 title: Redundant Small Site Multihoming
 toc_title: Introduction

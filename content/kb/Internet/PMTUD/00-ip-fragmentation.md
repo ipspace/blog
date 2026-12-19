@@ -1,6 +1,7 @@
 ---
 index: true
 kb_section: PMTUD
+kb_parent: Internet
 minimal_sidebar: true
 title: Never-Ending Story of IP Fragmentation
 toc_title: MTU Basics

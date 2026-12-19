@@ -1,5 +1,6 @@
 ---
 kb_section: OSPF_DV
+kb_parent: Internet
 minimal_sidebar: true
 title: When OSPF Becomes a Distance Vector Protocol
 toc_title: Introduction

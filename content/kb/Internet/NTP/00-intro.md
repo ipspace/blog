@@ -2,6 +2,7 @@
 date: 2023-05-27 08:53:00
 index: true
 kb_section: NTP
+kb_parent: Internet
 minimal_sidebar: true
 title: "Network Time Protocol (NTP) in a Nutshell"
 toc_title: Overview
