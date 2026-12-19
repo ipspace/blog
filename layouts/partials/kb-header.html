@@ -18,11 +18,17 @@
   {{ with .Parent }}
     <a href="{{ .Permalink }}">{{ .Params.index_title }}</a> »
   {{ end }}
+  {{ $index := where (where .Parent.Pages "Params.kb_section" .Params.kb_section) "Params.index" "!=" nil }}
+  {{ range first 1 $index }}
+    {{ with .Params.kb_parent }}
+      {{ $parent := where (where $.Parent.Pages "Params.kb_section" .) "Params.index" "!=" nil }}
+      {{ range first 1 $parent }}
+      <a href="{{ .Permalink }}">{{ or .Params.index_title .Params.title }}</a> »
+      {{ end }}
+    {{ end }}
+  {{ end }}
   {{ if (not .Params.index) }}
-    {{ $pages := .Parent.Pages }}
-    {{ $pages := where $pages "Params.kb_section" .Params.kb_section }}
-    {{ $pages := where $pages "Params.index" "!=" nil }}
-    {{ range first 1 $pages }}
+    {{ range first 1 $index }}
       <a href="{{ .Permalink }}">{{ or .Params.index_title .Params.title }}</a> »
     {{ end }}
     {{ or .Params.toc_title .Title }}

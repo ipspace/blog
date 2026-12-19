@@ -1,6 +1,8 @@
-{{ $pages := .Page.Parent.Pages }}
-{{ $pages := where $pages "Params.kb_section" "==" .Page.Params.kb_section }}
+{{ $all := .Page.Parent.Pages }}
+{{ $pages := where $all "Params.kb_section" "==" .Page.Params.kb_section }}
 {{ $pages := where $pages "Params.index" "==" nil }}
+{{/* Add the first pages of multi-page articles placed in this section (kb_parent) */}}
+{{ $pages := $pages | union (where $all "Params.kb_parent" "==" .Page.Params.kb_section) }}
 <ul>
 {{ range $pages }}
 {{    $title := .Title }}
