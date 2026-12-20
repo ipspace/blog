@@ -16,7 +16,8 @@ Word field codes, and converts the result with pandoc. It handles:
 * Tables -> pipe tables followed by {.fmtTable}; "Table N" captions -> {{<cc table>}}Table N: caption{{</cc>}}
 * Note/Warning boxes (a bold "Note" or "Warning" paragraph followed by the text) -> {{<note>}};
   "Technical detail", "Design tip", "Debugging hint" boxes -> {{<note info>}} starting with the bold label
-* The "by Ivan Pepelnjak" byline and page footers ("Chapter 1, PAGE n", "© Copyright ... Page PAGE n") are removed
+* The "by Ivan Pepelnjak" byline, the author bio ("Ivan Pepelnjak, CCIE#1354, ..."), the "Links to be
+  inserted..." note, and page footers ("Chapter 1, PAGE n", "© Copyright ... Page PAGE n") are removed
 
 It can't recover bulleted and numbered lists: textutil gives list items the same
 paragraph style as body text. Rebuild them by hand (see SKILL.md).
@@ -37,9 +38,13 @@ CODE = set(re.findall(r'p\.(p\d+) \{[^}]*(?:Courier|Consolas|Lucida Console|mono
 s = s.replace('\xa0', ' ')
 s = re.sub(r'<span class="Apple-converted-space">( *)</span>', r'\1', s)
 # Word fields
+s = re.sub(r'HYPERLINK "([^"]+)" \\l "([^"]+)" *', r'HYPERLINK "\1#\2" ', s)   # link to an anchor
 s = re.sub(r'HYPERLINK "([^"]+)" *((?:</?[bi]>)*)<span[^>]*>(.*?)</span>', r'\2<a href="\1">\3</a>', s)
 s = re.sub(r'HYPERLINK \\?"([^"\\]+)\\?" *', r'@@LINK \1@@', s)
-s = re.sub(r' *REF _Ref\d+ \\h *', ' ', s)
+s = re.sub(r' *REF _Ref\d+ \\h *(?:\\\* MERGEFORMAT *)?', ' ', s)
+# author bio and editorial notes at the end of the article
+s = re.sub(r'(?s)<p class="p\d+">(?:(?!</p>).)*CCIE#1354(?:(?!</p>).)*</p>', '', s)
+s = re.sub(r'(?s)<p class="p\d+">Links to be inserted after the article is published</p>', '', s)
 s = re.sub(r'(?s)<p class="p\d+">\s*by\s+(<a[^>]*>)?\s*Ivan Pepelnjak.*?</p>', '', s, count=1)
 s = re.sub(r'(?s)<p class="p\d+">[^<]*(?:<span[^>]*>[^<]*</span>[^<]*)*PAGE \d+</p>', '', s)   # page footers
 
@@ -134,6 +139,7 @@ md = re.sub(r'(?m)^\*([^*\n]+)\*$', r'## \1', md)
 md = re.sub(r'(?m)^\*\*([^*\n]+)\*\*$', r'### \1', md)
 # unfilled NIL template headings ("Related learning solutions/products:" followed by INSERT or Please insert ...)
 md = re.sub(r'(?m)^#+ Related learning \w+:\n+(?:[^\n]*INSERT|#+ Please insert \.\.\.)[^\n]*\n', '', md)
+md = md.replace("\\'", "'")   # pandoc escapes straight apostrophes (code blocks are inserted later)
 md = re.sub(r'(?<=\S)---(?=\S)', ' -- ', md).replace('\\\n', '\n')
 md = re.sub(r'\( +', '(', md)
 # the first heading is the article title

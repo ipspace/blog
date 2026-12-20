@@ -24,7 +24,7 @@ I also decided to clean up, update and repost some of them on ipSpace.net.
 
 ### Load Balancing
 
-* [Perfect load-balancing: How close can you get?](https://web.archive.org/web/20200808114704/https://learning.nil.com/tips-and-tricks/technical-articles/show/perfect-load-balancing-how-close-can-you-get/) (archived)
+* [Perfect load-balancing: How close can you get?](LoadBalancing/)
 * [Load Balancing in BGP Networks](https://web.archive.org/web/20200808115544/https://learning.nil.com/tips-and-tricks/technical-articles/show/load-balancing-in-bgp-networks/) (archived)
 
 ### Routing Protocol Details
