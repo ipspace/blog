@@ -1,10 +1,9 @@
 ---
 date: 2019-06-03 07:21:00+02:00
-tags:
-- design
-- WAN
+tags: [ design, WAN, BFD ]
 title: Know Thy Environment Before Redesigning It
 url: /2019/06/know-thy-environment-before-redesigning/
+bfd_tag: impl
 ---
 A while ago, I had an interesting [consulting engagement](https://www.ipspace.net/ExpertExpress): a multinational organization wanted to migrate off global Carrier Ethernet VPN (with routers at the edges) to MPLS/VPN.
 

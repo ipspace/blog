@@ -4,11 +4,10 @@ ha-switching_tag: control
 high-availability_tag: external
 series:
 - ha-switching
-tags:
-- IP routing
-- high availability
-- networking fundamentals
+tags: [ IP routing, high availability, networking fundamentals, BFD ]
 title: Graceful Restart and BFD
+bfd_tag: gr
+networking-fundamentals_tag: deep
 ---
 The whole *High Availability Switching* series started with a question along the lines of "*does it make sense to run BFD together with Graceful Restart*". After *[Non-Stop Forwarding 101](/2021/09/non-stop-forwarding/)*, *[Graceful Restart 101](/2021/09/graceful-restart/)*, and *[Graceful Restart and Convergence Speed](/2021/10/graceful-restart-convergence/)* we finally have enough information to answer that question.
 

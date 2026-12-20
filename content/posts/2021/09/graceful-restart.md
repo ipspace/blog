@@ -7,11 +7,9 @@ series:
 - ha-switching
 - distributed-systems
 series_title: Graceful Restart (GR)
-tags:
-- IP routing
-- high availability
-- networking fundamentals
+tags: [ IP routing, high availability, networking fundamentals ]
 title: Graceful Restart (GR) 101
+networking-fundamentals_tag: deep
 ---
 In the *Non-Stop Forwarding* (NSF) article, I mentioned that the routers adjacent to the device using NSF have to play along to make the idea work. That capability is called *Graceful Restart*. Today we'll explore its intricate details, be diplomatic, and leave the shortcomings and tradeoffs for [another blog post](/2021/10/graceful-restart-control-plane-protocols/).
 

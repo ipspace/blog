@@ -1,11 +1,9 @@
 ---
 date: 2010-06-16 07:33:00+02:00
-tags:
-- MPLS
-- IP routing
-- WAN
+tags: [ MPLS, IP routing, WAN, BFD ]
 title: BFD Has Reached RFC Status
 url: /2010/06/bfd-has-reached-rfc-status/
+bfd_tag: basics
 ---
 Bidirectional Forwarding Detection (BFD) protocol has finally been published as a series of RFCs. BFD gives you [quick failure detection between L3 hops](/kb/Internet/BFD/) (routers) regardless of the underlying technology and equipment (modems, media converters, bridges). It's been gradually introduced in Cisco IOS during the last few years; release 15.0M and 12.2SRE contain almost everything you'll ever need (missing: multihop BGP support and MPLS LSP support).
 

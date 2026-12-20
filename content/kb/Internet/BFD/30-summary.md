@@ -15,3 +15,5 @@ Practice BFD configuration in these free lab exercises. They use [_netlab_](http
 
 * [Use BGP Timers and BFD to Speed Up BGP Convergence](https://bgplabs.net/basic/7-bfd/) ([BGP labs](https://bgplabs.net/))
 * [Use BFD to Speed Up IS-IS Failure Detection](https://isis.bgplabs.net/feature/8-bfd/) ([IS-IS labs](https://isis.bgplabs.net/))
+
+You'll find more BFD-related blog posts on the [BFD landing page](/tag/bfd/).

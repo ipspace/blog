@@ -1,10 +1,9 @@
 ---
 date: 2014-10-20 07:15:00+02:00
-tags:
-- link aggregation
-- IP routing
+tags: [ link aggregation, IP routing, BFD ]
 title: 'Micro-BFD: BFD over LAG (Port Channel)'
 url: /2014/10/micro-bfd-bfd-over-lag-port-channel/
+bfd_tag: lag
 ---
 The discussion in the comments to my [*LAG versus ECMP*](/2014/10/lag-versus-ecmp/) post took a totally unexpected turn when someone mentioned BFD failure detection over port channels (link aggregation groups -- LAGs).
 

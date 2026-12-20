@@ -4,10 +4,10 @@ dcbgp_tag: design
 series:
 - dcbgp
 series_weight: 750
-tags:
-- BGP
+tags: [ BGP, BFD ]
 title: Improving BGP Convergence Without Tweaking BGP Timers
 url: /2017/09/improving-bgp-convergence-without/
+bfd_tag: bgp
 ---
 One of the perks of my [online courses](http://www.ipspace.net/Courses) is the lifetime access to course Slack team, and you'd amazed by the variety of questions asked there. Not so long ago I got one on BGP timers:
 

@@ -2,11 +2,11 @@
 date: 2020-11-10 07:14:00+00:00
 series:
 - fast-failover
-tags:
-- IP routing
+tags: [ IP routing, BFD ]
 title: 'Fast Failover: The Challenge'
 short_summary: |
   Before we get into the details, let's look at why rapid convergence after a link or node failure is hard, and what challenges we might encounter.
+bfd_tag: basics
 ---
 Sometimes you're asked to design a network that will reroute around a failure in milliseconds. Is that feasible? Maybe. Is it simple? Absolutely not. 
 

@@ -3,13 +3,13 @@ date: 2020-11-17 07:46:00+00:00
 lastmod: 2020-11-20 15:10:00
 series:
 - fast-failover
-tags:
-- IP routing
-- networking fundamentals
+tags: [ IP routing, networking fundamentals, BFD ]
 title: How Fast Can We Detect a Network Failure?
 sidebar_diagram: /2020/11/FRR_Failure_Detection.jpg
 short_summary: |
   The limiting factor in a rapid convergence solution is often the time it takes to detect a link or node failure. This blog post describes several fast failure detection mechanisms, from link signaling to BFD.
+bfd_tag: basics
+networking-fundamentals_tag: deep
 ---
 In the [introductory fast failover blog post](/2020/11/fast-failover-challenge/), I mentioned the challenge of fast link- and node failure detection, and how it makes little sense to waste your efforts on fast failover tricks if the routing protocol convergence time has the same order of magnitude as failure detection time.
 
