@@ -37,7 +37,7 @@ I also decided to clean up, update and repost some of them on ipSpace.net.
 ### VPN
 
 * [Flexible Extranet Implementation](https://web.archive.org/web/20160624030450/https://learning.nil.com/tips-and-tricks/technical-articles/show/flexible-extranet-implementation/) (archived)
-* [Add a VPN to an Enterprise Network with Multi-VRF Functionality](https://web.archive.org/web/20150117233610/https://learning.nil.com/tips-and-tricks/technical-articles/show/add-a-vpn-to-an-enterprise-network-with-multi-vrf-functionality/) (archived)
+* [Add a VPN to an Enterprise Network with Multi-VRF Functionality](MultiVRF/)
 
 ### Multihoming
 
