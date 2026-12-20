@@ -1,0 +1,51 @@
+{
+   "comments": [
+      {
+         "date": "25 February 2026 02:33",
+         "html": "<p>GoBGP has a good gRPC API. For a project where I needed a BGP daemon to send some routes it was a perfect match. I wrote a REST API around that to have an high level interface. </p>\n\n<p>I really don&#39;t see the point of writing (well &quot;vibe-code&quot;) a new daemon for BGP which is not a trivial protocol in my opinion.</p>\n",
+         "id": "2897",
+         "name": " Chris",
+         "pub": "2026-02-25T14:33:55",
+         "type": "comment"
+      },
+      {
+         "comments": [
+            {
+               "date": "26 February 2026 08:37",
+               "html": "<p>The way I read the BMP RFC, it&#39;s like SPAN port, but for BGP (not to mention the arcane encoding that only an IETF old-timer could appreciate &#x1F61C;)</p>\n\n<p>That definitely has its use cases, but in this case, I&#39;d be looking for something that can produce responses to ad-hoc queries like &quot;which routes from AS X do I have in the BGP table&quot; or &quot;who is advertising 8.8.8.0/24&quot;, preferably returned in something easy to parse like JSON.</p>\n",
+               "id": "2899",
+               "name": " Ivan Pepelnjak",
+               "pub": "2026-02-26T08:37:29",
+               "ref": "2898",
+               "type": "comment"
+            },
+            {
+               "date": "05 March 2026 09:27",
+               "html": "<p>&gt; I&#39;d be looking for something that can produce responses to ad-hoc queries</p>\n\n<p>In the case of BMP, it is not the router that answers these queries. It is the &quot;BMP Collector&quot; that should be doing the answering to those queries.</p>\n\n<p>With BMP the design is this: <br />\nA router sends all incoming routes to a BMP Collector. <br />\nThe BMP Collector is some piece of software, running on a Unix box somewhere. <br />\nIt receives all the routes, all the stats, and all the peer up/down events from one or more routers. <br />\nThe BMP Collector stores all that information (in RAM, or on disk).  </p>\n\n<p>Then you can ask the BMP Collector (who now has all the BGP data of all the peers, all the routers, all the routes) about all the events and details you want. The BMP Collector will burn the cpu-cycles to do the queries, run the summaries, calculate averages, find specific routes and events, etc.  </p>\n\n<p>The whole goal of BMP is that you don&#39;t have to burn expensive resources on the router. On a router you only spend bandwidth to send the data to the Collector. The expensive stuff is done of a cheap Unix box.</p>\n",
+               "id": "2907",
+               "name": "henk",
+               "pub": "2026-03-05T21:27:32",
+               "ref": "2899",
+               "type": "comment"
+            }
+         ],
+         "date": "25 February 2026 10:05",
+         "html": "<p>&gt; with a socket interface returning information on BGP neighbors, received and sent routes.</p>\n\n<p>We have BMP for that. <br />\nLast I heard, Nokia SR-OS has an awesome BMP implementation ....</p>\n",
+         "id": "2898",
+         "name": " henk",
+         "pub": "2026-02-25T22:05:21",
+         "type": "comment"
+      },
+      {
+         "date": "04 March 2026 08:22",
+         "html": "<p>Science projects get more clicks. </p>\n",
+         "id": "2906",
+         "name": " Jeff McLaughlin ",
+         "pub": "2026-03-04T20:22:04",
+         "type": "comment"
+      }
+   ],
+   "count": 3,
+   "type": "post",
+   "url": "2026/02/ai-speaking-bgp.html"
+}

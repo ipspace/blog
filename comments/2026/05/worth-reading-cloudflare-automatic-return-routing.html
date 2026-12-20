@@ -1,0 +1,122 @@
+<div class="comments post" id="comments">
+  <h4>3 comments:</h4>
+  <div class="comments-content">
+    <div class="comment-thread">
+        <ol>
+      <div>
+        <li class="comment" id="2953">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow"> EK</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2953" href="#2953">06 May 2026 04:14</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Sounds like F5 auto last hop where packets are returned based on mac address but in larger scale.</p>
+</div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2959">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Erik Auerswald</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2959" href="#2959">09 May 2026 04:11</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>The way I read the Cloudflare blog post, they were looking for a solution
+to a specific problem.  I&#39;d assume they already had a per-customer
+Internet gateway with NAT that connected via tunnels to each site of the
+respective customer.  Then a (potential) customer wanted to use the same
+IP addresses in more than one of their sites.</p>
+
+<p>Common guidance when dealing with overlapping IP address spaces
+includes use of VRFs and NAT.  VRFs can be used to keep the address
+spaces separate, and NAT can be used to employ a combined address space
+with unique addresses for each customer site for the shared resources
+(in this case, the Internet gateway).  This would mean to introduce
+additional VRFs per site and additional NAT between the Internet gateway
+and the customer sites.</p>
+
+<p>Instead, they extended their existing solution by utilizing the existing
+stateful NAT towards the Internet (which includes connection tracking)
+and the special circumstance that each customer site is connected with
+a tunnel to the Internet gateway.  They replaced the routing lookup for
+return traffic with an additional entry in the connection information,
+i.e., the tunnel interface to send the return traffic.  This uses
+existing information, i.e., no additional information like address space
+mappings or new VRF IDs are needed.  They did not need to introduce
+per-site VRFs, and did not need additional per-site NAT.</p>
+
+<p>This solution works here because the customer already separates their
+overlapping IP address space (they use remote sites for this), each site
+already has a direct tunnel to the Internet gateway, and the Internet
+gateway already uses stateful NAT with connection tracking.  It also helps
+that Cloudflare implement their own packet forwarding infrastructure.</p>
+</div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2960">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Erik Auerswald</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2960" href="#2960">10 May 2026 04:04</a>
+              </span>
+            </div>
+            <div class="comment-content">The many words of the Cloudflare blog post might hide the most important point: Cloudflare extended the functionality of this product not by adding complexity, but by *simplifying* the solution.<br />
+
+<p>They could have added (more) well-orchestrated inter-VRF NAT functionality to their existing solution to make the destination IP based routing lookup for return traffic work with overlapping site prefixes (no theoretical reason why this should fail).</p>
+
+<p>Instead, they removed the destination IP based routing lookup for return traffic. They removed per-site prefix information from the existing solution, because it is not necessary for the intended functionality. This enabled the solution to work with any site prefix, overlapping or not.</p>
+</div>
+              <div class="comment-replies">
+                <div class="comment-thread inline-thread">
+                  <span class="thread-count"><a>Replies</a></span>
+                    <ol>
+      <div>
+        <li class="comment" id="2961">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Ivan Pepelnjak</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2961" href="#2961">10 May 2026 04:25</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>And while I still claim they do something equivalent to inter-VRF NAT (maybe replacing client NAT with client interface in the flow table), I completely agree with this ;)</p>
+
+<p>And yes, we need more of this type of creative thinking (and less marketing hype and FUD).</p>
+</div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2962">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Erik Auerswald</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2962" href="#2962">11 May 2026 10:23</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>While what they do could also be done using inter-VRF NAT, I would not call their solution &quot;equivalent&quot;, because it is more specialized than inter-VRF NAT.</p>
+</div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+                </div>
+              </div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+    </div>
+  </div>
+</div>

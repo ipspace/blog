@@ -1,0 +1,94 @@
+{
+   "comments": [
+      {
+         "comments": [
+            {
+               "date": "05 December 2024 10:22",
+               "html": "<p>It&#39;s still the &quot;sloppy intern bullshit&quot; (as in &quot;some things are factually wrong&quot;) but I agree it sounds pretty impressive.</p>\n\n<p>As for &quot;netlab topology&quot;, we might be able to inspect the forwarding tables, but who knows what would really happen in ASICs. I try to stay away from testing data-plane or real-time features in virtual labs.</p>\n",
+               "id": "2477",
+               "name": "Ivan Pepelnjak",
+               "pub": "2024-12-05T10:22:27",
+               "ref": "2476",
+               "type": "comment"
+            },
+            {
+               "date": "05 December 2024 08:14",
+               "html": "<p>I think with a test lab (IOS XE with per-prefix VPN labels) you would be able to prove the oxymoron with the help of debug outputs. I see no need for support of data-plane features in this case. <br />\nYou will never know the internals of ASICs anyway unless you sign an NDA.</p>\n",
+               "id": "2479",
+               "name": "Anonymous",
+               "pub": "2024-12-05T20:14:01",
+               "ref": "2477",
+               "type": "comment"
+            }
+         ],
+         "date": "04 December 2024 07:53",
+         "html": "<p>Just copy your last paragraph and upload it to ChatGPT. The answer is pretty impressive (though I&#39;m not an advocate of ChatGPT). \nFinally you could build a corresponding topology with netlab and test it.</p>\n",
+         "id": "2476",
+         "name": "Anonymous",
+         "pub": "2024-12-04T19:53:49",
+         "type": "comment"
+      },
+      {
+         "date": "05 December 2024 07:07",
+         "html": "Correction: Add path on RR or unique RD on PE. Both ensure that path hiding at RR doesn&rsquo;t occur.<br />\n\n<p>And how do you potentially monitor. BMP Local RIB, RFC 9069 with Path Marking, https://datatracker.ietf.org/doc/html/draft-ietf-grow-bmp-path-marking-tlv.</p>\n",
+         "id": "2478",
+         "name": "Thomas ",
+         "pub": "2024-12-05T19:07:27",
+         "type": "comment"
+      },
+      {
+         "date": "07 December 2024 01:29",
+         "html": "<p>You have no mass withdrawal mechanism for L3VPN PE-CE link fail scenario, so BGP PIC EDGE is a kind of impossible in this use case.</p>\n\n<p>There was a draft to introduce such thing to enable BGP PIC edge for L3VPN https://www.ietf.org/archive/id/draft-raszuk-aggr-withdraw-00.txt but nobody cares.</p>\n\n<p>PE fail scenario is still relevant, but that is another story even if per-vrf label allocation mode is used. You just need to advertise BestExternal route labels in a per-NH fashion.</p>\n",
+         "id": "2480",
+         "name": " Roman",
+         "pub": "2024-12-07T01:29:44",
+         "type": "comment"
+      },
+      {
+         "date": "09 January 2025 06:55",
+         "html": "per-ce label allocation mode is actually supported in IOS-XE through the following configuration:<br />\n\n<p>mpls label mode &#123;vrf vrf-name | all-vrfs&#125; protocol &#123;bgp-vpnv4 | bgp-vpnv6 | all-afs&#125; &#123;per-ce&#125;</p>\n",
+         "id": "2503",
+         "name": " Harold Ritter",
+         "pub": "2025-01-09T18:55:27",
+         "type": "comment"
+      },
+      {
+         "comments": [
+            {
+               "date": "22 March 2025 08:48",
+               "html": "<p>Thank you! It&#39;s always &quot;lovely&quot; to discover these unexpected details.</p>\n",
+               "id": "2573",
+               "name": " Ivan Pepelnjak",
+               "pub": "2025-03-22T08:48:58",
+               "ref": "2572",
+               "type": "comment"
+            }
+         ],
+         "date": "22 March 2025 12:00",
+         "html": "<p>Great stuff Ivan.\nTotally agree with Thomas on unique RDs per PE.  I just have JunOS auto-generate type 1 RDs based on the PE loopback, which has the added bonus of not having to configure it manually for each VRF.  https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/statement/route-distinguisher-id-edit-routing-options.html</p>\n\n<p>Here are some other &quot;fun&quot; JunOS L3VPN PE protection/multipath tidbits I&#39;ve learned recently:</p>\n\n<p>PE-CE link protection <em>requires</em> vrf-table-label as of JunOS 12.3.\nhttps://www.juniper.net/documentation/us/en/software/junos/vpn-l3/topics/topic-map/l3-vpns-pe-link-protection.html\nI tried it in the lab without it, &amp; it causes a circular VPN label generation ping-pong fight between the PEs...  (bug or feature?)</p>\n\n<p>chained-composite-nexthop and vpn-unequal-cost equal-external-internal nerd knobs are mutually exclusive:\nhttps://www.juniper.net/documentation/us/en/software/junos/vpn-l3/topics/topic-map/l3-vpns-load-balancing.html</p>\n",
+         "id": "2572",
+         "name": " Blake",
+         "pub": "2025-03-22T00:00:14",
+         "type": "comment"
+      },
+      {
+         "date": "01 November 2025 11:30",
+         "html": "regarding this statement:<br />\n&quot;<br />\nHowever, using per-prefix VPN labels (the default on Cisco IOS, where we first encountered the PIC Edge idea) effectively blocks the Prefix Independent Convergence part of the PIC Edge as each prefix uses a different VPN MPLS label. The only way to reduce the number of FIB updates seems to be the per-CE label allocation mode.<br />\n&quot;<br />\n\n<p>I might be missing something but I have always assumed that the Junos&#39; command chained-composite-next-hop and Cisco&#39;s IOSXR BGP PIC CORE allow PIC even when there&#39;s a service label per prefix since the service label is at the very top level of the FIB hierarchy and not at the very end anymore. </p>\n",
+         "id": "2790",
+         "name": "Andrea Di Donato",
+         "pub": "2025-11-01T11:30:09",
+         "type": "comment"
+      },
+      {
+         "date": "05 November 2025 02:32",
+         "html": "<p>what about solving the issue by not using &#39;BGP Best External&#39; but a better &#39;admin distance&#39; (in cisco terms) for the eBGP prefixes ? \nIn Junos it&#39;d be the command &#39;preference X&#39; with X &lt; 170 within the BGP peer Group of type external. In that case the eBGP route would always be active on the backup egress PE. </p>\n\n<p>Cheers/ciao</p>\n\n<p>Andrea</p>\n",
+         "id": "2794",
+         "name": " andrea di donato",
+         "pub": "2025-11-05T14:32:45",
+         "type": "comment"
+      }
+   ],
+   "count": 7,
+   "type": "post",
+   "url": "2024/12/pic-edge-oxymoron.html"
+}

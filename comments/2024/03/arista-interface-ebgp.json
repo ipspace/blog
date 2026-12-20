@@ -10,6 +10,24 @@
                "pub": "2024-03-22T15:28:21",
                "ref": "2152",
                "type": "comment"
+            },
+            {
+               "date": "10 July 2024 12:41",
+               "html": "<p>I happened to trip across the Arista TOI that details why this knob exists. Can confirm it&#39;s a forwarding ASIC knob that is only relevant for some hardware platforms. Just in case you need a solid reference:</p>\n\n<p>https://www.arista.com/en/support/toi/eos-4-17-0f/13784-ip-addressless-forwarding-changes-for-bgp-v6-nexthop-for-v4-routes</p>\n",
+               "id": "2333",
+               "name": " Eric D",
+               "pub": "2024-07-10T00:41:26",
+               "ref": "2154",
+               "type": "comment"
+            },
+            {
+               "date": "10 July 2024 07:50",
+               "html": "<p>Thanks a million for confirming that!</p>\n",
+               "id": "2334",
+               "name": "Ivan Pepelnjak",
+               "pub": "2024-07-10T07:50:16",
+               "ref": "2333",
+               "type": "comment"
             }
          ],
          "date": "22 March 2024 10:12",
@@ -46,9 +64,36 @@
          "name": " Dan Massameno",
          "pub": "2024-03-22T13:54:59",
          "type": "comment"
+      },
+      {
+         "comments": [
+            {
+               "date": "20 August 2024 07:46",
+               "html": "<p>You could use the same AS on all switches of the same tier (might require <strong>allowas-in</strong> on the remote end) and specify the <strong>remote-as</strong> on the peer group. I haven&#39;t found the <strong>remote-as external</strong> feature in Arista EOS yet.</p>\n",
+               "id": "2391",
+               "name": "Ivan Pepelnjak",
+               "pub": "2024-08-20T07:46:46",
+               "ref": "2390",
+               "type": "comment"
+            }
+         ],
+         "date": "19 August 2024 08:49",
+         "html": "<p>thank you for this, helped alot.\nIs there a way we don&#39;t have to specify any remote-as ?\nexternal keyword is missing in arista OS?</p>\n",
+         "id": "2390",
+         "name": "Shubham",
+         "pub": "2024-08-19T20:49:14",
+         "type": "comment"
+      },
+      {
+         "date": "20 June 2025 12:47",
+         "html": "<p>I just set this up, Arista EOS 4.28.13.1M peering with Cumulus 5.13, no IPv4 set on the uplinks, uplinks set as no switchport and IPv6 enable.</p>\n\n<p>All routes were exchanged and received (I could see all loopbacks of all other switches), but I could not ping between loopbacks. I could not even ping the loopback of the direct neighbour (Cumulus).</p>\n\n<p>When I threw in &quot;ip routing ipv6 interfaces&quot;, things suddenly worked.</p>\n\n<p>So chances are good that you need it...</p>\n",
+         "id": "2676",
+         "name": " Robin Christ",
+         "pub": "2025-06-20T12:47:42",
+         "type": "comment"
       }
    ],
-   "count": 2,
+   "count": 4,
    "type": "post",
    "url": "2024/03/arista-interface-ebgp.html"
 }

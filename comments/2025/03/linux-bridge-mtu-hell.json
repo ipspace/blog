@@ -1,0 +1,34 @@
+{
+   "comments": [
+      {
+         "comments": [
+            {
+               "date": "12 March 2025 07:54",
+               "html": "<p>Technically, a packet too big on ingress should be dropped (as it could not fit into the input buffer), but of course, that&#39;s not how Linux bridges work; they are just shuffling pointers to packet buffers.</p>\n\n<p>Anyway, the bridge SHOULD NOT send the PTB message anyway (or mess with the packets), and in my case, it COULD NOT because it had no IP address.</p>\n\n<p>Finally, there&#39;s nothing the egress interface could do -- it never saw the packet anyway.</p>\n",
+               "id": "2564",
+               "name": "Ivan Pepelnjak",
+               "pub": "2025-03-12T07:54:31",
+               "ref": "2563",
+               "type": "comment"
+            }
+         ],
+         "date": "11 March 2025 06:41",
+         "html": "<p>great bit! I just had great fun discovering that MTU is apparently only applied on egress?! Which also means that, contrary to my previous belief, a packet bigger than the MTU on an ingress port will not cause a packet too big message to be sent back. Which means trouble when the egress interface can not reach the sender of the packet. But that&#39;s only a theoretical scenario, right? Right...</p>\n",
+         "id": "2563",
+         "name": " tmp",
+         "pub": "2025-03-11T18:41:15",
+         "type": "comment"
+      },
+      {
+         "date": "24 March 2025 08:07",
+         "html": "<p>My favourite &quot;perk&quot; of linux bridging is when it drops MTU to the lowest MTU of its members. It can bite hard on Cumulus with one mistake.</p>\n",
+         "id": "2574",
+         "name": " Michał Margula",
+         "pub": "2025-03-24T08:07:55",
+         "type": "comment"
+      }
+   ],
+   "count": 2,
+   "type": "post",
+   "url": "2025/03/linux-bridge-mtu-hell.html"
+}

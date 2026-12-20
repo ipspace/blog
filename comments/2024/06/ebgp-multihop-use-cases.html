@@ -1,5 +1,5 @@
 <div class="comments post" id="comments">
-  <h4>10 comments:</h4>
+  <h4>12 comments:</h4>
   <div class="comments-content">
     <div class="comment-thread">
         <ol>
@@ -407,6 +407,20 @@ Switch uplinks to cores and 2 connections to firewall (one inside one outside in
           </div>
         </li>
       </div>
+      <div>
+        <li class="comment" id="2339">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow"> Sheikh</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2339" href="#2339">19 July 2024 10:34</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>We used to use Ebgp multihop for rtbh with our transit provider too. Point to be noted, strict security policy should be maintained else if in wrong hand might create chaos.</p>
+</div>
+          </div>
+        </li>
+      </div>
   </ol>
 
                 </div>
@@ -443,6 +457,93 @@ Switch uplinks to cores and 2 connections to firewall (one inside one outside in
 <p>Functionally this is equivalent to peering over the firewall, so I&#39;ll probably keep that one.</p>
 
 <p>Thank you!</p>
+</div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+                </div>
+              </div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2326">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow"> Qais</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2326" href="#2326">07 July 2024 01:07</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>So there was this requirement from a customer that wants to have an EBGP session with Our PE, cos he wants to do Multi homing with another provider.  He just got his own Public  AS Number. But until now was peering with a managed CPE that actually connects to our PE..
+Customer requirement is to peer with a Public AS
+Our PE has a Public AS
+Our Managed CPE has a private AS it sits between the PE and customer CPE.
+Our Business don&#39;t want the Customer CPE to bypass the managed CPE and Peer with the PE cos they will loose revenue on the managed CPE.
+So we proposed keeping the managed CPE for link monitoring and netflow. And do the Peering between the Customer CPE and our PE using multi hop EBGP.</p>
+</div>
+              <div class="comment-replies">
+                <div class="comment-thread inline-thread">
+                  <span class="thread-count"><a>Replies</a></span>
+                    <ol>
+      <div>
+        <li class="comment" id="2327">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Ivan Pepelnjak</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2327" href="#2327">07 July 2024 03:03</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Thank you. An interesting way to solve a layer-9 problem with multihop EBGP ;) </p>
+
+<p>Might add it as a challenge lab because you&#39;re probably not the only one dealing with that approach.</p>
+</div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+                </div>
+              </div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2482">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow"> Mathieu Goessens</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2482" href="#2482">10 December 2024 06:14</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Hello,</p>
+
+<p>Althrough not a very common usecase, I use it to connect to a few peers, redistribute (without selection, one connection per peer) and let students / trainees see &quot;the&quot; DFZ (in read only) from a few points, look for routes, communities (routes received from a peer, a customer, from which place...), try RPKI etc.</p>
+
+<p>I think it is nice to figure out BGP usage, and it would be a nice excuse to explain EBGP (recursion :) and explain people how what they use have been done)</p>
+
+<p>Happy to discuss it if you like: mathieu dot goessens at univ-rennes1 dot fr (please tag the subject with [bgp]), especially if you have sessions to offers or fun ideas to make students look at. Right now all my peers are in .fr or .eu, and were setup using private contacts, except &lt;https://lukasz.bromirski.net/post/bgp-w-labie-3/&gt; which can be a good start if you want to try :)</p>
+</div>
+              <div class="comment-replies">
+                <div class="comment-thread inline-thread">
+                  <span class="thread-count"><a>Replies</a></span>
+                    <ol>
+      <div>
+        <li class="comment" id="2483">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Ivan Pepelnjak</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2483" href="#2483">10 December 2024 03:23</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Great use case! I wonder whether your students realize how lucky they are.</p>
+
+<p>Thank you! Ivan</p>
 </div>
           </div>
         </li>

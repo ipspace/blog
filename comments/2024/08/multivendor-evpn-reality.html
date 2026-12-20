@@ -1,0 +1,109 @@
+<div class="comments post" id="comments">
+  <h4>2 comments:</h4>
+  <div class="comments-content">
+    <div class="comment-thread">
+        <ol>
+      <div>
+        <li class="comment" id="2394">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Alex</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2394" href="#2394">27 August 2024 05:59</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Hi Ivan, great work. </p>
+
+<p>EVPN has come a long way, for unicast services there is now a level of maturity and feature consistency across vendors for the most common deployment models; vlan-based, A-A and symmetric IRB, to ensure successful interop. This is illustrated in the EANTC test reports of the past few years, with the focus now moving to more complex deployment models involving dual-stack, OISM and EVPN GWs. </p>
+
+<p>I don&rsquo;t think we should make light of the EANTC work, it&rsquo;s an independent test event which all the major vendors attend, with the sole aim of validating interoperability through compliance to the IETF standards. So the focus is not just making things work but rather ensuring compliance to the relevant standard(s) with the results independently verified.</p>
+
+<p>Happy to discuss further if you have any questions.  </p>
+
+<p>Alex</p>
+</div>
+              <div class="comment-replies">
+                <div class="comment-thread inline-thread">
+                  <span class="thread-count"><a>Replies</a></span>
+                    <ol>
+      <div>
+        <li class="comment" id="2395">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Ivan Pepelnjak</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2395" href="#2395">27 August 2024 06:20</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Thanks for the feedback Alex!</p>
+
+<p>Just a minor detail: I absolutely didn&#39;t want to make light of EANTC work; I just wanted to say that the environment in which those tests are executed often differs slightly from what one might encounter in a typical deployment. I would suspect that the software images are not exactly the LTS releases, and the people configuring the boxes might know a bit more about the nerd knobs and inner workings of the devices than an average networking engineer.</p>
+
+<p>Best, Ivan</p>
+</div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+                </div>
+              </div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2420">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow"> Jorge</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2420" href="#2420">23 September 2024 12:02</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Ivan, very interesting, thanks for this.</p>
+
+<p>A couple of things called my attention for srl:</p>
+
+<p>Central routing 
+Unnumbered EBGP</p>
+
+<p>Both are fully supported in srlinux. For central routing, proxy-arp is needed in the layer-2 leaf node, since srlinux assumes the central IRB mac/ip will be distributed via EVPN.</p>
+
+<p>In case it helps..
+Thanks.
+Jorge</p>
+</div>
+              <div class="comment-replies">
+                <div class="comment-thread inline-thread">
+                  <span class="thread-count"><a>Replies</a></span>
+                    <ol>
+      <div>
+        <li class="comment" id="2421">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow"> Ivan Pepelnjak</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2421" href="#2421">23 September 2024 03:03</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Thanks a million for the feedback! We solved the unnumbered EBGP in the meantime (it works now).</p>
+
+<p>For the central routing case, everyone else works with pure layer-2 switching at the edge, so I&#39;m not going to change the setup but will add a caveat to the test results.</p>
+
+<p>Thanks again, Ivan</p>
+</div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+                </div>
+              </div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+    </div>
+  </div>
+</div>

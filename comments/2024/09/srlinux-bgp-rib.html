@@ -1,0 +1,76 @@
+<div class="comments post" id="comments">
+  <h4>1 comments:</h4>
+  <div class="comments-content">
+    <div class="comment-thread">
+        <ol>
+      <div>
+        <li class="comment" id="2414">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Vincent Bernat</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2414" href="#2414">15 September 2024 07:30</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>It does not seem that alien. I think this is the same for Juniper (there are attributes as source protocol and advertising protocol, &quot;show route protocol bgp&quot; and &quot;show route advertising-protocol bgp&quot;) and for BIRD (same, &quot;show route protocol X&quot; and &quot;show route export X&quot;).</p>
+</div>
+              <div class="comment-replies">
+                <div class="comment-thread inline-thread">
+                  <span class="thread-count"><a>Replies</a></span>
+                    <ol>
+      <div>
+        <li class="comment" id="2415">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow"> Ivan Pepelnjak</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2415" href="#2415">16 September 2024 03:07</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Checked what vPTX does. It does enter routes from all protocols in the routing table (the thing you can check with <strong>show route</strong>) like FRRouting, but it does not create BGP entries out of OSPF entries just for the fun of it, like SR Linux does.</p>
+</div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2565">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Cathal Mooney</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2565" href="#2565">12 March 2025 12:19</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Both seem to operate roughly the same way in terms of how redistribution is configured.  You need to redistribute in a policy from one protocol to the other, no &#39;redistribute&#39; commands or &#39;network&#39; statements.  That much of it I kind of like.</p>
+
+<p>Juniper has a default deny though.  Unless you explicitly export &quot;from protocol OSPF&quot; to BGP then it doesn&#39;t happen.  I think that&#39;s better tbh, but I guess it just means on SRL you need to make sure to have sensible policies everywhere.</p>
+</div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2416">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Vincent Bernat</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2416" href="#2416">16 September 2024 10:40</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>My point is that there is no BGP RIB. There is a single RIB. Juniper does not show you OSPF routes when you use &quot;show route protocol bgp&quot; because &quot;protocol bgp&quot; means the source of the route is BGP. I think that SR Linux is just using a different presentation of the RIB when you use &quot;show protocols bgp route&quot; to display attributes relevant to BGP.</p>
+</div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+                </div>
+              </div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+    </div>
+  </div>
+</div>

@@ -1,0 +1,93 @@
+<div class="comments post" id="comments">
+  <h4>1 comments:</h4>
+  <div class="comments-content">
+    <div class="comment-thread">
+        <ol>
+      <div>
+        <li class="comment" id="2981">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow"> Stephan Lochner</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2981" href="#2981">18 May 2026 09:51</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Hi Ivan,</p>
+
+<p>thank you for all your effort.
+What I just wanted to ask: Is there already testing going on on Ubuntu 26.04? Not that their is a real demand right now, but this question will come from my colleagues pretty soon :)</p>
+
+<p>Stephan</p>
+</div>
+              <div class="comment-replies">
+                <div class="comment-thread inline-thread">
+                  <span class="thread-count"><a>Replies</a></span>
+                    <ol>
+      <div>
+        <li class="comment" id="2986">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Ivan Pepelnjak</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2986" href="#2986">18 May 2026 04:15</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Thanks for the poke. I will start testing stuff on Ubuntu 26.04, but I have to build a Vagrant box first (unless one appeared on Vagrant Cloud lately), which will incidentally solve another thing I wanted to fix. So, after a few rounds of yak-shaving, I should have a working environment ;)</p>
+
+<p>Anyway, I don&#39;t expect many surprises regarding the core functionality, particularly as we&#39;re developing on the latest Python releases and keep as far away from Ansible as possible. The quirks might surface in the VM handling, in which case the first fallback recommendation will be &quot;use vrnetlabs&quot;.</p>
+
+<p>More later, have a yak to shave ;)) Ivan</p>
+</div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2987">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Ivan Pepelnjak</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2987" href="#2987">18 May 2026 04:48</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Skipped the yak-shaving (found a viable Vagrant box), here are the first results of running <em>netlab</em> on Ubuntu 26.04:</p>
+
+<ul>
+<li><code>netlab install libvirt</code> fails due to a changed definition of the <code>qemu-kvm</code> package (https://github.com/ipspace/netlab/issues/3408)</li>
+<li>containerlab, Ansible, and gRPC libraries installation works</li>
+<li>I was able to run labs with FRR and SR Linux containers</li>
+</ul>
+
+<p>So, the core functionality (almost) works; testing rarely-used VMs will probably result in more bug reports.</p>
+</div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2988">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Stephan Lochner</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2988" href="#2988">19 May 2026 08:17</a>
+              </span>
+            </div>
+            <div class="comment-content">Thanks for testing : )<br />
+
+
+</div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+                </div>
+              </div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+    </div>
+  </div>
+</div>

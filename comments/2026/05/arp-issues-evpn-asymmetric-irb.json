@@ -1,0 +1,64 @@
+{
+   "comments": [
+      {
+         "comments": [
+            {
+               "date": "16 May 2026 11:56",
+               "html": "<p>Thank you. Eventually getting there... ;), the corresponding lab exercise is here: https://evpn.bgplabs.net/evpn/9-arp-routes/</p>\n",
+               "id": "2980",
+               "name": " Ivan Pepelnjak",
+               "pub": "2026-05-16T11:56:29",
+               "ref": "2979",
+               "type": "comment"
+            }
+         ],
+         "date": "15 May 2026 09:33",
+         "html": "<p>Another great article and lab, Ivan! </p>\n\n<p>I&rsquo;d throw an extra challenge out to the inquisitive readers: How could you force Symmetric IRB forwarding in this exact lab while keeping an IP address in every VLAN on every PE? In other words, what specifically influences Symmetric vs Asymmetric forwarding behavior?</p>\n",
+         "id": "2979",
+         "name": "Naveen Kumar Devaraj",
+         "pub": "2026-05-15T21:33:56",
+         "type": "comment"
+      },
+      {
+         "comments": [
+            {
+               "date": "18 May 2026 04:10",
+               "html": "<p>Thanks a million for taking the time and writing such a detailed explanation!!! </p>\n\n<p>Much obliged! Ivan</p>\n",
+               "id": "2985",
+               "name": " Ivan Pepelnjak",
+               "pub": "2026-05-18T16:10:23",
+               "ref": "2984",
+               "type": "comment"
+            }
+         ],
+         "date": "18 May 2026 01:53",
+         "html": "Regarding your mystery:<br />\n\n<p>FRR <a href=\"https://github.com/FRRouting/frr/blob/frr-10.6.1/zebra/zebra_dplane.c#L5739-L5741\">installs</a> type-2 routes into the Linux Kernel with the <code>NOARP</code> flag set:</p>\n\n<pre>\r\n\tresult = neigh_update_internal(\r\n\t\tDPLANE_OP_NEIGH_INSTALL, ifp, (const void *)mac, AF_ETHERNET,\r\n\t\tip, 0, flags, DPLANE_NUD_NOARP, update_flags, 0);\r\n</pre>\n\n<p>The <code>arp</code> command from <code>net-tools</code> <a href=\"https://sourceforge.net/p/net-tools/code/ci/v2.10/tree/arp.c#l554\">reads</a> the <code>/proc/net/snmp</code> file to display ARP entries:</p>\n\n<pre>\r\n#define _PATH_PROCNET_ARP\t\t&quot;/proc/net/arp&quot;\r\n</pre>\n\n<pre>\r\n    /* Open the PROCps kernel table. */\r\n    if ((fp = fopen(_PATH_PROCNET_ARP, &quot;r&quot;)) == NULL) &#123;\r\n\tperror(_PATH_PROCNET_ARP);\r\n\treturn (-1);\r\n    &#125;\r\n</pre>\n\n<p>The Linux Kernel <a href=\"https://elixir.bootlin.com/linux/v7.0.8/source/net/ipv4/arp.c#L1486\">skips</a> all <code>NOARP</code> entries when emitting <code>/proc/net/snmp</code> and explains the rationale in a helpful comment:</p>\n\n<pre>\r\nstatic void *arp_seq_start(struct seq_file *seq, loff_t *pos)\r\n&#123;\r\n\t/* Don&#39;t want to confuse &quot;arp -a&quot; w/ magic entries,\r\n\t * so we tell the generic iterator to skip NUD_NOARP.\r\n\t */\r\n\treturn neigh_seq_start(seq, pos, &amp;arp_tbl, NEIGH_SEQ_SKIP_NOARP);\r\n&#125;\r\n</pre>\n\n<p>The modern <code>ip</code> command from the <code>iproute2</code> suite uses the much more capable and sophisticated <code>rtnetlink</code> interface to interact with the Kernel.</p>\n\n<p>Best regards,\nSebastian</p>\n",
+         "id": "2984",
+         "name": "Sebastian Schrader",
+         "pub": "2026-05-18T13:53:39",
+         "type": "comment"
+      },
+      {
+         "comments": [
+            {
+               "date": "19 May 2026 07:13",
+               "html": "<p>Thanks a million! It&#39;s always great to hear real-life feedback.</p>\n",
+               "id": "2990",
+               "name": "Ivan Pepelnjak",
+               "pub": "2026-05-19T19:13:21",
+               "ref": "2989",
+               "type": "comment"
+            }
+         ],
+         "date": "19 May 2026 11:30",
+         "html": "<p>Another great post, Ivan!</p>\n\n<p>The problem with missing ARP entries and BUM traffic in EVPN-VXLAN environments is real. People often read somewhere that EVPN-VXLAN helps you avoid BUM and assume it just goes away. But what I&#39;ve seen a couple of times is cloud and hosting providers packing 10-20 /24 subnets into a single VLAN/VNI and leaving half of the address space unused. Point a single IP scanner at that range, and the fabric drowns in BUM traffic - every probe to a non-existent host triggers an ARP that floods VXLAN-wide, constantly.</p>\n\n<p>And as you point out in the post, asymmetric IRB makes this particularly bad - the ingress PE has to ARP into the destination VLAN over VXLAN for every probe, so the flood fans out across every VTEP carrying that VNI. Symmetric IRB at least localizes the ARP to the egress PE. The real fix in most of those cases, though, is to move to a Type-5-only design with smaller L2 segments. But I suspect that&#39;s a post for another day ;)</p>\n\n<p>On the multi-vendor side, the ARP suppression default itself is a fantastic trap. I had to re-learn every time how to turn it on/off for each vendor - and in some cases even per OS version.</p>\n",
+         "id": "2989",
+         "name": " Andrian Visnevschi",
+         "pub": "2026-05-19T11:30:59",
+         "type": "comment"
+      }
+   ],
+   "count": 3,
+   "type": "post",
+   "url": "2026/05/arp-issues-evpn-asymmetric-irb.html"
+}

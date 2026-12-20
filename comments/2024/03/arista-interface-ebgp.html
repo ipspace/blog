@@ -1,5 +1,5 @@
 <div class="comments post" id="comments">
-  <h4>2 comments:</h4>
+  <h4>4 comments:</h4>
   <div class="comments-content">
     <div class="comment-thread">
         <ol>
@@ -32,6 +32,36 @@ For the command &quot;&zwnj;ip routing ipv6 interfaces&quot;; I learned it durin
             <div class="comment-content"><p>Thanks for the feedback. I think I got it to work without the &quot;ip routing ipv6 interfaces&quot;, but of course, that was in a virtual lab.</p>
 
 <p>Maybe I didn&#39;t make the network big enough (so I had no transit switches), or the Linux TCP/IP stack (cEOS container) accepts IPv4 packets, whereas the forwarding ASIC is not programmed to accept them without that magic nerd knob.</p>
+</div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2333">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow"> Eric D</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2333" href="#2333">10 July 2024 12:41</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>I happened to trip across the Arista TOI that details why this knob exists. Can confirm it&#39;s a forwarding ASIC knob that is only relevant for some hardware platforms. Just in case you need a solid reference:</p>
+
+<p>https://www.arista.com/en/support/toi/eos-4-17-0f/13784-ip-addressless-forwarding-changes-for-bgp-v6-nexthop-for-v4-routes</p>
+</div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2334">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Ivan Pepelnjak</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2334" href="#2334">10 July 2024 07:50</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Thanks a million for confirming that!</p>
 </div>
           </div>
         </li>
@@ -120,6 +150,64 @@ And we know why Cisco dropped it. After many years they officially told us that 
 
                 </div>
               </div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2390">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Shubham</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2390" href="#2390">19 August 2024 08:49</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>thank you for this, helped alot.
+Is there a way we don&#39;t have to specify any remote-as ?
+external keyword is missing in arista OS?</p>
+</div>
+              <div class="comment-replies">
+                <div class="comment-thread inline-thread">
+                  <span class="thread-count"><a>Replies</a></span>
+                    <ol>
+      <div>
+        <li class="comment" id="2391">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Ivan Pepelnjak</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2391" href="#2391">20 August 2024 07:46</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>You could use the same AS on all switches of the same tier (might require <strong>allowas-in</strong> on the remote end) and specify the <strong>remote-as</strong> on the peer group. I haven&#39;t found the <strong>remote-as external</strong> feature in Arista EOS yet.</p>
+</div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+                </div>
+              </div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2676">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow"> Robin Christ</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2676" href="#2676">20 June 2025 12:47</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>I just set this up, Arista EOS 4.28.13.1M peering with Cumulus 5.13, no IPv4 set on the uplinks, uplinks set as no switchport and IPv6 enable.</p>
+
+<p>All routes were exchanged and received (I could see all loopbacks of all other switches), but I could not ping between loopbacks. I could not even ping the loopback of the direct neighbour (Cumulus).</p>
+
+<p>When I threw in &quot;ip routing ipv6 interfaces&quot;, things suddenly worked.</p>
+
+<p>So chances are good that you need it...</p>
+</div>
           </div>
         </li>
       </div>

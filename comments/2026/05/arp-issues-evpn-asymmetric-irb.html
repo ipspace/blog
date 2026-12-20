@@ -1,0 +1,167 @@
+<div class="comments post" id="comments">
+  <h4>3 comments:</h4>
+  <div class="comments-content">
+    <div class="comment-thread">
+        <ol>
+      <div>
+        <li class="comment" id="2979">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Naveen Kumar Devaraj</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2979" href="#2979">15 May 2026 09:33</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Another great article and lab, Ivan! </p>
+
+<p>I&rsquo;d throw an extra challenge out to the inquisitive readers: How could you force Symmetric IRB forwarding in this exact lab while keeping an IP address in every VLAN on every PE? In other words, what specifically influences Symmetric vs Asymmetric forwarding behavior?</p>
+</div>
+              <div class="comment-replies">
+                <div class="comment-thread inline-thread">
+                  <span class="thread-count"><a>Replies</a></span>
+                    <ol>
+      <div>
+        <li class="comment" id="2980">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow"> Ivan Pepelnjak</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2980" href="#2980">16 May 2026 11:56</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Thank you. Eventually getting there... ;), the corresponding lab exercise is here: https://evpn.bgplabs.net/evpn/9-arp-routes/</p>
+</div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+                </div>
+              </div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2984">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Sebastian Schrader</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2984" href="#2984">18 May 2026 01:53</a>
+              </span>
+            </div>
+            <div class="comment-content">Regarding your mystery:<br />
+
+<p>FRR <a href="https://github.com/FRRouting/frr/blob/frr-10.6.1/zebra/zebra_dplane.c#L5739-L5741">installs</a> type-2 routes into the Linux Kernel with the <code>NOARP</code> flag set:</p>
+
+<pre>
+	result = neigh_update_internal(
+		DPLANE_OP_NEIGH_INSTALL, ifp, (const void *)mac, AF_ETHERNET,
+		ip, 0, flags, DPLANE_NUD_NOARP, update_flags, 0);
+</pre>
+
+<p>The <code>arp</code> command from <code>net-tools</code> <a href="https://sourceforge.net/p/net-tools/code/ci/v2.10/tree/arp.c#l554">reads</a> the <code>/proc/net/snmp</code> file to display ARP entries:</p>
+
+<pre>
+#define _PATH_PROCNET_ARP		&quot;/proc/net/arp&quot;
+</pre>
+
+<pre>
+    /* Open the PROCps kernel table. */
+    if ((fp = fopen(_PATH_PROCNET_ARP, &quot;r&quot;)) == NULL) &#123;
+	perror(_PATH_PROCNET_ARP);
+	return (-1);
+    &#125;
+</pre>
+
+<p>The Linux Kernel <a href="https://elixir.bootlin.com/linux/v7.0.8/source/net/ipv4/arp.c#L1486">skips</a> all <code>NOARP</code> entries when emitting <code>/proc/net/snmp</code> and explains the rationale in a helpful comment:</p>
+
+<pre>
+static void *arp_seq_start(struct seq_file *seq, loff_t *pos)
+&#123;
+	/* Don&#39;t want to confuse &quot;arp -a&quot; w/ magic entries,
+	 * so we tell the generic iterator to skip NUD_NOARP.
+	 */
+	return neigh_seq_start(seq, pos, &amp;arp_tbl, NEIGH_SEQ_SKIP_NOARP);
+&#125;
+</pre>
+
+<p>The modern <code>ip</code> command from the <code>iproute2</code> suite uses the much more capable and sophisticated <code>rtnetlink</code> interface to interact with the Kernel.</p>
+
+<p>Best regards,
+Sebastian</p>
+</div>
+              <div class="comment-replies">
+                <div class="comment-thread inline-thread">
+                  <span class="thread-count"><a>Replies</a></span>
+                    <ol>
+      <div>
+        <li class="comment" id="2985">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow"> Ivan Pepelnjak</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2985" href="#2985">18 May 2026 04:10</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Thanks a million for taking the time and writing such a detailed explanation!!! </p>
+
+<p>Much obliged! Ivan</p>
+</div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+                </div>
+              </div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2989">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow"> Andrian Visnevschi</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2989" href="#2989">19 May 2026 11:30</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Another great post, Ivan!</p>
+
+<p>The problem with missing ARP entries and BUM traffic in EVPN-VXLAN environments is real. People often read somewhere that EVPN-VXLAN helps you avoid BUM and assume it just goes away. But what I&#39;ve seen a couple of times is cloud and hosting providers packing 10-20 /24 subnets into a single VLAN/VNI and leaving half of the address space unused. Point a single IP scanner at that range, and the fabric drowns in BUM traffic - every probe to a non-existent host triggers an ARP that floods VXLAN-wide, constantly.</p>
+
+<p>And as you point out in the post, asymmetric IRB makes this particularly bad - the ingress PE has to ARP into the destination VLAN over VXLAN for every probe, so the flood fans out across every VTEP carrying that VNI. Symmetric IRB at least localizes the ARP to the egress PE. The real fix in most of those cases, though, is to move to a Type-5-only design with smaller L2 segments. But I suspect that&#39;s a post for another day ;)</p>
+
+<p>On the multi-vendor side, the ARP suppression default itself is a fantastic trap. I had to re-learn every time how to turn it on/off for each vendor - and in some cases even per OS version.</p>
+</div>
+              <div class="comment-replies">
+                <div class="comment-thread inline-thread">
+                  <span class="thread-count"><a>Replies</a></span>
+                    <ol>
+      <div>
+        <li class="comment" id="2990">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Ivan Pepelnjak</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2990" href="#2990">19 May 2026 07:13</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Thanks a million! It&#39;s always great to hear real-life feedback.</p>
+</div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+                </div>
+              </div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+    </div>
+  </div>
+</div>

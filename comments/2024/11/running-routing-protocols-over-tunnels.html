@@ -1,0 +1,85 @@
+<div class="comments post" id="comments">
+  <h4>2 comments:</h4>
+  <div class="comments-content">
+    <div class="comment-thread">
+        <ol>
+      <div>
+        <li class="comment" id="2456">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Anonymous</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2456" href="#2456">09 November 2024 10:24</a>
+              </span>
+            </div>
+            <div class="comment-content">Not tested for this specific case but I know an implementation that allows to filter routes in OSPF: https://docs.fortinet.com/document/fortigate/7.6.0/cli-reference/103419153/config-router-ospf#:~:text=OSPF%20area%20filter-list<br />
+
+
+</div>
+              <div class="comment-replies">
+                <div class="comment-thread inline-thread">
+                  <span class="thread-count"><a>Replies</a></span>
+                    <ol>
+      <div>
+        <li class="comment" id="2458">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Tim Hendricks </a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2458" href="#2458">12 November 2024 07:10</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>IMHO VLAN interfaces should always be passive because they don&#39;t represent real physical paths and just clutter the routing tables. Am I wrong? </p>
+</div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2459">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow"> Ivan Pepelnjak</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2459" href="#2459">13 November 2024 09:24</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>That&#39;s a pretty good starting point. There might be exceptions (there always are), for example, when you&#39;re using the same device as a switch and an aggregation router.</p>
+</div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+                </div>
+              </div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2460">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow"> Dan Massameno</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2460" href="#2460">15 November 2024 03:54</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Great article. <br />
+For Ivan&#39;s Type 3 VPN setup, I <em>always</em> use two different VRFs.  </p>
+
+<p>Global VRF: This is the underlay with general Internet.  Frequently I have one static route for 0.0.0.0/0.</p>
+
+<p>Internal VRF: This is the customer network, frequently OSPF.</p>
+
+<p>With VRFs I never have to dance around filtering routes into and out of the OSPF.  In fact, nothing fancy needs to be done at all.  Clean separation every time.</p>
+
+<p>I did my first infinite recursion when doing IP (with IPX/SPX) over GRE over IPSec.  Never fun.  Don&#39;t want to troubleshoot that ever again.</p>
+</div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+    </div>
+  </div>
+</div>

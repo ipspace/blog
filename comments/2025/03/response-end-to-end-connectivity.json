@@ -1,0 +1,70 @@
+{
+   "comments": [
+      {
+         "comments": [
+            {
+               "date": "27 March 2025 09:57",
+               "html": "<p>The fact that I immediately realized what you had in mind is scary ;) Fixing...</p>\n",
+               "id": "2583",
+               "name": " Ivan Pepelnjak",
+               "pub": "2025-03-27T09:57:54",
+               "ref": "2582",
+               "type": "comment"
+            }
+         ],
+         "date": "27 March 2025 09:56",
+         "html": "<p>4.77 MHz </p>\n",
+         "id": "2582",
+         "name": " I am too old for this",
+         "pub": "2025-03-27T09:56:14",
+         "type": "comment"
+      },
+      {
+         "date": "27 March 2025 12:39",
+         "html": "<p>&quot;....and large organizations viewed NAT as a welcome demarcation point between internal and public networks.&quot;   Yep! Slammer &amp; CodeRed (etc, etc) got everyone&#39;s attention.</p>\n",
+         "id": "2584",
+         "name": " Al",
+         "pub": "2025-03-27T12:39:18",
+         "type": "comment"
+      },
+      {
+         "comments": [
+            {
+               "date": "27 March 2025 05:15",
+               "html": "<p>&gt; All these problems don&#39;t exist on native routed (and static) IPv6.</p>\n\n<p>Wrong. Every decent home router is also a one-way stateful firewall. You just replaced NAT hole punching with firewall hole punching.</p>\n\n<p>&gt; the end-result is, it leads to centralisation of content/traffic on a few hyperscale organisations</p>\n\n<p>Wrong. The centralization of content is a side effect of our laziness (a topic for another blog post ;)</p>\n",
+               "id": "2586",
+               "name": "Ivan Pepelnjak",
+               "pub": "2025-03-27T17:15:33",
+               "ref": "2585",
+               "type": "comment"
+            },
+            {
+               "date": "27 March 2025 06:51",
+               "html": "<p>&gt; Wrong. Every decent home router is also a one-way stateful firewall. You just replaced NAT hole punching with firewall hole punching.</p>\n\n<p>Not sure what&#39;s &#39;wrong&#39; here:\n1. Firewall hole punching only involves STUN, and that&#39;s it. We move on with our lives.\n2. NAT hole punching in the absence of EIM-NAT+Hairpinning (aka 99% of ISPs) breaks P2P, resorting to TURN-relaying, and this is what creates customer support tickets.\n3. Whereas with firewalled IPv6, once STUN does its job, there&#39;s no customer support tickets, because P2P will just work.</p>\n\n<p>Most popular end-user software applications these days, are coded with STUN libraries from day one anyway, a developer doesn&#39;t need to be a software network engineer to be able to call upon some GitHub popular entries for STUN. It&#39;s crazy how ubiquitous STUN has become in our daily lives, yet invisible to most people, unless they PCAP their home and office networks.</p>\n\n<p>I myself use stateful firewall in my own home network as well (with PIA IPv6 space), I can confirm with PCAPs, that P2P software such as BitTorrent (nothing wrong with seeding Debian torrents!), VoIP etc, successfully establish P2P over STUN, no TURN involvement. It is true P2P, where src and dst /128 IPs belongs to each endpoint objectively.</p>\n\n<p>What I&#39;m trying to say is:\nThe goal of modern-day IPv6 should be to get rid of TURN, ensuring P2P can work either natively (rare) or with STUN-assist (99% of the time), in either case, it&#39;s P2P and not TURN-relayed.</p>\n\n<p>What CAN be a blog post topic (that I myself may write about in the future) is, basic IPv6 firewall guidelines and logic to preserve SOLICITED (very important keyword) P2P connectivity.</p>\n\n<p>&gt; Wrong. The centralization of content is a side effect of our laziness (a topic for another blog post ;)</p>\n\n<p>Well, NAT is laziness (because who wants IPv6), and it goes hand-in-hand. This is less of a technical topic and more of a subjective layer 8 topic, that I&#39;m sure, will be a never ending debate :)</p>\n",
+               "id": "2587",
+               "name": " Daryll Swer",
+               "pub": "2025-03-27T18:51:00",
+               "ref": "2586",
+               "type": "comment"
+            }
+         ],
+         "date": "27 March 2025 04:32",
+         "html": "<p>&gt; It&rsquo;s also worth noting that most residential customers didn&rsquo;t care at all about those technical details</p>\n\n<p>They don&#39;t care about engineering, but they sure do create support tickets about broken P2P applications, such as Xbox/PS gaming applications, broken VoIP in gaming lobbies, failure of SIP client to punch through etc. All these problems don&#39;t exist on native routed (and static) IPv6.</p>\n\n<p>In order for P2P to work as close as possible to routed IPv6 in NATted IPv4, we had to deploy a bunch of workarounds such as EIM-NAT to allow TCP/UDP P2P punching to work both ways, we had to allow hairpinning on the CGNAT device to allow intra-CGNAT traffic to work between to CGNAT clients, as TURN can only detect the public-facing IP:Port, hairpinning allow 100.64.0.0/10 clients to talk to each other over the CGNATted public IP:Port.</p>\n\n<p>All this complexity, because NAT <em>is</em> evil, and even if argued otherwise, the end-result is, it leads to centralisation of content/traffic on a few hyperscale organisations &mdash; how&#39;s this doing favour for the future of humanity, free speech et al.? I don&#39;t know.</p>\n",
+         "id": "2585",
+         "name": " Daryll Swer",
+         "pub": "2025-03-27T16:32:07",
+         "type": "comment"
+      },
+      {
+         "date": "28 March 2025 11:52",
+         "html": "<p>Do not forget that CGNAT, but even simple NAT, might provide some kind of privacy, since multiple end nodes will be merged into a random IP address and port number.</p>\n\n<p>Getting a non-repudiation requires an expensive detailed logging of the mappings and private address allocations, plus some correlation analysis. So it is not practical on the large scale and such investigations are exercised only if it is really enforced by the state. Even for that you need large budgets at telcos and only done properly if the state provides additional financing. </p>\n\n<p>NAT is also a kind of simplified firewall where it reduces the attack surface by filtering out some basic illegal connection attempts with no additional configuration management needs. </p>\n",
+         "id": "2589",
+         "name": "Bela Varkonyi",
+         "pub": "2025-03-28T11:52:14",
+         "type": "comment"
+      }
+   ],
+   "count": 4,
+   "type": "post",
+   "url": "2025/03/response-end-to-end-connectivity.html"
+}

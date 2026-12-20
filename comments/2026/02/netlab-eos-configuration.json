@@ -1,0 +1,63 @@
+{
+   "comments": [
+      {
+         "comments": [
+            {
+               "date": "20 February 2026 08:00",
+               "html": "<p>Never mind for now.  I&#39;ve been chasing the wrong problem because I didn&#39;t read documentation!</p>\n",
+               "id": "2894",
+               "name": " Lee",
+               "pub": "2026-02-20T08:00:39",
+               "ref": "2893",
+               "type": "comment"
+            },
+            {
+               "date": "20 February 2026 09:38",
+               "html": "<p>Anyway, when you decide to give it a go, open a discussion (https://github.com/ipspace/netlab/discussions) and we&#39;ll take it from there.</p>\n",
+               "id": "2896",
+               "name": "Ivan Pepelnjak",
+               "pub": "2026-02-20T09:38:48",
+               "ref": "2894",
+               "type": "comment"
+            },
+            {
+               "date": "20 February 2026 09:38",
+               "html": "<p>In theory, it should work. Mapping config files into container files (OK, volumes) is already implemented, and you&#39;d just have to figure out which commands to execute on cRPD to load the config file and turn them into a script.</p>\n\n<p>I planned to do something similar for VyOS. If you decide to go down this path, I could implement that to give you a blueprint.</p>\n\n<p>However, I dropped cRPD like a hot potato years ago when I found out the basic stuff, like displaying interface information, didn&#39;t work. At that time, cRPD seemed to be a pure control-plane container with little data-plane awareness. While that could be useful (when used as a daemon like Bird), we never went down that path.</p>\n",
+               "id": "2895",
+               "name": "Ivan Pepelnjak",
+               "pub": "2026-02-20T09:38:05",
+               "ref": "2893",
+               "type": "comment"
+            }
+         ],
+         "date": "20 February 2026 07:15",
+         "html": "<p>Could a similar config deployment approach work for Juniper cRPD containers?  Since opening an SSH connection to a running container dumps you into the Linux shell where you need to execute <code>cli</code>, could netlab&#39;s arm be twisted into pre-generating and mounting the config files then running <code>root@r1:~# cli -c &amp;quot;configure; load merge /var/tmp/test2; commit and-quit&amp;quot;</code> ?</p>\n\n<p>Alternatively, you can connect with <code>docker exec crpd cli</code> to get straight into the JunOS shell where you can enter config mode and load merge the configs.</p>\n\n<p>Am I wasting my time trying to get this to work?  If not, any guidance would be appreciated and I can open a PR if I succeed.</p>\n",
+         "id": "2893",
+         "name": " Lee",
+         "pub": "2026-02-20T07:15:18",
+         "type": "comment"
+      },
+      {
+         "comments": [
+            {
+               "date": "15 August 2026 08:34",
+               "html": "<p>In principle, yes. In practice, what would the difference be? Whenever we get a config error, we abort the process anyway.</p>\n",
+               "id": "3048",
+               "name": "Ivan Pepelnjak",
+               "pub": "2026-08-15T08:34:35",
+               "ref": "3047",
+               "type": "comment"
+            }
+         ],
+         "date": "14 August 2026 08:00",
+         "html": "<p>Wouldn&#39;t it be better to use <code>configure session &amp;lt;randomness&amp;gt;</code> and <code>commit</code>, to apply the change all at once?</p>\n",
+         "id": "3047",
+         "name": "Brandon Ewing",
+         "pub": "2026-08-14T20:00:41",
+         "type": "comment"
+      }
+   ],
+   "count": 2,
+   "type": "post",
+   "url": "2026/02/netlab-eos-configuration.html"
+}

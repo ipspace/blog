@@ -1,0 +1,99 @@
+<div class="comments post" id="comments">
+  <h4>2 comments:</h4>
+  <div class="comments-content">
+    <div class="comment-thread">
+        <ol>
+      <div>
+        <li class="comment" id="2601">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow"> Jeroen van Bemmel</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2601" href="#2601">17 April 2025 01:34</a>
+              </span>
+            </div>
+            <div class="comment-content">Did you try https: //superuser.com/questions/522094/how-do-i-resolve-a-ssh-connection-closed-by-remote-host-due-to-inactivity<br />
+
+<p>ssh -o RequestTTY=no user@some.host.com</p>
+
+<p>(couldn&#39;t test because I don&#39;t have access to IOS and FRR doesn&#39;t have this issue)</p>
+</div>
+              <div class="comment-replies">
+                <div class="comment-thread inline-thread">
+                  <span class="thread-count"><a>Replies</a></span>
+                    <ol>
+      <div>
+        <li class="comment" id="2603">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Ivan Pepelnjak</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2603" href="#2603">17 April 2025 09:29</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>&gt; Did you try...</p>
+
+<p>Thanks a million, but it doesn&#39;t work. Also, the problem seems to be limited only to IOL containers. IOSv VM (or Aruba CX running in a container) behaves as expected.</p>
+</div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+                </div>
+              </div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2605">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow"> Anonymous</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2605" href="#2605">18 April 2025 12:57</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Why not avoiding bash collisions using better args?
+- Named args instead of positionals
+- &#39;all&#39; to mean &#39;*&#39; for basic usages, while keeping support for glob (maybe even add regex support for advanced use cases) 
+- &#39;internal pipes&#39; AND external bash pipes</p>
+
+<p>Eg: netlab exec --target all --command &#39;show ip bgp | begin Network&#39; | egrep -v... | sed...</p>
+
+<p>Btw, there are 1file libs that help building cli tools very easily, like https://github.com/bDgcgsX4bnc3Duprdb2S/funcli (1 file, no dependency, you get the idea) </p>
+</div>
+              <div class="comment-replies">
+                <div class="comment-thread inline-thread">
+                  <span class="thread-count"><a>Replies</a></span>
+                    <ol>
+      <div>
+        <li class="comment" id="2606">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Ivan Pepelnjak</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2606" href="#2606">18 April 2025 09:13</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Well, I was aiming for the simplicity of &quot;ssh host command&quot;, but I like the &quot;--command&quot; idea.</p>
+
+<p>As for &quot;all&quot;, that&#39;s a great idea and I could add device names as groups, so you could execute (for example) the same command on all the IOS devices in your lab.</p>
+
+<p>Thanks a million for the suggestions!</p>
+</div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+                </div>
+              </div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+    </div>
+  </div>
+</div>

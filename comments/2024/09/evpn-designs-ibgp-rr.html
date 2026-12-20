@@ -1,0 +1,208 @@
+<div class="comments post" id="comments">
+  <h4>4 comments:</h4>
+  <div class="comments-content">
+    <div class="comment-thread">
+        <ol>
+      <div>
+        <li class="comment" id="2407">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Bela Varkonyi</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2407" href="#2407">05 September 2024 02:56</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>RRs usually do a best path selection by default. The RR clients will not see directly the alternate paths of a redundant topology. In case of a failover, they have to wait for a new best path selection and update from the RR.
+So if there are no special constraints, then it is better to forward all additional paths to the RR clients, so they can select an alternate path locally without waiting for the RR to give a new hint.
+Failover performance might improve for the price of more memory resources used. </p>
+</div>
+              <div class="comment-replies">
+                <div class="comment-thread inline-thread">
+                  <span class="thread-count"><a>Replies</a></span>
+                    <ol>
+      <div>
+        <li class="comment" id="2408">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Petrus Potgieter</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2408" href="#2408">06 September 2024 01:13</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>The problem where RR selects only the best path is relevant to the IPv4 and IPv6 address families.</p>
+
+<p>This problem does not occur with the VPN address families (VPNv4, VPNv6, EVPN) if unique RDs are used, the BGP additional paths feature is not required. With EVPN address family the leaf switch adds its unique 64bit route distinguisher ( 10.0.0.1:1000 for leaf1) in front of the host1 MAC route.  The EVPN table would have a 112 bit entry like this; &ldquo;0001:10.0.0.1:1000: aac1.ab47.22a3&rdquo; the extra 0001 in front indicates that this is using the type 1 RD format.</p>
+
+<p>In this example the hosts are connected to a single leaf, there is only one BGP path, the same path is learnt from both RRs. However, there are 2 OSPF paths and L2 will use ECMP to the VTEP of L1 via both S1 and S2, even if BGP (RR function) is disabled on S2. </p>
+
+<p>If we change the example so that Host1 was connected to both L1 and L2 then S1 and S2 will receive different EVPN routes from L1 and L2 and they will by default reflect both routes to RR clients L3 and L4.</p>
+
+<p>i.e.   0001:10.0.0.1:1000: aac1.ab47.22a3 and  0001:10.0.0.2:1000: aac1.ab47.22a3 are different EVPN routes because the RD part is different, and the RRs do not compare them with each other to select the best one. When Leaf3 import these 2 EVPN routes into the same vrf, because they have the same route target, then Leaf3 may see 2 paths to the same destination Host1. To use both these BGP paths in ECMP the leafs may have a config like &ldquo;bgp maxpath 2&rdquo;. Perhaps this is more relevant to border leafs advertising type5 routes from layer3 neighbors. For dual connected servers, typically L1 and L2 will be in a vPC or M-LAG pair and share an anycast VTEP IP for advertising the routes of dual connected hosts. In this case Leaf3 learns the same BGP path from different origins but now that anycast VTEP is reachable via 4 OSPF paths.     </p>
+</div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2409">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow"> Ivan Pepelnjak</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2409" href="#2409">06 September 2024 03:48</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>@Petrus: Thanks a million for such an extensive reply. Another blog post I won&#39;t have to write ;)</p>
+</div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+                </div>
+              </div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2489">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Thomas Johansen</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2489" href="#2489">18 December 2024 05:52</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Just wondering what&#39;s the pros and cons for RR with same or unique cluster id for EVPN</p>
+</div>
+              <div class="comment-replies">
+                <div class="comment-thread inline-thread">
+                  <span class="thread-count"><a>Replies</a></span>
+                    <ol>
+      <div>
+        <li class="comment" id="2490">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Ivan Pepelnjak</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2490" href="#2490">18 December 2024 06:47</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>I don&#39;t think it&#39;s any different from the IPv4/IPv6 AF. See https://blog.ipspace.net/2022/02/bgp-rr-cluster-myths/ for details.</p>
+</div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+                </div>
+              </div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2494">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow"> Rodihe H.</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2494" href="#2494">02 January 2025 04:28</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>On CLOS EVPN topology, does Spine1 requires peering with Spine2? (peering between RR as normally in MPLS RR)</p>
+</div>
+              <div class="comment-replies">
+                <div class="comment-thread inline-thread">
+                  <span class="thread-count"><a>Replies</a></span>
+                    <ol>
+      <div>
+        <li class="comment" id="2495">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Ivan Pepelnjak</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2495" href="#2495">02 January 2025 04:34</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Inter-RR peering is not required (in principle) unless the route reflectors are also running EBGP sessions or originating routes. See https://blog.ipspace.net/2022/02/bgp-rr-myths/ for more details.</p>
+
+<p>Anyway, even if you decide to have an IBGP session between route reflectors, you don&#39;t need a physical link between them if they can reach each other&#39;s loopbacks via leaf nodes.</p>
+</div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+                </div>
+              </div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2925">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow"> Sakar</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2925" href="#2925">08 April 2026 02:17</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Is there any advantage of regular iBGP peering between spines when they have same cluster-id, same sets of clients and none of the spines have any eBGP peering or originate routes into BGP? Every spine will discard reflected routes from every other spines as they see their own cluster-id in the UPDATE. The blog mentions it as optional step, but it seems it just creates unnecessary traffic.</p>
+</div>
+              <div class="comment-replies">
+                <div class="comment-thread inline-thread">
+                  <span class="thread-count"><a>Replies</a></span>
+                    <ol>
+      <div>
+        <li class="comment" id="2926">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Ivan Pepelnjak</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2926" href="#2926">09 April 2026 08:08</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>It does give you more resilience in scenarios with multiple link failures. Start @ https://blog.ipspace.net/2022/02/bgp-rr-myths/</p>
+</div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2927">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Sakar</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2927" href="#2927">10 April 2026 05:22</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>I think we would need to use different cluster-id for resiliency, if we are using the same cluster-id then it cannot provide any resiliency against multiple link failures.</p>
+</div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2928">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Ivan Pepelnjak</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2928" href="#2928">10 April 2026 07:38</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>You&#39;re absolutely right.</p>
+</div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+                </div>
+              </div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+    </div>
+  </div>
+</div>

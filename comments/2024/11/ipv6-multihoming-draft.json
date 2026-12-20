@@ -1,0 +1,91 @@
+{
+   "comments": [
+      {
+         "comments": [
+            {
+               "date": "29 November 2024 05:26",
+               "html": "<p>Couldn&#39;t agree more ;) Unfortunately, IETF had the opportunity to fix stuff in the TCPv6 WG, but squandered it.</p>\n",
+               "id": "2469",
+               "name": "Ivan Pepelnjak",
+               "pub": "2024-11-29T17:26:57",
+               "ref": "2467",
+               "type": "comment"
+            }
+         ],
+         "date": "29 November 2024 08:43",
+         "html": "<p>This is not an IPv4 or IPv6 specific problem. This is based on the missing separation of a locator from an identifier. \nAny scheme that provides such a separation would solve the multi-homing issue. Even mobility would become easy for hosts as well for networks. </p>\n\n<p>This is a very old problem already existing with telephony networks.\nNow we have number portability to solve the issue. It is not nice, but in daily use...</p>\n",
+         "id": "2467",
+         "name": "Bela Varkonyi",
+         "pub": "2024-11-29T08:43:46",
+         "type": "comment"
+      },
+      {
+         "comments": [
+            {
+               "date": "29 November 2024 05:29",
+               "html": "<p>I would go as far as saying that the &quot;evolution of culture&quot; was caused by networking MacGyvers, a total lack of any engineering discipline, and vendors pushing overly complex solutions to create lock-in.</p>\n\n<p>Alas, we are where we are...</p>\n",
+               "id": "2470",
+               "name": "Ivan Pepelnjak",
+               "pub": "2024-11-29T17:29:11",
+               "ref": "2468",
+               "type": "comment"
+            }
+         ],
+         "date": "29 November 2024 08:48",
+         "html": "<p>You have also mentioned it before, that if programmers could use symbolic names and name resolution (e.g., DNS), then this problem could be solved outside of the network layer.\nHowever, the culture evolved differently and now we are forced to solve problems in the network layer, they would be better to be solved in other layers.</p>\n\n<p>That all comes from the over simplifications of early IETF efforts. ITU-T has much better and cleaner approach to network architecture. G.805 and G.809 should be taught first to all network professionals, not the OSI model or the IETF layered model. </p>\n",
+         "id": "2468",
+         "name": "Bela Varkonyi",
+         "pub": "2024-11-29T08:48:28",
+         "type": "comment"
+      },
+      {
+         "comments": [
+            {
+               "date": "02 December 2024 05:32",
+               "html": "<p>What you&#39;re describing is the simplest possible scenario and works only if (A) you&#39;re OK with primary/backup setup, (B) you&#39;re OK with session loss after link failure (due to loss of outside IPv6 prefix), and (C) your hosts are OK with deprecating IPv6 prefixes immediately (that wasn&#39;t the case the last time I looked, but admittedly I stopped caring about IPv6 quirks years ago).</p>\n\n<p>Anyway, do check the scenarios described in the I-D. You might also enjoy the <a href=\"https://www.linkedin.com/feed/update/urn:li:activity:7267864187203203072/\">LinkedIn comments</a>.</p>\n",
+               "id": "2472",
+               "name": "Ivan Pepelnjak",
+               "pub": "2024-12-02T17:32:35",
+               "ref": "2471",
+               "type": "comment"
+            },
+            {
+               "date": "03 December 2024 05:34",
+               "html": "<p>A) You&#39;re right on this as even if you don&#39;t set a priority clients will tend to prefer one specific address for outbound and not load balance\nB) doesn&#39;t this happen anyway with NAT? The public IP would change and the session would die anyway, isn&#39;t PI space the only way to avoid that?\nC) Linux will deprecate immediately, admittedly I can&#39;t remember if I tried on any other OS but that&#39;s an interesting point</p>\n",
+               "id": "2473",
+               "name": " Scoopta",
+               "pub": "2024-12-03T05:34:46",
+               "ref": "2472",
+               "type": "comment"
+            },
+            {
+               "date": "03 December 2024 09:17",
+               "html": "<p>A) The router also has to select the uplink based on the source IPv6 address, and the only way to do that in most devices is through PBR. Changing PBR configuration based on dynamic prefix allocation is not a no-brainer either. OpenWRT obviously got this right.</p>\n\n<p>B) Yes, a PI prefix is the only way to keep sessions intact.</p>\n\n<p>Also: we&#39;re still talking about the simplest possible scenario.</p>\n",
+               "id": "2474",
+               "name": "Ivan Pepelnjak",
+               "pub": "2024-12-03T09:17:34",
+               "ref": "2473",
+               "type": "comment"
+            },
+            {
+               "date": "03 December 2024 11:00",
+               "html": "<p>Yes, OpenWRT actually has an option to create the default route for the WAN with a source address policy so the right route is automatically selected, cool feature for this setup but other firewalls might be missing it</p>\n\n<p>Lol, that&#39;s totally fair, I just didn&#39;t fully understand the scope of the problem. Glad to see it getting some additional attention from someone. I am one of those religious anti-NAT zealots, but also understand using it if it&#39;s the only good solution, I just try to if at all possible find other solutions. Nice to see other solutions being talked about.</p>\n",
+               "id": "2475",
+               "name": " Scoopta",
+               "pub": "2024-12-03T23:00:45",
+               "ref": "2474",
+               "type": "comment"
+            }
+         ],
+         "date": "02 December 2024 11:05",
+         "html": "<p>I&#39;m not sure I understand the problem? What I mean is that in my experience, at least with OpenWRT you can do multi-wan without NAT, it&#39;s pretty trivial to setup too. If you use interface tracking to setup the LAN side of your firewall then OpenWRT will automatically deprecate the prefix from the wan that goes down causing all clients to automatically switch to preferring the prefix for the other WAN. Is this feature not common among other firewalls? Is there something I&#39;m not understanding?</p>\n",
+         "id": "2471",
+         "name": " Scoopta",
+         "pub": "2024-12-02T11:05:30",
+         "type": "comment"
+      }
+   ],
+   "count": 3,
+   "type": "post",
+   "url": "2024/11/ipv6-multihoming-draft.html"
+}

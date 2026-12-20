@@ -1,0 +1,189 @@
+{
+   "comments": [
+      {
+         "comments": [
+            {
+               "date": "16 December 2025 06:58",
+               "html": "<p>Awesome!!! I was waiting for this comment, and you didn&#39;t disappoint.</p>\n\n<p>You might want to do a bit of research on GitHub before telling me that &quot;open source is not free&quot;, or is that too much of a bother?</p>\n\n<p>Also, I did open an issue with Ansible a long while ago, and even submitted a pull request. After going through the pains of pushing that PR through, I decided to invest my time in other open-source projects.</p>\n\n<p>Finally, as we all know, Ansible is not just any open-source project, and I have a bit higher bar for a project mostly funded by an IT behemoth than for something single-handedly maintained by a random person in Nebraska since 2003.</p>\n",
+               "id": "2822",
+               "name": "Ivan Pepelnjak ",
+               "pub": "2025-12-16T18:58:22",
+               "ref": "2821",
+               "type": "comment"
+            },
+            {
+               "date": "16 December 2025 07:45",
+               "html": "<p>Stop whining. You get what you pay.</p>\n",
+               "id": "2823",
+               "name": "Anonymous",
+               "pub": "2025-12-16T19:45:13",
+               "ref": "2822",
+               "type": "comment"
+            }
+         ],
+         "date": "16 December 2025 06:50",
+         "html": "<p>Maybe some people are waiting the whole time for someone filing an issue on GitHub. Open source is not free. Why not filing an issue yourself? Or even finding the issue in the code and submit a pull request? If not feasible why not looking for alternatives?</p>\n",
+         "id": "2821",
+         "name": "Anonymous",
+         "pub": "2025-12-16T18:50:49",
+         "type": "comment"
+      },
+      {
+         "comments": [
+            {
+               "date": "17 December 2025 12:24",
+               "html": "<p>@Ganesh -- thanks a million for your answer.</p>\n\n<p>&gt; The latest product version, Ansible Automation Platform (AAP) 2.6, is based on ansible-core 2.16</p>\n\n<p>That&#39;s a very useful hint. I might pin my Ansible installations to the ansible-core version used by AAP and change that once AAP moves forward.</p>\n\n<p>&gt; It would have been very helpful for the Ansible Network team to triage and prioritize fixing these issues if they had been raised in the relevant GitHub repositories</p>\n\n<p>I completely agree, and if I were on the other side, I would be slightly worried that nobody did that, unless nobody is doing configuration templating any longer, in which case life&#39;s good.</p>\n",
+               "id": "2827",
+               "name": "Ivan Pepelnjak",
+               "pub": "2025-12-17T12:24:04",
+               "ref": "2824",
+               "type": "comment"
+            },
+            {
+               "date": "17 December 2025 09:01",
+               "html": "<p>&gt; I completely agree, and if I were on the other side, I would be slightly worried that nobody did that, unless nobody is doing configuration templating any longer, in which case life&#39;s good.</p>\n\n<p>Not only did nobody do that, it was first seen back in April and ignored for a few months: https://github.com/ansible-collections/ansible.netcommon/issues/698</p>\n\n<p>I think there are two ways to use the various Ansible modules: Either use all the discreet modules (VLANS, OSPF, BGP, etc.) or use only command and config, the later to &quot;Genesis Torpedo&quot; replace the config built from a template. I think the later is more viable. </p>\n\n<p>I also think the various vendors (Arista, Cisco) should take over these projects. Arista has AVD and they do quite a bit with theirs. Juniper just took their modules over IIRC. </p>\n\n<p>With Arista, eos_configs works well though it doesn&#39;t have commit confirm, which would be really really great to have. </p>\n",
+               "id": "2830",
+               "name": " Tony Bourke",
+               "pub": "2025-12-17T21:01:40",
+               "ref": "2827",
+               "type": "comment"
+            },
+            {
+               "date": "17 December 2025 04:08",
+               "html": "<p>&gt; I completely agree, and if I were on the other side, I would be slightly worried that nobody did that, unless nobody is doing configuration templating any longer, in which case life&#39;s good.</p>\n\n<p>@Ivan Thanks for your response. To be honest, this did concern me as well, and I wondered why the Ansible Network community using the project version wasn&rsquo;t engaging more with the broader Ansible community on the official forums.</p>\n\n<p>The Ansible core team did reach out to the community through a forum post\nhttps://forum.ansible.com/t/core-2-19-templating-changes-preview-and-testing/40759\nto gather feedback on the pre-release version of ansible-core 2.19.</p>\n\n<p>If you have any thoughts or suggestions on how the Ansible community can improve communication and feedback loops, we&rsquo;d really appreciate you sharing them.</p>\n",
+               "id": "2828",
+               "name": " Ganesh",
+               "pub": "2025-12-17T16:08:05",
+               "ref": "2827",
+               "type": "comment"
+            },
+            {
+               "date": "17 December 2025 11:18",
+               "html": "<p>@Tony Bourke</p>\n\n<p>&gt; Not only did nobody do that, it was first seen back in April and ignored for a few months: https://github.com/ansible-collections/ansible.netcommon/issues/698</p>\n\n<p>Did you read the issue description? This issue was raised by an Ansible community team member on collection repository to raise awareness of the data tagging feature and its potential impact. In the comments, a contributor reported a specific problem, which was reviewed and addressed by the Ansible team.</p>\n\n<p>I&rsquo;m confident that if the issues discussed here had been raised in the appropriate GitHub repository, it would have been reviewed and addressed in a timely manner.</p>\n",
+               "id": "2831",
+               "name": " Ganesh",
+               "pub": "2025-12-17T23:18:56",
+               "ref": "2828",
+               "type": "comment"
+            },
+            {
+               "date": "18 December 2025 03:50",
+               "html": "<p>&gt; Did you read the issue description?</p>\n\n<p>I did. The issue was raise and 2.19 was released anyway, breaking just about every network Ansible collection. Juniper&#39;s, Cisco&#39;s, etc. (the issue was netcommon). </p>\n\n<p>Several people brought this up, including myself, and the Ansible team delayed Ansible Community 12 until fixes were made to netcommon. </p>\n",
+               "id": "2834",
+               "name": "Tony Bourke",
+               "pub": "2025-12-18T15:50:09",
+               "ref": "2831",
+               "type": "comment"
+            },
+            {
+               "date": "23 December 2025 05:58",
+               "html": "<p>@Tony Apologies for misreading your message earlier, and thank you for raising the issue at the time. I agree that the fix was delayed but it was not abandoned contrary to what the blog may imply.</p>\n\n<p>Regarding the new issue described in the blog, to clarify from the Ansible Network team&rsquo;s perspective: the absence of a GitHub issue generally indicates that there is no active or tracked issue.</p>\n\n<p>That said we have noted the issue raised here and are working on identifying an appropriate fix.</p>\n",
+               "id": "2839",
+               "name": " Ganesh",
+               "pub": "2025-12-23T17:58:35",
+               "ref": "2834",
+               "type": "comment"
+            },
+            {
+               "date": "18 December 2025 04:11",
+               "html": "<p>&gt; The Ansible team delayed Ansible Community 12 until fixes were made to netcommon.</p>\n\n<p>And still they missed another elephant in the room. Somewhat proves some of my points, I&#39;d say &#x1F937;&zwj;&#x2642;&#xFE0F;</p>\n",
+               "id": "2835",
+               "name": "Ivan Pepelnjak",
+               "pub": "2025-12-18T16:11:57",
+               "ref": "2834",
+               "type": "comment"
+            },
+            {
+               "date": "23 December 2025 01:20",
+               "html": "<p>&gt; And still they missed another elephant in the room. Somewhat proves some of my points, I&#39;d say &#x1F937;&zwj;&#x2642;&#xFE0F;</p>\n\n<p>Which elephant? I think there might be several... </p>\n\n<p>One of the issues is the rather odd release method of Ansible. There&#39;s Ansible Community, and Ansible Core. Ansible Core (2.19) is what broke almost every network module in existence, primarily through netcommon, but there was other broken modules, like Arista AVD. </p>\n\n<p>That preceded Ansible Community 12, so there was a time when even though 2.19 was broken, Community 11 which was still the current community release used 2.18. </p>\n\n<p>The difference? Mostly it was &quot;pip3 install ansible&quot; versus &quot;pip3 install ansible-core&quot;. The former is what most people tended to use, so they were spared the breakage. </p>\n\n<p>To the Ansible projects credit, the issue was finally addressed and Community 12 was delayed for a while (a month or so IIRC) until some fixes to netcommon were put in place. This... mostly... fixed the issues. </p>\n\n<p>But what a wild ride it was, and easily avoidable. </p>\n",
+               "id": "2838",
+               "name": " Tony Bourke",
+               "pub": "2025-12-23T13:20:53",
+               "ref": "2835",
+               "type": "comment"
+            },
+            {
+               "date": "24 December 2025 11:38",
+               "html": "<p>&gt; This... mostly... fixed the issues.</p>\n\n<p>Trivial stuff like &quot;render Jinja2 in eos_config&quot; (or &quot;ios_config&quot;) did not get fixed. </p>\n\n<p>One would hope that a team receiving an issue &quot;the foundations have changed, make sure you&#39;re ready&quot; would test trivial stuff. Obviously, my expectations were too high.</p>\n\n<p>Anyway, let&#39;s see what happens next...</p>\n",
+               "id": "2840",
+               "name": " Ivan Pepelnjak",
+               "pub": "2025-12-24T11:38:17",
+               "ref": "2838",
+               "type": "comment"
+            },
+            {
+               "date": "18 December 2025 06:09",
+               "html": "<p>Ganesh, I don&#39;t know what to make of your answer. It&#39;s half condescending, half tautological. </p>\n\n<p>I hope you realize that we all can read, and we are aware of those changes for many months, as should be anyone using an upstream project.</p>\n\n<p>Now, Ill be condescending. You were here, you learned about the issue, please report it back to your team, in the relevant git repositories.  </p>\n\n<p>While you do that, Ill enjoy my Makefiles, which are pretty much backward compatible for 50 years. </p>\n",
+               "id": "2836",
+               "name": "Dan Partelly",
+               "pub": "2025-12-18T18:09:18",
+               "ref": "2824",
+               "type": "comment"
+            }
+         ],
+         "date": "16 December 2025 11:15",
+         "html": "<p>Ansible engineer here. This blog was recently brought to my attention.</p>\n\n<p>The Ansible team continues to maintain, develop and enhance Ansible Network Automation. The Ansible Project Release 12, which uses ansible-core 2.19, introduced significant changes to the templating engine due to the new data tagging feature. It is most likely that you are encountering this issue because of those changes.</p>\n\n<p>References:\nhttps://forum.ansible.com/t/core-2-19-templating-changes-preview-and-testing/40759\nhttps://www.reddit.com/r/ansible/comments/1k7n33q/preparing_your_playbooks_for_core219/</p>\n\n<p>The latest product version, Ansible Automation Platform (AAP) 2.6, is based on ansible-core 2.16:</p>\n\n<p>https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/2.6/html-single/release_notes/index</p>\n\n<p>This is the reason users who are running ansible-core versions pinned to the product release have not encountered this issue.</p>\n\n<p>That said, it would have been very helpful for the Ansible Network team to triage and prioritize fixing these issues if they had been raised in the relevant GitHub repositories.</p>\n",
+         "id": "2824",
+         "name": " Ganesh",
+         "pub": "2025-12-16T23:15:43",
+         "type": "comment"
+      },
+      {
+         "date": "17 December 2025 12:25",
+         "html": "<p>I&#39;ve become more and more disheartened with the direction that the Ansible team is taking. It&#39;s become extremely apparent that the paid for Ansible Automation Platform is getting all of the love, ignoring those that have supported, developed for and evangelized Ansible for years as an option. Not even getting into the nightmare of what they did to AWX, but the features being more and more tied to AAP is a literal defination of enshittification. </p>\n",
+         "id": "2825",
+         "name": " BJH",
+         "pub": "2025-12-17T00:25:08",
+         "type": "comment"
+      },
+      {
+         "comments": [
+            {
+               "date": "17 December 2025 08:02",
+               "html": "<p>It seems kind of arbitrary which toolkits vendors (like Nokia) like to support long-term. I have been recenty implementing Nokia SR OS automation with this:</p>\n\n<p>https://github.com/nokia/pysros</p>\n\n<p>I used to achieve similar results with Ansible + Jinja2 templating, but am now really considering ditching Ansible for good and going &quot;pure Python&quot;. Yes, you have to do your own templating, variable imports, error handling etc., but in the end, it just might be worth it.</p>\n",
+               "id": "2829",
+               "name": "Jan Ruohonen",
+               "pub": "2025-12-17T20:02:28",
+               "ref": "2826",
+               "type": "comment"
+            }
+         ],
+         "date": "17 December 2025 02:36",
+         "html": "Someone added support for both SR OS and SR Linux back in 2021: https://github.com/ipspace/netlab/pull/57<br />\n\n<p>At the time it made sense to use the GRPC collection, it was freshly created and allowed for both platforms to be configured in a similar way. Easier to maintain and switch between the two, was the thinking</p>\n\n<p>Fast forward to 2025, and it turns out the SR OS team for whatever reason decided that this wasn&#39;t what they wanted to do. It is what it is.</p>\n",
+         "id": "2826",
+         "name": " Jeroen van Bemmel",
+         "pub": "2025-12-17T02:36:31",
+         "type": "comment"
+      },
+      {
+         "date": "19 December 2025 01:59",
+         "html": "<p>I&#39;ve long since come to the conclusion that Ansible is far too fast-moving, and consequently too fragile an ecosystem, to rely very much on for large production networks.  We still use it for specific targeted things, but increasingly find the vendor-specific modules to be useless for our needs (e.g. can&#39;t rename VLANs).\nI <em><em>must</em></em> learn a fundamentally new way to configure my routers and switches about once every 5-10 years.  Whereas I must learn a substantially new way of doing &lt;something&gt; with Ansible at least once every six months, if I follow the current release.</p>\n\n<p>I want to spend my time building useful networks, not RE-learning the tool that was supposed to save me time.</p>\n\n<p>It would be enormously helpful if, like most other projects over the last 60 years, the MAJOR version number changed every time there was a breaking change, instead of semi-randomly on any given update.</p>\n\n<p>In short, &quot;move fast and break things&quot; may work in the software world, but the entire philosophy is incompatible with production networks supporting 100k&#39;s of users.</p>\n",
+         "id": "2837",
+         "name": " Adam Thompson",
+         "pub": "2025-12-19T01:59:04",
+         "type": "comment"
+      },
+      {
+         "comments": [
+            {
+               "date": "14 January 2026 08:09",
+               "html": "<p>This was meant as a response to Adam Thompson&#39;s post above... sorry about any confusion here</p>\n",
+               "id": "2850",
+               "name": " Sean Cavanaugh",
+               "pub": "2026-01-14T20:09:48",
+               "ref": "2849",
+               "type": "comment"
+            }
+         ],
+         "date": "14 January 2026 07:05",
+         "html": "<p>I think this is a very reasonable frustration, and it is important to separate the upstream Ansible community project from Ansible Automation Platform as a product.</p>\n\n<p>The Ansible community project moves quickly by design. Collections, modules, and plugins evolve independently and often at different speeds, driven by vendors and individual maintainers. If you track the latest community releases, you are intentionally opting into that velocity, which can result in churn and occasional breakage.</p>\n\n<p>Ansible Automation Platform is intentionally different. It is a curated, enterprise product with a fixed and fully tested set of collections, long support lifecycles, backward compatibility guarantees within a major release, and a clear deprecation and migration process. Most customers pin to a specific AAP release and do not consume upstream changes unless they explicitly choose to.</p>\n\n<p>This is also why the bug being discussed did not actually affect the product. It only existed in the upstream community project. The issue appeared in Ansible Core 2.19, which is newer than what we currently ship to customers in Ansible Automation Platform. Because customers were not yet exposed to that version, it did not surface through normal product usage and was something we missed upstream before it was discovered.</p>\n\n<p>That distinction matters. This is not a case of the product breaking production networks. It is an example of upstream moving faster than the supported platform, which is exactly why the product exists in the first place.</p>\n\n<p>On the broader point about relearning tools, I agree that production networks cannot operate on a move fast and break things model. Ansible Automation Platform is explicitly designed to avoid that philosophy. It exists to let network teams focus on building and operating stable networks while innovation continues upstream at a pace that does not disrupt production environments.</p>\n",
+         "id": "2849",
+         "name": " Sean Cavanaugh",
+         "pub": "2026-01-14T19:05:21",
+         "type": "comment"
+      }
+   ],
+   "count": 6,
+   "type": "post",
+   "url": "2025/12/ansible-abandoned-network-automation.html"
+}

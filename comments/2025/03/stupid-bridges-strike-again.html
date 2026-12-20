@@ -1,0 +1,166 @@
+<div class="comments post" id="comments">
+  <h4>2 comments:</h4>
+  <div class="comments-content">
+    <div class="comment-thread">
+        <ol>
+      <div>
+        <li class="comment" id="2575">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Erik Auerswald</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2575" href="#2575">24 March 2025 11:11</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Most switches I have seen through the years, <em>when they do not have a configuration</em>, start with all ports active and in the same VLAN (the <em>default</em> VLAN with ID 1). Notable exceptions were Dell OS9 and Cisco Catalyst 6500 starting with all ports disabled and in L3 mode.</p>
+</div>
+              <div class="comment-replies">
+                <div class="comment-thread inline-thread">
+                  <span class="thread-count"><a>Replies</a></span>
+                    <ol>
+      <div>
+        <li class="comment" id="2576">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow"> Ivan Pepelnjak</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2576" href="#2576">24 March 2025 11:50</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Thank you! I was hoping for something better, though &#x1F926;&zwj;&#x2642;&#xFE0F;</p>
+</div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2580">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow"> Christoph</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2580" href="#2580">24 March 2025 03:34</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>... this might even be the case as a transient state during boot until the configuration has been applied, depending on specific the implementation of course.
+And it&#39;s not limited to switches per-se, also routers, firewalls or any other devices with &quot;switchports&quot; <em>could</em> behave like this. I remember of a situation where a customer had 2 Cisco 881 routers from its ISP connected to its LAN &amp; additionally with a direct cross-link between each other. A restart of <em>both routers at the same time</em> would cause a L2 loop (BPDU guard kicked in, fortunately...) because the router&#39;s switchports would act as stupid L2 switch until the config was fully applied.</p>
+</div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+                </div>
+              </div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2577">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow"> Keanu L</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2577" href="#2577">24 March 2025 12:03</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>HI Ivan,</p>
+
+<p>Thanks for the article, as always!</p>
+
+<p>For your information, on Arista EOS, if no startup-config is found on the switch during boot, the switch enters ZTP mode. By default, this mode sets all ports as &quot;routed&quot; ports to prevent the disaster you mentioned in your article.</p>
+
+<p>This also applies to cEOS: when you boot a container without a startup-config or with an empty startup-config, ZTP mode will be activated.</p>
+
+<p>Thank you.</p>
+</div>
+              <div class="comment-replies">
+                <div class="comment-thread inline-thread">
+                  <span class="thread-count"><a>Replies</a></span>
+                    <ol>
+      <div>
+        <li class="comment" id="2578">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow"> Keanu L</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2578" href="#2578">24 March 2025 12:14</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>To add to my previous answer, you could also consider including the following configuration knob in your Arista cEOS containers&#39; startup-config to ensure that all ports are set as routed ports by default:</p>
+
+<p>switchport default mode routed</p>
+
+<p>And if you need a switch port, you can configure it directly by setting the desired port as a switchport:</p>
+
+<p>interface Ethernet1
+  switchport</p>
+</div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2588">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow"> Jeroen van Bemmel</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2588" href="#2588">28 March 2025 12:23</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Our initial fix was to configure all ports in routed mode, but this allocates an internal vlan to each port:</p>
+
+<p>r#show vlan internal usage 
+1006  Ethernet1
+1007  Ethernet2</p>
+
+<p>Some user topologies that were designed to use this VLAN range subsequently failed to deploy. We settled on disabling the ports as a first step, rather than configuring them as routed ports</p>
+</div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2579">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Ivan Pepelnjak</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2579" href="#2579">24 March 2025 12:20</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>Thanks a million for the feedback. I (probably) know what went wrong, will fix the blog post accordingly.</p>
+</div>
+          </div>
+        </li>
+      </div>
+      <div>
+        <li class="comment" id="2581">
+          <div class="comment-block">
+            <div class="comment-header">
+              <cite class="user"><a href="" rel="nofollow">Erik Auerswald</a></cite>
+              <span class="datetime secondary-text">
+                <a rel="nofollow" id="c2581" href="#2581">24 March 2025 05:04</a>
+              </span>
+            </div>
+            <div class="comment-content"><p>I&#39;ve never tried ZTP mode on an Arista switch. This seems to be another notable exception to the rule. :-)</p>
+
+<p>With some other vendor, ZTP attempts to get an IP address on either the management port or on the SVI for VLAN 1 (with all front ports in VLAN 1 and active, as before the introduction of ZTP).</p>
+
+<p>Yet other products come in a ZTP mode when purchased where they do not act like a simple bridge, but provide a boot flag to activate &quot;factory defaults&quot; with all front ports active in VLAN 1 and without ZTP.</p>
+
+<p>The introduction of ZTP modes made activating a switch for the first time more interesting, since every vendor (or business unit of a vendor) seems to create a different variant. ;-)</p>
+</div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+                </div>
+              </div>
+          </div>
+        </li>
+      </div>
+  </ol>
+
+    </div>
+  </div>
+</div>
