@@ -16,7 +16,8 @@ Word field codes, and converts the result with pandoc. It handles:
 * Tables -> pipe tables followed by {.fmtTable} (configuration comparisons -> HTML tables with <pre> cells); "Table N" captions -> {{<cc table>}}Table N: caption{{</cc>}}
 * Note/Warning boxes (a bold "Note" or "Warning" paragraph followed by the text) -> {{<note>}};
   "Technical detail", "Design tip", "Debugging hint", "Definitions" boxes -> {{<note info>}} and "Rule"
-  boxes -> {{<note>}}, starting with the bold label
+  boxes -> {{<note>}}, starting with the bold label (labels are matched case-insensitively)
+* Command syntax split into bold and bold-italic runs is merged into one bold run with italic arguments
 * The "by Ivan Pepelnjak" byline, the author bio ("Ivan Pepelnjak, CCIE#1354, ..."), the "Links to be
   inserted..." note, and page footers ("Chapter 1, PAGE n", "© Copyright ... Page PAGE n") are removed
 
@@ -138,8 +139,8 @@ while i < len(paras):
     else:
       out.append('<p>@@CC %s %s: %s@@</p>' % (kind, num, cap))
     continue
-  if t in BOXES and i + 1 < len(paras):
-    kind, label = BOXES[t]
+  if t.capitalize() in BOXES and i + 1 < len(paras):
+    kind, label = BOXES[t.capitalize()]
     lead = '<b>%s:</b> ' % label if label else ''
     out.append('<p>@@NOTE%s@@</p><p>%s%s</p><p>@@/NOTE@@</p>' % (kind, lead, paras[i + 1][1]))
     i += 2
@@ -166,6 +167,11 @@ md = re.sub(r'(?m)^\*([^*\n]+)\*$', r'## \1', md)
 md = re.sub(r'(?m)^\*\*([^*\n]+)\*\*$', r'### \1', md)
 # unfilled NIL template headings ("Related learning solutions/products:" followed by INSERT or Please insert ...)
 md = re.sub(r'(?m)^#+ Related learning \w+:\n+(?:[^\n]*INSERT|#+ Please insert \.\.\.)[^\n]*\n', '', md)
+# merge command syntax split into bold and bold-italic runs: **neighbor** ***address*** **timers** -> **neighbor *address* timers**
+for _ in range(5):
+  md = re.sub(r'\*\*([^*\n]+?)\*\* \*\*\*([^*\n]+?)\*\*\*', r'**\1 *\2***', md)
+  md = re.sub(r'\*\*\*([^*\n]+?)\*\*\* \*\*([^*\n]+?)\*\*', r'***\1* \2**', md)
+  md = re.sub(r'\*\*\* \*\*(?=[^*\s])', '* ', md)   # ...*arg*** **next -> ...*arg* next
 md = md.replace("\\'", "'")   # pandoc escapes straight apostrophes (code blocks are inserted later)
 md = re.sub(r'(?<=\S)---(?=\S)', ' -- ', md).replace('\\\n', '\n')
 md = re.sub(r'\( +', '(', md)
