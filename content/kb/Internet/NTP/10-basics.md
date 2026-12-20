@@ -12,7 +12,7 @@ Two NTP servers communicate in client-server or peer-to-peer mode (the desired p
 
 The upstream NTP *servers* have to be defined manually in the *client* NTP server (or the NTP client); there is no auto-discovery mechanism in the client-server relationships. If you use NTP on the Cisco IOS, the NTP peers have to be defined only on one side; the IOS implementation of the NTP server automatically creates a peer-to-peer association when it receives an incoming NTP packet indicating the remote IP host wants to establish a peering relationship.
 
-{{<note warn>}}This behavior is a potential threat in security-conscious environments that can easily lead to denial-of-service attacks. It’s thus highly recommended that you protect the IOS NTP servers with NTP authentication or access lists.{{</note>}}
+{{<note warn>}}This behavior is a potential threat in security-conscious environments that can easily lead to denial-of-service attacks. It’s thus highly recommended that you protect the IOS NTP servers with [NTP authentication or access lists](/kb/Internet/NTPSecurity/).{{</note>}}
 
 NTP clients are no different from the NTP servers (from the protocol or implementation perspective). The typical NTP client implementations can synchronize to multiple NTP servers, select the best server and synchronize with it or even set the local clock to the averaged value returned by the servers.
 
