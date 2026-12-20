@@ -36,16 +36,6 @@ OSPF should be used as the intra-site routing protocol as its default route orig
 
 {{<jump>}}[Read more](/kb/Internet/MH_Redundancy/){{</jump>}}
 
-### Servers in Multihomed Small Site
-
-If you want to deploy high-availability public servers within your network, you should implement proper multi-homing solution including BGP routing with the Service Providers. In most other cases, it’s better to use a decent hosting service.
-
-However, if you want to deploy local mail server within your LAN or you have a special application that simply cannot be hosted anywhere else and you’re willing to accept less-than-perfect reliability and complex design, it’s possible to deploy servers in a small-site multihoming environment.
-
-{{<figure src="/2009/05/SOHO_Servers.png" caption="Servers in multi homed small site" width="500">}}
-
-{{<jump>}}[Read more](https://web.archive.org/web/20160624030241/https://learning.nil.com/tips-and-tricks/technical-articles/show/servers-in-small-site-multi-homing/) (archived){{</jump>}}
-
 {{<note update>}}The following section has been added when I updated the article in November 2020{{</note>}}
 
 ### From IPv4 to IPv6
