@@ -37,12 +37,17 @@ these tools get wrong with the old documents (based on the "Electronic Article T
   `PAGE 3`. The script turns hyperlinks into Markdown links, cross-references into plain text,
   and Figure captions + INCLUDEPICTURE into `{{<figure src="<prefix><file name>" caption="Figure N: ...">}}`.
   The figure and listing numbers are Word SEQ fields; keep them -- the text refers to them.
+  **Check the numbering**: Word stores the last computed values, and some documents were saved without
+  updating them (captions read Listing 1, 2, 3, 3, 3, 5, 7 or Table 1, 1, 1). Renumber the captions in
+  order and fix the text references (REF fields have the same stale values) -- tell the author.
 * **Code listings:** paragraphs using a monospaced font (`'Courier New'` in the `textutil` CSS)
   become code fences. The script takes them from the HTML because pandoc collapses the `&nbsp;`
   runs that keep printout columns aligned. "Listing N" captions become
   `{{<cc>}}Listing N: <caption>{{</cc>}}` directly above the fence. Bold commands inside the
   printouts are lost (accepted, like in the blog-migration skill).
-* Tables become pipe tables followed by `{.fmtTable}` (the CSS class used for tables); "Table N"
+* Tables become pipe tables followed by `{.fmtTable}` (the CSS class used for tables); tables with code
+  in their cells (side-by-side configuration comparisons) become HTML `<table class="fmtTable">` tables with
+  `<pre><code>` cells and highlighted lines in `<strong>`; "Table N"
   captions become `{{<cc table>}}Table N: <caption>{{</cc>}}` above the table (the `table` variant
   drops the negative bottom margin that printout captions need).
 * A bold `Note`/`Warning` paragraph followed by text becomes `{{<note>}}`/`{{<note warn>}}`; the
