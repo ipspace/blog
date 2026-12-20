@@ -4,11 +4,10 @@ dcbgp_tag: design
 series:
 - dcbgp
 series_weight: 700
-tags:
-- BGP
-- IP routing
+tags: [ BGP, IP routing, BFD ]
 title: To BFD or Not to BFD?
 url: /2017/10/to-bfd-or-not-to-bfd/
+bfd_tag: bgp
 ---
 Omer asked a pretty common question about BFD on [one of my blog posts](/2017/10/routing-protocols-perfect-example-of/) (slightly reworded):
 

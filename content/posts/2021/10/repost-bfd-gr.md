@@ -3,10 +3,9 @@ date: 2021-10-26 06:52:00+00:00
 high-availability_tag: external
 series:
 - ha-switching
-tags:
-- IP routing
-- high availability
+tags: [ IP routing, high availability, BFD ]
 title: Interactions Between BFD and Graceful Restart
+bfd_tag: gr
 ---
 _We have school holidays this week, so I'm reposting wonderful comments that would otherwise be lost somewhere in the page margins. Today: Dmitry Perets on the [interactions between BFD and GR](/2021/10/graceful-restart-bfd/#804)_.
 

@@ -5,10 +5,10 @@ high-availability_tag: external
 series:
 - ha-switching
 - distributed-systems
-tags:
-- networking fundamentals
-- high availability
+tags: [ networking fundamentals, high availability, BFD ]
 title: 'Big Picture: BFD, Non-Stop Forwarding, and Graceful Restart'
+bfd_tag: gr
+networking-fundamentals_tag: deep
 ---
 _We have school holidays this week, so I'm reposting wonderful comments that would otherwise be lost somewhere in the page margins. Today: Erik Auerswald's [excellent summary of BFD, NSF, and GR](/2021/10/graceful-restart-bfd/#803)_.
 

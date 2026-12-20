@@ -1,13 +1,12 @@
 ---
 date: 2009-03-13 06:41:00.005000+01:00
-tags:
-- BGP
-- load balancing
+tags: [ BGP, load balancing, BFD ]
 title: EBGP Load Balancing with a Multihop EBGP Session
 url: /2009/03/ebgp-load-balancing-with-multihop-ebgp/
 lastmod: 2020-12-29 07:37:00
 series: bgp-config
 bgp-config_tag: lb
+bfd_tag: bgp
 ---
 Multihop EBGP sessions are the traditional way to implement EBGP load balancing on parallel links. EBGP session is established between loopback interfaces of adjacent routers (see the next diagram; initial router configurations are included at the bottom of the article) and static routes (or an extra instance of a dynamic routing protocol) are used to achieve connectivity between loopback interfaces (BGP next-hops). The load balancing is an automatic result of the recursive route lookup of BGP next hops.
 

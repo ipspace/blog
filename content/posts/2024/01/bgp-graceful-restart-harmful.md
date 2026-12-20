@@ -1,14 +1,13 @@
 ---
 title: "BGP Graceful Restart Considered Harmful"
 date: 2024-01-16 08:37:00+0100
-tags:
-- BGP
-- high availability
+tags: [ BGP, high availability, BFD ]
 distributed-systems_tag: device
 high-availability_tag: external
 series:
 - ha-switching
 - distributed-systems
+bfd_tag: gr
 ---
 A networking engineer with a picture-perfect implementation of a dual-homed enterprise site using BGP communities according to [RFC 1998](https://www.rfc-editor.org/rfc/rfc1998.html) to select primary- and backup uplinks contacted me because they experienced unacceptably long failover times.
 
