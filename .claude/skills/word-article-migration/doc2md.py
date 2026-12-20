@@ -15,7 +15,7 @@ Word field codes, and converts the result with pandoc. It handles:
 * REF fields (cross-references) -> plain text ("Figure 2")
 * Tables -> pipe tables followed by {.fmtTable} (configuration comparisons -> HTML tables with <pre> cells); "Table N" captions -> {{<cc table>}}Table N: caption{{</cc>}}
 * Note/Warning boxes (a bold "Note" or "Warning" paragraph followed by the text) -> {{<note>}};
-  "Technical detail", "Design tip", "Debugging hint", "Definitions" boxes -> {{<note info>}} and "Rule"
+  "Technical detail", "Design tip", "Debugging hint", "Definitions", "Hint" boxes -> {{<note info>}} and "Rule"
   boxes -> {{<note>}}, starting with the bold label (labels are matched case-insensitively)
 * Command syntax split into bold and bold-italic runs is merged into one bold run with italic arguments
 * The "by Ivan Pepelnjak" byline, the author bio ("Ivan Pepelnjak, CCIE#1354, ..."), the "Links to be
@@ -112,7 +112,7 @@ CODES = []
 BOXES = {'Note': ('', ''), 'Warning': (' warn', ''), 'Info': (' info', ''),
          'Technical detail': (' info', 'Technical detail'), 'Design tip': (' info', 'Design tip'),
          'Debugging hint': (' info', 'Debugging hint'), 'Definitions': (' info', 'Definitions'),
-         'Rule': ('', 'Rule'), 'Important': ('', '')}
+         'Rule': ('', 'Rule'), 'Important': ('', ''), 'Hint': (' info', 'Hint')}
 i = 0
 while i < len(paras):
   cls, body = paras[i]
