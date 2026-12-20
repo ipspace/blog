@@ -51,7 +51,7 @@ these tools get wrong with the old documents (based on the "Electronic Article T
   captions become `{{<cc table>}}Table N: <caption>{{</cc>}}` above the table (the `table` variant
   drops the negative bottom margin that printout captions need).
 * A bold `Note`/`Warning` paragraph followed by text becomes `{{<note>}}`/`{{<note warn>}}`; the
-  "Technical detail", "Design tip", "Debugging hint", and "Definitions" boxes become `{{<note info>}}`
+  "Technical detail", "Design tip", "Debugging hint", "Definitions", and "Hint" boxes become `{{<note info>}}`
   starting with the bold label (`**Design tip:** ...`); "Rule" and "Important" boxes become `{{<note>}}`.
   Remove the NIL professional services plugs ("NIL's professional services team can help you...")
   from the boxes and tell the author. Add new box labels to `BOXES` in the script.

@@ -29,7 +29,7 @@ I also decided to clean up, update and repost some of them on ipSpace.net.
 
 ### Routing Protocol Details
 
-* [Changing the Routing Protocol in Your Network](https://web.archive.org/web/20220527222037/https://learning.nil.com/tips-and-tricks/technical-articles/show/changing-the-routing-protocol-in-your-network/) (archived)
+* [Changing the Routing Protocol in Your Network](ChangeRouting/)
 * [Scaling EIGRP Networks with Stub Routers](EIGRP_stub/)
 * [The OSPF Default Mysteries](OSPFDefault/)
 * [When OSPF Becomes a Distance Vector Protocol](OSPF_DV/)
