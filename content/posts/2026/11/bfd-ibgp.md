@@ -1,9 +1,10 @@
 ---
 title: "BFD on IBGP Sessions? Why Exactly?"
 date: 2026-11-25 07:14:00+0200
-tags: [ BGP ]
+tags: [ BGP, BFD ]
 series: bgp_nh
 bgp_nh_tag: trust
+bfd_tag: bgp
 ---
 A friend of mine sent me an email with a weird observation:
 

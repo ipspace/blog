@@ -4,11 +4,12 @@ kb_parent: Internet
 minimal_sidebar: true
 title: Improve the Network Convergence with BFD
 toc_title: Introduction
-tags: [ IP routing ]
+tags: [ IP routing, BFD ]
 date: 2008-11-07 07:17:00+0100
 alt_section: posts
 index: true
 url: /kb/Internet/BFD/
+bfd_tag: basics
 ---
 A few years ago, we measured network convergence times in seconds, and aimed to establish an alternate path across the network following a link or node failure within a few seconds. Ten seconds was a sensible number that wouldn't upset users (assuming that the failures weren't too common) and definitely wouldn't break TCP sessions. (The DLSw local termination would take care of the leftovers of the SNA networks.) The only environments aiming at sub-second convergence times were real-time mission-critical applications, from industrial control to battlefield communications.
 <!--more-->

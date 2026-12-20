@@ -1,7 +1,8 @@
 ---
 title: "Are LACP Fast Timers Any Good?"
 date: 2023-06-08 06:19:00
-tags: [ switching ]
+tags: [ switching, BFD ]
+bfd_tag: lag
 ---
 Got this question from a networking engineer attending the [Building Next-Generation Data Center](https://www.ipspace.net/Building_Next-Generation_Data_Center) online course:
 

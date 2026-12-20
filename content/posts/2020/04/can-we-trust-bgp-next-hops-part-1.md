@@ -4,11 +4,10 @@ dcbgp_tag: abstract
 series:
 - bgp_nh
 - dcbgp
-tags:
-- BGP
-- IP routing
+tags: [ BGP, IP routing, BFD ]
 title: Can We Trust BGP Next Hops (Part 1)?
 bgp_nh_tag: trust
+bfd_tag: bgp
 ---
 [Aldrin](https://www.linkedin.com/in/aldrin-isaac-387864/) sent me an interesting question as a comment to one of my [EVPN blog posts](/2020/02/the-evpnbgp-saga-continues/):
 
