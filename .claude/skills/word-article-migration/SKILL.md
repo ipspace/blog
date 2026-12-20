@@ -46,8 +46,10 @@ these tools get wrong with the old documents (based on the "Electronic Article T
   captions become `{{<cc table>}}Table N: <caption>{{</cc>}}` above the table (the `table` variant
   drops the negative bottom margin that printout captions need).
 * A bold `Note`/`Warning` paragraph followed by text becomes `{{<note>}}`/`{{<note warn>}}`; the
-  "Technical detail", "Design tip", and "Debugging hint" boxes become `{{<note info>}}` starting with
-  the bold label (`**Design tip:** ...`). Add new box labels to `BOXES` in the script.
+  "Technical detail", "Design tip", "Debugging hint", and "Definitions" boxes become `{{<note info>}}`
+  starting with the bold label (`**Design tip:** ...`); "Rule" and "Important" boxes become `{{<note>}}`.
+  Remove the NIL professional services plugs ("NIL's professional services team can help you...")
+  from the boxes and tell the author. Add new box labels to `BOXES` in the script.
 * The "by Ivan Pepelnjak" byline and the page footers ("Chapter 1, PAGE n", "© Copyright NIL Data
   Communications 2007 Page PAGE n") are removed. Picture names in INCLUDEPICTURE fields can be quoted
   paths or bare file names; both work.
@@ -121,10 +123,16 @@ from the text), and `date`. Their headings start at `##`. **Only `00-intro.md` h
   absolute paths (`/kb/Internet/<Name>/<file>.png`). The script replaces spaces in picture names with
   underscores (`Network Diagram.jpg` -> `Network_Diagram.jpg`); copy the files the same way:
   `for f in .git/xfer/*.jpg; do b=$(basename "$f"); cp "$f" "<dir>/${b// /_}"; done`. Figure captions start with "Figure N:" and
-  listing captions with "Listing N:" (the numbers are Word SEQ fields), matching the references in the text. Look at every diagram; mention any that
+  listing captions with "Listing N:" (the numbers are Word SEQ fields), matching the references in the text.
+  **Compare the picture names in the figures with the files you got**: the document's names might differ
+  in case (`rrProblem.jpg` vs. `RRProblem.jpg`) or be missing altogether. Fix the case; for a missing
+  picture, put a `{{<note info>}}The diagram that was included here in the original article (*Figure N:
+  caption*) is missing.{{</note>}}` placeholder and ask the author for the file. Look at every diagram; mention any that
   don't match the text.
 * Run `python3 .claude/skills/blog-migration/chicago.py content/kb/Internet/<Name>/*.md` for the
-  headings (titles and headings use Chicago title case).
+  headings (titles and headings use Chicago title case). Check its changes: it capitalizes command keywords in
+  headings when the text uses them only in multi-word bold commands (`Use next-hop-self` became
+  `Use Next-Hop-Self`); restore those.
 
 ## 3. Links
 
