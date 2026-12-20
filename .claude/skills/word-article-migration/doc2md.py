@@ -15,7 +15,8 @@ Word field codes, and converts the result with pandoc. It handles:
 * REF fields (cross-references) -> plain text ("Figure 2")
 * Tables -> pipe tables followed by {.fmtTable}; "Table N" captions -> {{<cc table>}}Table N: caption{{</cc>}}
 * Note/Warning boxes (a bold "Note" or "Warning" paragraph followed by the text) -> {{<note>}};
-  "Technical detail", "Design tip", "Debugging hint" boxes -> {{<note info>}} starting with the bold label
+  "Technical detail", "Design tip", "Debugging hint", "Definitions" boxes -> {{<note info>}} and "Rule"
+  boxes -> {{<note>}}, starting with the bold label
 * The "by Ivan Pepelnjak" byline, the author bio ("Ivan Pepelnjak, CCIE#1354, ..."), the "Links to be
   inserted..." note, and page footers ("Chapter 1, PAGE n", "© Copyright ... Page PAGE n") are removed
 
@@ -39,7 +40,10 @@ s = s.replace('\xa0', ' ')
 s = re.sub(r'<span class="Apple-converted-space">( *)</span>', r'\1', s)
 # Word fields
 s = re.sub(r'HYPERLINK "([^"]+)" \\l "([^"]+)" *', r'HYPERLINK "\1#\2" ', s)   # link to an anchor
+s = re.sub(r'(HYPERLINK "[^"]+" *)</span>', r'</span>\1', s)   # field inside a span, link text in the next one
 s = re.sub(r'HYPERLINK "([^"]+)" *((?:</?[bi]>)*)<span[^>]*>(.*?)</span>', r'\2<a href="\1">\3</a>', s)
+# hyperlink text without a span: the rest of the paragraph is the link text
+s = re.sub(r'HYPERLINK "([^"]+)" *([^<]+)</p>', r'<a href="\1">\2</a></p>', s)
 s = re.sub(r'HYPERLINK \\?"([^"\\]+)\\?" *', r'@@LINK \1@@', s)
 s = re.sub(r' *REF _Ref\d+ \\h *(?:\\\* MERGEFORMAT *)?', ' ', s)
 # author bio and editorial notes at the end of the article
@@ -84,7 +88,8 @@ CODES = []
 # Sidebar boxes: a bold label paragraph followed by the box text -> (note type, label kept in the text)
 BOXES = {'Note': ('', ''), 'Warning': (' warn', ''), 'Info': (' info', ''),
          'Technical detail': (' info', 'Technical detail'), 'Design tip': (' info', 'Design tip'),
-         'Debugging hint': (' info', 'Debugging hint')}
+         'Debugging hint': (' info', 'Debugging hint'), 'Definitions': (' info', 'Definitions'),
+         'Rule': ('', 'Rule'), 'Important': ('', '')}
 i = 0
 while i < len(paras):
   cls, body = paras[i]
