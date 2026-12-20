@@ -30,7 +30,9 @@ Configuring the **bgp maxas-limit** command does not impact the regular BGP op
 
 ## Test Bed Description
 
-The **bgp maxas-limit** functionality can be easily demonstrated in a test bed consisting of only two routers.
+The **bgp maxas-limit** functionality can be easily demonstrated in a test bed consisting of only two routers:
+
+{{<figure src="/2009/02/MaxasTestbed.png" caption="Sample network diagram">}}
 
 {{<cc>}}Configuration of R1 - the sender of long AS paths{{</cc>}}
 ```

@@ -21,7 +21,7 @@ Contrary to regular **ping** and **traceroute** commands, the router originating
 
 The **traceroute mpls ipv4** command was tested in a network with four core routers and three PE routers:
 
-{{<figure src="/kb/tag/MPLS/MPLS_PING.png" caption="Sample MPLS network">}}
+{{<figure src="/kb/tag/MPLS/MPLS_Ping.png" caption="Sample MPLS network">}}
 
 Initially, the optimum OSPF-computed path from PE-A to PE-C passed C1, C3, C4, and PE-D. When MPLS switching and LDP were configured on all transit interfaces, the **traceroute mpls ipv4** command reported the hops displayed in the following printout. As you can see, the target PE router was successfully reached, as indicated by the **!** code.
 
@@ -80,7 +80,7 @@ As soon as MPLS traceroute encounters an interface that causes the encapsulated 
 
 The PE-D router was removed from the network, and an MPLS TE tunnel was established between C1 and C2 to perform MPLS TE-based tests (Figure 2).
 
-{{<figure src="/kb/tag/MPLS/MPLS_PING.png" caption="Sample MPLS-TE network">}}
+{{<figure src="/kb/tag/MPLS/MPLS_TE_PING.png" caption="Sample MPLS-TE network">}}
 
 The MPLS traceroute from PE-A to PE-C now passes C1, C3, C4, and C2, and the responses carry additional labels imposed by the MPLS TE tunnel:
 
