@@ -1,12 +1,10 @@
 ---
 date: 2009-08-26 07:02:00.001000+02:00
 ospf_tag: trust
-tags:
-- IS-IS
-- security
-- OSPF
+tags: [ IS-IS, security, OSPF ]
 title: Do Not EVER Run OSPF or IS-IS with Your Internet Customers
 url: /2009/08/do-not-ever-run-ospf-or-is-is-with-your/
+is-is_tag: deploy
 ---
 Someone started an [interesting discussion on the NANOG mailing list](https://lists.nanog.org/archives/list/nanog@lists.nanog.org/message/2FICKVOOGJLSLOWECY73G3MZTLUROJXR/). He inherited a network that extended its internal OSPF to its multihomed customers and wondered whether he should leave the network, change OSPF to IS-IS, or deploy BGP. Here are a few thoughts from [my reply](https://lists.nanog.org/archives/list/nanog@lists.nanog.org/message/HLF36NIMWRTDJQHTVQVUTT6Z5DVWZBES/).
 

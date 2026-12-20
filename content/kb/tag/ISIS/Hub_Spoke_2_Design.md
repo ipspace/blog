@@ -6,6 +6,7 @@ title: IS-IS on Multi-Access Hub-and-Spoke Subnets
 url: /kb/tag/ISIS/Hub_Spoke_Design/
 date: "2008-12-04 07:02:00"
 tags: [ IS-IS ]
+is-is_tag: hub
 ---
 When you configure IS-IS on a multi-access WAN interface (a serial interface configured with Frame Relay encapsulation, an ATM interface, or a multipoint subinterface), it models the WAN interface as a broadcast multi-access LAN network. IS-IS assumes that:
 

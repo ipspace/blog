@@ -4,7 +4,7 @@ series_title: "Drain Traffic From an IS-IS Node Before Starting Maintenance"
 date: 2025-10-23 07:09:00+02:00
 tags: [ IS-IS, netlab ]
 netlab_tag: ignore
-ISIS_tag: lab
+is-is_tag: lab
 redirect: https://isis.bgplabs.net/feature/5-drain/
 ---
 Here's a cool feature every routing protocol should have: a flag that tells everyone a node is going down, giving them time to adjust their routing tables *before* disrupting traffic flow.

@@ -1,11 +1,10 @@
 ---
 date: 2009-06-23 07:06:00.001000+02:00
-tags:
-- IS-IS
-- CLNP
+tags: [ IS-IS, CLNP ]
 title: IS-IS Is Not Running over CLNP
 url: /2009/06/is-is-is-not-running-over-clnp/
 lastmod: 2020-12-26 09:06:00
+is-is_tag: osi
 ---
 Numerous sources on the Internet claim that IS-IS runs on top of OSI’s Connectionless Network Protocol (CLNP). This is not the case; although IS-IS and CLNP share the same layer-2 Service Access Point (SAP), OSI provides an additional field (Network Layer Protocol Identifier; NLPID) in the first byte of the layer-3 header. 
 

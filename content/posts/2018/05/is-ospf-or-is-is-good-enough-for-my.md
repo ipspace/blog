@@ -3,12 +3,10 @@ date: 2018-05-15 11:45:00+02:00
 dcbgp_tag: newrp
 series:
 - dcbgp
-tags:
-- design
-- data center
-- IP routing
+tags: [ design, data center, IP routing, IS-IS ]
 title: Is OSPF or IS-IS Good Enough for My Data Center?
 url: /2018/05/is-ospf-or-is-is-good-enough-for-my/
+is-is_tag: deploy
 ---
 Our good friend mr. Anonymous has too many buzzwords and opinions in his repertoire, at least based on this comment he left on my [Using 4-byte AS Numbers with EVPN](/2018/05/using-4-byte-bgp-as-numbers-with-evpn/) blog post:
 

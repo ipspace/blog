@@ -3,11 +3,10 @@ date: 2021-02-17 06:38:00+00:00
 ospf_tag: rant
 series:
 - consistent-state
-tags:
-- networking fundamentals
-- OSPF
-- IS-IS
+tags: [ networking fundamentals, OSPF, IS-IS ]
 title: Link-State Routing Protocols Are Eventually Consistent
+is-is_tag: details
+networking-fundamentals_tag: deep
 ---
 One of my readers sent me this interesting question:
 

@@ -4,7 +4,7 @@ series_title: "Adjust IS-IS Timers"
 date: 2025-11-07 07:37:00+01:00
 tags: [ IS-IS, netlab ]
 netlab_tag: ignore
-ISIS_tag: lab
+is-is_tag: lab
 redirect: https://isis.bgplabs.net/feature/6-timers/
 ---
 Like any other routing protocol, IS-IS has several timers you can tweak to improve the convergence speed of your network, or make your network unstable (eventually breaking it completely) if you reduce them too much (if you care about fast convergence, you REALLY SHOULD use BFD).
