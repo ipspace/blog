@@ -13,7 +13,7 @@ The Configuration Replace feature is an interesting application of the Configura
 
 {{<note>}}
 
-The [Configuration Archive](https://web.archive.org/web/20200808110948/https://learning.nil.com/tips-and-tricks/technical-articles/show/keep-track-of-router-configurations-with-configuration-archive/) (archived) must be configured for the Configuration Replace feature to work correctly.
+The [Configuration Archive](/kb/Internet/ConfigArchive/) must be configured for the Configuration Replace feature to work correctly.
 
 {{</note>}}
 

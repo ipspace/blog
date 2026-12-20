@@ -44,7 +44,7 @@ Automatic configuration rollback is triggered with the help of a periodically de
 
 {{<note>}}
 
-See also the *Advanced deployment scenarios* section of the  [*Keep Track of Router Configurations with Configuration Archive*](https://web.archive.org/web/20200808110948/https://learning.nil.com/tips-and-tricks/technical-articles/show/keep-track-of-router-configurations-with-configuration-archive/) (archived) article for a detailed description of this technique.
+See also the *Advanced deployment scenarios* section of the  [*Keep Track of Router Configurations with Configuration Archive*](/kb/Internet/ConfigArchive/) article for a detailed description of this technique.
 
 {{</note>}}
 

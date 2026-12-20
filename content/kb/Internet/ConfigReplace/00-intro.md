@@ -20,7 +20,7 @@ Cisco has addressed this problem with the Configuration Replace and Rollback fea
 
 {{<note>}}
 
-This feature relies on *Contextual Configuration Diff* and *Configuration Archive* described in [*Router Configuration Management ... Too Good to be True?*](/kb/Internet/ConfigDiff/) and [*Keep Track of Router Configurations with Configuration Archive*](https://web.archive.org/web/20200808110948/https://learning.nil.com/tips-and-tricks/technical-articles/show/keep-track-of-router-configurations-with-configuration-archive/) (archived).
+This feature relies on *Contextual Configuration Diff* and *Configuration Archive* described in [*Router Configuration Management ... Too Good to be True?*](/kb/Internet/ConfigDiff/) and [*Keep Track of Router Configurations with Configuration Archive*](/kb/Internet/ConfigArchive/).
 
 {{</note>}}
 
