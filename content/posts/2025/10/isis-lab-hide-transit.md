@@ -4,7 +4,7 @@ series_title: "Hide Transit Subnets in IS-IS Networks"
 date: 2025-10-17 07:46:00+02:00
 tags: [ IS-IS, netlab ]
 netlab_tag: ignore
-ISIS_tag: lab
+is-is_tag: lab
 redirect: https://isis.bgplabs.net/feature/4-hide-transit/
 ---
 Sometimes you want to assign IPv4/IPv6 subnets to transit links in your network (for example, to identify interfaces in *traceroute* outputs), but don't need to have those subnets in the IP routing tables throughout the whole network. Like OSPF, IS-IS has a nerd knob you can use to exclude transit subnets from the router PDUs.

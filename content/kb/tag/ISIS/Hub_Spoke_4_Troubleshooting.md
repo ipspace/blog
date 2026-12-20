@@ -6,6 +6,7 @@ title: Missing Routes When Running IS-IS over Hub-and-Spoke Subnets
 url: /kb/tag/ISIS/Hub_Spoke_Troubleshooting/
 date: "2008-12-04 07:00:00"
 tags: [ IS-IS ]
+is-is_tag: hub
 ---
 **Symptom:** When running IS-IS over a hub-and-spoke (partially meshed) multi-access subnet, some routes from the remote IS-IS routers are not inserted in the IP routing table even though the adjacencies have been established and the LSPs are received from the remote routers.
 

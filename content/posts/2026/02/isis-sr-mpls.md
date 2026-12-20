@@ -4,7 +4,7 @@ series_title: "Build an SR-MPLS Network with IS-IS"
 date: 2026-02-13 08:02:00+01:00
 tags: [ IS-IS, netlab ]
 netlab_tag: ignore
-ISIS_tag: lab
+is-is_tag: lab
 ---
 Want to spend an hour or two configuring some cool stuff this weekend? How about [getting SR-MPLS to work with IS-IS and building a BGP-free core with it](https://isis.bgplabs.net/advanced/10-sr/)?
 

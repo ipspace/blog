@@ -2,9 +2,10 @@
 date: 2016-11-07 10:40:00+01:00
 dcbgp_tag: server
 series: dcbgp
-tags: [ data center, IP routing, virtualization, CLNP, BGP ]
+tags: [ data center, IP routing, virtualization, CLNP, BGP, IS-IS ]
 title: Could You Use IS-IS Instead of BGP for Routing on Hosts?
 url: /2016/11/could-you-use-is-is-instead-of-bgp-for/
+is-is_tag: deploy
 ---
 One of my readers sent me an interesting question a while ago:
 

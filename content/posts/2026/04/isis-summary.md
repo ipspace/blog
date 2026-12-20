@@ -4,7 +4,7 @@ series_title: "Summarizing IS-IS Level-1 Routes"
 date: 2026-04-03 08:02:00+01:00
 tags: [ IS-IS, netlab ]
 netlab_tag: ignore
-ISIS_tag: lab
+is-is_tag: lab
 ---
 IS-IS was designed to carry [node addresses](https://blog.ipspace.net/2024/02/interface-node-addresses/) (NSAPs) between level-1 routers (called *Intermediate Systems*) within an area and area prefixes between level-2 routers, resulting in a perfect separation of concerns and forwarding information summarization. When IETF tried to use the same routing protocol for a networking stack with a [completely different addressing mentality](https://blog.ipspace.net/2021/05/fundamentals-need-interface-addresses/), something had to give.
 <!--more-->

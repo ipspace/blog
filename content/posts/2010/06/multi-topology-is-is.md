@@ -1,11 +1,9 @@
 ---
 date: 2010-06-11 07:15:00+02:00
-tags:
-- IPv6
-- service providers
-- IS-IS
+tags: [ IPv6, service providers, IS-IS ]
 title: Multi-Topology IS-IS
 url: /2010/06/multi-topology-is-is/
+is-is_tag: details
 ---
 IS-IS has "forever" (at least since [RFC 1195](https://datatracker.ietf.org/doc/rfc1195/)) supported multiple layer-3 protocols, but always with a nasty side-effect: if a link in your network did not support one of them, you could get hard-to-diagnose black holes.
 

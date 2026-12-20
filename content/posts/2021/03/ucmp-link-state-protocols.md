@@ -3,11 +3,9 @@ date: 2021-03-23 07:36:00+00:00
 ospf_tag: ucmp
 series:
 - UCMP
-tags:
-- IP routing
-- OSPF
-- IS-IS
+tags: [ IP routing, OSPF, IS-IS ]
 title: Unequal-Cost Multipath in Link State Protocols
+is-is_tag: mp
 ---
 **TL&DR**: You get unequal-cost multipath for free with distance-vector routing protocols. Implementing it in link state routing protocols is an order of magnitude more CPU-consuming.
 

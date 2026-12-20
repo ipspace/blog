@@ -3,12 +3,10 @@ date: 2012-01-26 06:18:00+01:00
 eigrp_tag: deploy
 ospf_tag: mp
 series_title: OSPF Meets EIGRP
-tags:
-- IS-IS
-- OSPF
-- EIGRP
+tags: [ IS-IS, OSPF, EIGRP ]
 title: 'Loop-Free Alternate: OSPF Meets EIGRP'
 url: /2012/01/loop-free-alternate-ospf-meets-eigrp/
+is-is_tag: mp
 ---
 Assume we have a simple triangular network:
 

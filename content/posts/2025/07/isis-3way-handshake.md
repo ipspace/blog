@@ -2,6 +2,7 @@
 title: "IS-IS 3-Way Handshake and the Power of SHOULD"
 date: 2025-07-01 08:17:00+0200
 tags: [ IS-IS ]
+is-is_tag: details
 ---
 Yesterday, I [mentioned](/2025/06/netlab-start-tools/) that a Cisco router running pre-standard IS-IS 3-way handshake ([this is why you need it](https://isis.bgplabs.net/basic/3-p2p/#three-way-handshake)) interoperates with multiple implementations of [RFC 5303](https://datatracker.ietf.org/doc/html/rfc5303). How's that possible, and does it matter whether you configure the ancient Cisco routers (release 15.x) to use IETF 3-way handshake instead of the "proprietary" one?
 

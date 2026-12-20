@@ -6,6 +6,7 @@ title: Disable L1 Default Route in IS-IS
 url: /kb/tag/ISIS/Disable_L1_Default_Route/
 date: "2009-01-02 07:00:00"
 tags: [ IS-IS ]
+is-is_tag: details
 ---
 The L2 routers in the IS-IS routing protocol injects the default route into attached level-1 areas, giving the L1 routers a default path toward the backbone (IS-IS is very similar to OSPF with totally stubby routes). This behavior is desirable in enterprise networks (which can rely on default routing from the backbone), but could cause significant problems in large Service Provider networks that operate in default-free part of the Internet.
 <!--more-->

@@ -4,7 +4,7 @@ series_title: "IS-IS Route Redistribution"
 date: 2025-11-28 07:45:00+01:00
 tags: [ IS-IS, netlab ]
 netlab_tag: ignore
-ISIS_tag: lab
+is-is_tag: lab
 redirect: https://isis.bgplabs.net/feature/7-redistribute/
 ---
 Route redistribution into IS-IS seems even easier than its OSPFv2/OSPFv3 counterparts. There are no additional LSAs/LSPs; the redistributed prefixes are included in the router LSP. Things get much more interesting once you start looking into the gory details and exploring how different implementations use (or do not) the various metric bits and TLVs.

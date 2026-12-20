@@ -4,7 +4,7 @@ series_title: "Protect IS-IS Routing Data with MD5 Authentication"
 date: 2025-09-26 07:40:00+02:00
 tags: [ IS-IS, netlab ]
 netlab_tag: ignore
-ISIS_tag: lab
+is-is_tag: lab
 redirect: https://isis.bgplabs.net/feature/3-md5/
 ---
 Like OSPF and BGP, IS-IS contains a simple mechanism to authenticate routing traffic – IS-IS packets can include a cleartext password or an [MD5](https://datatracker.ietf.org/doc/html/rfc5304)- or [SHA hash](https://datatracker.ietf.org/doc/html/rfc5310). Unlike OSPF, IS-IS can also authenticate:

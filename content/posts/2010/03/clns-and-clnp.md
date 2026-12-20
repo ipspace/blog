@@ -1,10 +1,9 @@
 ---
 date: 2010-03-18 07:29:00.004000+01:00
-tags:
-- IS-IS
-- CLNP
+tags: [ IS-IS, CLNP ]
 title: CLNS and CLNP
 url: /2010/03/clns-and-clnp/
+is-is_tag: osi
 ---
 Yap Chin Hoong has been looking at the [OSI protocol stack](/2009/06/is-is-is-not-running-over-clnp/) I've published and asked an interesting question: "*where is CLNS in that protocol stack?*"
 
