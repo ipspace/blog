@@ -228,6 +228,6 @@ The longer AS paths observed by the customer routers might affect their outbound
 ## Revision History
 
 2025-04-13
-: * Migrated an [archived copy](https://web.archive.org/web/20171012143846/http://wiki.nil.com/Network_migration_or_merger_with_BGP_Local-AS_feature) of a long-gone article to ipSpace.net blog
+: * Migrated an archived copy of a long-gone article to ipSpace.net blog
   * Created a corresponding _netlab_ topology to help readers reproduce the scenario
   * Printouts were recreated on Cisco IOS XE devices.

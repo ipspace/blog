@@ -17,7 +17,7 @@ The original *[Small Site Multihoming](/kb/Internet/MH_SOHO/)* article has gener
 * You wouldn't believe it, but I've seen a Fortune 100 company using an almost identical design on their headquarters site (using firewalls instead of routers as the WAN edge devices).
 {{</note>}}
 
-The basic design of a redundant multihomed small site is very similar to the one described in the IP Corner article *[Small Site Multihoming](/kb/Internet/MH_SOHO/)* (I would strongly suggest you read that article before this one). The public IP addresses used by the site are still within the address space of the two service providers, and the private IP addresses are used within the site. Each gateway router performs independent Network Address Translation (NAT) from the private IP addresses to the public IP address pool (or a single IP address) assigned by the ISP.
+The basic design of a redundant multihomed small site is very similar to the one described in the *[Small Site Multihoming](/kb/Internet/MH_SOHO/)* article (I would strongly suggest you read that article before this one). The public IP addresses used by the site are still within the address space of the two service providers, and the private IP addresses are used within the site. Each gateway router performs independent Network Address Translation (NAT) from the private IP addresses to the public IP address pool (or a single IP address) assigned by the ISP.
 
 {{<figure src="/kb/Internet/MH_Redundancy/Redundant Multihoming_1.jpg" caption="IP addressing in a small multihomed site">}}
 
