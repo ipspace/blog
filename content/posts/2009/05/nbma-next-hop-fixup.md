@@ -8,10 +8,10 @@ series: bgp_nh
 bgp_nh_tag: process
 lastmod: 2026-12-19 08:00:00
 ---
-{{<ct3_rescue>}}
-
 If the network design requires a partially meshed NBMA network in a single IP subnet, extra configuration steps depending on the routing protocol used in the network have to be taken to ensure that the edge routers with partial connectivity can propagate the traffic according to the entries in the IP routing table.
 <!--more-->
+{{<ct3_rescue>}}
+
 {{<note>}}
 Switched WAN technologies (Frame Relay, ATM or X.25) are the most common examples of NBMA networks. These days, you might encounter the same limitations in Carrier Ethernet E-Tree deployments and private VLANs.
 {{</note>}}
@@ -199,7 +199,9 @@ R2#show ip cef 10.0.1.3
 
 ### BGP Configuration
 
-BGP was configured in the sample network with each router running in a separate autonomous system.
+BGP was configured in the sample network with each router running in a separate autonomous system, as shown in the next diagram:
+
+{{<figure src="/2009/05/NBMA_NH_BGP.png">}}
 
 BGP configuration from R1 is displayed in the next printout:
 
