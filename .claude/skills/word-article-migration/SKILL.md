@@ -88,7 +88,7 @@ articles as the template (`content/kb/Internet/EventDampening/`, `content/kb/Int
 kb_section: <Name>            # unique, also the data/kb/<Name>.yaml key if one is ever needed
 kb_parent: Internet           # listed on the Internetworking Articles page, not on /kb/
 minimal_sidebar: true
-title: <original article title>
+title: <original article title>   # quote it if it contains a colon
 toc_title: Introduction
 tags: [ IP routing ]          # use existing tags only; protocol-specific articles get the protocol tag
                               # (OSPF + ospf_tag: details for the graceful shutdown article);
