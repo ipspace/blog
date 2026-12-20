@@ -49,7 +49,7 @@ I also decided to clean up, update and repost some of them on ipSpace.net.
 
 * [Log Changes to Router Configurations](ConfigChangeLogging/)
 * [Compare Snapshots of Router Configurations](ConfigDiff/)
-* [Replacing Configuration on a Working Router](https://web.archive.org/web/20200808115620/https://learning.nil.com/tips-and-tricks/technical-articles/show/replacing-configuration-on-a-working-router/) (archived)
+* [Replacing Configuration on a Working Router](ConfigReplace/)
 <!--
 * [Enhance the IOS User Interface](https://web.archive.org/web/20230327171251/https://learning.nil.com/tips-and-tricks/technical-articles/show/enhance-the-ios-user-interface/) (archived)
 * [Cisco Router: the Swiss Army Knife of Network Services](https://web.archive.org/web/20200806013239/https://learning.nil.com/tips-and-tricks/technical-articles/show/cisco-router-the-swiss-army-knife-of-network-services/) (archived)

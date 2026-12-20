@@ -13,7 +13,7 @@ Word field codes, and converts the result with pandoc. It handles:
 * "Listing N" captions + Courier New paragraphs -> {{<cc>}}Listing N: caption{{</cc>}} + code fence,
   with the column alignment preserved (pandoc would collapse the &nbsp; runs)
 * REF fields (cross-references) -> plain text ("Figure 2")
-* Tables -> pipe tables followed by {.fmtTable}; "Table N" captions -> {{<cc table>}}Table N: caption{{</cc>}}
+* Tables -> pipe tables followed by {.fmtTable} (configuration comparisons -> HTML tables with <pre> cells); "Table N" captions -> {{<cc table>}}Table N: caption{{</cc>}}
 * Note/Warning boxes (a bold "Note" or "Warning" paragraph followed by the text) -> {{<note>}};
   "Technical detail", "Design tip", "Debugging hint", "Definitions" boxes -> {{<note info>}} and "Rule"
   boxes -> {{<note>}}, starting with the bold label
@@ -52,22 +52,44 @@ s = re.sub(r'(?s)<p class="p\d+">Links to be inserted after the article is publi
 s = re.sub(r'(?s)<p class="p\d+">\s*by\s+(<a[^>]*>)?\s*Ivan Pepelnjak.*?</p>', '', s, count=1)
 s = re.sub(r'(?s)<p class="p\d+">[^<]*(?:<span[^>]*>[^<]*</span>[^<]*)*PAGE \d+</p>', '', s)   # page footers
 
-# Tables -> placeholder paragraphs (rendered as Markdown pipe tables after pandoc)
+# Tables -> placeholder paragraphs (rendered after pandoc). Text tables become Markdown pipe tables
+# followed by {.fmtTable}; tables with code in their cells (configuration comparisons) become HTML
+# tables with <pre><code> cells (a pipe table can't hold multi-line code); highlighted text in them
+# (a span with a background color) becomes <strong>.
+HIGHLIGHT = set(re.findall(r'span\.(s\d+) \{[^}]*background-color', style.group(1) if style else ''))
 TABLES = []
+def code_cell(td):
+  lines = []
+  for cls, body in re.findall(r'(?s)<p class="(p\d+)">(.*?)</p>', td):
+    body = re.sub(r'(?s)<span class="(s\d+)">(.*?)</span>',
+                  lambda m: '<strong>%s</strong>' % m.group(2) if m.group(1) in HIGHLIGHT else m.group(2), body)
+    lines.append(re.sub(r'<(?!/?strong>)[^>]+>', '', body).rstrip())
+  return '<pre><code>%s</code></pre>' % '\n'.join(lines).strip('\n')
 def table(m):
+  trs = re.findall(r'(?s)<tr\b[^>]*>(.*?)</tr>', m.group(0))
+  if set(re.findall(r'<p class="(p\d+)"', m.group(0))) & CODE:
+    out = ['<table class="fmtTable">']
+    for k, tr in enumerate(trs):
+      tds = re.findall(r'(?s)<td\b[^>]*>(.*?)</td>', tr)
+      if k == 0:
+        out.append('<tr>' + ''.join('<th>%s</th>' % re.sub(r'<[^>]+>', '', td).strip() for td in tds) + '</tr>')
+      else:
+        out.append('<tr>' + ''.join('<td>%s</td>' % code_cell(td) for td in tds) + '</tr>')
+    TABLES.append('\n'.join(out + ['</table>']))
+    return '<p class="p0">@@TABLE%d@@</p>' % (len(TABLES) - 1)
   rows = []
-  for tr in re.findall(r'(?s)<tr\b[^>]*>(.*?)</tr>', m.group(0)):
+  for tr in trs:
     cells = []
     for td in re.findall(r'(?s)<td\b[^>]*>(.*?)</td>', tr):
       inner = ' '.join(re.findall(r'(?s)<p\b[^>]*>(.*?)</p>', td)) or td
-      md = subprocess.run(['pandoc', '-f', 'html', '-t', 'commonmark_x-raw_html', '--wrap=none'],
+      md = subprocess.run(['pandoc', '-f', 'html', '-t', 'commonmark_x-raw_html-bracketed_spans-attributes', '--wrap=none'],
                           input=inner, capture_output=True, text=True).stdout.strip()
       cells.append(md.replace('|', '\\|').replace('\n', ' '))
     rows.append('| ' + ' | '.join(cells) + ' |')
   if rows:
     rows[0] = rows[0].replace('**', '')   # header cells are bold anyway
     rows.insert(1, '|' + ' --- |' * (rows[0].count(' | ') + 1))
-  TABLES.append('\n'.join(rows))
+  TABLES.append('\n'.join(rows) + '\n{.fmtTable}')
   return '<p class="p0">@@TABLE%d@@</p>' % (len(TABLES) - 1)
 s = re.sub(r'(?s)<table\b.*?</table>', table, s)
 
@@ -135,7 +157,7 @@ md = re.sub(r'@@FIGURE (\S+) @@CAPTION (.*?)@@',
 md = re.sub(r'@@CC (.*?)@@', r'{{<cc>}}\1{{</cc>}}', md)
 md = re.sub(r'@@NOTE( \w+)?@@', lambda m: '{{<note%s>}}' % (m.group(1) or ''), md).replace('@@/NOTE@@', '{{</note>}}')
 md = re.sub(r'@@CODE(\d+)@@', lambda m: '```\n%s\n```' % CODES[int(m.group(1))], md)
-md = re.sub(r'@@TABLE(\d+)@@', lambda m: TABLES[int(m.group(1))] + '\n{.fmtTable}', md)
+md = re.sub(r'@@TABLE(\d+)@@', lambda m: TABLES[int(m.group(1))], md)
 md = md.replace('{{<cc>}}Table ', '{{<cc table>}}Table ')   # table captions have no negative bottom margin
 # a caption followed by its code block: no blank line in between
 md = re.sub(r'(\{\{</cc>\}\})\n\n(```|\|)', r'\1\n\2', md)
