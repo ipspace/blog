@@ -17,6 +17,8 @@ dc_more:
   - link: https://www.ipspace.net/Data_Center_Fabric_Architectures_(Descriptions)
     title: "Data Center Fabric Architectures"
 extra:
+  - link: https://www.ipspace.net/Ivan_Pepelnjak_on_SearchTelecom
+    title: "Articles Ivan wrote for SearchTelecom"
   - link: https://www.ipspace.net/Ivan_Pepelnjak_on_Certifications
     title: Certification-Related Articles and Blog Posts
 ---
