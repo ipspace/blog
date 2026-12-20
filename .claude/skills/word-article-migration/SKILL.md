@@ -70,8 +70,9 @@ The script prints a warning on stderr when field codes or placeholders survive.
   ("...with a few significant differences:", "Configuring BFD is a two-step process:") and turn
   them into `*` or `1.` lists (numbered when the items are steps in a sequence). When in doubt, ask
   the author.
-* **Inline command syntax:** pandoc splits bold/italic runs (`**bfd interval** ***send-timer*** **min_rx**`);
-  merge them into one bold run with italic arguments: `**bfd interval *send-timer* min_rx ...**`.
+* **Inline command syntax:** the script merges command syntax that pandoc split into bold and
+  bold-italic runs (`**bfd interval** ***send-timer***` -> `**bfd interval *send-timer***`); check the
+  remaining bold text for splits it missed.
 * Em dashes come out as `--`, which matches the existing kb/Internet articles.
 * **Unfinished template text:** the script removes the unfilled "Related learning solutions:" or
   "Related learning products:" heading (followed by "Please insert ..." or a Wingdings arrow + "INSERT");
@@ -79,6 +80,8 @@ The script prints a warning on stderr when field codes or placeholders survive.
   caption -- write one based on the printout and tell the author. Turn the "More to explore:" link paragraphs into a
   `## More to Explore` list on the summary page (fix the links, see below) and mention it to the
   author -- the earlier migrations (EventDampening, OSPF_DV) don't have these lists, so he might drop it.
+* **Editor's comments** sometimes survive at the end of the document ("Should this be ...?"): remove
+  them, apply the obvious fix if there is one, and tell the author.
 * **Highlighted lines in printouts** are lost with the rest of the formatting; when the text refers to
   them ("the triggering event (highlighted in Listing 6)"), tell the author.
 

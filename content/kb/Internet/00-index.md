@@ -43,18 +43,13 @@ I also decided to clean up, update and repost some of them on ipSpace.net.
 
 * [Small Site Multi-Homing](MH_SOHO/)
 * [Redundant Small Site Multi-Homing](MH_Redundancy/)
-* [Servers in Small Site Multi-Homing](https://web.archive.org/web/20160624030241/https://learning.nil.com/tips-and-tricks/technical-articles/show/servers-in-small-site-multi-homing/) (archived)
 
 ### Router Management
 
 * [Log Changes to Router Configurations](ConfigChangeLogging/)
 * [Compare Snapshots of Router Configurations](ConfigDiff/)
 * [Replacing Configuration on a Working Router](ConfigReplace/)
-<!--
-* [Enhance the IOS User Interface](https://web.archive.org/web/20230327171251/https://learning.nil.com/tips-and-tricks/technical-articles/show/enhance-the-ios-user-interface/) (archived)
-* [Cisco Router: the Swiss Army Knife of Network Services](https://web.archive.org/web/20200806013239/https://learning.nil.com/tips-and-tricks/technical-articles/show/cisco-router-the-swiss-army-knife-of-network-services/) (archived)
--->
-* [Secure Time Management](https://web.archive.org/web/20220811214718/https://learning.nil.com/tips-and-tricks/technical-articles/show/secure-time-management/) (archived)
+* [Secure Time Management](NTPSecurity/)
 * [Network Time Protocol (NTP) In a Nutshell](NTP/)
 
 {{<note info>}}You might also want to check out our [Networking Fundamentals](https://www.ipspace.net/Fundamentals) and [Internetworking](https://www.ipspace.net/Inet) webinars, in particular the [How Networks Really Work](https://www.ipspace.net/How_Networks_Really_Work) webinar.{{</note>}}
