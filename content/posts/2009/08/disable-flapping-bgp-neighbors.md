@@ -57,7 +57,7 @@ event manager applet BGPNotification
 
 #### Additional Configuration
 
-The EEM applet expects several EEM environmental variables described in the [Send e-mail from EEM applets](https://web.archive.org/web/20160912213042/http://wiki.nil.com/Send_email_from_EEM_applet) (archived) article. A sample configuration is included in the following printout:
+The EEM applet expects several EEM environmental variables. A sample configuration is included in the following printout:
 
 ```
 event manager environment _mail_smtp 10.17.0.2
