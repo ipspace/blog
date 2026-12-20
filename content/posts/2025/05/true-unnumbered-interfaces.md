@@ -3,11 +3,11 @@ title: "Response: True Unnumbered Interfaces"
 date: 2025-05-22 07:55:00+0200
 series:
 - unnumbered-interfaces
-tags:
-- IP routing
-- networking fundamentals
+tags: [ IP routing, networking fundamentals, IS-IS ]
 short_summary: |
   Is it possible to route IPv4 or IPv6 over interfaces that have no IP addresses? In theory, it might be. In practice, IPv6 always uses link-local addresses, and it's much easier to borrow an IPv4 address from another interface.
+is-is_tag: unnumbered
+networking-fundamentals_tag: addr
 ---
 Hendrik left an [interesting comment](https://blog.ipspace.net/2022/01/isis-unnumbered/#2628) on my [Running IS-IS over Unnumbered Ethernet Interfaces](/2022/01/isis-unnumbered/) blog post:
 

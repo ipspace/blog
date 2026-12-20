@@ -4,6 +4,7 @@ tags: [ IP routing, IS-IS ]
 title: Unnumbered Ethernet VLAN Interfaces
 series: [ unnumbered-interfaces ]
 rescued: 2026-12-19 08:00:00
+is-is_tag: unnumbered
 ---
 {{<ct3_rescue>}}
 

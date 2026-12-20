@@ -2,6 +2,7 @@
 title: "Do You Need IS-IS Areas?"
 date: 2026-01-14 08:45:00+0100
 tags: [ IS-IS ]
+is-is_tag: details
 ---
 **TL&DR**: Most probably not, but if you do, you'd better not rely on random blogs for professional advice #justSaying 😜
 

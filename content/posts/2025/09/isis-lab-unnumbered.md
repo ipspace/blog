@@ -4,7 +4,7 @@ series_title: "Running IS-IS over IPv4 Unnumbered and IPv6 LLA Interfaces"
 date: 2025-09-12 07:41:00+02:00
 tags: [ IS-IS, netlab ]
 netlab_tag: ignore
-ISIS_tag: lab
+is-is_tag: lab
 redirect: https://isis.bgplabs.net/basic/7-unnumbered/
 ---
 IS-IS does not use IPv4 or IPv6, so it should be a no-brainer to run it over IPv4 unnumbered or IPv6 LLA interfaces. The latter is true; the former is smack in the middle of the *It Depends&trade;* territory.
