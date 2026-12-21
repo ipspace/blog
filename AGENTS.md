@@ -74,13 +74,15 @@ Pre-commit (`.pre-commit-config.yaml`) runs:
   * Tags must match the spelling used in the rest of the content: tags that map to the same URL (`/tag/<slug>/`, lowercase with spaces replaced by hyphens) but are spelled differently are errors, because Hugo would generate conflicting pages. Brand-new tags trigger a warning.
   * Every shortcode used in a Markdown file must have a Markdown variant (`<name>.markdown.txt`, see *Markdown versions of pages*).
   * Tag and series landing pages (`_index.md`) without a `description:` (used in `<meta name="description">` and link previews) trigger a warning.
-* `vale` -- spelling/grammar (Vale, Microsoft, Readability styles; errors only)
+* `vale` -- spelling/grammar (Vale, Microsoft, Readability styles; errors only). Inline code, bold text (CLI commands), `{{<printout>}}` blocks, and front matter are skipped
+* `vale --config=.vale-frontmatter.ini` -- spelling of the human-readable front matter fields (title, description, summary...; `styles/Blog/FrontMatterSpelling.yml`)
 
 Run them manually on changed files, for example:
 
 ```bash
 tools/md-check.py content/posts/2026/12/some-post.md
 vale content/posts/2026/12/some-post.md
+vale --config=.vale-frontmatter.ini content/posts/2026/12/some-post.md
 ```
 
 Python tool dependencies are in `tools/requirements.txt`.
