@@ -1,0 +1,18 @@
+# Spell-check the human-readable front matter fields (the main Vale configuration
+# ignores front matter because it contains URLs, tags, and <tag>_tag fields)
+extends: spelling
+message: "Did you really mean '%s'?"
+level: error
+scope:
+  - text.frontmatter.title
+  - text.frontmatter.page_title
+  - text.frontmatter.series_title
+  - text.frontmatter.subtitle
+  - text.frontmatter.toc_title
+  - text.frontmatter.summary
+  - text.frontmatter.short_summary
+  - text.frontmatter.description
+  - text.frontmatter.comment
+# Skip words with underscores: Markdown emphasis (_netlab_) and identifiers (host_vars)
+filters:
+  - '.*_.*'
