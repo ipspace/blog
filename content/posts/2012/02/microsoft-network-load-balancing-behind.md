@@ -1,13 +1,10 @@
 ---
 date: 2012-02-15 06:28:00+01:00
-tags:
-- data center
-- workshop
-- load balancing
+tags: [ data center, workshop, load balancing ]
 title: Microsoft Network Load Balancing Behind the Scenes
 url: /2012/02/microsoft-network-load-balancing-behind/
 ---
-I figured out I wrote a lot about Microsoft Network Load Balancing (NLB) without ever explaining how that marvel of engineering works. To fix that omission, here's a [short video](http://demo.ipspace.net/bin/watch?id=8050da3e-5655-11e1-96be-005056880254) taken from the [Data Center 3.0 webinar](http://www.ipspace.net/Data_Center_3.0_for_Networking_Engineers).
+I figured out I wrote a lot about Microsoft Network Load Balancing (NLB) without ever explaining how that marvel of engineering works. To fix that omission, here's a [short video](https://my.ipspace.net/bin/get/DC30/D1%20-%20Microsoft%20Network%20Load%20Balancing.mp4?doccode=DC30) taken from the [Data Center 3.0 webinar](http://www.ipspace.net/Data_Center_3.0_for_Networking_Engineers).
 
 [![](/2012/02/s400-MSNLB.png)](https://my.ipspace.net/bin/get/DC30/D1%20-%20Microsoft%20Network%20Load%20Balancing.mp4?doccode=DC30)
 <!--more-->
@@ -25,6 +22,6 @@ Several webinars available on ipSpace.net cover [data center-specific topics](ht
 -   Generic data center technologies and designs (including load balancing solutions that make sense) are described in [Data Center 3.0 for Networking Engineer](http://www.ipspace.net/Data_Center_3.0_for_Networking_Engineers).
 -   You'll find large-scale network designs (including leaf & spine and Clos network architectures) in the [Data Center Fabric Architectures](http://www.ipspace.net/Data_Center_Fabrics) webinar.
 -   Learn everything there is to know about VMware's vSwitch and other VMware-related networking solutions in [VMware Networking Deep Dive](http://www.ipspace.net/VMware_Networking_Deep_Dive).
--   Cloud networking-specific topics are the focus of [Cloud Computing Networking -- Under the Hood](http://www.ipspace.net/Cloud_Computing_Networking:_Under_the_Hood) webinar.
+-   Cloud networking-specific topics are the focus of the [Networking in Private and Public Clouds](https://www.ipspace.net/Networking_in_Private_and_Public_Clouds) webinar.
 
 

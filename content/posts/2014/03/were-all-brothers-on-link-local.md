@@ -1,13 +1,11 @@
 ---
 date: 2014-03-18 07:31:00+01:00
-tags:
-- IPv6
-- security
+tags: [ IPv6, security ]
 title: We’re All Brothers on Link-Local
 url: /2014/03/were-all-brothers-on-link-local/
 video_tag: ipv6sec
 ---
-I was listening to [excellent opening presentation](https://www.ernw.de/download/TROOPERS_IPv6SecSummit_ERNW_IPv6_Structural_Deficits.pdf) Enno Rey had at [Troopers 2014 IPv6 security summit](https://web.archive.org/web/20140701054310/https://www.troopers.de/troopers14/troopers14-ipv6-security-summit-2014/index.html) (archived) (he claimed he was ranting, but it sounded more like some of my polite blog posts) and when I've seen this slide I could literally hear a blog post clicking together in my head.
+I was listening to [excellent opening presentation](https://www.ernw.de/download/TROOPERS_IPv6SecSummit_ERNW_IPv6_Structural_Deficits.pdf) Enno Rey had at Troopers 2014 IPv6 security summit (he claimed he was ranting, but it sounded more like some of my polite blog posts), and when I saw this slide I could literally hear a blog post clicking together in my head.
 
 {{<figure src="/2014/03/s1600-We're+All+Brothers+on+Link+Local.jpg">}}
 
@@ -23,21 +21,23 @@ We can either accept that fact (and work on hardening the end-systems), [split o
 -   Assigns addresses to users in an auditable fashion;
 -   Enforces source address checks on every packet sent by the user.
 
-{{<note info>}}Come to think of it, we do have such a network implementation. It's called Fibre Channel.{{</note>}}
+{{<note info>}}
+Come to think of it, we do have such a network implementation. It's called Fibre Channel.
+{{</note>}}
 
 Of course, the networking industry took another approach:
 
 -   [Pretending the problem doesn't exist](https://web.archive.org/web/20111023065742/http://etherealmind.com/poster-eight-levels-vendor-acceptance/) (archived) until enough users started screaming;
 -   Explaining how solving the problem breaks existing applications and is thus unreasonable;
--   Implementing layers of kludges on top of broken architecture (large-scale Ethernet subnets), resulting in overly complex solutions like [SAVI](http://demo.ipspace.net/get/D4%20-%20Source%20Address%20Validation%20Improvement.mp4).
+-   Implementing layers of kludges on top of broken architecture (large-scale Ethernet subnets), resulting in overly complex solutions like [SAVI](https://my.ipspace.net/bin/get?watch=yes&id=D4%20-%20Source%20Address%20Validation%20Improvement.mp4).
 
-Obviously, it's not just the vendors' problem. Plenty of customers are buying the cheapest possible switches and later complaining how securing them properly is impossible. Unfortunately, some of the really expensive switches aren't any more secure ;)
+Obviously, it's not just the vendors' problem. Plenty of customers are buying the cheapest possible switches and later complaining that securing them properly is impossible. Unfortunately, some of the really expensive switches aren't any more secure ;)
 
 ### Some Got It Right
 
 There's a single company (AFAIK -- I hope you'll prove me wrong in the comments) that handles the layer-2/layer-3 boundary correctly, restoring the original meaning of [data-link layer](https://en.wikipedia.org/wiki/OSI_model#Layer_2:_data_link_layer) (before [bridges were invented](/2010/07/bridges-kludge-that-shouldnt-exist/)): Microsoft's [Hyper-V Network Virtualization connects VMs straight to a layer-3 virtual switch](/2013/12/hyper-v-network-virtualization-packet/) that block all rogue RA messages and terminates all ND exchanges. Amazon VPC and Juniper Contrail do something very similar, but only for IPv4.
 
-Finally, there's always the option of putting every single user in its own subnet. Good luck with that -- your ops people and the switch vendors (who will run out of TCAM) will love you.
+Finally, there's always the option of putting every single user in their own subnet. Good luck with that -- your ops people and the switch vendors (who will run out of TCAM) will love you.
 
 ### Need More Information?
 
