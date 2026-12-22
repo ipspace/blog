@@ -4,13 +4,7 @@ dr_tag: avoid
 high-availability_tag: dr
 series:
 - dr
-tags:
-- design
-- data center
-- vMotion
-- cloud
-- WAN
-- high availability
+tags: [ design, data center, vMotion, cloud, WAN, high availability ]
 title: 'Latency: The Killer of Spread-Out Application Stack Ideas'
 url: /2015/01/latency-killer-of-spread-out/
 ---
@@ -30,7 +24,7 @@ Most applications stacks deployed today have components residing in more than tw
 
 {{<note>}}Obvious exceptions: [Single-host web applications](/2012/08/pvlan-vxlan-and-cloud-application/) have a client (browser) and a server component, and unless you started using foggy version of Microsoft Office your word processor has a single component.{{</note>}}
 
-The interactions between a browser and one or more web servers are usually very well understood -- this part of the application stack tends to have the lowest bandwidth and highest latency and is thus heavily optimized in well-performing web applications. For more details, watch excellent [video](https://www.youtube.com/watch?v=I4vX-twze9I) by [Ilya Grigorik](https://www.youtube.com/user/igrigorik), and [read his book](https://web.archive.org/web/20150117041752/http://chimera.labs.oreilly.com/books/1230000000545) (archived).
+The interactions between a browser and one or more web servers are usually very well understood -- this part of the application stack tends to have the lowest bandwidth and highest latency and is thus heavily optimized in well-performing web applications. For more details, watch excellent [video](https://www.youtube.com/watch?v=I4vX-twze9I) by [Ilya Grigorik](https://www.youtube.com/user/igrigorik), and [read his book](https://hpbn.co/).
 
 The other parts of the application stack usually get no scrutiny: latency within a data center is measured in microseconds, and is easy to ignore when things like compiling PHP scripts every time a web request is made take hundreds of milliseconds.
 
