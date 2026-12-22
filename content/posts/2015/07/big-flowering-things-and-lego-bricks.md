@@ -1,7 +1,6 @@
 ---
 date: 2015-07-29 08:46:00+02:00
-tags:
-- SDN
+tags: [ SDN ]
 title: Big Flowering Things and Lego Bricks
 url: /2015/07/big-flowering-things-and-lego-bricks/
 ---
@@ -9,7 +8,7 @@ url: /2015/07/big-flowering-things-and-lego-bricks/
 
 The comment is obviously totally valid, so let me try to reiterate what Matt wrote using Lego bricks ;)
 <!--more-->
-If you ever played with Lego bricks (or Minecraft ;), you know you can use them to build almost anything (including [TCP/IP packets](https://righteousit.wordpress.com/2010/06/27/practical-visual-three-dimensional-pedagogy-for-internet-protocol-packet-header-control-fields/) and a [data center model](/2013/10/lego-data-center/)). Not surprisingly, like any good engineer Matt wants Lego bricks -- reusable components that he could use to build his solutions.
+If you ever played with Lego bricks (or Minecraft ;), you know you can use them to build almost anything (including [TCP/IP packets](https://righteousit.wordpress.com/2010/06/27/practical-visual-three-dimensional-pedagogy-for-internet-protocol-packet-header-control-fields/) and a data center model). Not surprisingly, like any good engineer Matt wants Lego bricks -- reusable components that he could use to build his solutions.
 
 {{<note>}}This doesn't mean that anyone apart from the engineers working with the bricks have to understand how they work -- although it helps if [they grasp the basics](/2015/07/why-should-i-care-about-networking/). It's also no excuse for zillions of lame *network management* products.{{</note>}}
 

@@ -1,9 +1,7 @@
 ---
 date: 2008-04-17 07:08:00.001000+02:00
 ospf_tag: details
-tags:
-- IPv6
-- OSPF
+tags: [ IPv6, OSPF ]
 title: "OSPFv3 Router ID: The Long Shadow of IPv4"
 url: /2008/04/ipv4-forever/
 ---

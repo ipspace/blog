@@ -1,10 +1,6 @@
 ---
 date: 2013-04-18 07:07:00+02:00
-tags:
-- VXLAN
-- workshop
-- overlay networks
-- virtualization
+tags: [ VXLAN, workshop, overlay networks, virtualization ]
 title: VXLAN Scalability Challenges
 url: /2013/04/vxlan-scalability-challenges/
 ---

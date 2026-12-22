@@ -2,9 +2,7 @@
 date: 2022-12-02 07:59:00+00:00
 netlab_tag: video
 series_title: What Can Netlab Do?
-tags:
-- video
-- netlab
+tags: [ video, netlab ]
 title: 'Video: What Can Netlab Do?'
 video_tag: netlab
 ---

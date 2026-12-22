@@ -2,8 +2,7 @@
 date: 2008-10-29 07:29:00.003000+01:00
 ospf_tag: adj
 series_title: "Challenge: Mixing Numbered and Unnumbered Interfaces"
-tags:
-- OSPF
+tags: [ OSPF ]
 title: 'OSPF Challenge: Mixing Numbered and Unnumbered Interfaces'
 url: /2008/10/ospf-challenge-2-mixing-numbered-and/
 ---

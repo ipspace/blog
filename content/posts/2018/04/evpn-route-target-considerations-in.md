@@ -1,9 +1,7 @@
 ---
 date: 2018-04-12 11:04:00.002000+02:00
 evpn_tag: details
-tags:
-- design
-- EVPN
+tags: [ design, EVPN ]
 title: EVPN Route Target Considerations in EBGP Environment
 url: /2018/04/evpn-route-target-considerations-in/
 ---

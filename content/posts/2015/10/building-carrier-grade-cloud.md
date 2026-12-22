@@ -4,10 +4,7 @@ ha-cloud_tag: private
 high-availability_tag: cloud
 series:
 - ha-cloud
-tags:
-- design
-- cloud
-- high availability
+tags: [ design, cloud, high availability ]
 title: Building Carrier-Grade Cloud Infrastructure
 url: /2015/10/building-carrier-grade-cloud/
 ---

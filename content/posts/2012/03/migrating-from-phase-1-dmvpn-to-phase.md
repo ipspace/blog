@@ -1,9 +1,7 @@
 ---
 date: 2012-03-28 15:19:00+02:00
 dmvpn_tag: deploy
-tags:
-- design
-- DMVPN
+tags: [ design, DMVPN ]
 title: Migrating from Phase 1 DMVPN to Phase 2/3 Network
 url: /2012/03/migrating-from-phase-1-dmvpn-to-phase/
 ---

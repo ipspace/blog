@@ -2,9 +2,7 @@
 date: 2023-08-31 06:20:00+00:00
 ospf_tag: unnumbered
 series: unnumbered-interfaces
-tags:
-- ARP
-- OSPF
+tags: [ ARP, OSPF ]
 title: OSPF and ARP on Unnumbered IPv4 Interfaces
 short_summary: |
   Time for a deep dive: how do OSPFv2 and ARP interact to make routing work over unnumbered IPv4 interfaces?

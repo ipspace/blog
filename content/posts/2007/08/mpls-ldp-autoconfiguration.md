@@ -1,10 +1,7 @@
 ---
 date: 2007-08-28 07:31:00+02:00
 ospf_tag: mp
-tags:
-- MPLS
-- OSPF
-- LDP
+tags: [ MPLS, OSPF, LDP ]
 title: MPLS LDP Autoconfiguration
 url: /2007/08/mpls-ldp-autoconfiguration/
 ---

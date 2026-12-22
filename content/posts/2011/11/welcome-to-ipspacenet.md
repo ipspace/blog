@@ -1,7 +1,6 @@
 ---
 date: 2011-11-12 19:31:00.001000+01:00
-tags:
-- worth reading
+tags: [ worth reading ]
 title: Welcome to ipSpace.net
 url: /2011/11/welcome-to-ipspacenet/
 ---

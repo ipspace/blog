@@ -2,10 +2,7 @@
 date: 2012-10-24 06:51:00+02:00
 eigrp_tag: details
 pre_scroll: true
-tags:
-- EIGRP
-- BGP
-- MPLS VPN
+tags: [ EIGRP, BGP, MPLS VPN ]
 title: Beware of the Pre-Bestpath Cost Extended BGP Community
 url: /2012/10/beware-of-pre-bestpath-cost-extended/
 series: [ bgp-quirks, bgp-vpn ]

@@ -1,10 +1,7 @@
 ---
 date: 2022-09-09 06:21:00+00:00
 series_title: Testing IPv6 RA Guard
-tags:
-- IPv6
-- security
-- video
+tags: [ IPv6, security, video ]
 title: 'Video: Testing IPv6 RA Guard'
 video_tag: ipv6sec
 ---

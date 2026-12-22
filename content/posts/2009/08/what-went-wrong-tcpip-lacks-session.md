@@ -3,10 +3,7 @@ date: 2009-08-17 07:02:00+02:00
 multihoming_tag: session
 series:
 - multihoming
-tags:
-- IPv6
-- Internet
-- networking fundamentals
+tags: [ IPv6, Internet, networking fundamentals ]
 title: 'What Went Wrong: TCP/IP Lacks a Session Layer'
 series_title: "TCP/IP Lacks a Session Layer"
 url: /2009/08/what-went-wrong-tcpip-lacks-session/

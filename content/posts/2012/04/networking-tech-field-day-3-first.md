@@ -1,12 +1,6 @@
 ---
 date: 2012-04-03 07:37:00.001000+02:00
-tags:
-- VXLAN
-- switching
-- data center
-- overlay networks
-- LISP
-- virtualization
+tags: [ VXLAN, switching, data center, overlay networks, LISP, virtualization ]
 title: 'Networking Tech Field Day #3: First Impressions'
 url: /2012/04/networking-tech-field-day-3-first/
 ---

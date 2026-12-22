@@ -2,9 +2,7 @@
 date: 2023-04-21 06:27:00+00:00
 sd-wan_tag: '101'
 series_title: SD-WAN CPE Architecture
-tags:
-- SD-WAN
-- video
+tags: [ SD-WAN, video ]
 title: 'Video: SD-WAN CPE Architecture'
 video_tag: sd-wan
 ---

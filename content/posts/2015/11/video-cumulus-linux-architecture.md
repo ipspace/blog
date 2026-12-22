@@ -1,11 +1,7 @@
 ---
 date: 2015-11-20 10:52:00+01:00
 series_title: Cumulus Linux Architecture
-tags:
-- data center
-- fabric
-- Cumulus Linux
-- video
+tags: [ data center, fabric, Cumulus Linux, video ]
 title: 'Video: Cumulus Linux Architecture'
 url: /2015/11/video-cumulus-linux-architecture/
 video_tag: cumulus

@@ -1,7 +1,6 @@
 ---
 date: 2019-06-19 08:11:00+02:00
-tags:
-- SD-WAN
+tags: [ SD-WAN ]
 title: Real-Life SD-WAN Experience
 url: /2019/06/real-life-sd-wan-experience/
 sd-wan_tag: reality

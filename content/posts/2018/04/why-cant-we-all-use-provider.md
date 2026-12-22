@@ -3,9 +3,7 @@ date: 2018-04-19 09:21:00+02:00
 multihoming_tag: ipv6
 series:
 - multihoming
-tags:
-- IPv6
-- Internet
+tags: [ IPv6, Internet ]
 title: Why Can’t We All Use Provider-Independent IPv6 Addresses?
 url: /2018/04/why-cant-we-all-use-provider/
 ---

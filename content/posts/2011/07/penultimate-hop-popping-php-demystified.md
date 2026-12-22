@@ -1,8 +1,6 @@
 ---
 date: 2011-07-27T06:32:00.000+02:00
-tags:
-- MPLS
-- workshop
+tags: [ MPLS, workshop ]
 title: Penultimate Hop Popping (PHP) Demystified
 url: /2011/07/penultimate-hop-popping-php-demystified/
 lastmod: 2020-11-18 06:28:00

@@ -14,10 +14,7 @@ openflow_101_tag: ugly
 series:
 - openflow_101
 series_weight: 150
-tags:
-- OpenFlow
-- overlay networks
-- virtualization
+tags: [ OpenFlow, overlay networks, virtualization ]
 title: Is OpenFlow the Best Tool for Overlay Virtual Networks?
 url: /2014/06/is-openflow-best-tool-for-overlay/
 ---

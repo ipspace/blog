@@ -1,8 +1,6 @@
 ---
 date: 2009-05-20T06:29:00.001+02:00
-tags:
-- network management
-- SLA
+tags: [ network management, SLA ]
 title: Ping Priority on Cisco IOS
 url: /2009/05/ping-priority-on-cisco-ios/
 ---

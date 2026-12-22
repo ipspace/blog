@@ -1,11 +1,6 @@
 ---
 date: 2013-02-25 07:12:00+01:00
-tags:
-- data center
-- workshop
-- vMotion
-- virtualization
-- LISP
+tags: [ data center, workshop, vMotion, virtualization, LISP ]
 title: Hot and Cold VM Mobility
 url: /2013/02/hot-and-cold-vm-mobility/
 ---

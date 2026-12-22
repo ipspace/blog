@@ -1,10 +1,6 @@
 ---
 date: 2013-10-03 07:33:00+02:00
-tags:
-- bridging
-- workshop
-- IP routing
-- overlay networks
+tags: [ bridging, workshop, IP routing, overlay networks ]
 title: TTL in Overlay Virtual Networks
 url: /2013/10/ttl-in-overlay-virtual-networks/
 ---

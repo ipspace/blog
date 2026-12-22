@@ -4,11 +4,7 @@ dcbgp_tag: rant
 evpn_tag: rant
 series:
 - dcbgp
-tags:
-- bridging
-- VXLAN
-- EVPN
-- WAN
+tags: [ bridging, VXLAN, EVPN, WAN ]
 title: The EVPN Dilemma
 url: /2019/11/the-evpn-dilemma/
 ---

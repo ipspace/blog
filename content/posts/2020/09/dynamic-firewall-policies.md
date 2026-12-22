@@ -2,9 +2,7 @@
 date: 2020-09-16 06:20:00+00:00
 series:
 - host-firewalls
-tags:
-- security
-- firewall
+tags: [ security, firewall ]
 title: Why Don't We Have Dynamic Firewall Policies
 ---
 One of the readers of the [Considerations for Host-Based Firewalls](/2020/09/considerations-host-based-firewalls/) blog post [wrote this interesting comment](/2020/09/considerations-host-based-firewalls/#115):

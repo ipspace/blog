@@ -1,9 +1,7 @@
 ---
 date: 2022-10-28 07:26:00+00:00
 netlab_tag: video
-tags:
-- video
-- netlab
+tags: [ video, netlab ]
 title: Could I Use netlab Instead of GNS3?
 video_tag: netlab
 ---

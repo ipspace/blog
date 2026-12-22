@@ -4,10 +4,7 @@ media: http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_
 multihoming_tag: session
 series:
 - multihoming
-tags:
-- podcast
-- TCP
-- Software Gone Wild
+tags: [ podcast, TCP, Software Gone Wild ]
 title: Multipath TCP on Software Gone Wild
 url: /2019/03/multipath-tcp-on-software-gone-wild/
 ---

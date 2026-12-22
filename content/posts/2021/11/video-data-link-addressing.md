@@ -2,9 +2,7 @@
 date: 2021-11-19 07:04:00+00:00
 minimal_sidebar: true
 series_title: Early Data-Link-Layer Addressing
-tags:
-- networking fundamentals
-- video
+tags: [ networking fundamentals, video ]
 title: 'Video: Early Data-Link-Layer Addressing'
 video_tag: net101
 networking-fundamentals_tag: v_a

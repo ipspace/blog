@@ -1,8 +1,7 @@
 ---
 date: 2008-10-13 07:20:00.004000+02:00
 ospf_tag: config
-tags:
-- OSPF
+tags: [ OSPF ]
 title: Display Interfaces Belonging to a Single OSPF Process
 url: /2008/10/display-interfaces-belonging-to-single/
 ---

@@ -4,12 +4,7 @@ dr_tag: fail
 high-availability_tag: dr
 series:
 - dr
-tags:
-- design
-- data center
-- cloud
-- WAN
-- high availability
+tags: [ design, data center, cloud, WAN, high availability ]
 title: Disaster Recovery and Failure Domains
 url: /2019/12/disaster-recover-and-failure-domains/
 ---

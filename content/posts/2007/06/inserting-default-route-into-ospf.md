@@ -1,8 +1,7 @@
 ---
 date: 2007-06-27 06:37:00+02:00
 ospf_tag: default
-tags:
-- OSPF
+tags: [ OSPF ]
 title: Inserting Default Route into OSPF
 url: /2007/06/inserting-default-route-into-ospf/
 ---

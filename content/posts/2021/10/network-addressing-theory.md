@@ -1,9 +1,7 @@
 ---
 date: 2021-10-08 06:45:00+00:00
 series_title: Theoretical View of Network Addressing
-tags:
-- networking fundamentals
-- video
+tags: [ networking fundamentals, video ]
 title: 'Video: Theoretical View of Network Addressing'
 video_tag: net101
 networking-fundamentals_tag: v_a

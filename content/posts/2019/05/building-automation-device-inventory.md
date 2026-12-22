@@ -1,7 +1,6 @@
 ---
 date: 2019-05-07 08:33:00+02:00
-tags:
-- automation
+tags: [ automation ]
 title: Building Automation Device Inventory with Open Source Tools
 url: /2019/05/building-automation-device-inventory/
 series: [ ssot ]

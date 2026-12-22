@@ -1,11 +1,7 @@
 ---
 date: 2014-10-27 10:25:00+01:00
 media: http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_13-Cumulus_Linux.mp3
-tags:
-- Cumulus Linux
-- SDN
-- Software Gone Wild
-- podcast
+tags: [ Cumulus Linux, SDN, Software Gone Wild, podcast ]
 title: Cumulus Linux in Real Life on Software Gone Wild
 url: /2014/10/cumulus-linux-in-real-life-on-software/
 ---

@@ -1,9 +1,6 @@
 ---
 date: 2019-10-01 09:01:00+02:00
-tags:
-- BGP
-- SLA
-- SD-WAN
+tags: [ BGP, SLA, SD-WAN ]
 title: Changing Cisco IOS BGP Policies Based on IP SLA Measurements
 url: /2019/10/changing-cisco-ios-bgp-policies-based/
 sd-wan_tag: weird

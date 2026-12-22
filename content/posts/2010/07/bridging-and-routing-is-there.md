@@ -1,11 +1,6 @@
 ---
 date: 2010-07-14 07:10:00.011000+02:00
-tags:
-- bridging
-- data center
-- workshop
-- IP routing
-- TRILL
+tags: [ bridging, data center, workshop, IP routing, TRILL ]
 title: 'Bridging and Routing: Is There a Difference?'
 url: /2010/07/bridging-and-routing-is-there/
 ---

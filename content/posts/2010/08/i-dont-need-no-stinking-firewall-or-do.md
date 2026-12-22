@@ -1,9 +1,6 @@
 ---
 date: 2010-08-19 07:04:00.008000+02:00
-tags:
-- firewall
-- data center
-- security
+tags: [ firewall, data center, security ]
 title: I Don’t Need No Stinking Firewall ... or Do I?
 url: /2010/08/i-dont-need-no-stinking-firewall-or-do/
 ---

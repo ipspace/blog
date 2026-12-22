@@ -1,8 +1,7 @@
 ---
 date: 2011-05-03 06:59:00+02:00
 ospf_tag: config
-tags:
-- OSPF
+tags: [ OSPF ]
 title: 'OSPF and Connected Networks: To Redistribute or Not?'
 url: /2011/05/ospf-and-connected-networks-to/
 ---

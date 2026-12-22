@@ -5,11 +5,7 @@ series_weight: 1000
 high-availability_tag: cloud
 series:
 - ha-cloud
-tags:
-- design
-- cloud
-- WAN
-- high availability
+tags: [ design, cloud, WAN, high availability ]
 title: Public Cloud Cannot Change the Laws of Physics
 url: /2020/01/public-cloud-cannot-change-laws-of/
 ---

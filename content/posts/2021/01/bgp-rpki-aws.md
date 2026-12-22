@@ -2,9 +2,7 @@
 date: 2021-01-21 07:28:00+00:00
 series:
 - bgp-security
-tags:
-- BGP
-- Internet
+tags: [ BGP, Internet ]
 title: How Important Is BGP RPKI?
 bgp-security_tag: rpki
 ---

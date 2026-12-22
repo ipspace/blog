@@ -1,9 +1,7 @@
 ---
 date: 2007-09-13 08:34:00.001000+02:00
 ospf_tag: config
-tags:
-- OSPF
-- MPLS VPN
+tags: [ OSPF, MPLS VPN ]
 title: Increased Number of OSPF Processes in MPLS VPN Environments
 url: /2007/09/increased-number-of-ospf-processes-in/
 ---

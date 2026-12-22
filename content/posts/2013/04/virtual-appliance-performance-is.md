@@ -1,8 +1,6 @@
 ---
 date: 2013-04-23 06:54:00+02:00
-tags:
-- security
-- virtualization
+tags: [ security, virtualization ]
 title: Virtual Appliance Performance Is Becoming a Non-Issue
 url: /2013/04/virtual-appliance-performance-is/
 ---

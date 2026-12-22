@@ -9,12 +9,7 @@ series:
 - cli
 - distributed-systems
 series_weight: 1800
-tags:
-- SDN
-- data center
-- fabric
-- OpenFlow
-- high availability
+tags: [ SDN, data center, fabric, OpenFlow, high availability ]
 title: Is Controller-Based Networking More Reliable Than Traditional Networking?
 url: /2015/01/is-controller-based-networking-more/
 ---

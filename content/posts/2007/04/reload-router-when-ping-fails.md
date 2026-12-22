@@ -1,8 +1,6 @@
 ---
 date: 2007-04-05 10:55:00+02:00
-tags:
-- network management
-- EEM
+tags: [ network management, EEM ]
 title: Reload a Router When Ping Fails
 url: /2007/04/reload-router-when-ping-fails/
 ---

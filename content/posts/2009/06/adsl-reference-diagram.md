@@ -1,8 +1,6 @@
 ---
 date: 2009-06-22 06:38:00.003000+02:00
-tags:
-- WAN
-- ADSL
+tags: [ WAN, ADSL ]
 title: ADSL Reference Diagram
 url: /2009/06/adsl-reference-diagram/
 lastmod: 2020-12-07 17:01:00

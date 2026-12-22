@@ -1,8 +1,7 @@
 ---
 date: 2008-10-15 07:24:00.001000+02:00
 ospf_tag: adj
-tags:
-- OSPF
+tags: [ OSPF ]
 title: Troubleshooting OSPF Adjacencies
 url: /2008/10/troubleshooting-ospf-adjacencies/
 ---

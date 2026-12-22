@@ -6,8 +6,7 @@ date: 2015-01-26 06:18:00+01:00
 multihoming_tag: ipv6
 series:
 - multihoming
-tags:
-- IPv6
+tags: [ IPv6 ]
 title: IPv6 Renumbering – Mission Impossible?
 url: /2015/01/ipv6-renumbering-mission-impossible/
 ---

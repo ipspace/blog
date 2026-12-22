@@ -1,7 +1,6 @@
 ---
 date: 2007-06-12 08:03:00+02:00
-tags:
-- security
+tags: [ security ]
 title: Router Responses to Port Scans
 url: /2007/06/router-responses-to-port-scans/
 ---

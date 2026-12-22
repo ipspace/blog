@@ -1,7 +1,6 @@
 ---
 date: 2008-01-11 07:10:00+01:00
-tags:
-- IP routing
+tags: [ IP routing ]
 title: The Never-Ending Story of IP Fragmentation
 url: /2008/01/never-ending-story-of-ip-fragmentation/
 ---

@@ -1,8 +1,7 @@
 ---
 date: 2008-02-14 07:44:00+01:00
 ospf_tag: details
-tags:
-- OSPF
+tags: [ OSPF ]
 title: Common Sense Prevails over RFC 2328
 url: /2008/02/common-sense-prevails-over-rfc-2328/
 ---

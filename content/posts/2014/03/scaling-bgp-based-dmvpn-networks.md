@@ -1,9 +1,7 @@
 ---
 date: 2014-03-17 07:36:00+01:00
 dmvpn_tag: routing
-tags:
-- DMVPN
-- BGP
+tags: [ DMVPN, BGP ]
 title: Scaling BGP-Based DMVPN Networks
 url: /2014/03/scaling-bgp-based-dmvpn-networks/
 series: bgp-vpn

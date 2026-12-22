@@ -1,9 +1,6 @@
 ---
 date: 2013-03-05 07:21:00+01:00
-tags:
-- IPv6
-- Internet
-- BGP
+tags: [ IPv6, Internet, BGP ]
 title: Predicting the IPv6 BGP Table Size
 url: /2013/03/predicting-ipv6-bgp-table-size/
 series: bgp-sp

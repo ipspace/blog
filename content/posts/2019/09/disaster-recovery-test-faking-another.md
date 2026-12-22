@@ -4,11 +4,7 @@ dr_tag: fake
 high-availability_tag: dr
 series:
 - dr
-tags:
-- design
-- bridging
-- data center
-- high availability
+tags: [ design, bridging, data center, high availability ]
 title: 'Disaster Recovery Test Faking: Another Use Case for Stretched VLANs'
 url: /2019/09/disaster-recovery-test-faking-another/
 ---

@@ -1,9 +1,7 @@
 ---
 date: 2020-02-07 09:05:00+01:00
 series_title: The Network Is Not Reliable
-tags:
-- networking fundamentals
-- video
+tags: [ networking fundamentals, video ]
 title: 'Video: The Network Is Not Reliable'
 url: /2020/02/video-network-is-not-reliable/
 video_tag: net101

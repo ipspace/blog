@@ -1,9 +1,7 @@
 ---
 date: 2020-09-11 05:53:00+00:00
 series_title: ASICs 101
-tags:
-- data center
-- video
+tags: [ data center, video ]
 title: 'Video: ASICs 101'
 video_tag: switch
 ---

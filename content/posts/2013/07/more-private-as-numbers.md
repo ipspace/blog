@@ -1,10 +1,7 @@
 ---
 date: 2013-07-30 06:53:00+02:00
 dmvpn_tag: routing
-tags:
-- DMVPN
-- BGP
-- MPLS VPN
+tags: [ DMVPN, BGP, MPLS VPN ]
 title: More Private AS Numbers
 url: /2013/07/more-private-as-numbers/
 series: bgp-vpn

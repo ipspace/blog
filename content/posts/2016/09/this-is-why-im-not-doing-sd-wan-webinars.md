@@ -1,9 +1,6 @@
 ---
 date: 2016-09-21 13:52:00+02:00
-tags:
-- SDN
-- WAN
-- SD-WAN
+tags: [ SDN, WAN, SD-WAN ]
 title: This Is Why I’m Not Doing SD-WAN Webinars
 url: /2016/09/this-is-why-im-not-doing-sd-wan-webinars/
 sd-wan_tag: rant

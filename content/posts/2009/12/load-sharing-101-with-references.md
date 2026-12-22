@@ -1,7 +1,6 @@
 ---
 date: 2009-12-09 06:39:00+01:00
-tags:
-- load balancing
+tags: [ load balancing ]
 title: Load Sharing 101 (with References)
 url: /2009/12/load-sharing-101-with-references/
 ---

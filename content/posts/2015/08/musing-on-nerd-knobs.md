@@ -4,9 +4,7 @@ date: 2015-08-27 09:58:00+02:00
 series:
 - cli
 series_weight: 500
-tags:
-- SDN
-- configuration
+tags: [ SDN, configuration ]
 title: Musing on Nerd Knobs
 url: /2015/08/musing-on-nerd-knobs/
 ---

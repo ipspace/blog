@@ -4,10 +4,7 @@ evpn_tag: vpn_topo
 netlab_tag: vxlan_evpn
 pre_scroll: true
 series_title: Simple EVPN/VXLAN Bridging
-tags:
-- VXLAN
-- EVPN
-- netlab
+tags: [ VXLAN, EVPN, netlab ]
 title: netlab EVPN/VXLAN Bridging Example
 ---
 [netlab release 1.3](/2022/09/netlab-1-3/) introduced support for [VXLAN transport with static ingress replication](https://netlab.tools/module/vxlan/) and [EVPN control plane](https://netlab.tools/module/evpn/). Last week we [replaced a VLAN trunk with VXLAN transport](/2022/09/netlab-vxlan-bridging/), now we'll [replace static ingress replication with EVPN control plane](https://github.com/ipspace/netlab-examples/tree/master/EVPN/vxlan-bridging).

@@ -1,9 +1,6 @@
 ---
 date: 2010-07-12 06:37:00.010000+02:00
-tags:
-- bridging
-- switching
-- networking fundamentals
+tags: [ bridging, switching, networking fundamentals ]
 networking-fundamentals_tag: rant
 title: 'Bridges: A Kludge That Shouldn''t Exist'
 url: /2010/07/bridges-kludge-that-shouldnt-exist/

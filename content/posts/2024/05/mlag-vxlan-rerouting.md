@@ -5,8 +5,7 @@ mlag_tag: failure
 series:
 - mlag
 series_title: LAG Member Failures in VXLAN Fabrics
-tags:
-- switching
+tags: [ switching ]
 ---
 In the [Dealing with LAG Member Failures](/2024/05/mlag-lag-member-rerouting/) blog post, we figured out how easy it is to deal with a LAG member failure in a traditional MLAG cluster. The failover could happen in hardware, and even if it's software-driven, it does not depend on the control plane.
 

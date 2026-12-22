@@ -4,11 +4,7 @@ ha-cluster_tag: firewall
 high-availability_tag: ignore
 series:
 - ha-cluster
-tags:
-- firewall
-- data center
-- WAN
-- high availability
+tags: [ firewall, data center, WAN, high availability ]
 title: Stretched Firewalls Across Layer-3 DCI? Will the Madness Ever Stop?
 url: /2015/11/stretched-firewalls-across-layer-3-dci/
 ---

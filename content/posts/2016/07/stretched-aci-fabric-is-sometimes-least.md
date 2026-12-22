@@ -4,12 +4,7 @@ dr_tag: fail_fix
 high-availability_tag: dr
 series:
 - dr
-tags:
-- bridging
-- data center
-- WAN
-- ACI
-- high availability
+tags: [ bridging, data center, WAN, ACI, high availability ]
 title: Stretched ACI Fabric Is Sometimes the Least Horrible Solution
 url: /2016/07/stretched-aci-fabric-is-sometimes-least/
 ---

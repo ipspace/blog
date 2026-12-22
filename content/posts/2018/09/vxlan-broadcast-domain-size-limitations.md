@@ -1,11 +1,7 @@
 ---
 date: 2018-09-24 09:00:00+02:00
 evpn_tag: intro
-tags:
-- VXLAN
-- data center
-- fabric
-- EVPN
+tags: [ VXLAN, data center, fabric, EVPN ]
 title: VXLAN Broadcast Domain Size Limitations
 url: /2018/09/vxlan-broadcast-domain-size-limitations/
 ---

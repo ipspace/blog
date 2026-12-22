@@ -15,8 +15,7 @@ sdn_101_tag: extra
 series:
 - sdn_101
 series_weight: 80
-tags:
-- SDN
+tags: [ SDN ]
 title: 'Response: SDN’s Casualties'
 url: /2013/06/response-sdns-casualties/
 ---

@@ -1,8 +1,7 @@
 ---
 date: 2016-10-24 07:52:00+02:00
 high-availability_tag: fail
-tags:
-- high availability
+tags: [ high availability ]
 title: The Network Is Reliable and Other Stories
 url: /2016/10/the-network-is-reliable-and-other/
 ---

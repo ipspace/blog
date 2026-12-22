@@ -2,10 +2,7 @@
 date: 2022-02-14 07:40:00+00:00
 series:
 - forwarding
-tags:
-- networking fundamentals
-- switching
-- LISP
+tags: [ networking fundamentals, switching, LISP ]
 title: 'Packet Forwarding 101: Header Lookups'
 short_summary: |
   Packet forwarding used by bridges and routers (what [marketers](/2009/12/lies-damned-lies-and-product-marketing/) call [Layer-2/3 switches](/2011/02/how-did-we-ever-get-into-this-switching/) is just a particular case of [statistical multiplexing](https://en.wikipedia.org/wiki/Statistical_time-division_multiplexing) -- a mechanism where many communication streams share the network resources by slicing the data into packets that are sent across the network. The packets are usually forwarded independently; every one of them must contain enough information to be propagated by each intermediate device it encounters on its way across the network.

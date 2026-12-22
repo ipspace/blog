@@ -1,9 +1,6 @@
 ---
 date: 2013-02-13 07:40:00+01:00
-tags:
-- Internet
-- BGP
-- MPLS VPN
+tags: [ Internet, BGP, MPLS VPN ]
 title: Internet-in-a-VRF and LFIB Explosion
 url: /2013/02/internet-in-vrf-and-lfib-explosion/
 comment: |

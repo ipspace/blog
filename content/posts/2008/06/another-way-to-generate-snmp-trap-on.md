@@ -1,7 +1,6 @@
 ---
 date: 2008-06-03 07:02:00.001000+02:00
-tags:
-- network management
+tags: [ network management ]
 title: Another Way to Generate SNMP Trap on High CPU Load
 url: /2008/06/another-way-to-generate-snmp-trap-on/
 ---

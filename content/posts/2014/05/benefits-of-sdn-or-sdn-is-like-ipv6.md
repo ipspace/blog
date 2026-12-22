@@ -8,9 +8,7 @@ sdn_101_tag: intro
 series:
 - sdn_101
 series_weight: 170
-tags:
-- IPv6
-- SDN
+tags: [ IPv6, SDN ]
 title: 'Benefits of SDN (Or: SDN Is like IPv6)'
 url: /2014/05/benefits-of-sdn-or-sdn-is-like-ipv6/
 ---

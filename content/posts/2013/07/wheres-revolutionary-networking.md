@@ -18,10 +18,7 @@ date: 2013-07-23 07:52:00+02:00
 sdn_hype_tag: clueless
 series:
 - sdn_hype
-tags:
-- data center
-- overlay networks
-- virtualization
+tags: [ data center, overlay networks, virtualization ]
 title: Where’s the Revolutionary Networking Innovation?
 url: /2013/07/wheres-revolutionary-networking/
 ---

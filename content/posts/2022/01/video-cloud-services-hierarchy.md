@@ -1,9 +1,7 @@
 ---
 date: 2022-01-07 07:12:00+00:00
 series_title: Cloud Services Hierarchy
-tags:
-- cloud
-- video
+tags: [ cloud, video ]
 title: 'Video: Cloud Services Hierarchy'
 video_tag: cloud
 ---

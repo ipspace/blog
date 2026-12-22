@@ -3,8 +3,7 @@ date: 2019-06-07 07:07:00+02:00
 distributed-systems_tag: openflow
 series:
 - distributed-systems
-tags:
-- SDN
+tags: [ SDN ]
 title: 'As Expected: Where Have All the SDN Controllers Gone?'
 url: /2019/06/as-expected-where-have-all-sdn/
 ---

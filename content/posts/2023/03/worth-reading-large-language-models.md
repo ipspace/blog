@@ -1,9 +1,7 @@
 ---
 ai_tag: read
 date: 2023-03-12 07:48:00+00:00
-tags:
-- worth reading
-- AI
+tags: [ worth reading, AI ]
 title: 'Worth Reading: Putting Large Language Models in Context'
 series_title: 'Putting Large Language Models in Context'
 ---

@@ -1,8 +1,6 @@
 ---
 date: 2009-10-09 07:00:00.003000+02:00
-tags:
-- ARP
-- IP routing
+tags: [ ARP, IP routing ]
 title: 'My Stupid Moments: Interface Default Route'
 url: /2009/10/my-stupid-moments-interface-default/
 ---

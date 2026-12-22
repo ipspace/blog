@@ -4,8 +4,7 @@ ha-cloud_tag: stretch
 series_weight: 700
 series:
 - ha-cloud
-tags:
-- cloud
+tags: [ cloud ]
 title: 'Multi-Cloud: Myths and Reality'
 ---
 I keep hearing numerous variations of the following argument from people believing in the unlimited powers of [multi-cloud](https://en.wikipedia.org/wiki/Multicloud)[^WBS] (deploying your workloads in multiple public cloud providers):

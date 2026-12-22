@@ -4,10 +4,7 @@ dcbgp_tag: rant
 evpn_tag: details
 series:
 - dcbgp
-tags:
-- design
-- BGP
-- EVPN
+tags: [ design, BGP, EVPN ]
 title: Dissecting IBGP+EBGP Junos Configuration
 url: /2018/05/dissecting-ibgpebgp-junos-configuration/
 ---

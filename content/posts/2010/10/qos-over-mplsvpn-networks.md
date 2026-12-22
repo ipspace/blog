@@ -1,10 +1,6 @@
 ---
 date: 2010-10-25 06:47:00.002000+02:00
-tags:
-- workshop
-- MPLS VPN
-- QoS
-- ADSL
+tags: [ workshop, MPLS VPN, QoS, ADSL ]
 title: QoS over MPLS/VPN Networks
 url: /2010/10/qos-over-mplsvpn-networks/
 ---

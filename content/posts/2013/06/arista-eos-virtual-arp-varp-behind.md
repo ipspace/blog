@@ -3,10 +3,7 @@ anycast_tag: fabric
 date: 2013-06-19 06:53:00+02:00
 series:
 - anycast
-tags:
-- data center
-- ARP
-- fabric
+tags: [ data center, ARP, fabric ]
 title: Arista EOS Virtual ARP (VARP) Behind the Scenes
 url: /2013/06/arista-eos-virtual-arp-varp-behind/
 ---

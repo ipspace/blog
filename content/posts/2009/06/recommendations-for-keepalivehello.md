@@ -1,9 +1,7 @@
 ---
 date: 2009-06-17 07:09:00.008000+02:00
 eigrp_tag: deploy
-tags:
-- EIGRP
-- GRE
+tags: [ EIGRP, GRE ]
 title: Recommendations for Keepalive/Hello Timers
 url: /2009/06/recommendations-for-keepalivehello/
 ---

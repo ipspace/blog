@@ -3,8 +3,7 @@ cli_tag: cli-api
 date: 2018-04-05 09:56:00+02:00
 series:
 - cli
-tags:
-- automation
+tags: [ automation ]
 title: Don't Get Obsessed with REST API
 url: /2018/04/dont-get-obsessed-with-rest-api/
 ---

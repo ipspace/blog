@@ -1,9 +1,7 @@
 ---
 date: 2020-09-04 05:55:00+00:00
 series_title: Define the Problem Before Searching for a Solution
-tags:
-- networking fundamentals
-- video
+tags: [ networking fundamentals, video ]
 title: 'Video: Define the Problem Before Searching for a Solution'
 video_tag: netbiz
 networking-fundamentals_tag: v_b

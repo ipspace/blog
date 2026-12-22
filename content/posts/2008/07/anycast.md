@@ -1,7 +1,6 @@
 ---
 date: 2008-07-03 06:50:00+02:00
-tags:
-- IP routing
+tags: [ IP routing ]
 title: What Is Anycast?
 series_title: Overview
 url: /2008/07/anycast/

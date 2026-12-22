@@ -1,10 +1,6 @@
 ---
 date: 2012-02-09 08:40:00+01:00
-tags:
-- SDN
-- OpenFlow
-- overlay networks
-- virtualization
+tags: [ SDN, OpenFlow, overlay networks, virtualization ]
 title: Nicira Open vSwitch Inside vSphere/ESX
 url: /2012/02/nicira-open-vswitch-inside-vsphereesx/
 ---

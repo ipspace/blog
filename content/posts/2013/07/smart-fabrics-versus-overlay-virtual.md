@@ -1,10 +1,6 @@
 ---
 date: 2013-07-15 07:46:00+02:00
-tags:
-- data center
-- workshop
-- cloud
-- overlay networks
+tags: [ data center, workshop, cloud, overlay networks ]
 title: Smart Fabrics Versus Overlay Virtual Networks
 url: /2013/07/smart-fabrics-versus-overlay-virtual/
 ---

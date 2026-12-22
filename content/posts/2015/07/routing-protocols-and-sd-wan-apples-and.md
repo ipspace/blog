@@ -1,11 +1,6 @@
 ---
 date: 2015-07-06 09:13:00+02:00
-tags:
-- SD-WAN
-- traffic engineering
-- IP routing
-- QoS
-- WAN
+tags: [ SD-WAN, traffic engineering, IP routing, QoS, WAN ]
 title: 'Routing Protocols and SD-WAN: Apples and Furbies'
 url: /2015/07/routing-protocols-and-sd-wan-apples-and/
 sd-wan_tag: myth

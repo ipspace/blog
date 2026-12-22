@@ -3,9 +3,7 @@ cli_tag: cli-api
 date: 2014-02-27 06:47:00+01:00
 series:
 - cli
-tags:
-- SDN
-- network management
+tags: [ SDN, network management ]
 title: CLI or API? Wait … Do You Really Have to Ask?
 url: /2014/02/cli-or-api-wait-do-you-really-have-to/
 ---

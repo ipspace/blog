@@ -2,8 +2,7 @@
 date: 2022-09-05 07:05:00+00:00
 netlab_tag: archive
 series_title: VXLAN and EVPN (Release 1.3)
-tags:
-- netlab
+tags: [ netlab ]
 title: 'netlab Release 1.3: VXLAN and EVPN'
 ---
 *netlab* release 1.3 contains two major additions:

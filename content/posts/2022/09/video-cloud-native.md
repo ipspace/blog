@@ -1,9 +1,7 @@
 ---
 date: 2022-09-23 06:20:00+00:00
 series_title: Cloud-Native Environments
-tags:
-- video
-- cloud
+tags: [ video, cloud ]
 title: 'Video: Cloud-Native Environments'
 video_tag: cloud
 ---

@@ -1,9 +1,6 @@
 ---
 date: 2011-05-26 09:35:00+02:00
-tags:
-- workshop
-- MPLS VPN
-- virtualization
+tags: [ workshop, MPLS VPN, virtualization ]
 title: MPLS/VPN Transport Options
 url: /2011/05/mplsvpn-transport-options/
 ---

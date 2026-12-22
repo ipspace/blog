@@ -3,8 +3,7 @@ cicd_tag: testing
 date: 2020-10-13 06:31:00+00:00
 series:
 - cicd
-tags:
-- automation
+tags: [ automation ]
 title: Validating Data in GitOps-Based Automation
 ---
 Anyone using [text files as a poor man's database](/2019/04/text-files-or-relational-database/) eventually stumbles upon the challenge left as a comment in [Automating Cisco ACI Environments](/2019/03/automating-cisco-aci-environment-with/) blog post:

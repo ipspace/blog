@@ -3,10 +3,7 @@ date: 2019-11-11 08:45:00+01:00
 ha-cloud_tag: stretch
 series:
 - ha-cloud
-tags:
-- bridging
-- Azure
-- WAN
+tags: [ bridging, Azure, WAN ]
 title: Stretched Layer-2 Subnets in Azure
 url: /2019/11/stretched-layer-2-subnets-in-azure/
 ---

@@ -2,8 +2,7 @@
 date: 2010-10-28 09:17:00+02:00
 dmvpn_tag: basics
 series_weight: 100
-tags:
-- DMVPN
+tags: [ DMVPN ]
 title: DMVPN Scalability
 url: /2010/10/dmvpn-scalability/
 ---

@@ -1,7 +1,6 @@
 ---
 date: 2009-08-28 06:35:00+02:00
-tags:
-- BGP
+tags: [ BGP ]
 title: Disable Flapping BGP Neighbors
 url: /2009/08/disable-flapping-bgp-neighbors/
 rescued: 2026-12-18 08:00:00

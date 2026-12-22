@@ -1,8 +1,7 @@
 ---
 date: 2007-07-03 07:56:00+02:00
 ospf_tag: config
-tags:
-- OSPF
+tags: [ OSPF ]
 title: Network Statements Are No Longer Needed in OSPF Configuration
 url: /2007/07/network-statements-are-no-longer-needed/
 ---

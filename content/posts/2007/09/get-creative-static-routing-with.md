@@ -1,7 +1,6 @@
 ---
 date: 2007-09-05 07:12:00+02:00
-tags:
-- IP routing
+tags: [ IP routing ]
 title: 'Get Creative: Static Routing with Catalyst 3750'
 url: /2007/09/get-creative-static-routing-with/
 ---

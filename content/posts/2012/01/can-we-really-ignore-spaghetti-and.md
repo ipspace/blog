@@ -1,11 +1,6 @@
 ---
 date: 2012-01-10 08:56:00+01:00
-tags:
-- VXLAN
-- data center
-- fabric
-- overlay networks
-- virtualization
+tags: [ VXLAN, data center, fabric, overlay networks, virtualization ]
 title: Can We Really Ignore Spaghetti and Horseshoes?
 url: /2012/01/can-we-really-ignore-spaghetti-and/
 ---

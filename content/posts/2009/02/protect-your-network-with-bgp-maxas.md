@@ -1,7 +1,6 @@
 ---
 date: 2009-02-17 12:07:00.002000+01:00
-tags:
-- BGP
+tags: [ BGP ]
 title: Protect Your Network with BGP maxas-limit
 url: /2009/02/protect-your-network-with-bgp-maxas/
 lastmod: 2020-12-05 07:59:00

@@ -2,8 +2,7 @@
 date: 2020-12-05 07:06:00+00:00
 high-availability_tag: need
 series_weight: 500
-tags:
-- high availability
+tags: [ high availability ]
 title: 'Interesting: Differential Availability'
 series_title: 'Differential Availability'
 ---

@@ -5,9 +5,7 @@ series:
 - ssot
 - cli
 ssot_tag: details
-tags:
-- automation
-- data models
+tags: [ automation, data models ]
 title: Read Network Device Information with REST API and Store It into a Database
 url: /2019/06/read-network-device-information-with/
 ---

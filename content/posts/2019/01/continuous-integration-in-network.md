@@ -1,7 +1,6 @@
 ---
 date: 2019-01-21 07:44:00+01:00
-tags:
-- automation
+tags: [ automation ]
 title: Continuous Integration in Network Automation
 url: /2019/01/continuous-integration-in-network/
 series: [ cicd ]

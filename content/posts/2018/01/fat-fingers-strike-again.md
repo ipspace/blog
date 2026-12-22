@@ -4,10 +4,7 @@ date: 2018-01-10 09:42:00+01:00
 series:
 - cli
 series_weight: 1900
-tags:
-- automation
-- Internet
-- IP routing
+tags: [ automation, Internet, IP routing ]
 title: Fat Fingers Strike Again…
 url: /2018/01/fat-fingers-strike-again/
 ---

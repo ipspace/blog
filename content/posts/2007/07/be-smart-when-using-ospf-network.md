@@ -1,8 +1,7 @@
 ---
 date: 2007-07-12 08:07:00.001000+02:00
 ospf_tag: config
-tags:
-- OSPF
+tags: [ OSPF ]
 title: Be Smart When Using the OSPF Network Statement
 url: /2007/07/be-smart-when-using-ospf-network/
 ---

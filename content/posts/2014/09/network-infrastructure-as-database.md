@@ -1,7 +1,6 @@
 ---
 date: 2014-09-02 08:12:00+02:00
-tags:
-- SDN
+tags: [ SDN ]
 title: Network Infrastructure as Database
 series: [ niac ]
 niac_tag: implement

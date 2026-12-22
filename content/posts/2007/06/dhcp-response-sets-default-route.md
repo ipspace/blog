@@ -1,8 +1,6 @@
 ---
 date: 2007-06-05 09:04:00+02:00
-tags:
-- DHCP
-- IP routing
+tags: [ DHCP, IP routing ]
 title: DHCP Response Sets the Default Route
 pre_scroll: True
 url: /2007/06/dhcp-response-sets-default-route/

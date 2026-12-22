@@ -3,8 +3,7 @@ cli_tag: basics
 date: 2014-07-01 07:04:00+02:00
 series:
 - cli
-tags:
-- SDN
+tags: [ SDN ]
 title: What Is This API Thingy?
 url: /2014/07/what-is-this-api-thingy/
 ---

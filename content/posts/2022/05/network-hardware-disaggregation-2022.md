@@ -9,8 +9,7 @@ lastmod: 2022-05-17 14:31:00
 sdn_hype_tag: back
 series:
 - sdn_hype
-tags:
-- SDN
+tags: [ SDN ]
 title: Networking Hardware/Software Disaggregation in 2022
 ---
 I started preparing the materials for the _SDN -- 10 years later_ webinar, and plan to publish a series of blog posts documenting what I found on various aspects of what could be considered SDN[^SDN]. I'm pretty sure I missed quite a few things; your comments are most welcome.

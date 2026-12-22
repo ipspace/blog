@@ -1,8 +1,6 @@
 ---
 date: 2016-01-26 07:43:00+01:00
-tags:
-- IPv6
-- data center
+tags: [ IPv6, data center ]
 title: Disabling SLAAC in Data Center Subnets
 url: /2016/01/disabling-slaac-in-data-center-subnets/
 ---

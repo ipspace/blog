@@ -4,8 +4,7 @@ dr_tag: life
 high-availability_tag: dr
 series:
 - dr
-tags:
-- high availability
+tags: [ high availability ]
 title: All Operations Engineers Should Have Firefighting Training
 url: /2014/05/all-operations-engineers-should-have/
 ---

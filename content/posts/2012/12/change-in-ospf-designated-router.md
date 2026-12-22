@@ -1,8 +1,7 @@
 ---
 date: 2012-12-10 08:04:00+01:00
 ospf_tag: details
-tags:
-- OSPF
+tags: [ OSPF ]
 title: Change in OSPF Designated Router Creates Extra Network LSAs
 url: /2012/12/change-in-ospf-designated-router/
 ---

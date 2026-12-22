@@ -4,10 +4,7 @@ dr_tag: intro
 high-availability_tag: dr
 series:
 - dr
-tags:
-- data center
-- vMotion
-- high availability
+tags: [ data center, vMotion, high availability ]
 title: Long-Distance vMotion, Stretched HA Clusters and Business Needs
 url: /2013/01/long-distance-vmotion-stretched-ha/
 ---

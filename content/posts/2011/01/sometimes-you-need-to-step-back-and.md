@@ -2,9 +2,7 @@
 date: 2011-01-13 10:04:00+01:00
 dmvpn_tag: design
 ospf_tag: dmvpn
-tags:
-- DMVPN
-- OSPF
+tags: [ DMVPN, OSPF ]
 title: Sometimes You Need to Step Back and Change Your Design
 url: /2011/01/sometimes-you-need-to-step-back-and/
 ---

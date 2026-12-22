@@ -4,10 +4,7 @@ dcbgp_tag: abstract
 series:
 - valley-free
 - dcbgp
-tags:
-- design
-- BGP
-- IP routing
+tags: [ design, BGP, IP routing ]
 title: Valley-Free Routing
 url: /2018/09/valley-free-routing/
 ---

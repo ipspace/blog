@@ -2,9 +2,7 @@
 ai_tag: video
 date: 2022-02-25 07:03:00+00:00
 series_title: Use Cases for AI/ML in Networking
-tags:
-- AI
-- video
+tags: [ AI, video ]
 title: 'Video: Use Cases for AI/ML in Networking'
 video_tag: ai
 ---

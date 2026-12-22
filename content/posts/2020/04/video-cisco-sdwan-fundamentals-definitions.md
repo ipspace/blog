@@ -2,9 +2,7 @@
 date: 2020-04-30 07:52:00+00:00
 sd-wan_tag: cisco
 series_title: Cisco SD-WAN Fundamentals and Definitions
-tags:
-- SD-WAN
-- video
+tags: [ SD-WAN, video ]
 title: 'Video: Cisco SD-WAN Fundamentals and Definitions'
 video_tag: sd-wan
 ---

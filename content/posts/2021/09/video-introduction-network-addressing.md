@@ -1,9 +1,7 @@
 ---
 date: 2021-09-03 07:28:00+00:00
 series_title: Introduction to Network Addressing
-tags:
-- networking fundamentals
-- video
+tags: [ networking fundamentals, video ]
 title: 'Video: Introduction to Network Addressing'
 video_tag: net101
 networking-fundamentals_tag: v_a

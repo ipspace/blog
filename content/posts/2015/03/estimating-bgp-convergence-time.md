@@ -1,8 +1,6 @@
 ---
 date: 2015-03-09 07:56:00+01:00
-tags:
-- scalability
-- BGP
+tags: [ scalability, BGP ]
 title: Estimating BGP Convergence Time
 url: /2015/03/estimating-bgp-convergence-time/
 series: vagg

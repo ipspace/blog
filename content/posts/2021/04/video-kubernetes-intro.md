@@ -1,8 +1,6 @@
 ---
 date: 2021-04-02 06:35:00+00:00
-tags:
-- video
-- containers
+tags: [ video, containers ]
 title: 'Video: Why Do We Need Kubernetes?'
 series_title: 'Why Do We Need Kubernetes?'
 video_tag: kubernetes

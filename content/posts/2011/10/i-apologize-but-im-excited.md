@@ -15,9 +15,7 @@ date: 2011-10-30 19:40:00.001000+01:00
 sdn_hype_tag: initial
 series:
 - sdn_hype
-tags:
-- SDN
-- OpenFlow
+tags: [ SDN, OpenFlow ]
 title: I Apologize, but I’m Excited
 url: /2011/10/i-apologize-but-im-excited/
 ---

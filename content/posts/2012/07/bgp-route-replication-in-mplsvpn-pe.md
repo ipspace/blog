@@ -1,9 +1,6 @@
 ---
 date: 2012-07-19 06:58:00+02:00
-tags:
-- BGP
-- load balancing
-- MPLS VPN
+tags: [ BGP, load balancing, MPLS VPN ]
 title: BGP Route Replication in MPLS/VPN PE-Routers
 url: /2012/07/bgp-route-replication-in-mplsvpn-pe/
 series: bgp-vpn

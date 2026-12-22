@@ -1,10 +1,7 @@
 ---
 date: 2020-11-06 07:37:00+00:00
 series_title: NetQ and Cumulus Linux Data Models
-tags:
-- data center
-- automation
-- video
+tags: [ data center, automation, video ]
 title: 'Video: NetQ and Cumulus Linux Data Models'
 video_tag: cumulus
 ---

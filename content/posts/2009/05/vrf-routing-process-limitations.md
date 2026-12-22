@@ -3,12 +3,7 @@ date: 2009-05-29 06:33:00+02:00
 eigrp_tag: deploy
 lastmod: 2020-12-29 09:34:00
 ospf_tag: config
-tags:
-- OSPF
-- EIGRP
-- RIP
-- BGP
-- MPLS VPN
+tags: [ OSPF, EIGRP, RIP, BGP, MPLS VPN ]
 title: Limitations of VRF Routing Protocols on Cisco IOS
 url: /2009/05/vrf-routing-process-limitations/
 series: [ bgp-quirks, bgp-vpn ]

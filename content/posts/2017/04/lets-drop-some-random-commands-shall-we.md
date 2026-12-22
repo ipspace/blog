@@ -3,8 +3,7 @@ cli_tag: challenge
 date: 2017-04-04 10:37:00+02:00
 series:
 - cli
-tags:
-- automation
+tags: [ automation ]
 title: Let’s Drop Some Random Commands, Shall We?
 url: /2017/04/lets-drop-some-random-commands-shall-we/
 ---

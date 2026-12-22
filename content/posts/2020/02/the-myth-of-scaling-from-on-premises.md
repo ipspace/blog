@@ -5,11 +5,7 @@ high-availability_tag: cloud
 series_weight: 900
 series:
 - ha-cloud
-tags:
-- design
-- data center
-- cloud
-- high availability
+tags: [ design, data center, cloud, high availability ]
 title: The Myth of Scaling from On-Premises Data Center into a Public Cloud
 url: /2020/02/the-myth-of-scaling-from-on-premises/
 ---

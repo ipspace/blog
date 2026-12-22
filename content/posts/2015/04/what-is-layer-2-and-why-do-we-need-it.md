@@ -1,8 +1,6 @@
 ---
 date: 2015-04-02 08:57:00+02:00
-tags:
-- bridging
-- IP routing
+tags: [ bridging, IP routing ]
 title: What Is Layer-2 and Why Do We Need It?
 url: /2015/04/what-is-layer-2-and-why-do-we-need-it/
 ---

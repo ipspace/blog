@@ -1,8 +1,7 @@
 ---
 date: 2008-10-29 07:12:00.001000+01:00
 ospf_tag: adj
-tags:
-- OSPF
+tags: [ OSPF ]
 title: 'OSPF LAN Adjacency Challenge: Final Results'
 url: /2008/10/ospf-challenge-1-final-results/
 ---

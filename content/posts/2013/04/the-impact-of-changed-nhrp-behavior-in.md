@@ -1,10 +1,7 @@
 ---
 date: 2013-04-03 07:02:00+02:00
 dmvpn_tag: quirk
-tags:
-- firewall
-- DMVPN
-- IPsec
+tags: [ firewall, DMVPN, IPsec ]
 title: The Impact of Changed NHRP Behavior in DMVPN Networks
 url: /2013/04/the-impact-of-changed-nhrp-behavior-in/
 ---

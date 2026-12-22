@@ -3,9 +3,7 @@ cli_tag: api-challenge
 date: 2019-04-18 18:07:00+02:00
 series:
 - cli
-tags:
-- automation
-- ACI
+tags: [ automation, ACI ]
 title: Making Cisco ACI REST API Transactional
 url: /2019/04/making-cisco-aci-rest-api-transactional/
 ---

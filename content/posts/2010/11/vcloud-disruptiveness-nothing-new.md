@@ -1,8 +1,6 @@
 ---
 date: 2010-11-15 06:52:00.004000+01:00
-tags:
-- data center
-- virtualization
+tags: [ data center, virtualization ]
 title: 'vCloud Disruptiveness: Nothing New'
 url: /2010/11/vcloud-disruptiveness-nothing-new/
 lastmod: 2020-12-27 17:54:00

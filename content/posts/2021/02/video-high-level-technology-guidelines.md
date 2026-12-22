@@ -1,9 +1,7 @@
 ---
 date: 2021-02-26 07:41:00+00:00
 series_title: High-Level Technology Guidelines
-tags:
-- networking fundamentals
-- video
+tags: [ networking fundamentals, video ]
 title: 'Video: High-Level Technology Guidelines'
 video_tag: netbiz
 networking-fundamentals_tag: v_b

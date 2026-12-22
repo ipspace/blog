@@ -1,8 +1,6 @@
 ---
 date: 2023-05-12 06:30:00+00:00
-tags:
-- containers
-- video
+tags: [ containers, video ]
 title: 'Video: Kubernetes Container Networking Interface (CNI)'
 series_title: 'Kubernetes Container Networking Interface (CNI)'
 video_tag: kubernetes

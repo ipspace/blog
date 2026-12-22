@@ -1,9 +1,6 @@
 ---
 date: 2015-05-20 10:48:00+02:00
-tags:
-- security
-- access control
-- OpenFlow
+tags: [ security, access control, OpenFlow ]
 title: Do We Need NAC and 802.1x?
 url: /2015/05/do-we-need-nac-and-8021x/
 ---

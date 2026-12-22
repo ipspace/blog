@@ -5,9 +5,7 @@ mlag_tag: video
 series:
 - mlag
 series_title: EVPN Multihoming Taxonomy and Overview
-tags:
-- video
-- EVPN
+tags: [ video, EVPN ]
 title: 'Video: EVPN Multihoming Taxonomy and Overview'
 video_tag: evpn
 ---

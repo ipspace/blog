@@ -7,12 +7,7 @@ series:
 - mlag
 - dcbgp
 series_weight: 800
-tags:
-- BGP
-- EVPN
-- data center
-- fabric
-- design
+tags: [ BGP, EVPN, data center, fabric, design ]
 title: BGP AS Numbers on MLAG Members
 ---
 I got this question about the use of AS numbers on data center leaf switches participating in an MLAG cluster:

@@ -1,7 +1,6 @@
 ---
 date: 2007-08-27T07:27:00.001+02:00
-tags:
-- Tcl
+tags: [ Tcl ]
 title: Insert Responses to Command Prompts in Tclsh
 url: /2007/08/insert-responses-to-command-prompts-in/
 ---

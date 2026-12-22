@@ -1,8 +1,6 @@
 ---
 date: 2022-09-02 06:19:00+00:00
-tags:
-- containers
-- video
+tags: [ containers, video ]
 title: 'Video: Kubernetes Services Overview'
 series_title: 'Kubernetes Services Overview'
 video_tag: kubernetes

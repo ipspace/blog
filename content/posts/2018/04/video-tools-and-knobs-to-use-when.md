@@ -1,10 +1,7 @@
 ---
 date: 2018-04-06 08:20:00+02:00
 series_title: Tools and Knobs to Use when Tweaking TCP Performance
-tags:
-- TCP
-- video
-- performance
+tags: [ TCP, video, performance ]
 title: 'Video: Tools and Knobs to Use When Tweaking TCP Performance'
 url: /2018/04/video-tools-and-knobs-to-use-when/
 video_tag: switch

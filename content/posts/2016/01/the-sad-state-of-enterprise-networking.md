@@ -1,8 +1,6 @@
 ---
 date: 2016-01-11 07:25:00+01:00
-tags:
-- SDN
-- data center
+tags: [ SDN, data center ]
 title: The Sad State of Enterprise Networking
 url: /2016/01/the-sad-state-of-enterprise-networking/
 ---

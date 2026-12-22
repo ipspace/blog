@@ -1,8 +1,6 @@
 ---
 date: 2009-10-05 07:11:00.002000+02:00
-tags:
-- security
-- SSH
+tags: [ security, SSH ]
 title: SSH RSA Authentication Works in IOS Release 15.0M
 url: /2009/10/ssh-rsa-authentication-works-in-ios/
 ---

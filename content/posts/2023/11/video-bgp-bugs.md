@@ -1,10 +1,7 @@
 ---
 date: 2023-11-17 07:11:00+00:00
 series_title: Outages Caused by Bugs in BGP Implementations
-tags:
-- BGP
-- security
-- video
+tags: [ BGP, security, video ]
 title: 'Video: Outages Caused by Bugs in BGP Implementations'
 video_tag: bgp
 series: bgp-quirks

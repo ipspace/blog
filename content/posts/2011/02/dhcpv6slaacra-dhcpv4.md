@@ -1,7 +1,6 @@
 ---
 date: 2011-02-21 07:04:00.002000+01:00
-tags:
-- IPv6
+tags: [ IPv6 ]
 title: DHCPv6+SLAAC+RA = DHCPv4
 url: /2011/02/dhcpv6slaacra-dhcpv4/
 ---

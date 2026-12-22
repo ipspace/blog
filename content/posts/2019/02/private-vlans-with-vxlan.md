@@ -1,10 +1,7 @@
 ---
 date: 2019-02-21 08:29:00+01:00
 evpn_tag: details
-tags:
-- VXLAN
-- data center
-- EVPN
+tags: [ VXLAN, data center, EVPN ]
 title: Private VLANs with VXLAN
 url: /2019/02/private-vlans-with-vxlan/
 ---

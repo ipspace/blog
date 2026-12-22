@@ -5,10 +5,7 @@ high-availability_tag: dr
 series:
 - dr
 series_title: Understand Your Single Points of Failure
-tags:
-- high availability
-- cloud
-- design
+tags: [ high availability, cloud, design ]
 title: 'Worth Reading: Understand Your Single Points of Failure'
 ---
 I've been saying the same thing for years, but never as succinctly as Alastair Cooke did in his 

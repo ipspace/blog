@@ -2,10 +2,7 @@
 date: 2022-04-15 06:17:00+00:00
 sd-wan_tag: ms
 series_title: Challenges of Managed SD-WAN Services
-tags:
-- SD-WAN
-- service providers
-- video
+tags: [ SD-WAN, service providers, video ]
 title: 'Video: Challenges of Managed SD-WAN Services'
 video_tag: sd-wan
 ---

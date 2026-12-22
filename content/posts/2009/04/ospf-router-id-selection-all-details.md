@@ -2,8 +2,7 @@
 date: 2009-04-28 06:36:00.001000+02:00
 lastmod: 2020-11-18 13:37:00
 ospf_tag: details
-tags:
-- OSPF
+tags: [ OSPF ]
 title: 'OSPF Router ID Selection: The Gory Details'
 url: /2009/04/ospf-router-id-selection-all-details/
 ---

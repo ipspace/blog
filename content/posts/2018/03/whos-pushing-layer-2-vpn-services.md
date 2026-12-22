@@ -1,8 +1,6 @@
 ---
 date: 2018-03-07 10:38:00+01:00
-tags:
-- VPN
-- service providers
+tags: [ VPN, service providers ]
 title: Who’s Pushing Layer-2 VPN Services?
 url: /2018/03/whos-pushing-layer-2-vpn-services/
 ---

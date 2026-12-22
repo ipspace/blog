@@ -4,9 +4,7 @@ netlab_tag: quirks
 series:
 - bgp-quirks
 series_title: "BGP Community Propagation on Cisco IOS/XE: The 90's Called"
-tags:
-- netlab
-- BGP
+tags: [ netlab, BGP ]
 title: 'BGP Community Propagation on Cisco IOS/XE: The 90''s Called'
 bgp-quirks_tag: ios
 ---

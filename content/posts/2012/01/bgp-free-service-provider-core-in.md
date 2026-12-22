@@ -3,10 +3,7 @@ date: 2012-01-11 07:04:00+01:00
 lastmod: 2021-05-13 15:42:00
 series:
 - bgp-essentials
-tags:
-- MPLS
-- IPv6
-- BGP
+tags: [ MPLS, IPv6, BGP ]
 title: BGP-Free Service Provider Core in Pictures
 url: /2012/01/bgp-free-service-provider-core-in/
 bgp-essentials_tag: design

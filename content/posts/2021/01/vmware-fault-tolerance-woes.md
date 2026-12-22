@@ -4,9 +4,7 @@ dr_tag: vendor
 high-availability_tag: dr
 series:
 - dr
-tags:
-- virtualization
-- high availability
+tags: [ virtualization, high availability ]
 title: 'Repost: VMware Fault Tolerance Woes'
 ---
 I [always claimed](/2011/08/high-availability-fallacies/) that VMware Fault Tolerance makes no sense. After all, the only thing it does is protect a VM against a server hardware failure... in the world where software crashes are way more common, and fat fingers cause most of the outages. 

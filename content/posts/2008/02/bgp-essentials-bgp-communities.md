@@ -1,7 +1,6 @@
 ---
 date: 2008-02-04 07:19:00+01:00
-tags:
-- BGP
+tags: [ BGP ]
 title: 'BGP Essentials: BGP Communities'
 url: /2008/02/bgp-essentials-bgp-communities/
 series: bgp-essentials

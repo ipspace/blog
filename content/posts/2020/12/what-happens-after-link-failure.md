@@ -3,15 +3,11 @@ date: 2020-12-23 06:15:00+00:00
 ospf_tag: details
 series:
 - fast-failover
-tags:
-- networking fundamentals
-- IP routing
-- OSPF
+tags: [ networking fundamentals, IP routing, OSPF ]
 title: What Exactly Happens After a Link Failure?
 short_summary: |
   After discussing fast failover concepts, technologies, and implementations, let's look at a more traditional process: how does a routing protocol deal with a link failure?
 sidebar_diagram: /2020/12/igp-failover-topology.png
-
 ---
 Imagine the following network running OSPF as the routing protocol. PE1--P1--PE2 is the primary path and PE1--P2--PE2 is the backup path. What happens on PE1 when the PE1--P1 link fails? What happens on PE2?
 

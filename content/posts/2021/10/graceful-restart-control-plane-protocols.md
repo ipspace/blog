@@ -4,10 +4,7 @@ ha-switching_tag: control
 high-availability_tag: external
 series:
 - ha-switching
-tags:
-- IP routing
-- high availability
-- networking fundamentals
+tags: [ IP routing, high availability, networking fundamentals ]
 title: Graceful Restart and Other Control Plane Protocols
 ---
 In the [Graceful Restart 101](/2021/09/graceful-restart/) blog post, I promised to discuss the ugly parts of this concept in a follow-up post. It turns out we'll need more than one; today, we'll focus on other control plane protocols in an access network scenario.

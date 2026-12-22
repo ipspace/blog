@@ -1,9 +1,7 @@
 ---
 date: 2017-12-05 08:16:00+01:00
 ospf_tag: rant
-tags:
-- OSPF
-- MPLS VPN
+tags: [ OSPF, MPLS VPN ]
 title: Stop Googling and Start Testing
 url: /2017/12/stop-googling-and-start-testing/
 ---

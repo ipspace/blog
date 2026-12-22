@@ -1,7 +1,6 @@
 ---
 date: 2012-10-29 09:19:00.002000+01:00
-tags:
-- DHCP
+tags: [ DHCP ]
 title: Coping with Holiday Traffic – Secondary DHCP Subnets
 url: /2012/10/coping-with-holiday-traffic-secondary/
 ---

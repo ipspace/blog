@@ -1,8 +1,7 @@
 ---
 date: 2009-06-08 07:23:00.004000+02:00
 eigrp_tag: details
-tags:
-- EIGRP
+tags: [ EIGRP ]
 title: EIGRP Load and Reliability Metrics
 url: /2009/06/eigrp-load-and-reliability-metrics/
 ---

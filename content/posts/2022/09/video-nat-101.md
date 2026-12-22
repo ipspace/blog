@@ -1,9 +1,6 @@
 ---
 date: 2022-09-16 06:27:00+00:00
-tags:
-- networking fundamentals
-- NAT
-- video
+tags: [ networking fundamentals, NAT, video ]
 title: The Basics of Network Address Translation (NAT)
 video_tag: net101
 networking-fundamentals_tag: v_a

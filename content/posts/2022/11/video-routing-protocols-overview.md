@@ -1,10 +1,7 @@
 ---
 date: 2022-11-11 07:43:00+00:00
 series_title: Routing Protocols Overview
-tags:
-- networking fundamentals
-- IP routing
-- video
+tags: [ networking fundamentals, IP routing, video ]
 title: 'Video: Routing Protocols Overview'
 video_tag: net101
 networking-fundamentals_tag: v_r

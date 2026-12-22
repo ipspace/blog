@@ -4,11 +4,7 @@ date: 2013-06-10 07:02:00+02:00
 high-availability_tag: external
 series:
 - anycast
-tags:
-- data center
-- overlay networks
-- virtualization
-- high availability
+tags: [ data center, overlay networks, virtualization, high availability ]
 title: Dynamic Routing with Virtual Appliances
 url: /2013/06/dynamic-routing-with-virtual-appliances/
 ---

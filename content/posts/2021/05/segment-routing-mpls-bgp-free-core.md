@@ -3,9 +3,7 @@ date: 2021-05-11 06:54:00+00:00
 dcbgp_tag: relevant
 series:
 - dcbgp
-tags:
-- BGP
-- SR-MPLS
+tags: [ BGP, SR-MPLS ]
 title: BGP-Free MPLS Core with Segment Routing
 sr-mpls_tag: lab
 ---

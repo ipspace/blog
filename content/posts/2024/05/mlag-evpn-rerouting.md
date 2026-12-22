@@ -4,8 +4,7 @@ date: 2024-05-22 08:51:00+0200
 mlag_tag: failure
 series:
 - mlag
-tags:
-- switching
+tags: [ switching ]
 ---
 In the previous two blog posts ([Dealing with LAG Member Failures](/2024/05/mlag-lag-member-rerouting/), [LAG Member Failures in VXLAN Fabrics](/2024/05/mlag-vxlan-rerouting/))  we discovered that it's almost trivial to deal with a LAG member failure in an MLAG cluster *if we have a peer link between MLAG members*. What about the holy grail of EVPN pundits: ESI-based MLAG with no peer link between MLAG members?
 <!--more-->

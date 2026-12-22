@@ -2,10 +2,7 @@
 date: 2022-09-14 07:31:00+00:00
 series:
 - if_port
-tags:
-- switching
-- IP routing
-- networking fundamentals
+tags: [ switching, IP routing, networking fundamentals ]
 title: VLAN Interfaces and Subinterfaces
 lastmod: 2025-03-11 13:48:00+01:00
 sidebar_diagram: /2022/09/vlan-interface.png

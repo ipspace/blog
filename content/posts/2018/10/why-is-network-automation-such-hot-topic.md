@@ -4,8 +4,7 @@ date: 2018-10-15 08:37:00+02:00
 series:
 - cli
 series_weight: 1000
-tags:
-- automation
+tags: [ automation ]
 title: Why Is Network Automation Such a Hot Topic?
 url: /2018/10/why-is-network-automation-such-hot-topic/
 ---

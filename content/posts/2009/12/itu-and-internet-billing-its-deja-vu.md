@@ -1,7 +1,6 @@
 ---
 date: 2009-12-21 06:52:00+01:00
-tags:
-- Internet
+tags: [ Internet ]
 title: 'ITU and Internet Billing: It’s a Déjà-Vu All Over Again'
 url: /2009/12/itu-and-internet-billing-its-deja-vu/
 ---

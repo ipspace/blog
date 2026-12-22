@@ -1,8 +1,6 @@
 ---
 date: 2022-05-20 06:26:00+00:00
-tags:
-- containers
-- video
+tags: [ containers, video ]
 title: 'Video: Typical Kubernetes Inter-Pod Traffic Walk'
 series_title: 'Typical Kubernetes Inter-Pod Traffic Walk'
 video_tag: kubernetes

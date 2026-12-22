@@ -4,9 +4,7 @@ lastmod: 2022-05-05 07:47:00
 series:
 - bgp-essentials
 - bgp_nh
-tags:
-- design
-- BGP
+tags: [ design, BGP ]
 title: BGP Next Hop Processing
 url: /2011/08/bgp-next-hop-processing/
 bgp-essentials_tag: ibgp

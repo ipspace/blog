@@ -1,8 +1,6 @@
 ---
 date: 2008-04-30 07:34:00.001000+02:00
-tags:
-- QoS
-- WAN
+tags: [ QoS, WAN ]
 title: The Impact of tx-Ring-Limit
 url: /2008/04/impact-of-tx-ring-limit/
 ---

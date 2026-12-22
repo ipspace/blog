@@ -5,11 +5,7 @@ media: http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_
 series:
 - cicd
 series_weight: 100
-tags:
-- podcast
-- SDN
-- network management
-- Software Gone Wild
+tags: [ podcast, SDN, network management, Software Gone Wild ]
 title: Test-Driven Network Development with Michael Kashin on Software Gone Wild
 url: /2015/11/test-driven-network-development-with/
 ---

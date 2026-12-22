@@ -1,8 +1,6 @@
 ---
 date: 2015-04-24 11:32:00+02:00
-tags:
-- VXLAN
-- security
+tags: [ VXLAN, security ]
 title: OMG, VXLAN Encapsulation Has No Security!
 url: /2015/04/omg-vxlan-encapsulation-has-no-security/
 ---

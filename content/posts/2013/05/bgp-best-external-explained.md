@@ -1,8 +1,6 @@
 ---
 date: 2013-05-30 07:17:00+02:00
-tags:
-- BGP
-- MPLS VPN
+tags: [ BGP, MPLS VPN ]
 title: BGP Best External Explained
 url: /2013/05/bgp-best-external-explained/
 series: bgp-vpn

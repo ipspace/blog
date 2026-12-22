@@ -1,8 +1,6 @@
 ---
 date: 2019-02-26 08:26:00+01:00
-tags:
-- automation
-- Ansible
+tags: [ automation, Ansible ]
 title: Building the Network Automation Source of Truth
 url: /2019/02/building-network-automation-source-of/
 series: [ ssot ]

@@ -15,8 +15,7 @@ sdn_101_tag: intro
 series:
 - sdn_101
 series_weight: 190
-tags:
-- SDN
+tags: [ SDN ]
 title: What Exactly Is SDN (and Does It Make Sense)?
 url: /2014/01/what-exactly-is-sdn-and-does-it-make/
 ---

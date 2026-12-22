@@ -1,9 +1,7 @@
 ---
 date: 2015-09-14 09:27:00+02:00
 lastmod: 2022-03-31 16:03:00
-tags:
-- VXLAN
-- data center
+tags: [ VXLAN, data center ]
 title: VXLAN Hardware Gateway Overview
 url: /2015/09/vxlan-hardware-gateway-overview/
 ---

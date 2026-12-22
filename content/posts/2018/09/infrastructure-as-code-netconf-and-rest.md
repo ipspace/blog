@@ -1,8 +1,6 @@
 ---
 date: 2018-09-19 08:18:00+02:00
-tags:
-- automation
-- AWS
+tags: [ automation, AWS ]
 title: Infrastructure-as-Code, NETCONF and REST API
 url: /2018/09/infrastructure-as-code-netconf-and-rest/
 series: [ niac ]

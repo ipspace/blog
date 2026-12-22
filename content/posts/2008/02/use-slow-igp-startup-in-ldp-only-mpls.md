@@ -1,10 +1,7 @@
 ---
 date: 2008-02-05 07:31:00+01:00
 ospf_tag: mp
-tags:
-- MPLS
-- OSPF
-- LDP
+tags: [ MPLS, OSPF, LDP ]
 title: Use Slow IGP Startup in LDP-Only MPLS Environments
 url: /2008/02/use-slow-igp-startup-in-ldp-only-mpls/
 ---

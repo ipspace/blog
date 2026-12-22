@@ -1,8 +1,6 @@
 ---
 date: 2012-01-12 06:57:00+01:00
-tags:
-- Internet
-- BGP
+tags: [ Internet, BGP ]
 title: How Could We Filter Extraneous BGP Prefixes?
 url: /2012/01/how-could-we-filter-extraneous-bgp/
 series: vagg

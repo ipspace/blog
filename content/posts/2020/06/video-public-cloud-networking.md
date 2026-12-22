@@ -1,11 +1,7 @@
 ---
 date: 2020-06-05 06:12:00+00:00
 series_title: Public Cloud Networking Overview
-tags:
-- cloud
-- AWS
-- Azure
-- video
+tags: [ cloud, AWS, Azure, video ]
 title: 'Video: Public Cloud Networking Overview'
 video_tag: cloud
 ---

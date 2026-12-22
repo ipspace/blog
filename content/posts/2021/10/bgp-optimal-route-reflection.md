@@ -4,8 +4,7 @@ dcbgp_tag: relevant
 series:
 - dcbgp
 - bgp-rr
-tags:
-- BGP
+tags: [ BGP ]
 title: BGP Optimal Route Reflection 101
 bgp-rr_tag: paths
 ---

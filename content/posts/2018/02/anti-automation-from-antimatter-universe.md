@@ -4,9 +4,7 @@ date: 2018-02-26 09:08:00+01:00
 series:
 - cli
 series_weight: 2000
-tags:
-- automation
-- firewall
+tags: [ automation, firewall ]
 title: Anti-Automation from the Antimatter Universe
 url: /2018/02/anti-automation-from-antimatter-universe/
 ---

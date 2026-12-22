@@ -3,10 +3,7 @@ date: 2013-09-09 14:25:00+02:00
 distributed-systems_tag: openflow
 series:
 - distributed-systems
-tags:
-- SDN
-- data center
-- OpenFlow
+tags: [ SDN, data center, OpenFlow ]
 title: OpenFlow Fabric Controllers Are Light-Years Away from Wireless Ones
 url: /2013/09/openflow-fabric-controllers-are-light/
 ---

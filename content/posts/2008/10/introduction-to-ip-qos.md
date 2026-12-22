@@ -1,7 +1,6 @@
 ---
 date: 2008-10-10 06:56:00.002000+02:00
-tags:
-- QoS
+tags: [ QoS ]
 title: 'IP QoS: Two Generations of Class-of-Service Tools'
 url: /2008/10/introduction-to-ip-qos/
 rescued: 2026-12-18 08:00:00

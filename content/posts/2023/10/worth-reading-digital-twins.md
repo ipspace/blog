@@ -1,7 +1,7 @@
 ---
 title: "Worth Reading: Some Thoughts on Digital Twins"
 date: 2023-10-08 06:24:00
-tags: [ network automation ]
+tags: [ automation ]
 ---
 I encountered several articles explaining the challenges of simulating your network in a virtual lab in the last few months, including:
 

@@ -1,7 +1,6 @@
 ---
 date: 2007-08-16 07:38:00.001000+02:00
-tags:
-- DHCP
+tags: [ DHCP ]
 title: Import DHCP Options from an Upstream DHCP Server
 url: /2007/08/import-dhcp-options-from-upstream-dhcp/
 ---

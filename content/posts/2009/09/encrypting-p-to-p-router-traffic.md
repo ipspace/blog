@@ -1,8 +1,6 @@
 ---
 date: 2009-09-23 07:17:00.002000+02:00
-tags:
-- IPsec
-- MPLS VPN
+tags: [ IPsec, MPLS VPN ]
 title: Encrypting P-to-P-Router Traffic
 url: /2009/09/encrypting-p-to-p-router-traffic/
 ---

@@ -1,7 +1,6 @@
 ---
 date: 2008-12-01 06:40:00.002000+01:00
-tags:
-- MPLS
+tags: [ MPLS ]
 title: When Would an MPLS LSR Have Untagged Output Label?
 url: /2008/12/when-would-mpls-lsr-have-untagged/
 ---

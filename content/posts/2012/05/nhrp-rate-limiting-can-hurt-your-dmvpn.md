@@ -1,8 +1,7 @@
 ---
 date: 2012-05-09 08:06:00+02:00
 dmvpn_tag: quirk
-tags:
-- DMVPN
+tags: [ DMVPN ]
 title: NHRP Rate Limiting Can Hurt Your DMVPN Network
 url: /2012/05/nhrp-rate-limiting-can-hurt-your-dmvpn/
 ---

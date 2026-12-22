@@ -1,8 +1,7 @@
 ---
 date: 2007-10-30 07:29:00+01:00
 ospf_tag: details
-tags:
-- OSPF
+tags: [ OSPF ]
 title: More Details on OSPF Route Filters
 url: /2007/10/more-details-on-ospf-route-filters/
 ---

@@ -1,11 +1,7 @@
 ---
 date: 2020-10-16 06:49:00+00:00
 series_title: Simplify Device Configurations with Cumulus Linux
-tags:
-- data center
-- design
-- Cumulus Linux
-- video
+tags: [ data center, design, Cumulus Linux, video ]
 title: 'Video: Simplify Device Configurations with Cumulus Linux'
 video_tag: cumulus
 ---

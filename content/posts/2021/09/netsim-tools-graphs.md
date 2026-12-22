@@ -2,8 +2,7 @@
 date: 2021-09-20 07:07:00+00:00
 netlab_tag: graph
 series_title: Introduction to netlab Graphs
-tags:
-- netlab
+tags: [ netlab ]
 title: netlab Network Topology Graphs
 ---
 A [*netlab*](https://netlab.tools) user sent me an intriguing question: "*Would it be possible to get network topology graphs out of the tool?*"

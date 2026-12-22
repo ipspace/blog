@@ -7,11 +7,7 @@ series:
 - dcbgp
 - ha-cluster
 series_weight: 900
-tags:
-- design
-- firewall
-- BGP
-- high availability
+tags: [ design, firewall, BGP, high availability ]
 title: 'Using BGP for Firewall High Availability: Design and Software Upgrades'
 url: /2019/11/using-bgp-for-firewall-high/
 ---

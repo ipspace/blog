@@ -4,9 +4,7 @@ mlag_tag: deepdive
 series:
 - mlag
 series_weight: 500
-tags:
-- IP routing
-- switching
+tags: [ IP routing, switching ]
 title: Running Routing Protocols over MLAG Links
 ---
 It took vendors like Cisco years to start supporting routing protocols between MLAG-attached routers and a pair of switches in the MLAG cluster. That seems like a no-brainer scenario, so there must be some hidden complexities. Let's figure out what they are.

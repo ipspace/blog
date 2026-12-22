@@ -1,10 +1,6 @@
 ---
 date: 2018-03-01 09:21:00+01:00
-tags:
-- SD-WAN
-- IP routing
-- SDN
-- WAN
+tags: [ SD-WAN, IP routing, SDN, WAN ]
 title: Lack of Fast Convergence in SD-WAN Products
 url: /2018/03/lack-of-fast-convergence-in-sd-wan/
 sd-wan_tag: myth

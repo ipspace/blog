@@ -3,9 +3,7 @@ date: 2010-10-18 06:39:00.003000+02:00
 mlag_tag: implement
 series:
 - mlag
-tags:
-- link aggregation
-- data center
+tags: [ link aggregation, data center ]
 title: 'Multi-Chassis Link Aggregation: Stacking on Steroids'
 url: /2010/10/multi-chassis-link-aggregation-stacking/
 ---

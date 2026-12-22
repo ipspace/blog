@@ -3,10 +3,7 @@ date: 2017-09-28 09:28:00+02:00
 high-availability_tag: need
 lastmod: 2021-11-02 15:57:00
 series_weight: 700
-tags:
-- design
-- data center
-- high availability
+tags: [ design, data center, high availability ]
 title: Redundancy Does Not Result in Resiliency
 url: /2017/09/redundancy-does-not-result-in-resiliency/
 ---

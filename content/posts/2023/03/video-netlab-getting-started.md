@@ -2,9 +2,7 @@
 date: 2023-03-03 07:49:00+00:00
 netlab_tag: video
 series_title: Getting Started with netlab
-tags:
-- video
-- netlab
+tags: [ video, netlab ]
 title: 'Video: Getting Started with netlab'
 video_tag: netlab
 ---

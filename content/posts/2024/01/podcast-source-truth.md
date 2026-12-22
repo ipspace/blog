@@ -1,7 +1,7 @@
 ---
 title: "Podcast: Network Automation Source(s) of Truth"
 date: 2024-01-23 09:22:00+0100
-tags: [ network automation ]
+tags: [ automation ]
 series: [ ssot ]
 ssot_tag: build
 ---

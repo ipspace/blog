@@ -4,8 +4,7 @@ openflow_101_tag: intro
 series:
 - openflow_101
 series_weight: 140
-tags:
-- OpenFlow
+tags: [ OpenFlow ]
 title: Is OpenFlow Useful?
 url: /2014/05/is-openflow-useful_12.html
 ---

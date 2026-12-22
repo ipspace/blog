@@ -1,8 +1,6 @@
 ---
 date: 2022-09-30 06:03:00+00:00
-tags:
-- containers
-- video
+tags: [ containers, video ]
 title: 'Video: Kubernetes Services Types'
 series_title: 'Kubernetes Services Types'
 video_tag: kubernetes

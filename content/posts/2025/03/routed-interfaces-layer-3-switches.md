@@ -3,10 +3,7 @@ title: "Routed Interfaces on Layer-3 Switches and Internal VLANs"
 date: 2025-03-20 08:16:00+0100
 series:
 - if_port
-tags:
-- switching
-- IP routing
-- networking fundamentals
+tags: [ switching, IP routing, networking fundamentals ]
 short_summary: |
   When configuring layer-3 switches, we pretend that some interfaces connect to the internal bridge (the switch ports) while other interfaces connect to the internal router (the routed interfaces). However, that's not how the switch ASICs work; most switches have to do behind-the-scene magic to implement the ports+interfaces configuration model.
 sidebar_diagram: /2025/03/switch-internal-vlan-implementation.png

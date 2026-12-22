@@ -1,7 +1,6 @@
 ---
 date: 2014-01-06 07:23:00+01:00
-tags:
-- IPv6
+tags: [ IPv6 ]
 title: 'IPv6 Deployment: Religion and Reality'
 url: /2014/01/ipv6-deployment-religion-and-reality/
 ---

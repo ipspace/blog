@@ -2,8 +2,7 @@
 date: 2011-01-14 07:38:00+01:00
 dmvpn_tag: basics
 series_weight: 400
-tags:
-- DMVPN
+tags: [ DMVPN ]
 title: DMVPN Phase 1 Fundamentals
 url: /2011/01/dmvpn-phase-1-fundamentals/
 ---

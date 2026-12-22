@@ -2,10 +2,7 @@
 date: 2008-07-02 07:07:00+02:00
 eigrp_tag: deploy
 lastmod: 2023-05-20 09:51:00
-tags:
-- EIGRP
-- BGP
-- MPLS VPN
+tags: [ EIGRP, BGP, MPLS VPN ]
 title: Multihomed EIGRP Sites in MPLS VPN Network
 url: /2008/07/multihomed-eigrp-sites-in-mpls-vpn/
 series: bgp-vpn

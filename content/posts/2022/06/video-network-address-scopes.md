@@ -1,9 +1,7 @@
 ---
 date: 2022-06-03 06:25:00+00:00
 series_title: Network Address Scopes
-tags:
-- networking fundamentals
-- video
+tags: [ networking fundamentals, video ]
 title: 'Video: Network Address Scopes'
 video_tag: net101
 networking-fundamentals_tag: v_a

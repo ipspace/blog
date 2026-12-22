@@ -1,8 +1,7 @@
 ---
 date: 2007-03-31 08:18:00+02:00
 eigrp_tag: details
-tags:
-- EIGRP
+tags: [ EIGRP ]
 title: EIGRP Load Balancing Based on Interface Load
 url: /2007/03/eigrp-load-balancing-based-on-interface/
 ---

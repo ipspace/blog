@@ -4,8 +4,7 @@ date: 2016-07-06 11:54:00+02:00
 series:
 - cli
 series_weight: 1800
-tags:
-- SDN
+tags: [ SDN ]
 title: Why Is Every SDN Vendor Bashing the Networking Engineers?
 url: /2016/07/why-is-every-sdn-vendor-bashing/
 ---

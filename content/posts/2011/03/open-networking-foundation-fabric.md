@@ -14,9 +14,7 @@ date: 2011-03-31 06:40:00.003000+02:00
 sdn_hype_tag: initial
 series:
 - sdn_hype
-tags:
-- data center
-- OpenFlow
+tags: [ data center, OpenFlow ]
 title: Open Networking Foundation – Fabric Craziness Reaches New Heights
 url: /2011/03/open-networking-foundation-fabric/
 ---

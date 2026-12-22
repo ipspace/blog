@@ -1,11 +1,7 @@
 ---
 date: 2011-02-08 09:17:00.002000+01:00
 networking-fundamentals_tag: rant
-tags:
-- bridging
-- switching
-- IP routing
-- networking fundamentals
+tags: [ bridging, switching, IP routing, networking fundamentals ]
 title: How Did We Ever Get into This Switching Mess?
 url: /2011/02/how-did-we-ever-get-into-this-switching/
 ---

@@ -1,14 +1,6 @@
 ---
 date: 2011-09-01 06:06:00+02:00
-tags:
-- bridging
-- VXLAN
-- switching
-- data center
-- overlay networks
-- WAN
-- LISP
-- virtualization
+tags: [ bridging, VXLAN, switching, data center, overlay networks, WAN, LISP, virtualization ]
 title: VXLAN, OTV and LISP
 url: /2011/09/vxlan-otv-and-lisp/
 ---

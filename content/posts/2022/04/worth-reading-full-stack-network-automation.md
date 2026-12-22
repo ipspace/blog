@@ -6,9 +6,7 @@ series:
 - niac
 - cicd
 series_title: Full-Stack Network Automation
-tags:
-- automation
-- worth reading
+tags: [ automation, worth reading ]
 title: 'Worth Reading: Full-Stack Network Automation'
 ---
 Lívio Zanol Puppim published a series of blog posts describing a [full-stack network automation](https://livio.zanol.com.br/full-stack-it-automation-part-1), including GitOps with GitLab, handling secrets with Hashicorp Vault, using Ansible and AWX to run automation scripts, continuous integration with Gitlab CI Runner, and topped it off with a REST API and React-based user interface.

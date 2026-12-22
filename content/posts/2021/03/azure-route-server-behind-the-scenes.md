@@ -3,10 +3,7 @@ date: 2021-03-15 07:47:00+00:00
 sd-wan_tag: cloud
 series:
 - azure-rs
-tags:
-- Azure
-- cloud
-- SD-WAN
+tags: [ Azure, cloud, SD-WAN ]
 title: 'Azure Route Server: Behind the Scenes'
 ---
 Last week I [described the challenges Azure Route Server is supposed to solve](/2021/03/azure-route-server-101/). Now let's dive deeper into how it's implemented and what those implementation details mean for your design.

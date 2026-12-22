@@ -1,9 +1,7 @@
 ---
 date: 2020-01-17 08:05:00+01:00
 series_title: Fallacies of Distributed Computing
-tags:
-- networking fundamentals
-- video
+tags: [ networking fundamentals, video ]
 title: 'Video: Fallacies of Distributed Computing'
 url: /2020/01/video-fallacies-of-distributed-computing/
 video_tag: net101

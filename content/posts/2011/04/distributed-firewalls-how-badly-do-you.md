@@ -5,12 +5,7 @@ ha-cluster_tag: firewall
 needs_fix: true
 series:
 - ha-cluster
-tags:
-- firewall
-- data center
-- load balancing
-- WAN
-- high availability
+tags: [ firewall, data center, load balancing, WAN, high availability ]
 title: 'Distributed Firewalls: A Ticking Bomb'
 url: /2011/04/distributed-firewalls-how-badly-do-you/
 ---

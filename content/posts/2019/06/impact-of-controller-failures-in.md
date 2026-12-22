@@ -8,11 +8,7 @@ series:
 - ha-cluster
 - distributed-systems
 series_weight: 1400
-tags:
-- SD-WAN
-- SDN
-- WAN
-- high availability
+tags: [ SD-WAN, SDN, WAN, high availability ]
 title: Impact of Controller Failures in Software-Defined Networks
 url: /2019/06/impact-of-controller-failures-in/
 ---

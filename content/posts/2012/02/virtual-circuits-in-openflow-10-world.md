@@ -1,9 +1,6 @@
 ---
 date: 2012-02-03 06:47:00+01:00
-tags:
-- OpenFlow
-- MPLS
-- SDN
+tags: [ OpenFlow, MPLS, SDN ]
 title: Virtual Circuits in OpenFlow 1.0 World
 url: /2012/02/virtual-circuits-in-openflow-10-world/
 ---

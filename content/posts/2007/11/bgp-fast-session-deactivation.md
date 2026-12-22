@@ -1,7 +1,6 @@
 ---
 date: 2007-11-29 07:37:00+01:00
-tags:
-- BGP
+tags: [ BGP ]
 title: BGP Fast Session Deactivation
 url: /2007/11/bgp-fast-session-deactivation/
 series: bgp-config

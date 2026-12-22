@@ -3,9 +3,7 @@ anycast_tag: design
 date: 2021-02-24 07:48:00+00:00
 series:
 - anycast
-tags:
-- switching
-- design
+tags: [ switching, design ]
 title: Routing in Stretched VLAN Designs
 ---
 One of my readers was "blessed" with the *stretched VLANs* requirement combined with the need for inter-VLAN routing and sub-par equipment from a vendor not exactly known for their data center switching products. Before going on, you might want to [read his description of the challenge he's facing](/2011/09/long-distance-irf-fabric-works-best-in/#380) and what I had to say about the [idea of building stackable switches across multiple locations](/2011/09/long-distance-irf-fabric-works-best-in/).

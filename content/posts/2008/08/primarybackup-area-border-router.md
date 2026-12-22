@@ -1,8 +1,7 @@
 ---
 date: 2008-08-13 07:25:00+02:00
 ospf_tag: areas
-tags:
-- OSPF
+tags: [ OSPF ]
 title: Primary/Backup Area Border Router Designs
 url: /2008/08/primarybackup-area-border-router/
 rescued: 2026-12-18 08:00:00

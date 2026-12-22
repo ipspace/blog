@@ -1,9 +1,7 @@
 ---
 ai_tag: read
 date: 2022-04-09 07:20:00+00:00
-tags:
-- AI
-- worth reading
+tags: [ AI, worth reading ]
 title: 'Worth Reading: The AI Illusion'
 series_title: 'The AI Illusion'
 ---

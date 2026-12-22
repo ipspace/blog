@@ -2,12 +2,7 @@
 date: 2013-09-02 07:29:00+02:00
 dmvpn_tag: deploy
 ospf_tag: dmvpn
-tags:
-- design
-- DMVPN
-- OSPF
-- BGP
-- MPLS VPN
+tags: [ design, DMVPN, OSPF, BGP, MPLS VPN ]
 title: Combining DMVPN with Existing MPLS/VPN Network
 url: /2013/09/combining-dmvpn-with-existing-mplsvpn/
 series: bgp-vpn

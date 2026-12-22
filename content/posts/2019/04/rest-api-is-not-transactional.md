@@ -5,8 +5,7 @@ niac_tag: rest
 series:
 - niac
 - cli
-tags:
-- automation
+tags: [ automation ]
 title: REST API Is Not Transactional
 url: /2019/04/rest-api-is-not-transactional/
 ---

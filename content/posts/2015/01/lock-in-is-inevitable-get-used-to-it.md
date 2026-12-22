@@ -1,9 +1,6 @@
 ---
 date: 2015-01-21 07:44:00+01:00
-tags:
-- SDN
-- data center
-- fabric
+tags: [ SDN, data center, fabric ]
 title: Lock-In Is Inevitable – Get Used to It!
 url: /2015/01/lock-in-is-inevitable-get-used-to-it/
 ---

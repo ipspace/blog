@@ -13,11 +13,7 @@ openflow_101_tag: intro
 series:
 - openflow_101
 series_weight: 270
-tags:
-- SDN
-- data center
-- OpenFlow
-- virtualization
+tags: [ SDN, data center, OpenFlow, virtualization ]
 title: What Is OpenFlow (Part 2)?
 url: /2011/10/what-is-openflow-part-2/
 ---

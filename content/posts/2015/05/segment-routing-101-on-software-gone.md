@@ -1,11 +1,7 @@
 ---
 date: 2015-05-22 19:49:00.001000+02:00
 media: http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_33-Segment_Routing_101.mp3
-tags:
-- podcast
-- SDN
-- Software Gone Wild
-- SR-MPLS
+tags: [ podcast, SDN, Software Gone Wild, SR-MPLS ]
 title: Segment Routing 101 on Software Gone Wild
 url: /2015/05/segment-routing-101-on-software-gone/
 sr-mpls_tag: intro

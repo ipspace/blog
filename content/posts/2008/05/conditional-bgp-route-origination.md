@@ -1,7 +1,6 @@
 ---
 date: 2008-05-28 07:09:00.002000+02:00
-tags:
-- BGP
+tags: [ BGP ]
 title: Conditional BGP Route Origination
 url: /2008/05/conditional-bgp-route-origination/
 lastmod: 2020-12-28 07:58:00

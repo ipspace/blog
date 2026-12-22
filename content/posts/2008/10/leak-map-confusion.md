@@ -1,8 +1,7 @@
 ---
 date: 2008-10-07 06:56:00+02:00
 eigrp_tag: deploy
-tags:
-- EIGRP
+tags: [ EIGRP ]
 title: Leak Map Confusion
 url: /2008/10/leak-map-confusion/
 ---

@@ -1,9 +1,7 @@
 ---
 date: 2019-10-11 08:30:00+02:00
 series_title: Retransmissions and Flow Control in Computer Networks
-tags:
-- networking fundamentals
-- video
+tags: [ networking fundamentals, video ]
 title: 'Video: Retransmissions and Flow Control in Computer Networks'
 url: /2019/10/video-retransmissions-and-flow-control/
 video_tag: net101

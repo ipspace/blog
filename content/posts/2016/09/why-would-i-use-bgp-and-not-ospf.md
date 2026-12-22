@@ -5,12 +5,7 @@ ospf_tag: trust
 series:
 - dcbgp
 series_weight: 800
-tags:
-- design
-- OSPF
-- data center
-- fabric
-- BGP
+tags: [ design, OSPF, data center, fabric, BGP ]
 title: Why Would I Use BGP and Not OSPF Between Servers and the Network?
 url: /2016/09/why-would-i-use-bgp-and-not-ospf/
 ---

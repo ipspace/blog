@@ -1,8 +1,7 @@
 ---
 date: 2011-04-16 07:32:00+02:00
 ospf_tag: details
-tags:
-- OSPF
+tags: [ OSPF ]
 title: OSPF Route Selection Rules
 url: /2008/01/e1-and-e2-routes-in-ospf/
 ---

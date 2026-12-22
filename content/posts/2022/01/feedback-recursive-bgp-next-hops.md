@@ -4,8 +4,7 @@ dcbgp_tag: details
 series:
 - dcbgp
 - bgp_nh
-tags:
-- BGP
+tags: [ BGP ]
 title: 'Feedback: Recursive BGP Next Hop Resolution'
 bgp_nh_tag: trust
 ---

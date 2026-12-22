@@ -2,8 +2,7 @@
 date: 2011-10-19 07:15:00+02:00
 series:
 - bgp-essentials
-tags:
-- BGP
+tags: [ BGP ]
 title: BGP and Route Maps
 url: /2011/10/bgp-and-route-maps/
 bgp-essentials_tag: policy

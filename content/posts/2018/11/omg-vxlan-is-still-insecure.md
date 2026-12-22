@@ -1,9 +1,6 @@
 ---
 date: 2018-11-27 09:01:00+01:00
-tags:
-- VXLAN
-- security
-- NSX
+tags: [ VXLAN, security, NSX ]
 title: OMG, VXLAN Is Still Insecure
 url: /2018/11/omg-vxlan-is-still-insecure/
 ---

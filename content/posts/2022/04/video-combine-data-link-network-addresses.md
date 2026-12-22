@@ -1,9 +1,7 @@
 ---
 date: 2022-04-01 07:19:00+00:00
 series_title: Combining Data-Link- and Network Layer Addresses
-tags:
-- video
-- networking fundamentals
+tags: [ video, networking fundamentals ]
 title: 'Video: Combining Data-Link- and Network Layer Addresses'
 video_tag: net101
 networking-fundamentals_tag: v_a

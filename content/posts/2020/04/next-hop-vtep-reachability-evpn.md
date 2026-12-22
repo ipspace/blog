@@ -6,9 +6,7 @@ series:
 - bgp_nh
 - dcbgp
 series_title: Next-Hop and VTEP Reachability in EVPN Networks
-tags:
-- EVPN
-- BGP
+tags: [ EVPN, BGP ]
 title: 'Response: Next-Hop and VTEP Reachability in EVPN Networks'
 bgp_nh_tag: trust
 ---

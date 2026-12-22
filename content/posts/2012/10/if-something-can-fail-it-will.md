@@ -2,9 +2,7 @@
 date: 2012-10-12 07:02:00+02:00
 high-availability_tag: fail
 series_weight: 500
-tags:
-- data center
-- high availability
+tags: [ data center, high availability ]
 title: If Something Can Fail, It Will
 url: /2012/10/if-something-can-fail-it-will/
 ---

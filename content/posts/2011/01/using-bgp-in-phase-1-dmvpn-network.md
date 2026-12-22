@@ -1,9 +1,7 @@
 ---
 date: 2011-01-07 06:55:00.001000+01:00
 dmvpn_tag: routing
-tags:
-- DMVPN
-- BGP
+tags: [ DMVPN, BGP ]
 title: Using BGP in Phase 1 DMVPN Network
 url: /2011/01/using-bgp-in-phase-1-dmvpn-network/
 series: bgp-vpn

@@ -2,11 +2,7 @@
 date: 2015-10-13 07:33:00+02:00
 high-availability_tag: fail
 series_weight: 440
-tags:
-- bridging
-- data center
-- WAN
-- high availability
+tags: [ bridging, data center, WAN, high availability ]
 title: Sometimes You Have to Decide How You Want to Fail
 url: /2015/10/sometimes-you-have-to-decide-how-badly/
 ---

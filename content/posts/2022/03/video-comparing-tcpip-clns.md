@@ -1,9 +1,7 @@
 ---
 date: 2022-03-04 08:44:00+00:00
 series_title: Comparing TCP/IP and CLNP
-tags:
-- video
-- networking fundamentals
+tags: [ video, networking fundamentals ]
 title: 'Video: Comparing TCP/IP and CLNP'
 networking-fundamentals_tag: v_a
 video_tag: net101

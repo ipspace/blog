@@ -1,9 +1,6 @@
 ---
 date: 2007-03-14 16:39:00+01:00
-tags:
-- network management
-- command line interface
-- configuration
+tags: [ network management, command line interface, configuration ]
 title: Display Configuration of a Single Interface
 url: /2007/03/display-configuration-of-single/
 ---

@@ -1,10 +1,6 @@
 ---
 date: 2017-11-10 09:11:00+01:00
-tags:
-- automation
-- data center
-- fabric
-- video
+tags: [ automation, data center, fabric, video ]
 title: 'Video: Separate Data from Code'
 series_title: 'Separate Data from Code'
 url: /2017/11/separate-data-from-code-video/

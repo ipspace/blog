@@ -2,8 +2,7 @@
 date: 2021-04-28 06:25:00+00:00
 netlab_tag: archive
 series_title: BGP, IS-IS, SR-MPLS, FRR
-tags:
-- netlab
+tags: [ netlab ]
 title: 'netsim-tools Release 0.6: BGP, IS-IS, SR-MPLS, FRR'
 ---
 **TL&DR**: If you want to test BGP, OSPF, IS-IS, or SR-MPLS in a virtual lab, you might build the lab faster with netsim-tools release 0.6.

@@ -1,8 +1,6 @@
 ---
 date: 2008-07-21 07:35:00+02:00
-tags:
-- BGP
-- load balancing
+tags: [ BGP, load balancing ]
 title: Unequal-Bandwidth EBGP Load Balancing
 lastmod: 2020-12-28 12:44:00
 url: /2008/07/unequal-bandwidth-ebgp-load-balancing/

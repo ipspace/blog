@@ -1,12 +1,7 @@
 ---
 date: 2020-11-13 07:25:00+00:00
 series_title: Getting a Packet Across a Network
-tags:
-- networking fundamentals
-- switching
-- bridging
-- routing
-- video
+tags: [ networking fundamentals, switching, bridging, IP routing, video ]
 title: 'Video: Getting a Packet Across a Network'
 video_tag: net101
 networking-fundamentals_tag: v_s

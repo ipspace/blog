@@ -3,9 +3,7 @@ cli_tag: challenge
 date: 2019-01-29 08:44:00+01:00
 series:
 - cli
-tags:
-- Ansible
-- MPLS VPN
+tags: [ Ansible, MPLS VPN ]
 title: Not So Fast Ansible, Cisco IOS Can’t Keep Up…
 url: /2019/01/not-so-fast-ansible-cisco-ios-cant-keep/
 ---

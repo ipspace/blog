@@ -1,8 +1,6 @@
 ---
 date: 2014-08-18 06:57:00+02:00
-tags:
-- Internet
-- BGP
+tags: [ Internet, BGP ]
 title: Do You Really Need to See All 512K Internet Routes?
 url: /2014/08/do-you-really-need-to-see-all-512k/
 series: vagg

@@ -2,9 +2,7 @@
 ai_tag: video
 date: 2022-05-27 06:24:00+00:00
 series_title: Ugly Challenges of Using AI/ML in Networking
-tags:
-- AI
-- video
+tags: [ AI, video ]
 title: 'Video: Ugly Challenges of Using AI/ML in Networking'
 video_tag: ai
 ---

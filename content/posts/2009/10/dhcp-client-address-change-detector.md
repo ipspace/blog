@@ -1,8 +1,6 @@
 ---
 date: 2009-10-07 06:56:00+02:00
-tags:
-- DHCP
-- EEM
+tags: [ DHCP, EEM ]
 title: DHCP Client Address Change Detector
 url: /2009/10/dhcp-client-address-change-detector/
 lastmod: 2020-12-05 08:36:00

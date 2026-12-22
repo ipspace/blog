@@ -1,7 +1,6 @@
 ---
 date: 2020-01-23 08:17:00+01:00
-tags:
-- automation
+tags: [ automation ]
 title: 'Automation Solution: Testing Data Models'
 url: /2020/01/automation-solution-testing-data-models/
 ---

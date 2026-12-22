@@ -1,8 +1,7 @@
 ---
 date: 2008-04-15 07:04:00.007000+02:00
 ospf_tag: config
-tags:
-- OSPF
+tags: [ OSPF ]
 title: Subnet Masks in OSPF Network Statements
 url: /2008/04/ai-artificial-intelligence-in-cisco-ios/
 pre_scroll: True

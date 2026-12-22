@@ -1,8 +1,6 @@
 ---
 date: 2009-06-30 07:25:00.005000+02:00
-tags:
-- WAN
-- ADSL
+tags: [ WAN, ADSL ]
 title: ADSL QoS Basics
 url: /2009/06/adsl-qos-basics/
 lastmod: 2020-12-07 17:17:00

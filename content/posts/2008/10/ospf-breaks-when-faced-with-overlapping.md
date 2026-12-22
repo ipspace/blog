@@ -1,10 +1,7 @@
 ---
 date: 2008-10-17 06:37:00.001000+02:00
 ospf_tag: details
-tags:
-- OSPF
-- PPP
-- WAN
+tags: [ OSPF, PPP, WAN ]
 title: OSPF Breaks When Faced with Overlapping IP Addresses
 url: /2008/10/ospf-breaks-when-faced-with-overlapping/
 ---

@@ -1,10 +1,7 @@
 ---
 date: 2019-12-13 09:13:00+01:00
 series_title: FRRouting Overview
-tags:
-- Internet
-- video
-- BGP
+tags: [ Internet, video, BGP ]
 title: 'Video: FRRouting Overview'
 url: /2019/12/video-frrouting-overview/
 video_tag: frr

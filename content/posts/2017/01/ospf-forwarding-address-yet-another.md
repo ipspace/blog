@@ -1,8 +1,7 @@
 ---
 date: 2017-01-19 09:06:00+01:00
 ospf_tag: fa
-tags:
-- OSPF
+tags: [ OSPF ]
 title: 'OSPF Forwarding Address: Yet Another Kludge'
 url: /2017/01/ospf-forwarding-address-yet-another/
 ---

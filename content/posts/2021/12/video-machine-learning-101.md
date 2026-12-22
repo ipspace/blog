@@ -2,9 +2,7 @@
 ai_tag: video
 date: 2021-12-03 07:34:00+00:00
 series_title: Machine Learning 101
-tags:
-- AI
-- video
+tags: [ AI, video ]
 title: 'Video: Machine Learning 101'
 video_tag: ai
 ---

@@ -4,10 +4,7 @@ dr_tag: avoid
 high-availability_tag: dr
 series:
 - dr
-tags:
-- data center
-- vMotion
-- high availability
+tags: [ data center, vMotion, high availability ]
 title: Long-Distance vMotion for Disaster Avoidance? Do the Math First
 url: /2011/09/long-distance-vmotion-for-disaster/
 ---

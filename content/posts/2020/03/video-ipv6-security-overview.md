@@ -1,10 +1,7 @@
 ---
 date: 2020-03-27 07:13:00+00:00
 series_title: IPv6 Security Overview
-tags:
-- IPv6
-- security
-- video
+tags: [ IPv6, security, video ]
 title: 'Video: IPv6 Security Overview'
 video_tag: ipv6sec
 ---

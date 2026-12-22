@@ -4,11 +4,7 @@ dcbgp_tag: design
 series:
 - dcbgp
 series_weight: 650
-tags:
-- design
-- data center
-- fabric
-- BGP
+tags: [ design, data center, fabric, BGP ]
 title: Avoid Summarization in Leaf-and-Spine Fabrics
 url: /2018/06/avoid-summarization-in-leaf-and-spine/
 ---

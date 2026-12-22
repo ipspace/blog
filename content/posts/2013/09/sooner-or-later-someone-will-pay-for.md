@@ -4,12 +4,7 @@ dr_tag: vendor
 high-availability_tag: dr
 series:
 - dr
-tags:
-- bridging
-- data center
-- workshop
-- WAN
-- high availability
+tags: [ bridging, data center, workshop, WAN, high availability ]
 title: Sooner or Later, Someone Will Pay for the Complexity of the Kludges You Use
 url: /2013/09/sooner-or-later-someone-will-pay-for/
 ---

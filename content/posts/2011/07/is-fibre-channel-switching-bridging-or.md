@@ -1,8 +1,6 @@
 ---
 date: 2011-07-13 07:04:00+02:00
-tags:
-- data center
-- SAN
+tags: [ data center, SAN ]
 title: Is Fibre Channel Switching Bridging or Routing?
 url: /2011/07/is-fibre-channel-switching-bridging-or/
 ---

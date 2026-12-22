@@ -1,12 +1,7 @@
 ---
 date: 2018-10-08 09:53:00+02:00
 evpn_tag: design
-tags:
-- VXLAN
-- data center
-- EVPN
-- overlay networks
-- virtualization
+tags: [ VXLAN, data center, EVPN, overlay networks, virtualization ]
 title: VXLAN and EVPN on Hypervisor Hosts
 url: /2018/10/vxlan-and-evpn-on-hypervisor-hosts/
 ---

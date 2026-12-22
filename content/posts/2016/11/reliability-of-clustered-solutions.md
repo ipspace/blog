@@ -4,11 +4,7 @@ high-availability_tag: ignore
 ha-cluster_tag: overview
 series:
 - ha-cluster
-tags:
-- design
-- security
-- data center
-- high availability
+tags: [ design, security, data center, high availability ]
 title: 'Reliability of Clustered Solutions: Another Data Point'
 url: /2016/11/reliability-of-clustered-solutions/
 ---

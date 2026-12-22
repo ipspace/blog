@@ -1,8 +1,7 @@
 ---
 date: 2025-06-06 07:51:00+02:00
 networking-fundamentals_tag: switching
-tags:
-- networking fundamentals
+tags: [ networking fundamentals ]
 title: "Finding End-to-End Paths: Topology and Endpoints"
 comment: |
   In September 2020, I created the [Finding Paths Across the Network](https://my.ipspace.net/bin/get/Net101/SW4%20-%20Finding%20Paths%20Across%20the%20Network.mp4?doccode=Net101) video as part of the [How Networks Really Work webinar](https://www.ipspace.net/How_Networks_Really_Work). This blog post covers the first half of that video. I used Whisper to generate a raw transcript, cleaned it up with ChatGPT, and restructured it to make it easier to read.

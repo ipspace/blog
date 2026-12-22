@@ -1,8 +1,6 @@
 ---
 date: 2011-05-09 07:13:00+02:00
-tags:
-- data center
-- virtualization
+tags: [ data center, virtualization ]
 title: Complexity Belongs to the Network Edge
 url: /2011/05/complexity-belongs-to-network-edge/
 ---

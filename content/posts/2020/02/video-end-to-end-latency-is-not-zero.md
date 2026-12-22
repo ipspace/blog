@@ -1,10 +1,7 @@
 ---
 date: 2020-02-28 08:05:00+01:00
 series_title: End-to-End Latency Is Not Zero
-tags:
-- networking fundamentals
-- video
-- WAN
+tags: [ networking fundamentals, video, WAN ]
 title: 'Video: End-to-End Latency Is Not Zero'
 url: /2020/02/video-end-to-end-latency-is-not-zero/
 video_tag: net101

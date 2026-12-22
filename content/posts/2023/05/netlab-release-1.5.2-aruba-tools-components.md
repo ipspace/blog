@@ -2,8 +2,7 @@
 date: 2023-05-02 06:43:00+00:00
 netlab_tag: archive
 series_title: Aruba CX, External Tools, Tunnel Interfaces (Release 1.5.2)
-tags:
-- netlab
+tags: [ netlab ]
 title: 'netlab Release 1.5.2: Aruba CX, External Tools, Tunnel Interfaces'
 ---
 _netlab_ [release 1.5.2](https://netlab.tools/release/1.5/#release-1-5-2) brings another bunch of cool features, including:

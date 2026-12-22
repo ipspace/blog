@@ -2,9 +2,7 @@
 date: 2018-09-14 07:39:00+02:00
 sd-wan_tag: '101'
 series_title: What Is SD-WAN?
-tags:
-- SD-WAN
-- video
+tags: [ SD-WAN, video ]
 title: 'Video: What Is SD-WAN?'
 url: /2018/09/video-what-is-sdwan/
 video_tag: sd-wan

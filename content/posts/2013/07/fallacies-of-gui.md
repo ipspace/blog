@@ -11,9 +11,7 @@ date: 2013-07-03 07:08:00+02:00
 sdn_hype_tag: clueless
 series:
 - sdn_hype
-tags:
-- SDN
-- network management
+tags: [ SDN, network management ]
 title: Fallacies of GUI
 url: /2013/07/fallacies-of-gui/
 ---

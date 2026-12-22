@@ -3,8 +3,7 @@ date: 2020-03-21 14:20:00+01:00
 high-availability_tag: need
 series_title: Meaningful Availability
 series_weight: 510
-tags:
-- high availability
+tags: [ high availability ]
 title: 'MUST READ: Meaningful Availability'
 url: /2020/03/must-read-meaningful-availability/
 ---

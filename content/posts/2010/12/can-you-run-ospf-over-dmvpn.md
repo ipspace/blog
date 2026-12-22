@@ -2,9 +2,7 @@
 date: 2010-12-22 07:21:00+01:00
 dmvpn_tag: routing
 ospf_tag: dmvpn
-tags:
-- DMVPN
-- OSPF
+tags: [ DMVPN, OSPF ]
 title: Can You Run OSPF over DMVPN?
 url: /2010/12/can-you-run-ospf-over-dmvpn/
 ---

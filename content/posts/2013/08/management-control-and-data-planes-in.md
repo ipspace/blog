@@ -14,9 +14,7 @@ openflow_101_tag: intro
 series:
 - openflow_101
 series_weight: 300
-tags:
-- networking fundamentals
-- OpenFlow
+tags: [ networking fundamentals, OpenFlow ]
 title: Management, Control, and Data Planes in Network Devices and Systems
 url: /2013/08/management-control-and-data-planes-in/
 networking-fundamentals_tag: must

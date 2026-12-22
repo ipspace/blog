@@ -1,8 +1,6 @@
 ---
 date: 2008-09-29 06:45:00.001000+02:00
-tags:
-- MPLS
-- command line interface
+tags: [ MPLS, command line interface ]
 title: Enhance the Traceroute Output
 url: /2008/09/enhance-traceroute-output/
 ---

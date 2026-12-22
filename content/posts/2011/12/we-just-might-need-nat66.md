@@ -3,10 +3,7 @@ date: 2011-12-06 07:12:00+01:00
 multihoming_tag: ipv6
 series:
 - multihoming
-tags:
-- IPv6
-- NAT
-- LISP
+tags: [ IPv6, NAT, LISP ]
 title: We Just Might Need NAT66/NPT66 (and Not LISP)
 url: /2011/12/we-just-might-need-nat66/
 ---

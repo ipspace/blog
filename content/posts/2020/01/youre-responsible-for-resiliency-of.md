@@ -4,10 +4,7 @@ ha-cloud_tag: intro
 high-availability_tag: cloud
 series:
 - ha-cloud
-tags:
-- design
-- cloud
-- high availability
+tags: [ design, cloud, high availability ]
 title: You're Responsible for Resiliency of Your Public Cloud Deployment
 url: /2020/01/youre-responsible-for-resiliency-of/
 ---

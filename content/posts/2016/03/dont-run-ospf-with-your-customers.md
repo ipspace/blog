@@ -5,11 +5,7 @@ ospf_tag: trust
 series:
 - dcbgp
 series_weight: 750
-tags:
-- OSPF
-- data center
-- BGP
-- IP routing
+tags: [ OSPF, data center, BGP, IP routing ]
 title: Don’t Run OSPF with Your Customers
 url: /2016/03/dont-run-ospf-with-your-customers/
 ---

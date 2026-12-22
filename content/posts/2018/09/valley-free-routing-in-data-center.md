@@ -4,10 +4,7 @@ dcbgp_tag: abstract
 series:
 - valley-free
 - dcbgp
-tags:
-- design
-- data center
-- BGP
+tags: [ design, data center, BGP ]
 title: Valley-Free Routing in Data Center Fabrics
 url: /2018/09/valley-free-routing-in-data-center/
 ---

@@ -1,8 +1,7 @@
 ---
 date: 2007-03-12 09:33:00+01:00
 eigrp_tag: details
-tags:
-- EIGRP
+tags: [ EIGRP ]
 title: EIGRP Goodbye Message
 url: /2007/03/eigrp-goodbye-message/
 pre_scroll: true

@@ -6,11 +6,7 @@ high-availability_tag: dr
 series:
 - ha-cluster
 - dr
-tags:
-- design
-- firewall
-- data center
-- high availability
+tags: [ design, firewall, data center, high availability ]
 title: Stretched VLANs and Failing Firewall Clusters
 url: /2019/11/stretched-vlans-and-failing-firewall/
 ---

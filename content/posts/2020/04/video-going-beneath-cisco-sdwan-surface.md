@@ -2,9 +2,7 @@
 date: 2020-04-17 06:50:00+00:00
 sd-wan_tag: cisco
 series_title: Going Beneath the Cisco SD-WAN Surface
-tags:
-- SD-WAN
-- video
+tags: [ SD-WAN, video ]
 title: 'Video: Going Beneath the Cisco SD-WAN Surface'
 video_tag: sd-wan
 ---

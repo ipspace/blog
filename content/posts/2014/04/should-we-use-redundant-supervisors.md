@@ -3,10 +3,7 @@ date: 2014-04-08 07:19:00+02:00
 high-availability_tag: ignore
 series:
 - ha-switching
-tags:
-- data center
-- fabric
-- high availability
+tags: [ data center, fabric, high availability ]
 title: Should We Use Redundant Supervisors?
 url: /2014/04/should-we-use-redundant-supervisors/
 ---

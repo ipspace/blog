@@ -1,8 +1,6 @@
 ---
 date: 2010-09-17 15:12:00.001000+02:00
-tags:
-- data center
-- SAN
+tags: [ data center, SAN ]
 title: ATAoE for Converged Data Center Networks? No Way
 url: /2010/09/ataoe-for-converged-data-center/
 ---

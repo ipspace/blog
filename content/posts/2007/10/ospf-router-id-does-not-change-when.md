@@ -1,8 +1,7 @@
 ---
 date: 2007-10-02 07:31:00+02:00
 ospf_tag: config
-tags:
-- OSPF
+tags: [ OSPF ]
 title: OSPF Router-Id Does Not Change When the Interface IP Address Changes
 url: /2007/10/ospf-router-id-does-not-change-when/
 ---

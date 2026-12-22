@@ -2,9 +2,7 @@
 date: 2020-09-03 06:57:00+00:00
 series:
 - host-firewalls
-tags:
-- security
-- firewall
+tags: [ security, firewall ]
 title: Considerations for Host-Based Firewalls (Part 1)
 ---
 *This is a guest blog post by [Matthias Luft](https://www.linkedin.com/in/matthias-luft-b50b7219/), Principal Platform Security Engineer @ Salesforce, and a regular [ipSpace.net guest speaker](https://www.ipspace.net/Author:Matthias_Luft).*

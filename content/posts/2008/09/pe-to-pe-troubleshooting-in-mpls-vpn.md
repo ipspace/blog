@@ -1,7 +1,6 @@
 ---
 date: 2008-09-18 07:05:00.001000+02:00
-tags:
-- MPLS VPN
+tags: [ MPLS VPN ]
 title: PE-to-PE Troubleshooting in MPLS VPN Networks
 url: /2008/09/pe-to-pe-troubleshooting-in-mpls-vpn/
 lastmod: 2020-12-28 18:03:00

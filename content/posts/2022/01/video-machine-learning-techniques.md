@@ -2,9 +2,7 @@
 ai_tag: video
 date: 2022-01-21 07:03:00+00:00
 series_title: Machine Learning Techniques
-tags:
-- AI
-- video
+tags: [ AI, video ]
 title: 'Video: Machine Learning Techniques'
 video_tag: ai
 ---

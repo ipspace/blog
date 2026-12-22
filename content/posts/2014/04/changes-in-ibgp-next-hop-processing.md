@@ -1,9 +1,7 @@
 ---
 date: 2014-04-10 06:46:00+02:00
 dmvpn_tag: routing
-tags:
-- DMVPN
-- BGP
+tags: [ DMVPN, BGP ]
 title: Changes in IBGP Next Hop Processing Drastically Improve BGP-Based DMVPN Designs
 url: /2014/04/changes-in-ibgp-next-hop-processing/
 series: bgp_nh

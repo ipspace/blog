@@ -5,10 +5,7 @@ media: http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_
 series:
 - cicd
 series_weight: 400
-tags:
-- automation
-- podcast
-- Software Gone Wild
+tags: [ automation, podcast, Software Gone Wild ]
 title: Distributed On-Demand Network Testing (ToDD) with Matt Oswalt
 url: /2016/09/distributed-on-demand-network-testing/
 ---

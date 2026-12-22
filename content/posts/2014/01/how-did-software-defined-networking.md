@@ -8,8 +8,7 @@ sdn_101_tag: intro
 series:
 - sdn_101
 series_weight: 200
-tags:
-- SDN
+tags: [ SDN ]
 title: How Did Software Defined Networking Start?
 url: /2014/01/how-did-software-defined-networking/
 ---

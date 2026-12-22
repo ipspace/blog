@@ -4,10 +4,7 @@ dr_tag: fail
 high-availability_tag: dr
 series:
 - dr
-tags:
-- data center
-- design
-- high availability
+tags: [ data center, design, high availability ]
 title: Bridging Loops in Disaster Recovery Designs
 ---
 One of the readers commenting the ideas in my *[Disaster Recovery and Failure Domains](/2019/12/disaster-recover-and-failure-domains/)* blog post effectively said "*In an active/passive DR scenario, having L3 DCI separation doesn't protect you from STP loop/flood in your active DC, so why do you care?*"

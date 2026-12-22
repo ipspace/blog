@@ -3,9 +3,7 @@ date: 2016-06-08 08:27:00+02:00
 dcbgp_tag: rant
 series:
 - dcbgp
-tags:
-- SDN
-- BGP
+tags: [ SDN, BGP ]
 title: Is BGP Really That Complex?
 url: /2016/06/is-bgp-really-that-complex/
 ---

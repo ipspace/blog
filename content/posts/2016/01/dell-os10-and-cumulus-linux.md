@@ -1,9 +1,6 @@
 ---
 date: 2016-01-28 09:55:00+01:00
-tags:
-- switching
-- data center
-- Cumulus Linux
+tags: [ switching, data center, Cumulus Linux ]
 title: Dell OS10 and Cumulus Linux
 url: /2016/01/dell-os10-and-cumulus-linux/
 ---

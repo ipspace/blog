@@ -4,8 +4,7 @@ dr_tag: life
 high-availability_tag: dr
 series:
 - dr
-tags:
-- high availability
+tags: [ high availability ]
 title: Disasters Happen ... It’s the Recovery That Matters
 url: /2011/07/disasters-happen-its-recovery-that/
 ---

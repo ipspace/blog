@@ -2,11 +2,7 @@
 date: 2011-08-08 07:07:00.002000+02:00
 high-availability_tag: fail
 series_weight: 520
-tags:
-- data center
-- vMotion
-- virtualization
-- high availability
+tags: [ data center, vMotion, virtualization, high availability ]
 title: High Availability Fallacies
 url: /2011/08/high-availability-fallacies/
 ---

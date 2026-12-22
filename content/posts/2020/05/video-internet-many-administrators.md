@@ -1,10 +1,7 @@
 ---
 date: 2020-05-08 06:20:00+00:00
 series_title: Internet Has More than One Administrator
-tags:
-- networking fundamentals
-- Internet
-- video
+tags: [ networking fundamentals, Internet, video ]
 title: 'Video: Internet Has More Than One Administrator'
 video_tag: net101
 networking-fundamentals_tag: v_f

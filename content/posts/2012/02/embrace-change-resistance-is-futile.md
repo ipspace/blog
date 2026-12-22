@@ -1,9 +1,6 @@
 ---
 date: 2012-02-24 06:41:00+01:00
-tags:
-- SDN
-- OpenFlow
-- virtualization
+tags: [ SDN, OpenFlow, virtualization ]
 title: Embrace the Change ... Resistance Is Futile ;)
 url: /2012/02/embrace-change-resistance-is-futile/
 ---

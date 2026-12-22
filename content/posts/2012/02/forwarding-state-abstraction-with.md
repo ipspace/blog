@@ -1,11 +1,6 @@
 ---
 date: 2012-02-01 06:56:00+01:00
-tags:
-- MPLS
-- switching
-- workshop
-- TRILL
-- virtualization
+tags: [ MPLS, switching, workshop, TRILL, virtualization ]
 title: Forwarding State Abstraction with Tunneling and Labeling
 url: /2012/02/forwarding-state-abstraction-with/
 ---

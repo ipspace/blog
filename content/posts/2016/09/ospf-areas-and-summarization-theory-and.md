@@ -1,9 +1,7 @@
 ---
 date: 2016-09-09 13:59:00+02:00
 ospf_tag: areas
-tags:
-- design
-- OSPF
+tags: [ design, OSPF ]
 title: 'OSPF Areas and Summarization: Theory and Reality'
 url: /2016/09/ospf-areas-and-summarization-theory-and/
 ---

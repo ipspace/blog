@@ -3,8 +3,7 @@ date: 2020-12-17 07:26:00+00:00
 lastmod: 2022-02-15 14:10:00
 netlab_tag: overview
 series_weight: 90
-tags:
-- netlab
+tags: [ netlab ]
 title: Build Your Virtual Lab Faster with netlab
 ---
 _This blog post describes the reasons I started working on netlab. We got incredibly far in the meantime; check [netlab documentation](https://netlab.tools/) for more details._

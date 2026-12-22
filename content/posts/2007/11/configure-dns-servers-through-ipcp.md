@@ -1,9 +1,6 @@
 ---
 date: 2007-11-28 06:54:00+01:00
-tags:
-- DNS
-- PPP
-- WAN
+tags: [ DNS, PPP, WAN ]
 title: Configure DNS Servers Through IPCP
 url: /2007/11/configure-dns-servers-through-ipcp/
 ---

@@ -17,10 +17,7 @@ openflow_101_tag: ugly
 series:
 - openflow_101
 series_weight: 170
-tags:
-- MPLS
-- SDN
-- OpenFlow
+tags: [ MPLS, SDN, OpenFlow ]
 title: 'OpenFlow and Ipsilon: Nothing New Under the Sun'
 url: /2012/08/openflow-and-ipsilon-nothing-new-under/
 ---

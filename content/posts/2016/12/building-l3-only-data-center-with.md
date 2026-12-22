@@ -1,10 +1,6 @@
 ---
 date: 2016-12-02 09:51:00+01:00
-tags:
-- design
-- data center
-- fabric
-- video
+tags: [ design, data center, fabric, video ]
 title: Building a L3-Only Data Center with Cumulus Linux
 url: /2016/12/building-l3-only-data-center-with/
 video_tag: clos

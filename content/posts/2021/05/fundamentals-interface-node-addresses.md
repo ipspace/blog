@@ -2,10 +2,7 @@
 date: 2021-05-12 06:59:00+00:00
 series:
 - unnumbered-interfaces
-tags:
-- IP routing
-- bridging
-- networking fundamentals
+tags: [ IP routing, bridging, networking fundamentals ]
 title: 'Back to Basics: The History of IP Interface Addresses'
 lastmod: 2024-08-13 07:26:00+02:00
 short_summary: |

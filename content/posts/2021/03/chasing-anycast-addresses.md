@@ -5,9 +5,7 @@ lastmod: 2021-03-05 16:22:00
 series:
 - anycast
 series_weight: 100
-tags:
-- IP routing
-- load balancing
+tags: [ IP routing, load balancing ]
 title: Chasing Anycast IP Addresses
 ---
 One of my readers sent me this question:

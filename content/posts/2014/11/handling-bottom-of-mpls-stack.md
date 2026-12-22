@@ -1,8 +1,6 @@
 ---
 date: 2014-11-10 08:48:00.003000+01:00
-tags:
-- MPLS
-- MPLS VPN
+tags: [ MPLS, MPLS VPN ]
 title: Handling the Bottom of MPLS Stack
 url: /2014/11/handling-bottom-of-mpls-stack/
 ---

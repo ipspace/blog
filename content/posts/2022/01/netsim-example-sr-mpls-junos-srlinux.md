@@ -2,11 +2,7 @@
 date: 2022-01-31 07:36:00+00:00
 lastmod: 2022-01-31 19:26:00
 netlab_tag: mpls
-tags:
-- traffic engineering
-- MPLS
-- netlab
-- SR-MPLS
+tags: [ traffic engineering, MPLS, netlab, SR-MPLS ]
 sr-mpls_tag: lab
 sr-mpls_title: 'Traffic Engineering with SR-MPLS on Junos and SR Linux'
 title: 'Sample Lab: Traffic Engineering with SR-MPLS on Junos and SR Linux'

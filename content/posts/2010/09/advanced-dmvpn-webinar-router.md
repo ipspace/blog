@@ -1,8 +1,7 @@
 ---
 date: 2010-09-21 07:03:00.008000+02:00
 dmvpn_tag: training
-tags:
-- DMVPN
+tags: [ DMVPN ]
 title: 'Advanced DMVPN Webinar: Router Configurations'
 url: /2010/09/advanced-dmvpn-webinar-router/
 ---
