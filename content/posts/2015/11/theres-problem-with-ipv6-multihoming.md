@@ -3,12 +3,11 @@ date: 2015-11-05 13:26:00+01:00
 multihoming_tag: ipv6
 series:
 - multihoming
-tags:
-- IPv6
+tags: [ IPv6 ]
 title: There’s a Problem with IPv6 Multihoming
 url: /2015/11/theres-problem-with-ipv6-multihoming/
 ---
-In an amazing turn of events, at least one IETF working group recognized we have serious problems with IPv6 multihoming. According to the [email Fred Baker sent to a number of relevant IETF working groups](https://www.ietf.org/mail-archive/web/v6ops/current/msg23256.html):
+In an amazing turn of events, at least one IETF working group recognized we have serious problems with IPv6 multihoming. According to the [email Fred Baker sent to a number of relevant IETF working groups](https://mailarchive.ietf.org/arch/msg/v6ops/zQL6WU3pdZwl-kAdFyTn7Vi03AY/):
 
 > PI multihoming demonstrably works, but PA multihoming when the upstreams implement BCP 38 filtering requires the deployment of some form of egress routing - source/destination routing in which the traffic using a stated PA source prefix and directed to a remote destination is routed to the provider that allocated the prefix. The IETF currently has no such recommendation, or consensus that it should have.
 

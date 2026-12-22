@@ -1,8 +1,6 @@
 ---
 date: 2018-12-10 09:17:00+01:00
-tags:
-- SR-MPLS
-- SRv6
+tags: [ SR-MPLS, SRv6 ]
 title: Segment Routing Anyone?
 url: /2018/12/segment-routing-anyone/
 sr-mpls_tag: intro
@@ -31,7 +29,7 @@ MPLS version of segment routing seems to be popular in large data centers, parti
 
 Even outside of that particular use case, using segment routing functionality to allocate MPLS labels to BGP next hops makes perfect sense and eventually simplifies your network.
 
-IPv6 Segment Routing is another story. It replaced the abhorred (and now [deprecated](https://tools.ietf.org/html/rfc5095)... because nothing ever dies in IETF) RH0 with something else, but it's still source routing using extension headers... and [very few hardware platforms](https://web.archive.org/web/20200810211739/https://tools.ietf.org/id/draft-filsfils-spring-srv6-interop-00.html) (archived) support it (all of them with special engineering code).
+IPv6 Segment Routing is another story. It replaced the abhorred (and now [deprecated](https://tools.ietf.org/html/rfc5095)... because nothing ever dies in IETF) RH0 with something else, but it's still source routing using extension headers... and [very few hardware platforms](https://datatracker.ietf.org/doc/html/draft-filsfils-spring-srv6-interop-00) support it (all of them with special engineering code).
 
 The whole IPv6 SR saga seems like another [LISP exercise](/2017/09/why-is-cisco-pushing-lisp-in-enterprise/) to me - we have a technology we invested a lot of money in, let's find a problem it could solve. Look, here's another one...
 

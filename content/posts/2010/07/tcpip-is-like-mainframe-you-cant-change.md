@@ -18,7 +18,7 @@ It took IPv6 almost 15 years to be somewhat properly implemented in client opera
 
 Just to give you an unrelated example: Internet Explorer 6 was [still being used by 5% of the users](https://gs.statcounter.com/press/ie6-falls-below-5-perc-for-first-time-in-us-and-europe) four years after IE7 was launched (with Firefox taking half of the IE market in the meantime).
 
-We could have had a fighting chance if the designers of IPv6 had a broader charter; they were [intentionally limited to layer-3](https://web.archive.org/web/20110526133022/http://www.ietf.org/wg/concluded/ipngwg) (archived) and thus could not address problems that would require changes to higher layers (and the [TCPng group never got anywhere](https://datatracker.ietf.org/wg/tcpng/charter/)).
+We could have had a fighting chance if the designers of IPv6 had a broader charter; they were [intentionally limited to layer-3](https://datatracker.ietf.org/wg/ipngwg/about/) and thus could not address problems that would require changes to higher layers (and the [TCPng group never got anywhere](https://datatracker.ietf.org/wg/tcpng/charter/)).
 
 **What's in it for me?** [Secure BGP](/2010/03/secure-bgp/), SCTP and a number of other technologies have withered (or never took off) because the people gaining the most out of them were not the same ones that would have to make the investment.
 
