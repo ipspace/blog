@@ -7,7 +7,7 @@ description: Migrate legacy HTML blog posts (mostly Blogger imports in content/p
 
 About 1,900 posts in `content/posts/` are still HTML files with YAML front matter
 (Blogger imports). The author migrates them one at a time with `blog migrate <file>`
-(`tools/blog-util.sh`), which:
+(`tools/blog-util.py`), which:
 
 1. strips a `https://blog.ipspace.net/` or `http://localhost:1313/` prefix from the argument,
 2. runs `tools/migrate-post.py <file>.html`, which

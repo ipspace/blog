@@ -95,7 +95,7 @@ def set_series_tag(post,series=None,s_tag=None):
     post['series_title'] = post.get('title').split(': ')[-1]
 
 #
-# Equivalents of the blog-util-lib.sh helper functions
+# Helper functions used by blog-util.py (the 'blog' command) and other tools
 #
 BLOG_URL_PREFIXES = [ 'https://blog.ipspace.net/', 'http://localhost:1313/' ]
 HUGO_START_DELAY = 10       # Seconds to wait for a freshly started Hugo server
@@ -147,6 +147,38 @@ def blog_post_url_path(name):
 def blog_view_post(name,change_delay=0):
   blog_start_hugo(change_delay=change_delay)
   subprocess.run([ 'open', 'http://localhost:1313' + blog_post_url_path(name) ])
+
+def blog_new_file(path,title='X',tags='',text='',draft=False):
+  """Create a new blog post with minimal front matter (does nothing if the file exists)"""
+  if os.path.exists(path):
+    print(f"{path} already exists...")
+    return
+  pubdate = 'date: ' + datetime.now().astimezone().strftime('%Y-%m-%d %H:%M:00%z')
+  lines = [ '---', f'title: "{title}"', ('# ' + pubdate) if draft else pubdate, f'tags: [ {tags} ]' ]
+  if draft:
+    lines.append('draft: True')
+  lines.append('---')
+  if text:
+    lines.append(text)
+  with open(path,'w') as output:
+    output.write('\n'.join(lines) + '\n')
+
+def url_to_title(url):
+  """Title of a web page (without the ' « blog name' or ' - www.ipSpace.net' suffix), '' on failure"""
+  import html
+  import urllib.request
+  try:
+    request = urllib.request.Request(url,headers={ 'User-Agent': 'Mozilla/5.0' })
+    with urllib.request.urlopen(request,timeout=30) as response:
+      page = response.read().decode(response.headers.get_content_charset() or 'utf-8',errors='replace')
+  except Exception as exc:
+    print(f"Cannot fetch {url}: {exc}",file=sys.stderr)
+    return ''
+  match = re.search(r'<title[^>]*>(.*?)</title>',page,re.S | re.I)
+  if not match:
+    return ''
+  title = ' '.join(html.unescape(match.group(1)).split())
+  return re.sub(r'(\s+«.*| - www\.ipSpace\.net)$','',title,flags=re.I | re.S)
 
 #
 # Tag/series landing pages and their sub-categories (see "Tag sub-categories" in AGENTS.md)
