@@ -1,8 +1,6 @@
 ---
 date: 2009-11-09 07:06:00+01:00
-tags:
-- IPv6
-- Internet
+tags: [ IPv6, Internet ]
 title: 'ITU: Grabbing a Piece of the IPv6 Pie?'
 url: /2009/11/itu-grabbing-piece-of-ipv6-pie/
 ---
@@ -10,7 +8,7 @@ ITU (the organization formerly known as CCITT) is having a bit of a relevance pr
 <!--more-->
 Obviously, there's no need for ITU-operated RIR, it's a too-obvious power grab plot, but it finally pushed [NRO](https://www.nro.net/), [ICANN](https://www.icann.org/) (and all regional registries) to develop a [fact sheet explaining the relevant IPv6 facts and address allocation process in layperson terms](https://web.archive.org/web/20100707063631/http://www.nro.net/documents/nro50.html) (archived). This document was forwarded to ITU together with an ["interesting" cover letter](https://ipv6.go6.si/wp-content/uploads/2009/11/NT_to_Malcolm_Johnson_21-10.pdf) (a must-read).
 
-{{<note info>}}If you want to know the gory details, read the [transcript notes of the RIPE-59 meeting](https://web.archive.org/web/20091201221042/http://www.ripe.net/ripe/meetings/ripe-59/steno-transcripts.php?steno=Main-091007PM1) (archived) (the interesting parts start in the second half with the presentation by Nick Thorne).{{</note>}}
+{{<note info>}}If you want to know the gory details, read the [transcript notes of the RIPE-59 meeting](https://ripe59.ripe.net/steno-transcripts.php%3Fsteno=Main-091007PM1.html) (the interesting parts start in the second half with the presentation by Nick Thorne).{{</note>}}
 
 However, this is not a new development. Their quest started years ago with two ideas: either independent national registries or ITU-as-a-registry (see the [Competition in IPv6 Addressing](https://web.archive.org/web/20100924065111/http://www.internetgovernance.org/pdf/igp-v6.pdf) (archived) report). It was reignited this year when it became apparent widespread IPv6 deployment is imminent. The "[IPv6 Public Policy Considerations](https://web.archive.org/web/20101230080639/https://www.itu.int/osg/dsg/speeches/2009/apr15.ppt) (archived)" presentation by the ITU Deputy Secretary General is full of subtle and not-so-subtle hints about the need for deeper ITU involvement in the IPv6 deployment process.
 
