@@ -10,17 +10,17 @@ My [tweet](https://twitter.com/ioshints/status/208994429716013059) about the [la
 <!--more-->
 ### What Is an Internet Exchange Point?
 
-This section is a gross oversimplification intended for readers who have never been exposed to this topic. Please listen to the [Packet Pushers Show 24](https://web.archive.org/web/20120501062102/http://packetpushers.net/show-24-internet-exchanges-peering/) (archived) for a more in-depth IXP discussion.
+This section is a gross oversimplification intended for readers who have never been exposed to this topic. Please listen to the [Packet Pushers Show 24](https://packetpushers.net/podcasts/heavy-networking/hn024-internet-exchanges-peering/) for a more in-depth IXP discussion.
 
-**Quick summary**: [IXP](https://en.wikipedia.org/wiki/Internet_exchange_point) is the place where ISPs (member of the IXP) exchange traffic.
+**Quick summary**: An [IXP](https://en.wikipedia.org/wiki/Internet_exchange_point) is the place where ISPs (members of the IXP) exchange traffic.
 
 Only a few very large transit providers are considered [Tier 1 networks](https://en.wikipedia.org/wiki/Tier_1_network) (see [Renesys blog](https://web.archive.org/web/20120711072446/http://www.renesys.com/blog) (archived) for [yearly updates](https://web.archive.org/web/20120615011249/http://www.renesys.com/blog/2012/02/a-bakers-dozen-2011-edition.shtml) (archived)), everyone else has to buy transit to the rest of the Internet from one or more of the bigger fish in the pond.
 
-The smaller providers are thus interested in minimizing the amount of transit traffic and [peering agreements](https://en.wikipedia.org/wiki/Peering_agreement#Peering_agreement) are usually a good mechanism. However, there are usually tens or hundreds of ISPs operating in a given geographical area, and private peering between them would result in an N-square full mesh problem. It's thus in interest of almost everyone to meet in a common place, connect to a shared infrastructure -- Internet Exchange Point -- and exchange traffic.
+The smaller providers are thus interested in minimizing the amount of transit traffic, and [peering agreements](https://en.wikipedia.org/wiki/Peering_agreement#Peering_agreement) are usually a good mechanism. However, there are usually tens or hundreds of ISPs operating in a given geographical area, and private peering between them would result in an N-square full mesh problem. It's thus in the interest of almost everyone to meet in a common place, connect to a shared infrastructure -- Internet Exchange Point -- and exchange traffic.
 
 ### How Does an IXP Work?
 
-To keep things simple, let's gloss over the details, and assume that every ISP participating in an IXP brings its own router to premises owned by IXP, and connects it to a shared network infrastructure.
+To keep things simple, let's gloss over the details, and assume that every ISP participating in an IXP brings its own router to premises owned by the IXP, and connects it to a shared network infrastructure.
 
 Each ISP has its own AS number and uses BGP to exchange routes with other ISPs. ISPs might decide to peer with everyone, or with a select set of peers, and accept all routes or just a few routes from their peers.
 
@@ -46,8 +46,8 @@ We all know [bridging doesn't scale](/2012/05/transparent-bridging-aka-l2-switch
 
 {{<figure src="/2012/07/s1600-Low_IXP_L3.jpg">}}
 
-This scenario might work as long as all ISPs share the same routing policy. IP uses hop-by-hop destination-only forwarding (tunnels are obvious exceptions triggering the scholastic [*Is MPLS Tunneling*](https://web.archive.org/web/20120718075612/http://packetpushers.net/show-102-a-layer-of-indirection-is-mpls-tunneling/) (archived) problem), and thus it's impossible for the IXP router to forward packets from different ISPs based on their preferred routing policy.
+This scenario might work as long as all ISPs share the same routing policy. IP uses hop-by-hop destination-only forwarding (tunnels are obvious exceptions triggering the scholastic [*Is MPLS Tunneling*](https://packetpushers.net/podcasts/heavy-networking/hn102-a-layer-of-indirection-is-mpls-tunneling/) problem), and thus it's impossible for the IXP router to forward packets from different ISPs based on their preferred routing policy.
 
-Going back to our example: if the IXP router decides to prefer route to AS X going through AS 2, it's impossible for AS 3 to forward the packets toward AS X through AS 4. While the router in AS 3 might decide to prefer the path advertised by AS 4, once the IP packets leave it and arrive at the IXP router, the IXP router will make its own independent forwarding decision and send the packets to AS 2.
+Going back to our example: if the IXP router decides to prefer the route to AS X going through AS 2, it's impossible for AS 3 to forward the packets toward AS X through AS 4. While the router in AS 3 might decide to prefer the path advertised by AS 4, once the IP packets leave it and arrive at the IXP router, the IXP router will make its own independent forwarding decision and send the packets to AS 2.
 
 **Conclusion:** Internet Exchange Points are one of the rare scenarios where large L2 domains actually make sense, and once they grow and get distributed across multiple locations (example: [AMS-IX](https://web.archive.org/web/20120716210645/http://www.ams-ix.net/infrastructure/) (archived), [LINX](https://web.archive.org/web/20120805173138/https://www.linx.net/pubtools/topology.html) (archived)), they get exposed to the same set of problems all large L2 networks face, including occasional meltdowns.

@@ -6,13 +6,13 @@ url: /2012/07/is-it-safe-to-run-internet-in-vrf/
 series: bgp-vpn
 bgp-vpn_tag: mplsvpn
 ---
-During the [February Packet Party](https://web.archive.org/web/20120718170520/http://packetpushers.net/show-91-packet-party-feb-2012/) (archived), someone asked the evergreen question: "*Is it safe to run Internet services in a VRF?*" and my off-the-cuff answer was (as always) "*Doing that will definitely consume more memory than having the Internet routes in the global routing table.*" After a few moments, [Derick Winkworth](http://packetpushers.net/author/dwinkworth/) looked into one of his routers and confirmed the difference is huge \... but then [he has a very special setup](http://packetpushers.net/virtualizing-network-services-part-1-the-beginning/), so I decided to do a somewhat controlled test.
+During the [February Packet Party](https://packetpushers.net/podcasts/heavy-networking/hn091-packet-party-feb-2012/), someone asked the evergreen question: "*Is it safe to run Internet services in a VRF?*" and my off-the-cuff answer was (as always) "*Doing that will definitely consume more memory than having the Internet routes in the global routing table.*" After a few moments, [Derick Winkworth](http://packetpushers.net/author/dwinkworth/) looked into one of his routers and confirmed the difference is huge \... but then [he has a very special setup](http://packetpushers.net/virtualizing-network-services-part-1-the-beginning/), so I decided to do a somewhat controlled test.
 <!--more-->
 ### Results Summary
 
 Running Internet services in a single VRF versus the global IP routing table increases the overall memory consumption by around 8% while providing a clean separation between the internal ISP network (in the global IP routing table) and the public Internet (in the Internet VRF).
 
-Configuring Internet services with multiple VRFs having different route distinguishers (for example, using *Overlapping VPN* or *Common Services* designs) dramatically increases the memory consumption due to the [MPLS/VPN VPNv4 BGP route replication](/2012/07/bgp-route-replication-in-mplsvpn-pe/) and multiple copies of full Internet routing table in per-VRF FIBs. Every additional VRF increases the memory consumption by \~80%.
+Configuring Internet services with multiple VRFs having different route distinguishers (for example, using *Overlapping VPN* or *Common Services* designs) dramatically increases the memory consumption due to the [MPLS/VPN VPNv4 BGP route replication](/2012/07/bgp-route-replication-in-mplsvpn-pe/) and multiple copies of the full Internet routing table in per-VRF FIBs. Every additional VRF increases the memory consumption by \~80%.
 
 ### Test Setup
 
@@ -75,9 +75,9 @@ BGP uses several memory structures to store the BGP table:
 -   *AS-Path entries* (unique AS-paths)
 {{</note>}}
 
-The memory consumption per BGP prefix obviously depends on the path attributes associated with the prefix (example: BGP communities), AS-path lengths, and number of unique AS-paths (our table had over 186,000 prefixes and a bit over 31,000 unique AS paths). In our case, the average memory consumption was a bit more than 244 bytes per BGP prefix.
+The memory consumption per BGP prefix obviously depends on the path attributes associated with the prefix (example: BGP communities), AS-path lengths, and the number of unique AS-paths (our table had over 186,000 prefixes and a bit over 31,000 unique AS paths). In our case, the average memory consumption was a bit more than 244 bytes per BGP prefix.
 
-Interestingly, the **show memory alloc total** command revealed BGP was not the largest memory consumer; IP routing table and FIB table have consumed more memory than the BGP table.
+Interestingly, the **show memory alloc total** command revealed BGP was not the largest memory consumer; the IP routing table and FIB table have consumed more memory than the BGP table.
 
 {{<cc>}}Largest memory consumers during the *Internet in global routing table* test{{</cc>}}
 ```
@@ -201,7 +201,7 @@ Average memory consumption:
 
 ### Internet in a VRF with MPLS/VPN Route Replication
 
-Finally, I configured another VRF on the same PE-router and used the *overlapping VPN* design (different route distinguishers and common route target) to leak Internet routes into a customer VRF:
+Finally, I configured another VRF on the same PE router and used the *overlapping VPN* design (different route distinguishers and a common route target) to leak Internet routes into a customer VRF:
 
 {{<cc>}}Additional configuration on the PE-router{{</cc>}}
 ``` code
