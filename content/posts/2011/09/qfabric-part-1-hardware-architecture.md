@@ -10,7 +10,7 @@ url: /2011/09/qfabric-part-1-hardware-architecture/
 
 Juniper has finally released the [technical documentation for the QFabric virtual switch](http://www.juniper.net/techpubs/en_US/release-independent/junos/information-products/pathway-pages/hardware/qfx-series/qfx3000.html) and its components (QF/Node, QF/Interconnect and QF/Director). As expected, [my speculations](/2011/06/speculation-this-is-how-i-would-build/) weren't too far off -- if anything, Juniper didn't go far enough along those lines, but we'll get there later.
 
-The generic hardware architecture of the QFabric switching complex has been well known for quite a while (listening to the [Juniper QFabric Packet Pushers Podcast](https://web.archive.org/web/20110908172921/http://packetpushers.net/show-51-juniper-qfabric/) (archived) is highly recommended) -- here's a brief summary:
+The generic hardware architecture of the QFabric switching complex has been well known for quite a while (listening to the [Juniper QFabric Packet Pushers Podcast](https://packetpushers.net/podcasts/heavy-networking/hn051-juniper-qfabric/) is highly recommended) -- here's a brief summary:
 <!--more-->
 {{<figure src="/2011/09/s1600-QF_HW.png">}}
 

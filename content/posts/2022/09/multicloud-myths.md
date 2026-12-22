@@ -9,7 +9,7 @@ title: 'Multi-Cloud: Myths and Reality'
 ---
 I keep hearing numerous variations of the following argument from people believing in the unlimited powers of [multi-cloud](https://en.wikipedia.org/wiki/Multicloud)[^WBS] (deploying your workloads in multiple public cloud providers):
 
-> We don't install all our servers in the same DC. But would you trust one Cloud Server Provider with all your applications? That's why you should use multi-cloud.
+> We don't install all our servers in the same DC. But would you trust one Cloud Service Provider with all your applications? That's why you should use multi-cloud.
 
 I've been hearing similar arguments for at least 30 years, including:
 <!--more-->
@@ -23,8 +23,8 @@ Guess what: while there might be a few instances where the above arguments were 
 While you shouldn't place infinite trust in the Cloud Service Providers, deploying an application workload across multiple cloud service providers makes as much sense as:
 
 * Building one data center with Cisco gear and another data center with Arista gear (yet again, I know people doing that)
-* Running Ubuntu servers in one data center and RedHat servers in another data center *for the same application*
-* Using Oracle database in one data center and PostgreSQL database in another data center *for the same application*
+* Running Ubuntu servers in one data center and Red Hat servers in another data center *for the same application*
+* Using an Oracle database in one data center and a PostgreSQL database in another data center *for the same application*
 
 In a word: No. If you care about resiliency and availability, deploy parallel application stacks across multiple availability zones or regions *of the same cloud provider*.
 
@@ -44,9 +44,9 @@ It's the same with multi-cloud:
 
 Is it worth considering a product that can connect these disparate islands? Sure, but please don't try to tell me you're going to deploy applications in multiple public clouds to _increase availability_[^MCV].
 
-Looking for even more grumpiness? Listen to the Day Two Cloud *[The State of Multi-Cloud Networking](https://packetpushers.net/podcast/day-two-cloud-070-the-state-of-multi-cloud-networking)* and *[Cloud Economics Are Ridiculous](https://daytwocloud.io/podcast/day-two-cloud-078-cloud-economics-are-ridiculous/)* podcasts or follow [Corey Quinn](https://twitter.com/QuinnyPig).
+Looking for even more grumpiness? Listen to the Day Two Cloud *[The State of Multi-Cloud Networking](https://packetpushers.net/podcasts/day-two-devops/d2c070-the-state-of-multi-cloud-networking/)* and *[Cloud Economics Are Ridiculous](https://daytwocloud.io/podcast/day-two-cloud-078-cloud-economics-are-ridiculous/)* podcasts or follow [Corey Quinn](https://twitter.com/QuinnyPig).
 
-Interested in real-life solutions? I covered multi-region connectivity in [AWS](https://www.ipspace.net/Amazon_Web_Services_Networking) and [Azure](https://www.ipspace.net/Microsoft_Azure_Networking) webinars, and hinted at potential multi-cloud solutions in _[Networking in Private and Public Clouds](https://www.ipspace.net/Networking_in_Private_and_Public_Clouds)_ webinar.
+Interested in real-life solutions? I covered multi-region connectivity in [AWS](https://www.ipspace.net/Amazon_Web_Services_Networking) and [Azure](https://www.ipspace.net/Microsoft_Azure_Networking) webinars, and hinted at potential multi-cloud solutions in the _[Networking in Private and Public Clouds](https://www.ipspace.net/Networking_in_Private_and_Public_Clouds)_ webinar.
 
 [^RPE]: ... even without the resume-padding activities
 

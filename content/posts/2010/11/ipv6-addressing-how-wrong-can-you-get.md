@@ -8,7 +8,9 @@ Mike was wondering whether his ISP is giving him what he needs to start an IPv6 
 
 > So I got an IPv6 assignment with a /120 mask (basically our IPv4/24 network mapped to IPv6) and two smaller networks to use for links between our external router and the ISP.
 
-{{<note>}}Believe it or not, I'm not making this up. I was as amazed as you probably are.{{</note>}}
+{{<note>}}
+Believe it or not, I'm not making this up. I was as amazed as you probably are.
+{{</note>}}
 
 Dear Mike's ISP: where were you when the rest of the world was preparing to deploy IPv6? Did you read [*IPv6 Unicast Address Assignment Considerations*](http://tools.ietf.org/html/rfc5375) (RFC 5375) or [*IPv6 Address Allocation and Assignment Policy*](https://www.ripe.net/publications/docs/ipv6-policy/) from RIPE or your regional registry?
 <!--more-->
@@ -24,10 +26,10 @@ So, Mike got a /120 and tried to make sense out of it. He needs to allocate IPv6
 
 > I asked someone more familiar (but no hands-on-experience) about this, and got the answer that I should use a link-local or unique-local addresses beginning with fe08 or fd for all computers within the company, the same way we use RFC1918 addresses today, and then just NAT them to the /120 network I got assigned from the ISP.
 
-We were all confused by the plethora of different types of IPv6 addresses ([Packet Pushers IPv6 podcast](http://packetpushers.net/show-21-ipv6-for-the-win-part-1/) has a lively debate on that topic), but they are really not that hard to grasp. Let's over-simplify them a bit:
+We were all confused by the plethora of different types of IPv6 addresses ([Packet Pushers IPv6 podcast](https://packetpushers.net/podcasts/heavy-networking/hn021-ipv6-for-the-win-part-1/) has a lively debate on that topic), but they are really not that hard to grasp. Let's oversimplify them a bit:
 
 -   Link-local addresses are a better solution for unnumbered interfaces and other communication needs before you get a real IPv6 address (for example, DHCPv6 request packets are sent from a link-local address);
--   Unique local addresses (ULA) can be used for intra-network connectivity (for example, for those hosts and servers that never communicate with the Internet). Your host could have an ULA and a global IPv6 address (or even more than one global address) and use one or the other as needed.
+-   Unique local addresses (ULA) can be used for intra-network connectivity (for example, for those hosts and servers that never communicate with the Internet). Your host could have a ULA and a global IPv6 address (or even more than one global address) and use one or the other as needed.
 -   In most cases, your hosts should have a globally unique IPv6 address.
 
 Regardless of whether you decide to use ULA or not, remember that there is no NAT in IPv6 (although some people are [seriously longing for NAT66](http://tools.ietf.org/html/rfc5902)). Let me repeat that: **there is no NAT in IPv6**.

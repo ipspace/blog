@@ -14,10 +14,10 @@ You must use BGP as the endpoint reachability routing protocol in your data cent
 -   [Leaf-and-Spine Fabric Architectures](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures)
 -   [EVPN Technical Deep Dive](https://www.ipspace.net/EVPN_Technical_Deep_Dive)
 -   [Using BGP in a Data Center Leaf-and-Spine Fabric](https://www.ipspace.net/Data_Center_BGP/)
--   [BGP in EVPN-Based Data Center Fabrics](http://www.ipspace.net/Data_Center_BGP/BGP_in_EVPN-Based_Data_Center_Fabrics)
--   [BGP Navel Gazing](https://blog.ipspace.net/2020/06/bgp-navel-gazing.html) (Software Gone Wild episode 112)
+-   [BGP in EVPN-Based Data Center Fabrics](https://www.ipspace.net/Data_Center_BGP/BGP_in_EVPN-Based_Data_Center_Fabrics)
+-   [BGP Navel Gazing](/2020/06/bgp-navel-gazing/) (Software Gone Wild episode 112)
 -   [Can We Trust Routing Protocols](https://rule11.tech/the-hedge-pdocast-episode-43-ivan-pepelnjak-and-trusting-routing-protocols/) (The Hedge episode 43)
--   [Cool or Hot? Lapukhov + Nkposong’s BGP SDN](https://packetpushers.net/podcast/show-164-cool-or-hot-lapukhov-nkposongs-bgp-sdn/) (Packet Pushers episode 164)
+-   [Cool or Hot? Lapukhov + Nkposong’s BGP SDN](https://packetpushers.net/podcasts/heavy-networking/hn164-cool-or-hot-lapukhov-nkposongs-bgp-sdn/) (Packet Pushers episode 164)
 
 [Petr Lapukhov](https://www.linkedin.com/in/petrlapu/) (the author of [BGP-as-better-IGP idea](https://www.youtube.com/watch?v=yJbqnOdD3cg)) initially proposed to use BGP as a data center SDN mechanism. I covered that use case in the [BGP-Based SDN Solutions](https://www.ipspace.net/BGP-Based_SDN_Solutions) webinar and in these blog posts:
 

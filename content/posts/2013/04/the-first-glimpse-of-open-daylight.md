@@ -1,0 +1,23 @@
+---
+url: /2013/04/the-first-glimpse-of-open-daylight/
+title: "The First Glimpse of Open Daylight"
+date: "2013-04-08T14:07:00.000+02:00"
+tags: [ SDN, OpenFlow ]
+---
+Operating systems are boring (for most people); it's the applications that make everyone excited. SDN is no different. Controllers are boring -- someone has to [reinvent all the wheels](/2013/03/control-plane-policing-in-openflow/) that the networking vendors [have been inventing](/2013/01/edge-and-core-openflow-and-why-mpls-is/) for the last 30 years before you can develop the sexy stuff ... but not many people outside of ivory towers would start developing the (supposedly) sexy SDN apps until they are sure the underlying platform will not disappear into thin air.
+<!--more-->
+It seems at least some of the major networking vendors decided we don't need another round of operating system or browser wars (or the VHS/Betamax debacle) and joined forces to develop an open-source SDN platform -- the [OpenDaylight SDN controller](https://www.opendaylight.org/). They chose an interesting home for their project -- the Linux Foundation is a perfect fit, as OpenDaylight aims to become a networking Linux.
+
+The [list of the project participants](https://web.archive.org/web/20130414070510/http://www.opendaylight.org/project/members) (archived) reads like the who's who of the networking industry, but it's very clear some companies made serious investment (the platinum members), while others decided to sit on the fence (while [being very vocal](https://packetpushers.net/podcasts/heavy-networking/hn138-hps-sdn-products-strategy/) about their [importance in the OpenFlow world](/2012/03/grumpy-monday-hp-and-openflow/)).
+
+Somewhat baffling, the Daylight controller isn't based on one of the [many other existing open-source SDN controllers](https://web.archive.org/web/20130512120713/http://www.sdncentral.com/comprehensive-list-of-open-source-sdn-projects/) (archived); [Cisco contributed the core components of their Cisco ONE controller](https://web.archive.org/web/20130411060648/http://www.opendaylight.org/announcements/2013/04/industry-leaders-collaborate-opendaylight-project-donate-key-technologies) (archived). Once you look at the architecture, it all starts to make sense -- the crucial part is the Service Abstraction Layer, which allows individual vendors and future open-source projects to plug in modules for their proprietary protocols (example: OnePK), new versions of OpenFlow (currently available: OpenFlow 1.0), or other SDN technologies (example: I2RS).
+
+{{<figure src="/2013/04/s1600-framework.png">}}
+
+{{<note>}}Some of the other controllers I've looked at were so tightly coupled to OpenFlow 1.0 that you'd probably have to overhaul your application code just to support a new OpenFlow version, let alone another technology or protocol.{{</note>}}
+
+Like all recently released software, the OpenDaylight controller has a REST API, but what services that API offers remains to be seen. Before getting a good look at the code and accompanying documentation, it's impossible to tell whether the API will be abstracted enough to give us an easy programming environment (having to deal with topology discovery and end-to-end path establishment is *Really Boring*).
+
+Apart from the core controller, NEC seems to be contributing its [Programmable Flow](https://www.ipspace.net/ProgrammableFlow_Technical_Deep_Dive) virtual tenant network code and [SDN Central claims](https://web.archive.org/web/20130512120936/http://www.sdncentral.com/sdn-blog/opendaylight-project-rumors-sdncentral-analysis-five-questions-from-network-operators/2013/04/) (archived) IBM's contribution includes its [SDN for Virtual Environment](https://web.archive.org/web/20130517020120/http://public.dhe.ibm.com/common/ssi/ecm/en/qcw03016usen/QCW03016USEN.PDF) (archived) (hopefully there's more behind the scenes than just the Thought Leadership Whitepaper, which was the only thing I could find on IBM's web site).
+
+All in all, an open-source SDN controller supported by all major networking vendors sounds almost too good to be true, and I'm positive there will be some posturing, bickering, and backstabbing in the future of Daylight. Based on [today's public announcements](https://web.archive.org/web/20130411060648/http://www.opendaylight.org/announcements/2013/04/industry-leaders-collaborate-opendaylight-project-donate-key-technologies) (archived) it definitely looks [more like Linux than Internet Explorer](/2013/02/daylight-internet-explorer-of-sdn-world/), but my cynical half keeps wondering -- did the networking vendors really get their act together, or is this an industry-wide conspiracy ;)
