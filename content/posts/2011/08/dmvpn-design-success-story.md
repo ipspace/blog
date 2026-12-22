@@ -1,8 +1,7 @@
 ---
 date: 2011-08-18 06:48:00.001000+02:00
 dmvpn_tag: training
-tags:
-- DMVPN
+tags: [ DMVPN ]
 title: DMVPN Deployment Success Story
 url: /2011/08/dmvpn-design-success-story/
 ---
@@ -20,4 +19,4 @@ But there was another problem to be solved:
 
 > Furthermore my scenario for a customer is such that they need local internet breakout so today been experimenting with modifying your scripts by simply adding a default route on the global table to serial 1/0 and using \"ip nat enable\".
 
-As it happens, the local Internet breakout with VRFs (including inter-VRF NAT) is thoroughly covered in the [*Enterprise MPLS VPN Deployment*](https://www.ipspace.net/EntMPLS) webinar (yet again, you get tested router configs with the materials). Two not-so-very-trivial design problems solved for [less than \$80](https://www.ipspace.net/Recordings) ;)
+As it happens, the local Internet breakout with VRFs (including inter-VRF NAT) is thoroughly covered in the [*Enterprise MPLS VPN Deployment*](https://www.ipspace.net/EntMPLS) webinar (yet again, you get tested router configs with the materials). Two not-so-very-trivial design problems solved for less than \$80 ;)

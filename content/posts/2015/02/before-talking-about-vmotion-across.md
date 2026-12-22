@@ -4,9 +4,7 @@ dr_tag: avoid
 high-availability_tag: dr
 series:
 - dr
-tags:
-- vMotion
-- high availability
+tags: [ vMotion, high availability ]
 title: Before Talking About vMotion Across Continents, Read This
 url: /2015/02/before-talking-about-vmotion-across/
 ---
@@ -22,7 +20,6 @@ I expect to hear a lot about the ["wonderful" idea of moving running VMs 100 mse
 ### Challenges of Long-Distance vMotion and Stretched VLANs
 
 -   [Long-distance vMotion and the traffic trombone](/2010/09/long-distance-vmotion-and-traffic/)
--   [Migrating a cold VM into a foreign subnet](/2013/09/migrating-cold-vm-into-foreign-subnet/)
 -   [Layer-3 gurus asleep at the wheel](/2011/02/layer-3-gurus-asleep-at-wheel/)
 -   [Layer-2 extension use cases](/2013/09/layer-2-extension-otv-use-cases/)
 -   [Revisited: layer-2 DCI over VXLAN](/2014/08/revisited-layer-2-dci-over-vxlan/)
