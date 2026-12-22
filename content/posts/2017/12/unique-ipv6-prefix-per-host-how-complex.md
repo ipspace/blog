@@ -1,7 +1,6 @@
 ---
 date: 2017-12-20 09:38:00+01:00
-tags:
-- IPv6
+tags: [ IPv6 ]
 title: Unique IPv6 Prefix per Host – How Complex Do You Want IPv6 to Be?
 url: /2017/12/unique-ipv6-prefix-per-host-how-complex/
 ---
@@ -58,4 +57,4 @@ In cases where UE subscriber management is executed on a BNG or WLAN-GW, there i
 
 We started with this work as a solution for community WIFI service at Comcast. For this to be a quality and profitable service, it has to work for the largest denominator of devices trying to make usage of the service. Hence, the simplest method for giving a device an address is found the one that is best supported. This is the plain old simple SLAAC using Neighbor Discovery. So, we decided to tune SLAAC within the limits of the specification without breaking any existing specs of NDP and use that on the WLAN-GW. This was tested successful and worked the best and at scale at Comcast (most devices could do SLAAC and for the UE there is no change at all because all magic happens on the WLAN-GW or the BNG). So we decided to share this experience to the community because Comcast assumed more operators would be looking at exactly the same problem space. 
 
-BTW, a nice summary of the problem that were raised in the many many emails on v6ops mailing list can be [seen in an email from OPS area director](https://www.ietf.org/mail-archive/web/v6ops/current/msg28625.html).
+BTW, a nice summary of the problem that were raised in the many many emails on v6ops mailing list can be [seen in an email from OPS area director](https://mailarchive.ietf.org/arch/msg/v6ops/6dhk61GGa3MfFVPWOvESv52LuxY/).

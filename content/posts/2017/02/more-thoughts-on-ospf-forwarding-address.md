@@ -1,8 +1,7 @@
 ---
 date: 2017-02-16 09:12:00+01:00
 ospf_tag: fa
-tags:
-- OSPF
+tags: [ OSPF ]
 title: More Thoughts on OSPF Forwarding Address
 url: /2017/02/more-thoughts-on-ospf-forwarding-address/
 ---
@@ -80,7 +79,7 @@ This is another one of the "using wrong tool for the job" scenarios. They had to
 
 Also, at the time RFC 2328 was published it was well known how to do scalable network designs using a combination of IGP and BGP.
 
-> Regarding your last post \"Why OSPF Needs Forwarding Address with NSSA Areas\", I have to say I agree with you, and so does Acee Lindem (IETF OSPF WG chair). [He wrote](http://www.ietf.org/mail-archive/web/ospf/current/msg08230.html) "If I were to be designing OSPFv4, I would most likely omit the forwarding address feature (along with virtual links)."
+> Regarding your last post \"Why OSPF Needs Forwarding Address with NSSA Areas\", I have to say I agree with you, and so does Acee Lindem (IETF OSPF WG chair). [He wrote](https://mailarchive.ietf.org/arch/msg/ospf/88yk_VrtyZP2M2REgH5ngs4mA5E/) "If I were to be designing OSPFv4, I would most likely omit the forwarding address feature (along with virtual links)."
 
 So nice to see it's not just me ;)
 

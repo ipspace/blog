@@ -6,9 +6,7 @@ date: 2013-09-30 07:57:00+02:00
 multihoming_tag: ipv6
 series:
 - multihoming
-tags:
-- IPv6
-- NAT
+tags: [ IPv6, NAT ]
 title: To ULA or Not to ULA, That’s the Question
 url: /2013/09/to-ula-or-not-to-ula-thats-question/
 ---
@@ -38,7 +36,7 @@ Oh, and then there's the [small site IPv6 multihoming with PA space](/2009/05/la
 
 Just for the record -- I'm not a NAT hugger. I would love to get rid of NAT as much as everyone else, but the sad reality of IPv6 is that the academic theories started meeting the real-life operational needs only a few years ago, and we still have a very long way to go to get the protocol suite we need. In the meantime, [we'll have to use kludges like NAT66 and ULAs in mid-market IPv6 implementations](/2011/12/we-just-might-need-nat66/), not because we love them, but because they're the best tools we have at our disposal.
 
-Unfortunately, the following two quotes from Randy Bush ([replying to another IPv6 architectural beauty contest](http://www.ietf.org/mail-archive/web/v6ops/current/msg14625.html)) still apply to most IPv6 conversations we have:
+Unfortunately, the following two quotes from Randy Bush ([replying to another IPv6 architectural beauty contest](https://mailarchive.ietf.org/arch/msg/v6ops/7AUm63uxoa6opso7DTqnwgIB9b0/)) still apply to most IPv6 conversations we have:
 
 > It is cheering to see that the IPv6 ivory tower still stands despite years of attack by reality.
 

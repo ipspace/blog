@@ -10,7 +10,7 @@ title: More Real-Life DHCPv6 Prefix Delegation Gotchas
 url: /2012/11/more-real-life-dhcpv6-prefix-delegation/
 ---
 
-<p>The murky details of IPv6 implementations never crop up till you start deploying it (or, as Randy Bush <a href="http://www.ietf.org/mail-archive/web/v6ops/current/msg14625.html">recently wrote</a>: “<em>it is cheering to see that the ipv6 ivory tower still stands despite years of attack by reality</em>”).</p>
+<p>The murky details of IPv6 implementations never crop up till you start deploying it (or, as Randy Bush <a href="https://mailarchive.ietf.org/arch/msg/v6ops/7AUm63uxoa6opso7DTqnwgIB9b0/">recently wrote</a>: “<em>it is cheering to see that the ipv6 ivory tower still stands despite years of attack by reality</em>”).</p>
 <p>Here’s another one: in theory the prefixes delegated through DHCPv6 should be static and <del>permanently</del> assigned to the customers <ins>for long periods of time</ins>.<!--more--></p>
 <p class="note">Quoting from <a href="http://tools.ietf.org/html/rfc3633">RFC 3633</a>: <em>Even though this mechanism makes automatic renumbering easier, it is expected that prefixes have a long lifespan. During renumbering it is expected that the old and the new prefix co-exist for some time.</em> It's almost impossible to implement coexistence of old and new prefixes with today's BRAS software; the only reliable approach is to make delegated prefixes as stable as possible.</p>
 <p>In practice, you never know how many of your customers will actually ask for the delegated prefix, so it might be simpler to use a local BRAS pool to serve the customers that ask for a delegated prefix out of the blue, and static RADIUS-based prefix delegation for people who actually ask for a static prefix.</p>

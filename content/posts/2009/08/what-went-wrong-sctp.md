@@ -14,7 +14,7 @@ Second-hand evidence points to the viability of SCTP: it's used in complex real-
 
 However, SCTP will not solve the [current IP multihoming issues](/2009/06/internet-anarchy-ill-advertise-whatever/) (unless we experience a worldwide Internet crash first). Here are just a few non-technical reasons why (if you have links to more in-depth information, please add them in the comments):
 
-- It was designed by the wrong working group. SCTP was a byproduct of the [SIGTRAN working group](https://web.archive.org/web/20130902193147/http://www.ietf.org/wg/concluded/sigtran) (archived), which was focused on transport of PSTN signaling over IP networks.
+- It was designed by the wrong working group. SCTP was a byproduct of the [SIGTRAN working group](https://datatracker.ietf.org/wg/sigtran/about/), which was focused on transport of PSTN signaling over IP networks.
 - It was never properly promoted. The SIGTRAN working group solved their problem and moved on.
 - It's not shipped with Windows, which is a major showstopper as most clients that would benefit from SCTP's IP multihoming support run on Windows.
 - Although it's bundled in recent Linux kernels, the support files are not included in out-of-the-box Linux distributions. To get it on my Fedora 11 distribution, I had to install *lksctp-tools*.
