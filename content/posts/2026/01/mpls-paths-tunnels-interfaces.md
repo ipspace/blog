@@ -2,6 +2,7 @@
 title: "On MPLS Paths, Tunnels and Interfaces"
 date: 2026-01-20 07:29:00+0100
 tags: [ networking fundamentals, MPLS, GRE ]
+networking-fundamentals_tag: switching
 ---
 One of my readers attempted to implement a multi-vendor multicast VPN over MPLS but failed. As a good network engineer, he tried various [duct tapes](https://blog.ipspace.net/2015/06/software-defined-wanwell-orchestrated/) but found that the only working one was a GRE tunnel within a VRF, resulting in considerable frustration. In his own words:
 
