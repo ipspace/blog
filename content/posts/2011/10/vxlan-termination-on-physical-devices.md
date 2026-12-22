@@ -22,7 +22,7 @@ Cisco doesn't have any L3 VM-based product, and the only thing you can get from 
 
 ### Next Steps?
 
-Someone will have to implement VXLAN on physical devices sooner or later; running networking functions in VMs is simply too slow and too expensive. While I don't have any firm information (not even roadmaps), do keep in mind Ken Duda's enthusiasm during the [VXLAN Packet Pushers podcast](https://web.archive.org/web/20111109101546/http://packetpushers.net/show-66-vxlan-nvgre-ken-duda/) (archived) (and remember that both Arista and Broadcom appear in the author list of VXLAN and NVGRE drafts).
+Someone will have to implement VXLAN on physical devices sooner or later; running networking functions in VMs is simply too slow and too expensive. While I don't have any firm information (not even roadmaps), do keep in mind Ken Duda's enthusiasm during the [VXLAN Packet Pushers podcast](https://packetpushers.net/podcasts/heavy-networking/hn066-vxlan-nvgre-ken-duda/) (and remember that both Arista and Broadcom appear in the author list of VXLAN and NVGRE drafts).
 
 ### How Could You Do It?
 
@@ -30,7 +30,7 @@ Someone will have to implement VXLAN on physical devices sooner or later; runnin
 
 - VMs attached to a VXLAN segment are configured with the default gateway's IP address (intra-VXLAN subnet logical IP address of the physical termination device);
 - A VM sending an IP packet to an off-subnet destination has to send it to the default gateway's IP address and performs an ARP request;
-- One or more layer-3 VXLAN termination devices respond to the ARP request sent in the VXLAN encapsulation and the Nexus 1000V switch in the hypervisor running the VM remembers the RouterVXLANMAC-to-RouterPhysicalIP address mapping;
+- One or more layer-3 VXLAN termination devices respond to the ARP request sent in the VXLAN encapsulation, and the Nexus 1000V switch in the hypervisor running the VM remembers the RouterVXLANMAC-to-RouterPhysicalIP address mapping;
 - When the VM sends an IP packet to the default gateway's MAC address, the Nexus 1000V switch forwards the IP-in-MAC frame to the nearest RouterPhysicalIP address.
 
 No broadcast or flooding is involved in the layer-3 termination, so you could easily use the same physical IP address and the same VXLAN MAC address on multiple routers (anycast) and achieve instant redundancy without first-hop redundancy protocols like HSRP or VRRP.
