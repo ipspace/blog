@@ -3,7 +3,7 @@ title: "IBGP Load Balancing with BGP Link Bandwidth"
 date: 2024-09-23 07:13:00+02:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: bgp-labs
 bgp-labs_tag: lb
 ---

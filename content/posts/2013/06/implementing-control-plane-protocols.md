@@ -1,13 +1,9 @@
 ---
 date: 2013-06-18 07:40:00+02:00
-tags:
-- OSPF
-- SDN
-- data center
-- OpenFlow
-- overlay networks
+tags: [ OSPF, SDN, data center, OpenFlow, overlay networks ]
 title: Implementing Control-Plane Protocols with OpenFlow
 url: /2013/06/implementing-control-plane-protocols/
+ospf_tag: mp
 ---
 The true OpenFlow zealots would love you to believe that you can drop whatever you've been doing before and replace it with a clean-slate solution using dumbest (and cheapest) possible switches and OpenFlow controllers.
 

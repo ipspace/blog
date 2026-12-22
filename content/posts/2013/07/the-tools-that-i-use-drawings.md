@@ -3,6 +3,7 @@ url: /2013/07/the-tools-that-i-use-drawings/
 title: "The Tools That I Use (Drawings)"
 date: "2013-07-11T07:09:00.000+02:00"
 lastmod: 2020-04-23 05:30:00
+tags: [ ]
 ---
 
 Continuing from the previous [*Tools That I Use*](/2013/06/the-tools-that-i-use-webinars/) post, here’s what I’m using to generate the hand drawings in blog posts and case studies.

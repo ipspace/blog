@@ -2,6 +2,7 @@
 title: "Video: What Is Software-Defined Data Center"
 date: 2023-10-06 06:47:00
 tags: [ data center, SDN, video ]
+video_tag: cloud
 ---
 A few years ago, I was asked to deliver a *What Is SDDC* presentation that later became a webinar. I forgot about that webinar until I received feedback from one of the viewers a week ago:
 

@@ -12,5 +12,6 @@ series_weight: 1000
 * [VXLAN In Data Centres](https://www.packetswitch.co.uk/vxlan-in-data-centres/) (paid)
 * [VXLAN in Detail and Introducing EVPN](https://www.packetswitch.co.uk/vxlan-in-detail-and-introducing-evpn/) (paid)
 * [EVPN Multihoming with ESI LAG (Type 1 and Type 4 Routes)](https://www.packetswitch.co.uk/evpn-multihoming-with-esi-lag-type-1-and-type-4-routes/)
+* [EVPN MAC Mobility and Loop Detection](https://www.packetswitch.co.uk/evpn-mac-mobility-and-loop-detection/)
 
 I'm sure he'll keep going, and I'll keep updating the above list.

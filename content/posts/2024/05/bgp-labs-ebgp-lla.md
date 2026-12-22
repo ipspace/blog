@@ -4,7 +4,7 @@ series_title: "EBGP Sessions over IPv6 LLA Interfaces"
 date: 2024-05-02 08:22:00+02:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: bgp-labs
 bgp-labs_tag: basic
 ---

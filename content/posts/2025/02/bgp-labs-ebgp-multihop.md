@@ -3,7 +3,7 @@ title: "Run BGP Across a Firewall"
 date: 2025-02-21 08:29:00+01:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: bgp-labs
 bgp-labs_tag: basic
 ---

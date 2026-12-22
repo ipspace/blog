@@ -4,7 +4,7 @@ series_title: "Autumn 2024 Improvements"
 date: 2024-10-04 07:59:00+02:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: bgp-labs
 bgp-labs_tag: project
 ---

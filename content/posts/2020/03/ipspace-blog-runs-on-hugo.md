@@ -1,6 +1,7 @@
 ---
 date: 2020-03-22 10:13:00
 title: ipSpace.net Blog Now Runs on Hugo
+tags: [ ]
 ---
 
 Years ago I figured out that I'd eventually have to migrate my blog from Blogger to something more independent, and based on my previous experience with Wordpress I wasn't exactly enthusiastic to go down that path.

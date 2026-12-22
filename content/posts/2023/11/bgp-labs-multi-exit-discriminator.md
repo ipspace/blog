@@ -4,7 +4,7 @@ series_title: "Using Multi-Exit Discriminator (MED)"
 date: 2023-11-15 06:42:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: bgp-labs
 bgp-labs_tag: policy
 ---

@@ -111,6 +111,11 @@ Some people [liked](/2021/11/feedback-business-aspects-networking/) the [non-tec
 
 {{<jump>}}[More videos](https://my.ipspace.net/bin/list?id=Net101#ROUTING){{</jump>}}
 
+**MPLS**
+{{<series-listing source_tag="video" tag="mpls">}}
+
+{{<jump>}}[More videos](https://my.ipspace.net/bin/list?id=MPLS101){{</jump>}}
+
 **Lessons Learned from 35 Years of Networking**
 {{<series-listing tag="v_l">}}
 

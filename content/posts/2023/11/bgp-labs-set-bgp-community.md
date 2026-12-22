@@ -4,7 +4,7 @@ series_title: "Set BGP Communities on Outbound Updates"
 date: 2023-11-29 07:21:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: bgp-labs
 bgp-labs_tag: policy
 ---

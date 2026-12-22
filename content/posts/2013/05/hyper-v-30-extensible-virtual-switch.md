@@ -1,12 +1,9 @@
 ---
 date: 2013-05-24 07:18:00+02:00
-tags:
-- firewall
-- switching
-- virtualization
-- video
+tags: [ firewall, switching, virtualization, video ]
 title: Hyper-V 3.0 Extensible Virtual Switch
 url: /2013/05/hyper-v-30-extensible-virtual-switch/
+video_tag: cloud
 ---
 It took years before the rumored Cisco vSwitch materialized (in the form of Nexus 1000v), several more years before there was the first competitor ([IBM Distributed Virtual Switch](/2012/02/ibm-launched-nexus-1000v-competitor/)), and who knows how long before the third entrant ([recently announced HP vSwitch](/2013/05/interop-product-launch-craze/)) jumps out of PowerPoint slides and whitepapers into the real world.
 

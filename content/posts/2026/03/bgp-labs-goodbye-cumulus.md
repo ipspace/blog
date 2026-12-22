@@ -5,7 +5,7 @@ tags: [ BGP, netlab ]
 netlab_tag: bgplab
 netlab_title: Goodbye, Cumulus Linux
 series_title: Goodbye, Cumulus Linux
-BGP_tag: lab
+bgp_tag: lab
 series: [ bgp-labs, bgp-os ]
 bgp-labs_tag: project
 bgp-os_tag: cumulus

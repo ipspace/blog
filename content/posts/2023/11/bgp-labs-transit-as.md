@@ -4,7 +4,7 @@ series_title: "Build a Transit Network with IBGP"
 date: 2023-11-02 07:06:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: bgp-labs
 bgp-labs_tag: ibgp
 ---

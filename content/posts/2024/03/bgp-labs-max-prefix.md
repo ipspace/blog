@@ -4,7 +4,7 @@ series_title: "Limit the Number of Accepted BGP Prefixes"
 date: 2024-03-07 09:27:00+01:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: [ bgp-security, bgp-labs ]
 bgp-security_tag: labs
 bgp-labs_tag: basic

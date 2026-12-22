@@ -4,7 +4,7 @@ series_title: "Build BGP-Free MPLS Core Network"
 date: 2024-04-04 08:22:00+02:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: [ bgp-labs, bgp-sp ]
 bgp-labs_tag: challenge
 bgp-sp_tag: core

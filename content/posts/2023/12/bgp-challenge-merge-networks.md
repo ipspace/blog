@@ -4,7 +4,7 @@ series_title: "Challenge: Merge Autonomous Systems"
 date: 2023-12-19 08:24:00+01:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: bgp-labs
 bgp-labs_tag: challenge
 ---

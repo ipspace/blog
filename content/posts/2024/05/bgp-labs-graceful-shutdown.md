@@ -4,7 +4,7 @@ series_title: "BGP Graceful Shutdown"
 date: 2024-05-30 08:22:00+02:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: bgp-labs
 bgp-labs_tag: challenge
 ---

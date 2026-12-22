@@ -3,6 +3,7 @@ title: "Use VRFs for VXLAN-Enabled VLANs"
 date: 2022-10-24 06:43:00
 tags: [ VXLAN, bridging, OSPF ]
 pre_scroll: True
+ospf_tag: adj
 ---
 I started one of my VXLAN tests with a simple setup -- two switches connecting two hosts over a VXLAN-enabled (gray tunnel) *red* VLAN. The switches are connected with a single *blue* link.
 

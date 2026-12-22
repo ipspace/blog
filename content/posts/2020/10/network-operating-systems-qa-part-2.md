@@ -2,6 +2,7 @@
 title: "New on ipSpace.net: Virtualizing Network Devices Q&A"
 date: 2020-10-19 06:04:00
 tags: [ data center, video ]
+video_tag: switch
 ---
 A few weeks ago we [published an interesting discussion on network operating system details](/2020/10/network-operating-systems-qa/) based on an excellent set of questions by [James Miles](https://www.linkedin.com/in/james-m-974903a0/).
 

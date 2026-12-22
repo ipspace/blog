@@ -58,6 +58,16 @@ More in the [Kubernetes Networking Deep Dive](https://my.ipspace.net/bin/list?id
 
 {{<series-listing tag="clos" year="yes">}}
 
+## MPLS
+
+{{<series-listing tag="mpls" year="yes">}}
+
+More in the [MPLS Essentials](https://my.ipspace.net/bin/list?id=MPLS101) webinar.
+
+## Networking Careers
+
+{{<series-listing tag="career" year="yes">}}
+
 ## Networking Fundamentals
 
 {{<series-listing tag="net101" year="yes">}}
@@ -80,4 +90,4 @@ More in [Software-Defined WAN (SD-WAN) Overview](https://my.ipspace.net/bin/list
 
 {{<series-listing tag="switch" year="yes">}}
 
-{{<series-untagged title="Other Videos or Video-Related Blog Posts" format="2006">}}
+{{<series-untagged title="Other Videos or Video-Related Blog Posts" tag="other" format="2006">}}
