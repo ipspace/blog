@@ -3,7 +3,7 @@ title: "Using BIRD BGP Daemon as a BGP Route Reflector"
 date: 2025-10-03 07:51:00+02:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: [ bgp-rr, bgp-labs, bgp-os ]
 bgp-rr_tag: labs
 bgp-labs_tag: challenge

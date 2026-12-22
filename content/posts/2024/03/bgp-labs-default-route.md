@@ -4,7 +4,7 @@ series_title: "Advertise BGP Default Route"
 date: 2024-03-28 08:44:00+01:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 bgp-labs_tag: basic
 series: [ bgp-labs, bgp-default ]
 short_summary: |

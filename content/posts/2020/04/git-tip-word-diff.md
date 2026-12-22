@@ -1,7 +1,7 @@
 ---
 title: "Git Tip: Use Word Diff"
 date: 2020-04-19 06:20:00
-tags:
+tags: [ ]
 ---
 Git is great (once you get beyond the [basic recipes](https://xkcd.com/1597/)), and I love my [new blog setup](/2020/03/ipspace-blog-runs-on-hugo/) that allows me to keep track of all the changes I make with Git.
 

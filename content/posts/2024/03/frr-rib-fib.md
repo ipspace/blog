@@ -6,6 +6,7 @@ pre_scroll: True
 series: [ bgp-os, bgp-quirks ]
 bgp-os_tag: frr
 bgp-quirks_tag: other
+ospf_tag: details
 ---
 This is how we [described the interactions](/2010/09/ribs-and-fibs/) between routing protocol tables, RIB, and FIB in the ancient times:
 

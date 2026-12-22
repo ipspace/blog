@@ -4,7 +4,7 @@ series_title: "Remove Private AS from AS-Path"
 date: 2024-02-22 07:49:00+01:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: bgp-labs
 bgp-labs_tag: session
 ---

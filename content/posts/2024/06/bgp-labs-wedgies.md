@@ -3,7 +3,7 @@ title: "Explore and Fix BGP Wedgies"
 date: 2024-06-27 08:32:00+02:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: bgp-labs
 bgp-labs_tag: policy
 ---

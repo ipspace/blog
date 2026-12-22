@@ -4,7 +4,7 @@ series_title: "Reuse BGP AS Number Across Sites"
 date: 2024-01-09 08:28:00+01:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: bgp-labs
 bgp-labs_tag: session
 ---

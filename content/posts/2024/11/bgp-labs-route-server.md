@@ -3,7 +3,7 @@ title: "Using a BGP Route Server in an Internet Exchange Point"
 date: 2024-11-06 07:25:00+02:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: [ bgp-labs, bgp-sp ]
 bgp-labs_tag: session
 bgp-sp_tag: ixp

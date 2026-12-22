@@ -4,7 +4,7 @@ series_title: "TCP-AO Protection of BGP Sessions"
 date: 2023-10-12 06:05:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: [ bgp-security, bgp-labs ]
 bgp-security_tag: labs
 bgp-labs_tag: basic

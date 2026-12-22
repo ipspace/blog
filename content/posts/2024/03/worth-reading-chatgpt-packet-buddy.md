@@ -3,6 +3,7 @@ title: "Worth Exploring: PCAP Analysis with Generative AI"
 series_title: "PCAP Analysis with Generative AI"
 date: 2024-03-09 08:16:00+0100
 tags: [ worth reading, AI ]
+ai_tag: uses
 ---
 [John Capobianco](https://www.linkedin.com/in/john-capobianco-644a1515/) published the source code of his 
 [Packet Buddy](https://github.com/automateyournetwork/packet_buddy) application on GitHub. It's a Python UI that takes a PCAP file, converts it to JSON, and includes that JSON as part of the ChatGPT chat, allowing you to discuss the captured packets with ChatGPT.

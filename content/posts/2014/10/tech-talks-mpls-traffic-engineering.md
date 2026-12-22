@@ -1,11 +1,9 @@
 ---
 date: 2014-10-01 12:49:00+02:00
-tags:
-- MPLS
-- traffic engineering
-- video
+tags: [ MPLS, traffic engineering, video ]
 title: 'MPLS 101: MPLS Traffic Engineering'
 url: /2014/10/tech-talks-mpls-traffic-engineering/
+video_tag: mpls
 ---
 After [covering the basics of MPLS](/2014/09/tech-talks-essence-of-mpls/), my discussion with Seamus Gilchrist turned to the basics of MPLS Traffic Engineering.
 

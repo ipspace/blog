@@ -4,7 +4,7 @@ series_title: "Bidirectional Route Redistribution"
 date: 2023-09-13 06:32:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: bgp-labs
 bgp-labs_tag: basic
 ---

@@ -4,7 +4,7 @@ series_title: "Policy Templates"
 date: 2024-02-29 08:00:00+01:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: bgp-labs
 bgp-labs_tag: session
 ---

@@ -3,13 +3,10 @@ date: 2016-02-10 08:32:00+01:00
 dcbgp_tag: newrp
 series:
 - dcbgp
-tags:
-- design
-- OSPF
-- data center
-- BGP
+tags: [ design, OSPF, data center, BGP ]
 title: BGP or OSPF? Does Topology Visibility Matter?
 url: /2016/02/bgp-or-ospf-does-topology-visibility/
+ospf_tag: mp
 ---
 [One of the comments](/2016/02/using-bgp-in-data-center-fabrics/#c7711023460231292939) added to my [*Using BGP in Data Centers*](/2016/02/using-bgp-in-data-center-fabrics/) blog post said:
 

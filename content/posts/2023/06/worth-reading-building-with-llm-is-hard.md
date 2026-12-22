@@ -3,7 +3,7 @@ title: "Worth Reading: Building Stuff with Large Language Models Is Hard"
 series_title: "Building Stuff with Large Language Models Is Hard"
 date: 2023-06-11 06:21:00
 tags: [ AI ]
-AI_tag: read
+ai_tag: read
 ---
 Large language models (LLM) -- ChatGPT and friends -- are one of those technologies with a crazy learning curve. They look simple and friendly (resulting in plenty of useless *demoware*) but become devilishly hard to work with once you try to squeeze consistent value out of them.
 

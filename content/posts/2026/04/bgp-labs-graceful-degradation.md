@@ -1,5 +1,5 @@
 ---
-BGP_tag: lab
+bgp_tag: lab
 bgp-labs_tag: hints
 date: 2026-04-15 07:59:00+02:00
 netlab_tag: bgplab
