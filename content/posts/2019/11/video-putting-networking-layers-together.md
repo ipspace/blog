@@ -1,9 +1,7 @@
 ---
 date: 2019-11-08 08:55:00+01:00
 series_title: Putting the Networking Layers Together
-tags:
-- networking fundamentals
-- video
+tags: [ networking fundamentals, video ]
 title: 'Video: Putting the Networking Layers Together'
 url: /2019/11/video-putting-networking-layers-together/
 video_tag: net101

@@ -1,10 +1,7 @@
 ---
 date: 2010-07-05 14:51:00.006000+02:00
 dmvpn_tag: other
-tags:
-- DMVPN
-- workshop
-- IPsec
+tags: [ DMVPN, workshop, IPsec ]
 title: 'DMVPN: Fishing Rod or Grilled Tuna?'
 url: /2010/07/dmvpn-fishing-rod-or-grilled-tuna/
 ---

@@ -1,8 +1,6 @@
 ---
 date: 2012-01-03 06:32:00+01:00
-tags:
-- IPv6
-- workshop
+tags: [ IPv6, workshop ]
 title: Are Provider-Independent IPv6 Prefixes Really Global?
 url: /2012/01/are-provider-independent-ipv6-prefixes/
 ---

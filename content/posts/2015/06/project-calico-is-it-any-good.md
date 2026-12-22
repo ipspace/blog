@@ -1,11 +1,6 @@
 ---
 date: 2015-06-30 09:53:00+02:00
-tags:
-- data center
-- cloud
-- BGP
-- IP routing
-- virtualization
+tags: [ data center, cloud, BGP, IP routing, virtualization ]
 title: 'Project Calico: Is It Any Good?'
 url: /2015/06/project-calico-is-it-any-good/
 series: bgp-os

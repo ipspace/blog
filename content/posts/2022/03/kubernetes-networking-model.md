@@ -1,8 +1,6 @@
 ---
 date: 2022-03-18 07:58:00+00:00
-tags:
-- containers
-- video
+tags: [ containers, video ]
 title: 'Video: Kubernetes Networking Model'
 series_title: 'Kubernetes Networking Model'
 video_tag: kubernetes

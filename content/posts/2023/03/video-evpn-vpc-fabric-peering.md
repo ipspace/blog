@@ -5,9 +5,7 @@ mlag_tag: video
 series:
 - mlag
 series_title: vPC Fabric Peering with EVPN Multihoming
-tags:
-- video
-- EVPN
+tags: [ video, EVPN ]
 title: 'Video: vPC Fabric Peering with EVPN Multihoming'
 video_tag: evpn
 ---

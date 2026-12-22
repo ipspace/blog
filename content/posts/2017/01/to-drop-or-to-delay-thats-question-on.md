@@ -1,10 +1,7 @@
 ---
 date: 2017-01-27 09:02:00+01:00
 media: http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_70-To_Drop_or_Not_to_Drop.mp3
-tags:
-- podcast
-- QoS
-- Software Gone Wild
+tags: [ podcast, QoS, Software Gone Wild ]
 title: To Drop or to Delay, That’s the Question on Software Gone Wild
 url: /2017/01/to-drop-or-to-delay-thats-question-on/
 ---

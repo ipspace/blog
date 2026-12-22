@@ -1,8 +1,6 @@
 ---
 date: 2017-10-04 07:23:00+02:00
-tags:
-- design
-- WAN
+tags: [ design, WAN ]
 title: Reducing the Number of Transported Routes
 url: /2017/10/reducing-number-of-transported-routes/
 ---

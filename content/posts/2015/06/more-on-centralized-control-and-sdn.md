@@ -4,9 +4,7 @@ distributed-systems_tag: sdn
 series:
 - distributed-systems
 series_weight: 1200
-tags:
-- SDN
-- OpenFlow
+tags: [ SDN, OpenFlow ]
 title: More on Centralized Control and SDN
 url: /2015/06/more-on-centralized-control-and-sdn/
 ---

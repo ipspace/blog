@@ -1,10 +1,7 @@
 ---
 date: 2018-02-23 10:00:00+01:00
 evpn_tag: mpls
-tags:
-- MPLS
-- data center
-- EVPN
+tags: [ MPLS, data center, EVPN ]
 title: EVPN with MPLS Data Plane in Data Centers
 url: /2018/02/evpn-with-mpls-data-plane-in-data/
 ---

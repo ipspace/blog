@@ -5,12 +5,7 @@ ospf_tag: unnumbered
 series:
 - unnumbered-interfaces
 - dcbgp
-tags:
-- IP routing
-- bridging
-- networking fundamentals
-- OSPF
-- BGP
+tags: [ IP routing, bridging, networking fundamentals, OSPF, BGP ]
 title: Packet Forwarding and Routing over Unnumbered Interfaces
 short_summary: |
   IP routes usually require a next-hop IPv4 address. How does that work in designs where the interfaces do not have IPv4 addresses or where the interface addresses of adjacent routers are not in the same subnet?

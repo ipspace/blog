@@ -3,10 +3,7 @@ date: 2011-01-26 06:45:00.011000+01:00
 mlag_tag: server
 series:
 - mlag
-tags:
-- link aggregation
-- switching
-- virtualization
+tags: [ link aggregation, switching, virtualization ]
 title: vSwitch in Multi-Chassis Link Aggregation (MLAG) Environment
 url: /2011/01/vswitch-in-multi-chassis-link/
 ---

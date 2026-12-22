@@ -1,8 +1,7 @@
 ---
 date: 2018-05-14 10:50:00+02:00
 evpn_tag: intro
-tags:
-- EVPN
+tags: [ EVPN ]
 title: What Is EVPN?
 series_weight: 2000
 ---

@@ -4,9 +4,7 @@ lastmod: 2020-11-20 07:00:00
 multihoming_tag: site
 series:
 - multihoming
-tags:
-- NAT
-- IP routing
+tags: [ NAT, IP routing ]
 title: Small Site Multihoming Tutorial
 url: /2009/05/small-site-multihoming-tutorial/
 ---

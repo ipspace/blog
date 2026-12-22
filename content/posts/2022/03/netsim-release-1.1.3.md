@@ -1,8 +1,7 @@
 ---
 date: 2022-03-07 09:53:00+00:00
 netlab_tag: archive
-tags:
-- netlab
+tags: [ netlab ]
 title: netsim-tools Release 1.1.3
 ---
 *netsim-tools* release 1.1.3 brings a number of goodies, including:

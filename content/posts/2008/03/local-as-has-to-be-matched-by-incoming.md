@@ -1,7 +1,6 @@
 ---
 date: 2008-03-20 07:32:00.002000+01:00
-tags:
-- BGP
+tags: [ BGP ]
 title: Local-AS Has to Be Matched by Incoming Filter-List
 url: /2008/03/local-as-has-to-be-matched-by-incoming/
 series: bgp-quirks

@@ -1,8 +1,6 @@
 ---
 date: 2007-01-14 15:38:00+01:00
-tags:
-- CEF
-- load balancing
+tags: [ CEF, load balancing ]
 title: Per-Port CEF Load Balancing
 url: /2006/12/per-port-cef-load-sharing/
 ---

@@ -2,9 +2,7 @@
 date: 2021-06-02 08:59:00+00:00
 series:
 - unnumbered-interfaces
-tags:
-- IP routing
-- networking fundamentals
+tags: [ IP routing, networking fundamentals ]
 title: Unnumbered Ethernet Interfaces
 short_summary: |
   Unnumbered IPv4 interfaces were traditionally available for point-to-point (and dial-up) links. Can we make them work with Ethernet- or VLAN interfaces?

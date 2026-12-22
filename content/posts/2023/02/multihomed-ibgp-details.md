@@ -3,9 +3,7 @@ date: 2023-02-28 07:21:00+00:00
 multihoming_tag: bgp
 series:
 - multihoming
-tags:
-- BGP
-- design
+tags: [ BGP, design ]
 title: Alternatives to IBGP Within Multihomed Sites
 ---
 Two weeks ago I explained why you might want to run IBGP between CE-routers on a multihomed site. One of the blog readers [didn't like my ideas](/2023/02/ce-ibgp-multihomed-site/#1669):

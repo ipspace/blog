@@ -4,10 +4,7 @@ dr_tag: avoid
 high-availability_tag: dr
 series:
 - dr
-tags:
-- data center
-- vMotion
-- high availability
+tags: [ data center, vMotion, high availability ]
 title: Follow-the-Sun Workload Mobility? Get Lost!
 url: /2011/10/follow-sun-workload-mobility-get-lost/
 ---

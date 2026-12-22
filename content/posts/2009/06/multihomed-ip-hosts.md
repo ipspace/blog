@@ -4,9 +4,7 @@ lastmod: 2020-12-26 14:04:00
 multihoming_tag: server
 series:
 - multihoming
-tags:
-- IP routing
-- LAN
+tags: [ IP routing, LAN ]
 title: Multihomed IP Hosts
 url: /2009/06/multihomed-ip-hosts/
 ---

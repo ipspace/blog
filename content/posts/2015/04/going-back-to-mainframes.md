@@ -4,8 +4,7 @@ distributed-systems_tag: sdn
 series:
 - distributed-systems
 series_weight: 1900
-tags:
-- SDN
+tags: [ SDN ]
 title: Going Back to the Mainframes?
 url: /2015/04/going-back-to-mainframes/
 ---

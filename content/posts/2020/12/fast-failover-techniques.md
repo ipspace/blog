@@ -2,8 +2,7 @@
 date: 2020-12-03 06:59:00+00:00
 series:
 - fast-failover
-tags:
-- IP routing
+tags: [ IP routing ]
 title: 'Fast Failover: Techniques and Technologies'
 short_summary: |
   You can use numerous technologies to implement fast reroute, from fast-path rehashing and loop-free alternates to traditional MPLS Fast Reroute, which requires a full-blown MPLS-TE implementation.

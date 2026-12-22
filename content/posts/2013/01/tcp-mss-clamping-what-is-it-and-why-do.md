@@ -1,8 +1,6 @@
 ---
 date: 2013-01-22 06:50:00+01:00
-tags:
-- IP services
-- PPP
+tags: [ IP services, PPP ]
 title: TCP MSS Clamping – What Is It and Why Do We Need It?
 url: /2013/01/tcp-mss-clamping-what-is-it-and-why-do/
 ---

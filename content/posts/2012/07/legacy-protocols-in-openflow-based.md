@@ -1,9 +1,6 @@
 ---
 date: 2012-07-04 06:56:00+02:00
-tags:
-- SDN
-- data center
-- OpenFlow
+tags: [ SDN, data center, OpenFlow ]
 title: Legacy Protocols in OpenFlow-Based Networks
 url: /2012/07/legacy-protocols-in-openflow-based/
 ---

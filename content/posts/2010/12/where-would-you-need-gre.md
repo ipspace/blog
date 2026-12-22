@@ -1,11 +1,7 @@
 ---
 date: 2010-12-15 07:11:00.002000+01:00
 dmvpn_tag: other
-tags:
-- DMVPN
-- VPN
-- IPsec
-- MPLS VPN
+tags: [ DMVPN, VPN, IPsec, MPLS VPN ]
 title: Where Would You Need GRE?
 url: /2010/12/where-would-you-need-gre/
 ---

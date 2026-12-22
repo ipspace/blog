@@ -1,9 +1,6 @@
 ---
 date: 2011-04-14 10:02:00+02:00
-tags:
-- data center
-- MPLS VPN
-- design
+tags: [ data center, MPLS VPN, design ]
 title: MPLS/VPN in Data Center Interconnect (DCI) Designs
 url: /2011/04/mplsvpn-in-data-center-interconnect-dci/
 ---

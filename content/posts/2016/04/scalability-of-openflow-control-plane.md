@@ -3,10 +3,7 @@ date: 2016-04-25 08:21:00+02:00
 distributed-systems_tag: openflow
 series:
 - distributed-systems
-tags:
-- SDN
-- scalability
-- OpenFlow
+tags: [ SDN, scalability, OpenFlow ]
 title: Scalability of OpenFlow Control Plane Network
 url: /2016/04/scalability-of-openflow-control-plane/
 ---

@@ -4,9 +4,7 @@ openflow_101_tag: use
 series:
 - openflow_101
 series_weight: 190
-tags:
-- SDN
-- OpenFlow
+tags: [ SDN, OpenFlow ]
 title: Forwarding Models in OpenFlow Networks
 url: /2013/10/forwarding-models-in-openflow-networks/
 ---

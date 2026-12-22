@@ -1,7 +1,6 @@
 ---
 date: 2018-09-12 07:42:00+02:00
-tags:
-- automation
+tags: [ automation ]
 title: Adjusting System State with Infrastructure as Code
 series: [ niac ]
 niac_tag: implement

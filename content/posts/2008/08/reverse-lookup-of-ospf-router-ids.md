@@ -1,8 +1,7 @@
 ---
 date: 2008-08-20 07:25:00+02:00
 ospf_tag: config
-tags:
-- OSPF
+tags: [ OSPF ]
 title: Reverse Lookup of OSPF Router IDs
 url: /2008/08/reverse-lookup-of-ospf-router-ids/
 ---

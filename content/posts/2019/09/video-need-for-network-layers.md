@@ -1,9 +1,7 @@
 ---
 date: 2019-09-20 08:29:00+02:00
 series_title: The Need for Network Layers
-tags:
-- networking fundamentals
-- video
+tags: [ networking fundamentals, video ]
 title: 'Video: The Need for Network Layers'
 url: /2019/09/video-need-for-network-layers/
 video_tag: net101

@@ -1,8 +1,6 @@
 ---
 date: 2015-02-14 04:17:00+01:00
-tags:
-- SD-WAN
-- ACI
+tags: [ SD-WAN, ACI ]
 title: 'Networking Field Day 9: Brief Recap'
 url: /2015/02/networking-field-day-9-brief-recap/
 sd-wan_tag: ignore

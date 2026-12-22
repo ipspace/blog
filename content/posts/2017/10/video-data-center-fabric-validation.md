@@ -1,9 +1,6 @@
 ---
 date: 2017-10-20 08:44:00+02:00
-tags:
-- automation
-- data center
-- video
+tags: [ automation, data center, video ]
 title: 'Video: Data Center Fabric Validation'
 series_title: 'Data Center Fabric Validation'
 url: /2017/10/video-data-center-fabric-validation/

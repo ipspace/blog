@@ -1,9 +1,6 @@
 ---
 date: 2013-10-08 07:48:00+02:00
-tags:
-- MPLS
-- BGP
-- IP routing
+tags: [ MPLS, BGP, IP routing ]
 title: Can BGP Route Reflectors Really Generate Forwarding Loops?
 url: /2013/10/can-bgp-route-reflectors-really/
 series: [ bgp_nh, bgp-rr ]

@@ -2,8 +2,7 @@
 date: 2023-01-16 07:26:00+00:00
 netlab_tag: archive
 series_title: Cisco IOS XRv, MPLS on FRR (Release 1.4.3)
-tags:
-- netlab
+tags: [ netlab ]
 title: 'netlab Release 1.4.3: Cisco IOS XRv, MPLS on FRR'
 ---
 I had tons of plans to implement new _netlab_ features during the last week of December, but then (fortunately) reality intervened and I spent my time relaxing and enjoying the break. I still managed to add IOS XRv support to [netlab release 1.4.3](https://netlab.tools/release/1.4/#release-1-4-3) though ;). Other new features include:

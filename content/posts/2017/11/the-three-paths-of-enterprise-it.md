@@ -1,9 +1,7 @@
 ---
 date: 2017-11-06 09:35:00+01:00
 lastmod: 2022-12-15 10:07:11
-tags:
-- design
-- cloud
+tags: [ design, cloud ]
 title: The Three Paths of Enterprise IT
 url: /2017/11/the-three-paths-of-enterprise-it/
 ---

@@ -1,8 +1,6 @@
 ---
 date: 2022-01-28 09:19:00+00:00
-tags:
-- containers
-- video
+tags: [ containers, video ]
 title: 'Video: Kubernetes Architecture'
 series_title: 'Kubernetes Architecture'
 video_tag: kubernetes

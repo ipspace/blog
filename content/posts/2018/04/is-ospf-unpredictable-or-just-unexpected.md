@@ -2,10 +2,7 @@
 date: 2018-04-26 07:52:00+02:00
 intent-based-networking_tag: related
 ospf_tag: rant
-tags:
-- OSPF
-- SDN
-- intent-based networking
+tags: [ OSPF, SDN, intent-based networking ]
 title: Is OSPF Unpredictable or Just Unexpected?
 url: /2018/04/is-ospf-unpredictable-or-just-unexpected/
 ---

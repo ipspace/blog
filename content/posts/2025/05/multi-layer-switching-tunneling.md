@@ -1,8 +1,7 @@
 ---
 date: 2025-05-30 08:20:00+02:00
 networking-fundamentals_tag: switching
-tags:
-- networking fundamentals
+tags: [ networking fundamentals ]
 title: Multi-Layer Switching and Tunneling
 comment: |
   In September 2020, I created the [Multi-Layer Switching and Tunneling](https://my.ipspace.net/bin/get/Net101/SW3%20-%20Multi-Layer%20Switching%20and%20Tunneling.mp4?doccode=Net101) video as part of the [How Networks Really Work webinar](https://www.ipspace.net/How_Networks_Really_Work). This blog post is a Whisper transcript cleaned up by ChatGPT and edited by Yours Truly ;)

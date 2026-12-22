@@ -1,8 +1,6 @@
 ---
 date: 2012-11-21 07:11:00+01:00
-tags:
-- IPv6
-- security
+tags: [ IPv6, security ]
 title: IPv6 Router Advertisements Deep Dive
 url: /2012/11/ipv6-router-advertisements-deep-dive/
 ---

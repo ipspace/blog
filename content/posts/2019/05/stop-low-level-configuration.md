@@ -5,9 +5,7 @@ niac_tag: implement
 series:
 - niac
 - cli
-tags:
-- automation
-- configuration
+tags: [ automation, configuration ]
 title: Stop the Low-Level Configuration Manipulation
 url: /2019/05/stop-low-level-configuration/
 ---

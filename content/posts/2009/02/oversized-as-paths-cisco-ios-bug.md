@@ -1,7 +1,6 @@
 ---
 date: 2009-02-20 21:32:00.004000+01:00
-tags:
-- BGP
+tags: [ BGP ]
 title: 'Oversized AS Paths: Cisco IOS Bug Details'
 url: /2009/02/oversized-as-paths-cisco-ios-bug/
 series: bgp-security

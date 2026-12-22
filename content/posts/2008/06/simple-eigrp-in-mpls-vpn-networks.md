@@ -2,10 +2,7 @@
 date: 2008-06-26 11:42:00+02:00
 eigrp_tag: deploy
 lastmod: 2020-12-28 10:32:00
-tags:
-- EIGRP
-- BGP
-- MPLS VPN
+tags: [ EIGRP, BGP, MPLS VPN ]
 title: Using EIGRP in MPLS VPN Networks
 url: /2008/06/simple-eigrp-in-mpls-vpn-networks/
 series: bgp-vpn

@@ -1,10 +1,7 @@
 ---
 date: 2022-06-17 06:42:00+00:00
 series_title: IPv6 RA Guard and Extension Headers
-tags:
-- IPv6
-- security
-- video
+tags: [ IPv6, security, video ]
 title: 'Video: IPv6 RA Guard and Extension Headers'
 video_tag: ipv6sec
 ---

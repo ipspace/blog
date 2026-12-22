@@ -1,9 +1,7 @@
 ---
 date: 2021-06-11 06:14:00+00:00
 series_title: 'Lessons Learned: Technology Still Matters'
-tags:
-- networking fundamentals
-- video
+tags: [ networking fundamentals, video ]
 title: 'Lessons Learned: Technology Still Matters'
 video_tag: netbiz
 networking-fundamentals_tag: v_l

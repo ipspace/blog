@@ -1,8 +1,6 @@
 ---
 date: 2012-10-03 08:18:00+02:00
-tags:
-- IPv6
-- security
+tags: [ IPv6, security ]
 title: You MUST Take Control of IPv6 in Your Network
 url: /2012/10/you-must-take-control-of-ipv6-in-your/
 ---

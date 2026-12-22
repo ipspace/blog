@@ -3,8 +3,7 @@ date: 2025-10-13 08:30:00+02:00
 netlab_tag: extend
 pre_scroll: true
 series_title: Embed Configuration Templates in a Lab Topology File
-tags:
-- netlab
+tags: [ netlab ]
 title: "netlab: Embed Configuration Templates in a Lab Topology File"
 ---
 A few days ago, I [described how you can use the new **config.inline** functionality](/2025/10/netlab-simple-configuration-changes/) to apply additional configuration commands to individual devices in a *netlab*-powered lab. 

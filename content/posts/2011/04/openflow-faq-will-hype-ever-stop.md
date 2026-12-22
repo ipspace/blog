@@ -15,10 +15,7 @@ date: 2011-04-19 07:23:00+02:00
 sdn_hype_tag: initial
 series:
 - sdn_hype
-tags:
-- MPLS
-- SDN
-- OpenFlow
+tags: [ MPLS, SDN, OpenFlow ]
 title: 'OpenFlow FAQ: Will the Hype Ever Stop?'
 url: /2011/04/openflow-faq-will-hype-ever-stop/
 ---

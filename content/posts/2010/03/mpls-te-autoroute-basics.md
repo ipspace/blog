@@ -1,8 +1,6 @@
 ---
 date: 2010-03-30 07:07:00.001000+02:00
-tags:
-- MPLS
-- traffic engineering
+tags: [ MPLS, traffic engineering ]
 title: MPLS TE Autoroute Fundamentals
 lastmod: 2020-12-04 14:02:00
 url: /2010/03/mpls-te-autoroute-basics/

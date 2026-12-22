@@ -2,10 +2,7 @@
 date: 2021-05-05 07:21:00+00:00
 series:
 - unnumbered-interfaces
-tags:
-- IP routing
-- bridging
-- networking fundamentals
+tags: [ IP routing, bridging, networking fundamentals ]
 title: 'Back to Basics: Do We Need Interface Addresses?'
 short_summary: |
   In the world of ubiquitous Ethernet and IP, it's common to think that one needs addresses in packet headers in every layer of the protocol stack. However, that's just one option and not exactly the best one in many scenarios.

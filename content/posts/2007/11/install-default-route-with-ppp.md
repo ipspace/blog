@@ -1,9 +1,6 @@
 ---
 date: 2007-11-21 07:45:00+01:00
-tags:
-- PPP
-- WAN
-- ADSL
+tags: [ PPP, WAN, ADSL ]
 title: Install Default Route with PPP
 url: /2007/11/install-default-route-with-ppp/
 ---

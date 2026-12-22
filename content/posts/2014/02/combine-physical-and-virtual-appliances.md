@@ -4,11 +4,7 @@ ha-cloud_tag: private
 high-availability_tag: cloud
 series:
 - ha-cloud
-tags:
-- firewall
-- cloud
-- virtualization
-- high availability
+tags: [ firewall, cloud, virtualization, high availability ]
 title: Combine Physical and Virtual Appliances in a Private Cloud
 url: /2014/02/combine-physical-and-virtual-appliances/
 ---

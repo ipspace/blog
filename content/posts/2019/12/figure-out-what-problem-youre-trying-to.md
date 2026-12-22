@@ -1,9 +1,6 @@
 ---
 date: 2019-12-16 08:38:00+01:00
-tags:
-- design
-- bridging
-- WAN
+tags: [ design, bridging, WAN ]
 title: Figure Out What Problem You’re Trying to Solve
 url: /2019/12/figure-out-what-problem-youre-trying-to/
 ---

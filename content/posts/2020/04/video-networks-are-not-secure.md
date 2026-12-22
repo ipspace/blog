@@ -1,10 +1,7 @@
 ---
 date: 2020-04-10 07:40:00+00:00
 series_title: Networks Are (Not) Secure
-tags:
-- networking fundamentals
-- security
-- video
+tags: [ networking fundamentals, security, video ]
 title: 'Video: Networks Are (Not) Secure'
 video_tag: net101
 networking-fundamentals_tag: v_f

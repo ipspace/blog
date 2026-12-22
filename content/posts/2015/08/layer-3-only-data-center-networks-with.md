@@ -1,14 +1,7 @@
 ---
 date: 2015-08-21 08:47:00+02:00
 media: http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_38-Redistribute_ARP_in_Cumulus_Linux.mp3
-tags:
-- data center
-- fabric
-- IP routing
-- CLNP
-- Cumulus Linux
-- Software Gone Wild
-- podcast
+tags: [ data center, fabric, IP routing, CLNP, Cumulus Linux, Software Gone Wild, podcast ]
 title: Layer-3-Only Data Center Networks with Cumulus Linux on Software Gone Wild
 url: /2015/08/layer-3-only-data-center-networks-with/
 dcbgp_tag: cl

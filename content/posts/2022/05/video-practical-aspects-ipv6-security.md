@@ -1,10 +1,7 @@
 ---
 date: 2022-05-06 06:41:00+00:00
 series_title: Practical Aspects of IPv6 Security
-tags:
-- IPv6
-- security
-- video
+tags: [ IPv6, security, video ]
 title: 'Video: Practical Aspects of IPv6 Security'
 video_tag: ipv6sec
 ---

@@ -1,7 +1,6 @@
 ---
 date: 2007-07-17 07:23:00+02:00
-tags:
-- security
+tags: [ security ]
 title: Totally Stealthy Router
 url: /2007/07/totally-stealthy-router/
 ---

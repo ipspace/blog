@@ -1,10 +1,6 @@
 ---
 date: 2010-07-21 06:49:00.003000+02:00
-tags:
-- bridging
-- data center
-- workshop
-- TRILL
+tags: [ bridging, data center, workshop, TRILL ]
 title: Why Is TRILL Not Routing at Layer-2
 url: /2010/07/why-is-trill-not-routing-at-layer-2/
 ---

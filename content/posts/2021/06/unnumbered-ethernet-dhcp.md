@@ -3,10 +3,7 @@ date: 2021-06-10 08:42:00+00:00
 lastmod: 2021-07-12 18:00:00
 series:
 - unnumbered-interfaces
-tags:
-- DHCP
-- IP routing
-- networking fundamentals
+tags: [ DHCP, IP routing, networking fundamentals ]
 title: Unnumbered Ethernet Interfaces, DHCP Edition
 short_summary: |
   We can make unnumbered Ethernet interfaces work with creative use of static routes pointing to interfaces (not next hops), but how does that work in designs where the clients attached to an unnumbered Ethernet interface use DHCP?

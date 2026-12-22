@@ -1,10 +1,7 @@
 ---
 date: 2023-06-02 06:19:00+00:00
 series_title: Link State Routing Protocol Implementations
-tags:
-- networking fundamentals
-- IP routing
-- video
+tags: [ networking fundamentals, IP routing, video ]
 title: 'Video: Link State Routing Protocol Implementations'
 video_tag: net101
 networking-fundamentals_tag: v_r

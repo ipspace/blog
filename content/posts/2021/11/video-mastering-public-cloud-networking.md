@@ -1,9 +1,7 @@
 ---
 date: 2021-11-05 07:22:00+00:00
 series_title: How Can You Master Public Cloud Networking?
-tags:
-- cloud
-- video
+tags: [ cloud, video ]
 title: 'Video: How Can You Master Public Cloud Networking?'
 video_tag: cloud
 ---

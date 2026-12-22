@@ -1,9 +1,6 @@
 ---
 date: 2009-05-04 07:14:00.004000+02:00
-tags:
-- firewall
-- security
-- QoS
+tags: [ firewall, security, QoS ]
 title: Zone-Based Traffic Policing
 url: /2009/05/zone-based-traffic-policing/
 ---

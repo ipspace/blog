@@ -1,8 +1,7 @@
 ---
 date: 2010-10-07 10:13:00+02:00
 dmvpn_tag: deploy
-tags:
-- DMVPN
+tags: [ DMVPN ]
 title: 'DMVPN: From Concept to Pilot in 36 Hours'
 url: /2010/10/dmvpn-from-concept-to-pilot-in-36-hours/
 ---

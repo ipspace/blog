@@ -1,9 +1,7 @@
 ---
 date: 2019-08-23 08:41:00+02:00
 series_title: Overview of Networking Challenges
-tags:
-- networking fundamentals
-- video
+tags: [ networking fundamentals, video ]
 title: 'Video: Networking Challenges'
 url: /2019/08/video-networking-challenges/
 video_tag: net101

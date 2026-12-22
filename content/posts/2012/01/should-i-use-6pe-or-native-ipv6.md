@@ -1,9 +1,6 @@
 ---
 date: 2012-01-05 10:01:00.001000+01:00
-tags:
-- IPv6
-- design
-- MPLS
+tags: [ IPv6, design, MPLS ]
 title: Should I Use 6PE or Native IPv6 Transport?
 url: /2012/01/should-i-use-6pe-or-native-ipv6/
 ---

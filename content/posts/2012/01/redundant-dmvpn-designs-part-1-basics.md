@@ -2,9 +2,7 @@
 date: 2012-01-17 07:03:00+01:00
 dmvpn_tag: design
 ospf_tag: dmvpn
-tags:
-- DMVPN
-- OSPF
+tags: [ DMVPN, OSPF ]
 title: Redundant DMVPN Designs, Part 1 (the Basics)
 url: /2012/01/redundant-dmvpn-designs-part-1-basics/
 ---

@@ -1,8 +1,6 @@
 ---
 date: 2019-05-28 08:51:00+02:00
-tags:
-- automation
-- data models
+tags: [ automation, data models ]
 title: Model Your Network as a Graph Not a Set of Boxes
 url: /2019/05/model-your-network-as-graph-not-set-of/
 series: [ ssot ]

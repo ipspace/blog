@@ -1,9 +1,7 @@
 ---
 date: 2012-01-24 07:23:00+01:00
 dmvpn_tag: design
-tags:
-- design
-- DMVPN
+tags: [ design, DMVPN ]
 title: Redundant DMVPN Designs, Part 2 (Multiple Uplinks)
 url: /2012/01/redundant-dmvpn-designs-part-2-multiple/
 ---

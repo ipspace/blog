@@ -1,9 +1,6 @@
 ---
 date: 2020-02-02 11:21:00.001000+01:00
-tags:
-- SD-WAN
-- performance
-- worth reading
+tags: [ SD-WAN, performance, worth reading ]
 title: 'Worth Reading: SD-WAN Scalability Challenges'
 url: /2020/02/worth-reading-sd-wan-scalability/
 sd-wan_tag: reality

@@ -3,9 +3,7 @@ cli_tag: finally
 date: 2019-04-26 08:43:00+02:00
 series:
 - cli
-tags:
-- automation
-- configuration
+tags: [ automation, configuration ]
 title: 'Must Watch: History of Cisco IOS CLI'
 series_title: 'History of Cisco IOS CLI'
 url: /2019/04/must-watch-history-of-cisco-ios-cli/

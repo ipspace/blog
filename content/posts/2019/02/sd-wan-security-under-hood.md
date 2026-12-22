@@ -1,10 +1,6 @@
 ---
 date: 2019-02-07 08:08:00+01:00
-tags:
-- security
-- SD-WAN
-- SDN
-- WAN
+tags: [ security, SD-WAN, SDN, WAN ]
 title: SD-WAN Security Under the Hood
 url: /2019/02/sd-wan-security-under-hood/
 sd-wan_tag: security

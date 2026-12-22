@@ -4,8 +4,7 @@ distributed-systems_tag: sdn
 series:
 - distributed-systems
 series_weight: 1100
-tags:
-- SDN
+tags: [ SDN ]
 title: We Need Consistency More Than Controllers
 url: /2014/10/we-need-consistency-more-than/
 ---

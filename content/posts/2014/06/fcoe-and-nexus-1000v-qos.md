@@ -1,9 +1,6 @@
 ---
 date: 2014-06-03 07:36:00+02:00
-tags:
-- FCoE
-- QoS
-- virtualization
+tags: [ FCoE, QoS, virtualization ]
 title: FCoE and Nexus 1000v QoS
 url: /2014/06/fcoe-and-nexus-1000v-qos/
 ---

@@ -1,11 +1,7 @@
 ---
 date: 2021-02-05 07:21:00+00:00
 series_title: Finding Paths Across the Network
-tags:
-- networking fundamentals
-- IP routing
-- switching
-- video
+tags: [ networking fundamentals, IP routing, switching, video ]
 title: 'Video: Finding Paths Across the Network'
 video_tag: net101
 networking-fundamentals_tag: v_s

@@ -4,11 +4,7 @@ ha-cluster_tag: firewall
 high-availability_tag: ignore
 series:
 - ha-cluster
-tags:
-- design
-- data center
-- vMotion
-- high availability
+tags: [ design, data center, vMotion, high availability ]
 title: The Grumpy Old Network Architects and Facebook
 url: /2015/12/the-grumpy-old-network-architects-and/
 ---

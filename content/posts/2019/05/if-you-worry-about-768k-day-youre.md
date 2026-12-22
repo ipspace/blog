@@ -1,10 +1,7 @@
 ---
 date: 2019-05-24 08:04:00+02:00
 series: vagg
-tags:
-- Internet
-- BGP
-- IP routing
+tags: [ Internet, BGP, IP routing ]
 title: If You Worry About 768K Day, You’re Probably Doing Something Wrong
 url: /2019/05/if-you-worry-about-768k-day-youre/
 vagg_tag: basics

@@ -1,7 +1,6 @@
 ---
 date: 2009-11-10 07:28:00.009000+01:00
-tags:
-- QoS
+tags: [ QoS ]
 title: 'Solution: Bandwidth+Police Actions in CB-WFQ'
 url: /2009/11/summary-bandwidthpolice-actions-in-cb/
 ---

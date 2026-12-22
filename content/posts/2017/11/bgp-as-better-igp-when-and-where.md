@@ -3,11 +3,7 @@ date: 2017-11-29 09:13:00+01:00
 dcbgp_tag: newrp
 series:
 - dcbgp
-tags:
-- design
-- data center
-- fabric
-- BGP
+tags: [ design, data center, fabric, BGP ]
 title: BGP as a Better IGP? When and Where?
 url: /2017/11/bgp-as-better-igp-when-and-where/
 ---

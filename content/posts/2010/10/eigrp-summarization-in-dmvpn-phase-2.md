@@ -2,9 +2,7 @@
 date: 2010-10-21 08:19:00.002000+02:00
 dmvpn_tag: routing
 eigrp_tag: deploy
-tags:
-- DMVPN
-- EIGRP
+tags: [ DMVPN, EIGRP ]
 title: EIGRP Summarization in DMVPN Phase 2 Networks
 url: /2010/10/eigrp-summarization-in-dmvpn-phase-2/
 ---

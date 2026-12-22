@@ -1,10 +1,7 @@
 ---
 date: 2021-05-07 07:01:00+00:00
 series_title: IP Routing Fundamentals
-tags:
-- IP routing
-- networking fundamentals
-- video
+tags: [ IP routing, networking fundamentals, video ]
 title: 'Video: IP Routing Fundamentals'
 video_tag: net101
 networking-fundamentals_tag: v_s

@@ -2,12 +2,7 @@
 date: 2014-11-14 09:05:00+01:00
 dmvpn_tag: other
 media: http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_15-Viptela_Secure_Extensible_Network.mp3
-tags:
-- DMVPN
-- podcast
-- SDN
-- WAN
-- Software Gone Wild
+tags: [ DMVPN, podcast, SDN, WAN, Software Gone Wild ]
 title: 'Viptela SEN: Hybrid WAN Connectivity with an SDN Twist'
 url: /2014/11/viptela-sen-hybrid-wan-connectivity/
 ---

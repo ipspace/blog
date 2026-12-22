@@ -4,8 +4,7 @@ date: 2019-05-30 08:41:00+02:00
 series_weight: 100
 series:
 - cli
-tags:
-- automation
+tags: [ automation ]
 title: 'Remember: Don’t Panic'
 url: /2019/05/remember-dont-panic/
 ---

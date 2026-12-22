@@ -1,11 +1,7 @@
 ---
 date: 2017-09-01 08:32:00+02:00
 series_title: Building Data Center Fabrics with SPB
-tags:
-- bridging
-- data center
-- fabric
-- video
+tags: [ bridging, data center, fabric, video ]
 title: 'Video: Building Data Center Fabrics with SPB'
 url: /2017/09/video-building-data-center-fabrics-with/
 video_tag: clos

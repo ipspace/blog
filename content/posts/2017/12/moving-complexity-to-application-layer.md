@@ -1,11 +1,7 @@
 ---
 date: 2017-12-12 08:53:00+01:00
 high-availability_tag: app
-tags:
-- DNS
-- Internet
-- load balancing
-- high availability
+tags: [ DNS, Internet, load balancing, high availability ]
 title: Moving Complexity to Application Layer?
 url: /2017/12/moving-complexity-to-application-layer/
 ---

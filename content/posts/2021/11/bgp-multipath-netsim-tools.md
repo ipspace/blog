@@ -3,9 +3,7 @@ date: 2021-11-09 07:03:00+00:00
 lastmod: 2022-02-15 15:42:00
 netlab_tag: use
 series_title: Creating BGP Multipath Lab
-tags:
-- BGP
-- netlab
+tags: [ BGP, netlab ]
 title: Creating BGP Multipath Lab with netlab
 series: bgp-labs
 bgp-labs_tag: diy

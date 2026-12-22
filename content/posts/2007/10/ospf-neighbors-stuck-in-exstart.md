@@ -1,8 +1,7 @@
 ---
 date: 2007-10-24 07:06:00+02:00
 ospf_tag: adj
-tags:
-- OSPF
+tags: [ OSPF ]
 title: OSPF Neighbors Stuck in EXSTART
 url: /2007/10/ospf-neighbors-stuck-in-exstart/
 ---

@@ -1,8 +1,6 @@
 ---
 date: 2013-06-21 07:55:00+02:00
-tags:
-- BGP
-- MPLS VPN
+tags: [ BGP, MPLS VPN ]
 title: EIBGP Load Balancing
 url: /2013/06/eibgp-load-balancing/
 series: bgp-vpn

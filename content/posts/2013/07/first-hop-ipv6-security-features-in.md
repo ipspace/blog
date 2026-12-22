@@ -1,9 +1,6 @@
 ---
 date: 2013-07-18 07:40:00+02:00
-tags:
-- IPv6
-- security
-- LAN
+tags: [ IPv6, security, LAN ]
 title: First-Hop IPv6 Security Features in Cisco IOS
 url: /2013/07/first-hop-ipv6-security-features-in/
 ---

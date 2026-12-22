@@ -16,9 +16,7 @@ sdn_101_tag: extra
 series:
 - sdn_101
 series_weight: 100
-tags:
-- SDN
-- OpenFlow
+tags: [ SDN, OpenFlow ]
 title: OpenFlow and SDN – Do You Want to Build Your Own Racing Car?
 url: /2013/05/openflow-and-sdn-do-you-want-to-build/
 ---

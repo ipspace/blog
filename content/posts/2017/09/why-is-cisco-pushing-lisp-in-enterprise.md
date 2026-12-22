@@ -1,9 +1,6 @@
 ---
 date: 2017-09-11 08:22:00+02:00
-tags:
-- switching
-- LISP
-- LAN
+tags: [ switching, LISP, LAN ]
 title: Why Is Cisco Pushing LISP in Enterprise Campus?
 url: /2017/09/why-is-cisco-pushing-lisp-in-enterprise/
 ---

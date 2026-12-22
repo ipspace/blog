@@ -20,9 +20,7 @@ sdn_101_tag: intro
 series:
 - sdn_101
 series_weight: 180
-tags:
-- SDN
-- OpenFlow
+tags: [ SDN, OpenFlow ]
 title: Does Centralized Control Plane Make Sense?
 url: /2014/05/does-centralized-control-plane-make/
 ---

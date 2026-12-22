@@ -5,9 +5,7 @@ niac_tag: rest
 series:
 - niac
 - cli
-tags:
-- automation
-- SDN
+tags: [ automation, SDN ]
 title: Can We Make REST API Transactional Across Multiple Calls?
 url: /2019/10/can-we-make-rest-api-transactional/
 ---

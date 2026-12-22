@@ -1,8 +1,6 @@
 ---
 date: 2017-10-12 10:38:00+02:00
-tags:
-- automation
-- Ansible
+tags: [ automation, Ansible ]
 title: Turn Your Ansible Playbook into a Bash Command
 url: /2017/10/turn-your-ansible-playbook-into-bash/
 lastmod: 2022-02-17 16:27:00

@@ -1,10 +1,6 @@
 ---
 date: 2012-07-24 07:25:00+02:00
-tags:
-- bridging
-- data center
-- service providers
-- WAN
+tags: [ bridging, data center, service providers, WAN ]
 title: The Difference Between Metro Ethernet and Stretched Data Center Subnets
 url: /2012/07/the-difference-between-metro-ethernet/
 ---

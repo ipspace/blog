@@ -1,8 +1,6 @@
 ---
 date: 2006-10-15 17:56:00+02:00
-tags:
-- HTTP
-- web
+tags: [ HTTP, web ]
 title: Cisco IOS Web Server
 url: /2006/10/cisco-ios-web-server/
 ---

@@ -1,10 +1,7 @@
 ---
 date: 2020-08-28 05:55:00+00:00
 series_title: Networks Are Not Homogenous
-tags:
-- networking fundamentals
-- Internet
-- video
+tags: [ networking fundamentals, Internet, video ]
 title: 'Video: Networks Are Not Homogenous'
 video_tag: net101
 networking-fundamentals_tag: v_f

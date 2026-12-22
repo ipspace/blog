@@ -1,8 +1,7 @@
 ---
 date: 2012-11-23 07:06:00+01:00
 eigrp_tag: basic
-tags:
-- EIGRP
+tags: [ EIGRP ]
 title: EIGRP Loop Prevention Logic
 url: /2012/11/eigrp-loop-prevention-logic/
 ---

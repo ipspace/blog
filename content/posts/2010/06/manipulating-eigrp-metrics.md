@@ -1,8 +1,7 @@
 ---
 date: 2010-06-22 06:55:00.005000+02:00
 eigrp_tag: deploy
-tags:
-- EIGRP
+tags: [ EIGRP ]
 title: Manipulating EIGRP Metrics
 url: /2010/06/manipulating-eigrp-metrics/
 ---

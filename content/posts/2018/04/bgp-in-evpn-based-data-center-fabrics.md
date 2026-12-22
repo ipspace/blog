@@ -5,10 +5,7 @@ evpn_tag: design
 series:
 - dcbgp
 series_weight: 800
-tags:
-- design
-- BGP
-- EVPN
+tags: [ design, BGP, EVPN ]
 title: BGP in EVPN-Based Data Center Fabrics (Updated)
 url: /2018/04/bgp-in-evpn-based-data-center-fabrics/
 ---

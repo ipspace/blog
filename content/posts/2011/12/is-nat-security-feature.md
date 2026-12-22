@@ -1,9 +1,6 @@
 ---
 date: 2011-12-20 07:01:00+01:00
-tags:
-- firewall
-- security
-- NAT
+tags: [ firewall, security, NAT ]
 title: Is NAT a Security Feature?
 url: /2011/12/is-nat-security-feature/
 ---

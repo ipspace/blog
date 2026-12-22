@@ -1,8 +1,6 @@
 ---
 date: 2008-04-27 07:54:00.003000+02:00
-tags:
-- IP routing
-- CLNP
+tags: [ IP routing, CLNP ]
 title: What Is CLNS?
 url: /2008/04/what-is-clns/
 ---

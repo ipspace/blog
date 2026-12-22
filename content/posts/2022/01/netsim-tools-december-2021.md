@@ -1,8 +1,7 @@
 ---
 date: 2022-01-03 09:13:00+00:00
 netlab_tag: archive
-tags:
-- netlab
+tags: [ netlab ]
 title: 'netsim-tools: New in December 2021'
 ---
 [Tons of new things](https://netlab.tools/release/1.0/) were added to *[netsim-tools](https://netlab.tools/)* in December 2021:

@@ -1,7 +1,6 @@
 ---
 date: 2009-03-18 07:02:00+01:00
-tags:
-- BGP
+tags: [ BGP ]
 title: 'Network Migration with BGP Local-AS Feature'
 url: /2009/03/bgp-local-as-feature-basics/
 lastmod: 2025-04-13 09:05:00+02:00

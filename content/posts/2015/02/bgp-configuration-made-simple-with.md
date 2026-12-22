@@ -1,9 +1,6 @@
 ---
 date: 2015-02-23 09:02:00+01:00
-tags:
-- SDN
-- BGP
-- Cumulus Linux
+tags: [ SDN, BGP, Cumulus Linux ]
 title: BGP Configuration Made Simple with Cumulus Linux
 url: /2015/02/bgp-configuration-made-simple-with/
 dcbgp_tag: cl

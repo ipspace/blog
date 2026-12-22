@@ -4,11 +4,7 @@ ha-cluster_tag: overview
 high-availability_tag: ignore
 series:
 - ha-cluster
-tags:
-- design
-- firewall
-- data center
-- high availability
+tags: [ design, firewall, data center, high availability ]
 title: Never Take Two Chronometers to Sea
 url: /2017/01/never-take-two-chronometers-to-sea/
 ---

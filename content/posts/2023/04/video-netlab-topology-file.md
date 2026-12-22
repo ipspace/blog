@@ -2,9 +2,7 @@
 date: 2023-04-14 06:51:00+00:00
 netlab_tag: video
 series_title: netlab Topology File
-tags:
-- video
-- netlab
+tags: [ video, netlab ]
 title: 'Video: netlab Topology File'
 video_tag: netlab
 ---

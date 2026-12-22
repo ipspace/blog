@@ -1,9 +1,6 @@
 ---
 date: 2015-12-02 10:34:00+01:00
-tags:
-- switching
-- OpenFlow
-- performance
+tags: [ switching, OpenFlow, performance ]
 title: Is Flow-Based Forwarding Just Marketing Fluff?
 url: /2015/12/is-flow-based-forwarding-just-marketing/
 ---

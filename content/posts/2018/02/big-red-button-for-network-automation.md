@@ -3,8 +3,7 @@ cli_tag: real
 date: 2018-02-22 13:26:00+01:00
 series:
 - cli
-tags:
-- automation
+tags: [ automation ]
 title: Big Red Button for Network Automation
 url: /2018/02/big-red-button-for-network-automation/
 ---

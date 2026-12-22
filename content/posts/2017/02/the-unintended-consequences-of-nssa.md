@@ -1,9 +1,7 @@
 ---
 date: 2017-02-09 10:39:00+01:00
 ospf_tag: fa
-tags:
-- design
-- OSPF
+tags: [ design, OSPF ]
 title: The Unintended Consequences of NSSA Kludges
 url: /2017/02/the-unintended-consequences-of-nssa/
 ---

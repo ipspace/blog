@@ -5,9 +5,7 @@ mlag_tag: video
 series:
 - mlag
 series_title: MLAG with EVPN
-tags:
-- video
-- EVPN
+tags: [ video, EVPN ]
 title: 'Video: MLAG with EVPN Deep Dive'
 video_tag: evpn
 ---

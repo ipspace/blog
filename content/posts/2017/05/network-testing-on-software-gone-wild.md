@@ -5,10 +5,7 @@ media: http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_
 series:
 - cicd
 series_weight: 500
-tags:
-- automation
-- podcast
-- Software Gone Wild
+tags: [ automation, podcast, Software Gone Wild ]
 title: Network Testing on Software Gone Wild
 url: /2017/05/network-testing-on-software-gone-wild/
 ---

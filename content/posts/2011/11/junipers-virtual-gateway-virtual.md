@@ -1,8 +1,6 @@
 ---
 date: 2011-11-10 16:45:00+01:00
-tags:
-- security
-- virtualization
+tags: [ security, virtualization ]
 title: Juniper’s Virtual Gateway – A Virtual Firewall Done Right
 url: /2011/11/junipers-virtual-gateway-virtual/
 ---

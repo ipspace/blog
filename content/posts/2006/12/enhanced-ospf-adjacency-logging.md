@@ -1,10 +1,7 @@
 ---
 date: 2007-01-09 22:12:00+01:00
 ospf_tag: config
-tags:
-- syslog
-- OSPF
-- logging
+tags: [ syslog, OSPF, logging ]
 title: Enhanced OSPF Adjacency Logging
 pre_scroll: True
 url: /2006/12/enhanced-ospf-adjacency-logging/

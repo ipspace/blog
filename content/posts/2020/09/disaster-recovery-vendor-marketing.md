@@ -4,11 +4,7 @@ dr_tag: vendor
 high-availability_tag: dr
 series:
 - dr
-tags:
-- virtualization
-- data center
-- vMotion
-- high availability
+tags: [ virtualization, data center, vMotion, high availability ]
 title: 'Disaster Recovery: A Vendor Marketing Tale'
 ---
 Several engineers formerly working for a large virtualization vendor were pretty upset with me when I claimed that the [virtualization consultants promote](/2019/10/disaster-recovery-faking-take-two/) "_disaster recovery using stretched VLANs_" designs instead of alternatives that would implement proper separation of failure domains.

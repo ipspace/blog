@@ -4,11 +4,7 @@ date: 2013-08-29 10:14:00+02:00
 lastmod: 2023-02-01 13:35:00
 series:
 - anycast
-tags:
-- firewall
-- data center
-- IP routing
-- virtualization
+tags: [ firewall, data center, IP routing, virtualization ]
 title: Virtual Appliance Routing – Network Engineer’s Survival Guide
 url: /2013/08/virtual-appliance-routing-network/
 ---

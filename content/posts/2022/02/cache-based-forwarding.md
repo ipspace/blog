@@ -3,10 +3,7 @@ date: 2022-02-24 08:57:00+00:00
 lastmod: 2022-02-28 16:07:00
 series:
 - forwarding
-tags:
-- networking fundamentals
-- switching
-- LISP
+tags: [ networking fundamentals, switching, LISP ]
 title: Cache-Based Packet Forwarding
 short_summary: |
   Network devices were always pushed to the bleeding edge of performance, and smart programmers always tried to optimize the CPU-intensive processes. One obvious packet-forwarding optimization relies on the fact that, within a short timeframe, most packets have to be forwarded to a small set of destinations. Welcome to the wonderful world of cache-based forwarding.

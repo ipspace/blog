@@ -1,8 +1,6 @@
 ---
 date: 2007-06-21 17:25:00+02:00
-tags:
-- MPLS
-- network management
+tags: [ MPLS, network management ]
 title: MPLS Ping and Traceroute
 url: /2007/06/mpls-ping-and-traceroute/
 ---

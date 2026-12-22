@@ -7,9 +7,7 @@ series:
 - ha-switching
 - distributed-systems
 series_title: Non-Stop Routing (NSR)
-tags:
-- IP routing
-- high availability
+tags: [ IP routing, high availability ]
 title: Non-Stop Routing (NSR) 101
 ---
 After [Non-Stop Forwarding](/2021/09/non-stop-forwarding/), [Stateful Switchover](/2021/09/stateful-switchover/) and [Graceful Restart](/2021/09/graceful-restart/), it's time for the pinnacle of *high-availability switching*: Non-Stop Routing (NSR)[^JNSR].

@@ -2,9 +2,7 @@
 date: 2020-05-22 07:20:00+00:00
 sd-wan_tag: cisco
 series_title: Cisco SD-WAN Solution Architecture and Components
-tags:
-- SD-WAN
-- video
+tags: [ SD-WAN, video ]
 title: 'Video: Cisco SD-WAN Solution Architecture and Components'
 video_tag: sd-wan
 ---

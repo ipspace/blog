@@ -4,10 +4,7 @@ ha-switching_tag: control
 high-availability_tag: external
 series:
 - ha-switching
-tags:
-- IP routing
-- high availability
-- networking fundamentals
+tags: [ IP routing, high availability, networking fundamentals ]
 title: Graceful Restart and Routing Protocol Convergence
 ---
 I'm always amazed when I encounter networking engineers who want to have a fast-converging network using Non-Stop Forwarding (which implies Graceful Restart). It's even worse than asking for smooth-running heptagonal wheels.

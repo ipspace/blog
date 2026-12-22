@@ -16,10 +16,7 @@ openflow_101_tag: ugly
 series:
 - openflow_101
 series_weight: 160
-tags:
-- SDN
-- data center
-- OpenFlow
+tags: [ SDN, data center, OpenFlow ]
 title: 'OpenFlow: BIOS Does Not a Server Make'
 url: /2011/04/openflow-bios-does-not-server-make/
 ---

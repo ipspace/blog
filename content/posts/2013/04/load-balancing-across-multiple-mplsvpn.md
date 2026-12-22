@@ -1,9 +1,6 @@
 ---
 date: 2013-04-11 07:17:00+02:00
-tags:
-- BGP
-- load balancing
-- MPLS VPN
+tags: [ BGP, load balancing, MPLS VPN ]
 title: Load Balancing Across Multiple MPLS/VPN Providers
 url: /2013/04/load-balancing-across-multiple-mplsvpn/
 series: bgp-vpn

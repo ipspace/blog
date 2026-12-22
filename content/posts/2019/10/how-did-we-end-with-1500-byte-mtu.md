@@ -1,8 +1,7 @@
 ---
 date: 2019-10-16 08:18:00+02:00
 networking-fundamentals_tag: history
-tags:
-- networking fundamentals
+tags: [ networking fundamentals ]
 title: How Did We End with 1500-Byte MTU?
 url: /2019/10/how-did-we-end-with-1500-byte-mtu/
 ---

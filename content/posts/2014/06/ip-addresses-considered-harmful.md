@@ -1,8 +1,6 @@
 ---
 date: 2014-06-13 07:20:00+02:00
-tags:
-- Internet
-- worth reading
+tags: [ Internet, worth reading ]
 title: IP Addresses Considered Harmful
 url: /2014/06/ip-addresses-considered-harmful/
 ---

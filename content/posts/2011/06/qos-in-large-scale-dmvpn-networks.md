@@ -1,10 +1,7 @@
 ---
 date: 2011-06-14 07:10:00+02:00
 dmvpn_tag: integrate
-tags:
-- DMVPN
-- workshop
-- QoS
+tags: [ DMVPN, workshop, QoS ]
 title: QoS in Large-Scale DMVPN Networks
 url: /2011/06/qos-in-large-scale-dmvpn-networks/
 ---

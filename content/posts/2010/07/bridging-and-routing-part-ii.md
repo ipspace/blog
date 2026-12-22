@@ -1,11 +1,6 @@
 ---
 date: 2010-07-22 07:23:00.003000+02:00
-tags:
-- bridging
-- data center
-- workshop
-- IP routing
-- TRILL
+tags: [ bridging, data center, workshop, IP routing, TRILL ]
 title: Bridging and Routing, Part II
 url: /2010/07/bridging-and-routing-part-ii/
 ---

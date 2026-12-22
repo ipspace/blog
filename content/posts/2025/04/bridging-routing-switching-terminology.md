@@ -1,8 +1,7 @@
 ---
 date: 2025-04-25 07:45:00+02:00
 networking-fundamentals_tag: switching
-tags:
-- networking fundamentals
+tags: [ networking fundamentals ]
 title: Switching, Routing, and Bridging Terminology
 series_title: Terminology
 comment: |

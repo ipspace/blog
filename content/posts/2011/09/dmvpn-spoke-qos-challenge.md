@@ -1,8 +1,7 @@
 ---
 date: 2011-09-29 07:14:00+02:00
 dmvpn_tag: integrate
-tags:
-- DMVPN
+tags: [ DMVPN ]
 title: 'DMVPN: Spoke QoS Challenge'
 url: /2011/09/dmvpn-spoke-qos-challenge/
 ---

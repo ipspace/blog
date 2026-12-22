@@ -1,10 +1,7 @@
 ---
 date: 2009-06-12 06:59:00+02:00
 eigrp_tag: deploy
-tags:
-- EIGRP
-- IPsec
-- GRE
+tags: [ EIGRP, IPsec, GRE ]
 title: GRE Keepalives or EIGRP Hellos?
 url: /2009/06/gre-keepalives-or-eigrp-hellos/
 ---

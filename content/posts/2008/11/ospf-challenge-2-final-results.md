@@ -1,8 +1,7 @@
 ---
 date: 2008-11-04 11:43:00+01:00
 ospf_tag: adj
-tags:
-- OSPF
+tags: [ OSPF ]
 title: 'Mixing Numbered and Unnumbered OSPF Interfaces: Solution'
 url: /2008/11/ospf-challenge-2-final-results/
 ---

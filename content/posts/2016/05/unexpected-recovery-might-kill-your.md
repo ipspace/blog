@@ -4,10 +4,7 @@ dr_tag: intro
 high-availability_tag: dr
 series:
 - dr
-tags:
-- design
-- data center
-- high availability
+tags: [ design, data center, high availability ]
 title: Unexpected Recovery Might Kill Your Data Center
 url: /2016/05/unexpected-recovery-might-kill-your/
 ---

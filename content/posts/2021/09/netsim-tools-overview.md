@@ -4,8 +4,7 @@ lastmod: 2022-08-27 16:44:00
 netlab_tag: overview
 series_title: Overview
 series_weight: 100
-tags:
-- netlab
+tags: [ netlab ]
 title: netlab Overview
 ---
 In December 2020, I got sick-and-tired of handcrafting Vagrantfiles and decided to write a tool that would, given a target networking lab topology in a text file, produce the corresponding Vagrantfile for my favorite environment (libvirt on Ubuntu). Nine months later, that idea turned into a pretty comprehensive tool targeting *networking engineers who like to work with CLI and text-based configuration files*. If you happen to be of the GUI/mouse persuasion, please stop reading; this tool is not for you.

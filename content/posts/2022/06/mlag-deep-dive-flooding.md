@@ -6,8 +6,7 @@ series:
 - mlag
 series_title: Layer-2 Flooding
 series_weight: 800
-tags:
-- switching
+tags: [ switching ]
 title: 'MLAG Deep Dive: Layer-2 Flooding'
 ---
 In the [previous blog post](/2022/06/mlag-deep-dive-mac-learning/) of the [*MLAG Technology Deep Dive* series](/series/mlag/#technology-deep-dive), we explored the intricacies of layer-2 unicast forwarding. Now let's focus on layer-2 BUM[^BUM] flooding functionality of an MLAG system. 

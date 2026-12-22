@@ -2,8 +2,7 @@
 date: 2022-05-11 06:36:00+00:00
 netlab_tag: archive
 series_title: VLANs, Hardware Labs, VRF Loopbacks (Release 1.2.2)
-tags:
-- netlab
+tags: [ netlab ]
 title: 'New in netlab: VLANs, Hardware Labs, VRF Loopbacks'
 ---
 Here's a short list of major goodies included in netsim-tools release 1.2.2:

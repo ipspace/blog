@@ -1,9 +1,7 @@
 ---
 date: 2011-05-02 06:33:00.002000+02:00
 dmvpn_tag: quirk
-tags:
-- DMVPN
-- workshop
+tags: [ DMVPN, workshop ]
 title: NHRP Convergence Issues in Multi-Hub DMVPN Networks
 url: /2011/05/nhrp-convergence-issues-in-multi-hub/
 ---

@@ -1,9 +1,7 @@
 ---
 date: 2008-10-01 06:49:00.001000+02:00
 ospf_tag: dmvpn
-tags:
-- OSPF
-- RIP
+tags: [ OSPF, RIP ]
 title: RIP Rocks in Low-End Hub-and-Spoke Networks
 url: /2008/10/rip-rocks-in-low-end-hub-and-spoke/
 ---

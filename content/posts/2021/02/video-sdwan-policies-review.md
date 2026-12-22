@@ -2,9 +2,7 @@
 date: 2021-02-12 08:00:00+00:00
 sd-wan_tag: cisco
 series_title: Cisco SD-WAN Policies Review
-tags:
-- SD-WAN
-- video
+tags: [ SD-WAN, video ]
 title: 'Video: Cisco SD-WAN Policies Review'
 video_tag: sd-wan
 ---

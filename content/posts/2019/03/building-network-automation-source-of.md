@@ -1,8 +1,6 @@
 ---
 date: 2019-03-07 09:28:00+01:00
-tags:
-- automation
-- data models
+tags: [ automation, data models ]
 title: Building Network Automation Source-of-Truth (Part 2)
 url: /2019/03/building-network-automation-source-of/
 series: [ ssot ]

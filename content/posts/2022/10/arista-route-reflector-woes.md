@@ -2,9 +2,7 @@
 date: 2022-10-06 06:05:00+00:00
 evpn_tag: details
 lastmod: 2022-11-03 16:36:00
-tags:
-- BGP
-- EVPN
+tags: [ BGP, EVPN ]
 title: More Arista EOS BGP Route Reflector Woes
 series: [ bgp_nh, bgp-rr ]
 bgp_nh_tag: quirks

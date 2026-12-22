@@ -4,8 +4,7 @@ dr_tag: life
 high-availability_tag: dr
 series:
 - dr
-tags:
-- high availability
+tags: [ high availability ]
 title: "Disaster Recovery: Lessons Learned"
 url: /2011/07/disasters-and-recoveries-part-2/
 ---

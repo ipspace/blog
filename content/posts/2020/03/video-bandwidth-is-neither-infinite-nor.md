@@ -1,10 +1,7 @@
 ---
 date: 2020-03-13 08:05:00+01:00
 series_title: Bandwidth Is Neither Infinite Nor Cheap
-tags:
-- networking fundamentals
-- video
-- WAN
+tags: [ networking fundamentals, video, WAN ]
 title: 'Video: Bandwidth Is Neither Infinite nor Cheap'
 url: /2020/03/video-bandwidth-is-neither-infinite-nor/
 video_tag: net101

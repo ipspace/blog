@@ -1,7 +1,6 @@
 ---
 date: 2009-03-02 06:47:00.001000+01:00
-tags:
-- BGP
+tags: [ BGP ]
 title: 'BGP AS-Path Prepending: Technical Details'
 series: bgp-essentials
 url: /2009/03/as-path-prepending-technical-details/

@@ -8,10 +8,7 @@ openflow_101_tag: ugly
 series:
 - openflow_101
 series_weight: 180
-tags:
-- SDN
-- switching
-- OpenFlow
+tags: [ SDN, switching, OpenFlow ]
 title: You Don’t Need OpenFlow to Solve Every Age-Old Problem
 url: /2011/09/you-dont-need-openflow-to-solve-every/
 ---

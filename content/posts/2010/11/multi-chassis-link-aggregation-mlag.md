@@ -4,9 +4,7 @@ mlag_tag: implement
 more_blurb: true
 series:
 - mlag
-tags:
-- link aggregation
-- data center
+tags: [ link aggregation, data center ]
 title: External Brains Driving an MLAG Cluster
 url: /2010/11/multi-chassis-link-aggregation-mlag/
 ---

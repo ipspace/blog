@@ -4,12 +4,7 @@ dr_tag: intro
 high-availability_tag: dr
 series:
 - dr
-tags:
-- data center
-- workshop
-- overlay networks
-- virtualization
-- high availability
+tags: [ data center, workshop, overlay networks, virtualization, high availability ]
 title: Simplify Your Disaster Recovery with Virtual Appliances
 url: /2013/05/simplify-your-disaster-recovery-with/
 ---

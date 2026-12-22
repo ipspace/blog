@@ -1,8 +1,6 @@
 ---
 date: 2009-08-24 06:49:00.002000+02:00
-tags:
-- Internet
-- networking fundamentals
+tags: [ Internet, networking fundamentals ]
 title: 'What Went Wrong: The Socket API'
 url: /2009/08/what-went-wrong-socket-api/
 networking-fundamentals_tag: history

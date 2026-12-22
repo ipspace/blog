@@ -3,9 +3,7 @@ date: 2010-02-26 09:06:00+01:00
 multihoming_tag: ipv6
 series:
 - multihoming
-tags:
-- IPv6
-- workshop
+tags: [ IPv6, workshop ]
 title: IPv6 Myths
 url: /2010/02/ipv6-myths/
 ---

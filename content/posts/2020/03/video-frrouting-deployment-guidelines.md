@@ -1,9 +1,7 @@
 ---
 date: 2020-03-20 08:56:00+01:00
 series_title: FRRouting Deployment Guidelines
-tags:
-- video
-- BGP
+tags: [ video, BGP ]
 title: 'Video: FRRouting Deployment Guidelines'
 url: /2020/03/video-frrouting-deployment-guidelines/
 video_tag: frr

@@ -4,10 +4,7 @@ dr_tag: stretch
 high-availability_tag: dr
 series:
 - dr
-tags:
-- high availability
-- data center
-- design
+tags: [ high availability, data center, design ]
 title: 'Stretched VLANs: What Problem Are You Trying to Solve?'
 ---
 One of ipSpace.net subscribers sent me this interesting question:

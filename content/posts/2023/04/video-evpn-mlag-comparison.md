@@ -4,9 +4,7 @@ evpn_tag: video
 mlag_tag: video
 series:
 - mlag
-tags:
-- video
-- EVPN
+tags: [ video, EVPN ]
 title: Advantages and Drawbacks of EVPN-Based Multihoming
 video_tag: evpn
 ---

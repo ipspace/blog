@@ -4,11 +4,7 @@ ha-cloud_tag: private
 high-availability_tag: cloud
 series:
 - ha-cloud
-tags:
-- design
-- data center
-- cloud
-- high availability
+tags: [ design, data center, cloud, high availability ]
 title: Use a Disaster Recovery Project to Build Your New Cloud
 url: /2014/11/use-disaster-recovery-project-to-build/
 ---

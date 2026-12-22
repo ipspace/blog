@@ -1,10 +1,7 @@
 ---
 date: 2021-10-01 06:20:00+00:00
 series_title: Public Cloud Networking Is Different
-tags:
-- cloud
-- IP routing
-- video
+tags: [ cloud, IP routing, video ]
 title: 'Video: Public Cloud Networking Is Different'
 video_tag: cloud
 ---

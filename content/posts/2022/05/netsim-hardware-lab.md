@@ -1,8 +1,7 @@
 ---
 date: 2022-05-05 06:57:00+00:00
 netlab_tag: guidelines
-tags:
-- netlab
+tags: [ netlab ]
 title: Configure Hardware Labs with netlab
 ---
 *[netlab](https://netlab.tools/)* started as a [simple tool to create virtual lab topologies](/2020/12/build-labs-netsim-tools/) (I hated creating *Vagrantfiles* describing complex topologies), but when it morphed into an ever-growing "_configure all the boring stuff in your lab from a high-level description_"  thingie, it gave creative networking engineers an interesting idea: could we use this tool to do all the stuff we always hated doing in our physical labs?

@@ -1,11 +1,7 @@
 ---
 date: 2018-01-26 09:14:00+01:00
 series_title: Big- or Small-Buffer Switches
-tags:
-- switching
-- data center
-- fabric
-- video
+tags: [ switching, data center, fabric, video ]
 title: 'Video: Big- or Small-Buffer Switches'
 url: /2018/01/video-big-or-small-buffer-switches/
 video_tag: switch

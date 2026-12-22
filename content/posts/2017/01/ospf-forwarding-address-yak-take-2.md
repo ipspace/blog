@@ -1,9 +1,7 @@
 ---
 date: 2017-01-26 08:48:00+01:00
 ospf_tag: fa
-tags:
-- design
-- OSPF
+tags: [ design, OSPF ]
 title: 'OSPF Forwarding Address YAK: Take 2'
 url: /2017/01/ospf-forwarding-address-yak-take-2/
 ---

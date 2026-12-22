@@ -1,9 +1,6 @@
 ---
 date: 2015-07-21 11:17:00+02:00
-tags:
-- SD-WAN
-- SDN
-- WAN
+tags: [ SD-WAN, SDN, WAN ]
 title: Reliability of SD-WAN and Hybrid WAN Solutions
 url: /2015/07/reliability-of-sd-wan-and-hybrid-wan/
 sd-wan_tag: bc

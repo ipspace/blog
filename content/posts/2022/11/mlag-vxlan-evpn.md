@@ -7,9 +7,7 @@ mlag_tag: evpn
 series:
 - mlag
 - anycast
-tags:
-- EVPN
-- VXLAN
+tags: [ EVPN, VXLAN ]
 title: Using EVPN/VXLAN with MLAG Clusters
 ---
 There's no better way to start this blog post than with a widespread myth: we don't need MLAG now that most vendors have implemented EVPN multihoming.

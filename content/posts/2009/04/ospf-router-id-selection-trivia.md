@@ -1,8 +1,7 @@
 ---
 date: 2009-04-25 09:11:00+02:00
 ospf_tag: details
-tags:
-- OSPF
+tags: [ OSPF ]
 title: OSPF Router ID Selection Trivia
 url: /2009/04/ospf-router-id-selection-trivia/
 ---

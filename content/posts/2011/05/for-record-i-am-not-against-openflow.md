@@ -15,8 +15,7 @@ lastmod: 2022-07-06 14:40:00
 sdn_hype_tag: initial
 series:
 - sdn_hype
-tags:
-- OpenFlow
+tags: [ OpenFlow ]
 title: 'For the Record: I Am Not Against OpenFlow ...'
 url: /2011/05/for-record-i-am-not-against-openflow/
 ---

@@ -1,7 +1,6 @@
 ---
 date: 2009-03-09 06:56:00.004000+01:00
-tags:
-- MPLS VPN
+tags: [ MPLS VPN ]
 title: Build a VPN Across Your IP Network with Multi-VRF Feature
 url: /2009/03/build-vpn-across-your-ip-network-with/
 ---

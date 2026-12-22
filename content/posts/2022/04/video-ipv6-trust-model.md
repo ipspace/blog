@@ -1,10 +1,7 @@
 ---
 date: 2022-04-08 07:06:00+00:00
 series_title: IPv6 Trust Model
-tags:
-- IPv6
-- security
-- video
+tags: [ IPv6, security, video ]
 title: 'Video: IPv6 Trust Model'
 video_tag: ipv6sec
 ---

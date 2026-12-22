@@ -1,8 +1,6 @@
 ---
 date: 2011-01-27 06:44:00.001000+01:00
-tags:
-- data center
-- virtualization
+tags: [ data center, virtualization ]
 title: 'VMware Cluster: Up and Running in Three Hours'
 url: /2011/01/vmware-cluster-up-and-running-in-three/
 cdate: 2022-07-10

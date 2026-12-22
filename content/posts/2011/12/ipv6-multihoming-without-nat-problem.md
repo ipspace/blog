@@ -11,11 +11,7 @@ high-availability_tag: multihoming
 multihoming_tag: ipv6
 series:
 - multihoming
-tags:
-- IPv6
-- NAT
-- Internet
-- high availability
+tags: [ IPv6, NAT, Internet, high availability ]
 title: 'IPv6 Multihoming Without NAT: The Problem'
 url: /2011/12/ipv6-multihoming-without-nat-problem/
 ---

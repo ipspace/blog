@@ -2,10 +2,7 @@
 date: 2020-08-24 06:48:00+00:00
 ospf_tag: read
 series_title: What I've Learned About Scaling OSPF in Data Centers
-tags:
-- OSPF
-- design
-- worth reading
+tags: [ OSPF, design, worth reading ]
 title: "MUST READ: What I've Learned About Scaling OSPF in Datacenters"
 ---
 Justin Pietsch published a fantastic 

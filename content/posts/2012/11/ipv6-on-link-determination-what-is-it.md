@@ -1,7 +1,6 @@
 ---
 date: 2012-11-27 06:38:00+01:00
-tags:
-- IPv6
+tags: [ IPv6 ]
 title: IPv6 On-Link Determination
 subtitle: What Is It And Why Do We Need It?
 url: /2012/11/ipv6-on-link-determination-what-is-it/

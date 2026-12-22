@@ -5,11 +5,7 @@ dr_tag: stretch
 high-availability_tag: dr
 series:
 - dr
-tags:
-- design
-- data center
-- WAN
-- high availability
+tags: [ design, data center, WAN, high availability ]
 title: You Don't Need IP Renumbering for Disaster Recovery
 url: /2019/12/you-dont-need-ip-renumbering-for/
 ---

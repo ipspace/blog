@@ -1,11 +1,7 @@
 ---
 date: 2018-01-25 08:36:00+01:00
 evpn_tag: designs
-tags:
-- data center
-- fabric
-- BGP
-- EVPN
+tags: [ data center, fabric, BGP, EVPN ]
 title: BGP in EVPN-Based Data Center Fabrics
 url: /2018/01/bgp-in-evpn-based-data-center-fabrics/
 redirect: http://www.ipspace.net/Data_Center_BGP/BGP_in_EVPN-Based_Data_Center_Fabrics

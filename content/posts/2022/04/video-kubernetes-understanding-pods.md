@@ -1,8 +1,6 @@
 ---
 date: 2022-04-22 06:48:00+00:00
-tags:
-- containers
-- video
+tags: [ containers, video ]
 title: 'Video: Understanding Kubernetes Pods'
 series_title: 'Understanding Kubernetes Pods'
 video_tag: kubernetes

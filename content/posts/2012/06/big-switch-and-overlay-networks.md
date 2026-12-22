@@ -1,11 +1,6 @@
 ---
 date: 2012-06-14 08:09:00+02:00
-tags:
-- SDN
-- data center
-- OpenFlow
-- overlay networks
-- virtualization
+tags: [ SDN, data center, OpenFlow, overlay networks, virtualization ]
 title: Big Switch and Overlay Networks
 url: /2012/06/big-switch-and-overlay-networks/
 ---

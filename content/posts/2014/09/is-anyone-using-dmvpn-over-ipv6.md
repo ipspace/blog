@@ -1,9 +1,7 @@
 ---
 date: 2014-09-07 18:10:00+02:00
 dmvpn_tag: basics
-tags:
-- DMVPN
-- IPv6
+tags: [ DMVPN, IPv6 ]
 title: Is Anyone Using DMVPN-over-IPv6?
 series_weight: 50
 url: /2014/09/is-anyone-using-dmvpn-over-ipv6/

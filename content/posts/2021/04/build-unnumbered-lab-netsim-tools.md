@@ -4,9 +4,7 @@ lastmod: 2022-02-15 15:00:00
 netlab_tag: use
 series:
 - unnumbered-interfaces
-tags:
-- IP routing
-- netlab
+tags: [ IP routing, netlab ]
 title: Building Unnumbered Ethernet Lab with netlab
 short_summary: |
   Want to try out unnumbered Ethernet interfaces on a [dozen different platforms](https://netlab.tools/platforms/#platform-initial-addresses)? This is how you can easily build your lab with _[netlab](https://netlab.tools/)_.

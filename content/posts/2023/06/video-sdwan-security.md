@@ -2,9 +2,7 @@
 date: 2023-06-09 06:32:00+00:00
 sd-wan_tag: '101'
 series_title: Security Aspects of SD-WAN
-tags:
-- SD-WAN
-- video
+tags: [ SD-WAN, video ]
 title: 'Video: SD-WAN Security'
 video_tag: sd-wan
 ---

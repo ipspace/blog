@@ -1,12 +1,6 @@
 ---
 date: 2012-03-08 08:53:00.001000+01:00
-tags:
-- SDN
-- switching
-- data center
-- workshop
-- OpenFlow
-- virtualization
+tags: [ SDN, switching, data center, workshop, OpenFlow, virtualization ]
 title: 'OpenFlow: A Perfect Tool to Build SMB Data Center'
 url: /2012/03/openflow-perfect-tool-to-build-smb-data/
 ---

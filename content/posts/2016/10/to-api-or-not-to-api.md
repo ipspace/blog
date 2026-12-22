@@ -3,9 +3,7 @@ cli_tag: basics
 date: 2016-10-27 08:30:00+02:00
 series:
 - cli
-tags:
-- automation
-- SDN
+tags: [ automation, SDN ]
 title: To API or Not to API
 url: /2016/10/to-api-or-not-to-api/
 ---

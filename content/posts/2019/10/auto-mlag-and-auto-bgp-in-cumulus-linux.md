@@ -1,9 +1,6 @@
 ---
 date: 2019-10-23 09:12:00+02:00
-tags:
-- bridging
-- BGP
-- Cumulus Linux
+tags: [ bridging, BGP, Cumulus Linux ]
 series: [ mlag, dcbgp, bgp-os ]
 mlag_tag: implement
 dcbgp_tag: cl

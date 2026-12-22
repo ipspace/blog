@@ -1,10 +1,7 @@
 ---
 date: 2019-01-22 07:58:00+01:00
 media: http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_97-Network_Reliability_Engineering.mp3
-tags:
-- automation
-- podcast
-- Software Gone Wild
+tags: [ automation, podcast, Software Gone Wild ]
 title: Network Reliability Engineering on Software Gone Wild
 url: /2019/01/network-reliability-engineering-on/
 series: [ niac ]

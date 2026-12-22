@@ -1,7 +1,6 @@
 ---
 date: 2009-02-20 15:09:00.001000+01:00
-tags:
-- BGP
+tags: [ BGP ]
 title: 'Root Cause Analysis: Oversized AS Paths'
 url: /2009/02/root-cause-analysis-oversized-as-paths/
 series: bgp-security

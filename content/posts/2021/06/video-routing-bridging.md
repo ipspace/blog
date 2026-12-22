@@ -1,11 +1,7 @@
 ---
 date: 2021-06-18 07:37:00+00:00
 series_title: Comparing Routing and Bridging
-tags:
-- IP routing
-- bridging
-- networking fundamentals
-- video
+tags: [ IP routing, bridging, networking fundamentals, video ]
 title: 'Video: Comparing Routing and Bridging'
 video_tag: net101
 networking-fundamentals_tag: v_s

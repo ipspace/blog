@@ -7,11 +7,7 @@ series:
 - dcbgp
 - multihoming
 series_weight: 650
-tags:
-- data center
-- BGP
-- IP routing
-- high availability
+tags: [ data center, BGP, IP routing, high availability ]
 title: Host-to-Network Multihoming Kludges
 url: /2016/04/host-to-network-multihoming-kludges/
 ---

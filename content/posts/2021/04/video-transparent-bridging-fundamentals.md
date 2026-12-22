@@ -1,10 +1,7 @@
 ---
 date: 2021-04-16 06:42:00+00:00
 series_title: Transparent Bridging Fundamentals
-tags:
-- bridging
-- networking fundamentals
-- video
+tags: [ bridging, networking fundamentals, video ]
 title: 'Video: Transparent Bridging Fundamentals'
 video_tag: net101
 networking-fundamentals_tag: v_s

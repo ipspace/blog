@@ -2,8 +2,7 @@
 date: 2010-06-08 07:34:00+02:00
 lastmod: 2023-10-04 10:15:00
 eigrp_tag: details
-tags:
-- EIGRP
+tags: [ EIGRP ]
 title: EIGRP MTU “metric”
 url: /2010/06/eigrp-mtu-metric/
 ---

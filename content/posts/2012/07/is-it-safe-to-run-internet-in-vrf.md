@@ -1,9 +1,6 @@
 ---
 date: 2012-07-31 07:09:00+02:00
-tags:
-- Internet
-- BGP
-- MPLS VPN
+tags: [ Internet, BGP, MPLS VPN ]
 title: Is It Safe to Run Internet in a VRF?
 url: /2012/07/is-it-safe-to-run-internet-in-vrf/
 series: bgp-vpn

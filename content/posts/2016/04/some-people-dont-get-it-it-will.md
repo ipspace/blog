@@ -2,11 +2,7 @@
 date: 2016-04-22 17:28:00+02:00
 high-availability_tag: fail
 series_weight: 400
-tags:
-- bridging
-- data center
-- WAN
-- high availability
+tags: [ bridging, data center, WAN, high availability ]
 title: 'Some People Don’t Get It: It Will Eventually Fail'
 url: /2016/04/some-people-dont-get-it-it-will/
 ---

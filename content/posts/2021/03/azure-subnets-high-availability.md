@@ -5,10 +5,7 @@ high-availability_tag: cloud
 series:
 - cloud-subnets
 - ha-cloud
-tags:
-- cloud
-- high availability
-- design
+tags: [ cloud, high availability, design ]
 title: Impact of Azure Subnets on High Availability Designs
 ---
 Now that you know all about [regions and availability zones (AZ)](/2021/02/public-cloud-regions-availability-zones/) and the ways [AWS and Azure implement subnets](/2021/02/vpc-subnets-aws-azure-gcp/), let's get to the crux of the [original question Daniel Dib sent me](https://twitter.com/danieldibswe/status/1356498909443612672?s=11):

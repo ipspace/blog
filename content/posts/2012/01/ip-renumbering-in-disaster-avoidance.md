@@ -5,11 +5,7 @@ high-availability_tag: dr
 lastmod: 2020-11-17 16:49:00
 series:
 - dr
-tags:
-- data center
-- load balancing
-- virtualization
-- high availability
+tags: [ data center, load balancing, virtualization, high availability ]
 title: IP Renumbering in Disaster Avoidance Data Center Designs
 url: /2012/01/ip-renumbering-in-disaster-avoidance/
 ---

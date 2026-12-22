@@ -4,10 +4,7 @@ dr_tag: fail
 high-availability_tag: dr
 series:
 - dr
-tags:
-- bridging
-- network management
-- high availability
+tags: [ bridging, network management, high availability ]
 title: Large Layer-2 Domains Strike Again…
 url: /2019/01/large-layer-2-domains-strike-again/
 ---

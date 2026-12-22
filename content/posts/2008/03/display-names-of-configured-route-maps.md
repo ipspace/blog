@@ -1,9 +1,6 @@
 ---
 date: 2008-03-10T07:39:00.004+01:00
-tags:
-- Tcl
-- command line interface
-- show filters
+tags: [ Tcl, command line interface, show filters ]
 title: Display the Names of the Configured Route-Maps
 url: /2008/03/display-names-of-configured-route-maps/
 ---

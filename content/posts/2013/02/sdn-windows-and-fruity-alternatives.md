@@ -8,9 +8,7 @@ sdn_101_tag: extra
 series:
 - sdn_101
 series_weight: 90
-tags:
-- SDN
-- OpenFlow
+tags: [ SDN, OpenFlow ]
 title: SDN, Windows and Fruity Alternatives
 url: /2013/02/sdn-windows-and-fruity-alternatives/
 ---

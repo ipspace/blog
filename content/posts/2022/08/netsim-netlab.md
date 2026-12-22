@@ -4,8 +4,7 @@ netlab_tag: archive
 series:
 - netsim
 - netlab
-tags:
-- netlab
+tags: [ netlab ]
 title: netsim-tools Renamed to netlab
 ---
 **TL&DR**: we renamed *netsim-tools* to *netlab* as the project evolved from a bag of tools into a full-blown intent-based lab-as-code system (how's that for a Bullshit Bingo winner?).

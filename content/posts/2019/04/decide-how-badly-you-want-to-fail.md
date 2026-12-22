@@ -2,11 +2,7 @@
 date: 2019-04-17 16:31:00+02:00
 high-availability_tag: fail
 series_weight: 450
-tags:
-- design
-- data center
-- WAN
-- high availability
+tags: [ design, data center, WAN, high availability ]
 title: Decide How Badly You Want to Fail
 url: /2019/04/decide-how-badly-you-want-to-fail/
 ---

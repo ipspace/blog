@@ -1,10 +1,7 @@
 ---
 date: 2023-02-24 07:13:00+00:00
 series_title: Packet Buffers in Data Center ASICs
-tags:
-- data center
-- switching
-- video
+tags: [ data center, switching, video ]
 title: 'Video: Packet Buffers in Data Center ASICs'
 video_tag: switch
 ---

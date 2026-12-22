@@ -9,8 +9,7 @@ sdn_101_tag: extra
 series:
 - sdn_101
 series_weight: 150
-tags:
-- SDN
+tags: [ SDN ]
 title: We Had SDN in 1993 … and Didn’t Know It
 url: /2013/11/we-had-sdn-in-1993-and-didnt-know-it/
 ---

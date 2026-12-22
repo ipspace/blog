@@ -1,10 +1,7 @@
 ---
 date: 2019-12-10 08:33:00+01:00
 evpn_tag: details
-tags:
-- VXLAN
-- BGP
-- EVPN
+tags: [ VXLAN, BGP, EVPN ]
 title: EVPN Route Targets, Route Distinguishers, and VXLAN Network IDs
 url: /2019/12/evpn-route-targets-route-distinguishers/
 series: bgp-vpn

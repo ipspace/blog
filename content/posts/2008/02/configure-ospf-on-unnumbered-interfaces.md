@@ -1,8 +1,7 @@
 ---
 date: 2008-02-12 07:42:00+01:00
 ospf_tag: unnumbered
-tags:
-- OSPF
+tags: [ OSPF ]
 title: Configure OSPF on Unnumbered Interfaces
 url: /2008/02/configure-ospf-on-unnumbered-interfaces/
 ---

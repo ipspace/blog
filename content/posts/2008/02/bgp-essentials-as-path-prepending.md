@@ -1,7 +1,6 @@
 ---
 date: 2008-02-07 07:05:00.001000+01:00
-tags:
-- BGP
+tags: [ BGP ]
 title: 'BGP Essentials: AS-Path Prepending'
 url: /2008/02/bgp-essentials-as-path-prepending/
 series: bgp-essentials

@@ -5,8 +5,7 @@ series:
 - mlag
 series_title: Dynamic MAC Learning
 series_weight: 900
-tags:
-- switching
+tags: [ switching ]
 title: 'MLAG Deep Dive: Dynamic MAC Learning'
 ---
 In the [first blog post](/2022/06/mlag-deep-dive-overview/) of the [*MLAG Technology Deep Dive* series](/series/mlag/#technology-deep-dive), we explored the components of an MLAG system and the fundamental control plane requirements. 

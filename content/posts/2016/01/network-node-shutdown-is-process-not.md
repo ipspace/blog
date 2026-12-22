@@ -1,9 +1,6 @@
 ---
 date: 2016-01-18 07:36:00+01:00
-tags:
-- SDN
-- data center
-- fabric
+tags: [ SDN, data center, fabric ]
 title: Network Node Shutdown Is a Process, Not an Event
 url: /2016/01/network-node-shutdown-is-process-not/
 ---

@@ -3,8 +3,7 @@ cicd_tag: tools
 date: 2021-03-09 06:23:00+00:00
 series:
 - cicd
-tags:
-- automation
+tags: [ automation ]
 title: 'Interesting Tool: Schema Enforcer'
 ---
 It looks like JSON Schema is the new black. Last week I wrote about a [new Ansible module](/2021/03/ansible-validation/) using JSON Schema to validate data structures passed to it; a few weeks ago NetworkToCode released [Schema Enforcer](https://blog.networktocode.com/post/introducing_schema_enforcer/), a similar CLI tool (which means it's easy to use it in any CI/CD pipeline).

@@ -1,9 +1,7 @@
 ---
 date: 2023-02-03 07:28:00+00:00
 series_title: Migrating into a Cloud
-tags:
-- video
-- cloud
+tags: [ video, cloud ]
 title: 'Video: Migrating into a Cloud'
 video_tag: cloud
 ---

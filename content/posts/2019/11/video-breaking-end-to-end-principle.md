@@ -1,9 +1,7 @@
 ---
 date: 2019-11-22 08:33:00+01:00
 series_title: Breaking the End-to-End Principle
-tags:
-- networking fundamentals
-- video
+tags: [ networking fundamentals, video ]
 title: 'Video: Breaking the End-to-End Principle'
 url: /2019/11/video-breaking-end-to-end-principle/
 video_tag: net101

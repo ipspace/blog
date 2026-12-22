@@ -3,8 +3,7 @@ cli_tag: cli-api
 date: 2017-10-24 08:18:00+02:00
 series:
 - cli
-tags:
-- automation
+tags: [ automation ]
 title: CLI or API… Again (and Again and Again…)
 url: /2017/10/cli-or-api-again-and-again-and-again/
 ---

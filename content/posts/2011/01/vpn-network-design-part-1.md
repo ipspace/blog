@@ -1,9 +1,7 @@
 ---
 date: 2011-01-20 07:02:00.002000+01:00
 dmvpn_tag: design
-tags:
-- DMVPN
-- VPN
+tags: [ DMVPN, VPN ]
 title: "VPN Network Design: Selecting the Technology"
 url: /2011/01/vpn-network-design-part-1/
 ---

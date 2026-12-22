@@ -3,9 +3,7 @@ cicd_tag: tools
 date: 2017-03-15 07:38:00+01:00
 series:
 - cicd
-tags:
-- automation
-- NETCONF
+tags: [ automation, NETCONF ]
 title: To YANG or Not to YANG, That’s the Question
 url: /2017/03/to-yang-or-not-to-yang-thats-question/
 ---

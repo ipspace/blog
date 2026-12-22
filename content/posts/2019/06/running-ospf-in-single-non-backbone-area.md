@@ -1,8 +1,7 @@
 ---
 date: 2019-06-13 07:42:00+02:00
 ospf_tag: areas
-tags:
-- OSPF
+tags: [ OSPF ]
 title: Running OSPF in a Single Non-Backbone Area
 url: /2019/06/running-ospf-in-single-non-backbone-area/
 ---

@@ -1,10 +1,6 @@
 ---
 date: 2015-09-25 09:39:00+02:00
-tags:
-- data center
-- fabric
-- Cumulus Linux
-- video
+tags: [ data center, fabric, Cumulus Linux, video ]
 title: Cumulus Linux Base Technologies
 url: /2015/09/cumulus-linux-base-technologies/
 video_tag: cumulus

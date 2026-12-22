@@ -4,11 +4,7 @@ ha-cloud_tag: stretch
 high-availability_tag: cloud
 series:
 - ha-cloud
-tags:
-- vMotion
-- cloud
-- AWS
-- high availability
+tags: [ vMotion, cloud, AWS, high availability ]
 title: Live vMotion into VMware-on-AWS Cloud
 url: /2020/02/live-vmotion-into-vmware-on-aws-cloud/
 ---

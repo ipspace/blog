@@ -1,10 +1,7 @@
 ---
 date: 2023-10-23 09:38:00+00:00
 series_title: History of BGP Route Leaks
-tags:
-- BGP
-- security
-- video
+tags: [ BGP, security, video ]
 title: 'Video: History of BGP Route Leaks'
 video_tag: bgp
 series: bgp-security

@@ -2,10 +2,7 @@
 date: 2021-01-06 06:39:00+00:00
 eigrp_tag: deploy
 networking-fundamentals_tag: deep
-tags:
-- BGP
-- EIGRP
-- networking fundamentals
+tags: [ BGP, EIGRP, networking fundamentals ]
 title: IBGP, IGP Metrics, and Administrative Distances
 series: bgp_nh
 bgp_nh_tag: rr

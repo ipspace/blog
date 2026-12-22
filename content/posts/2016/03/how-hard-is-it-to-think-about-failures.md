@@ -2,11 +2,7 @@
 date: 2016-03-21 11:58:00+01:00
 high-availability_tag: fail
 series_weight: 500
-tags:
-- data center
-- IP routing
-- virtualization
-- high availability
+tags: [ data center, IP routing, virtualization, high availability ]
 title: How Hard Is It to Think About Failures?
 url: /2016/03/how-hard-is-it-to-think-about-failures/
 ---

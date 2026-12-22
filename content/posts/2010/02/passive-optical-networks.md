@@ -1,8 +1,6 @@
 ---
 date: 2010-02-03 06:38:00.003000+01:00
-tags:
-- optical
-- service providers
+tags: [ optical, service providers ]
 title: Passive Optical Networks
 url: /2010/02/passive-optical-networks/
 ---

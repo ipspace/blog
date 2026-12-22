@@ -1,9 +1,6 @@
 ---
 date: 2017-09-05 09:08:00+02:00
-tags:
-- automation
-- intent-based networking
-- SDN
+tags: [ automation, intent-based networking, SDN ]
 title: Intent-Based Hype
 url: /2017/09/intent-based-hype/
 intent-based-networking_tag: drawback

@@ -1,7 +1,6 @@
 ---
 date: 2018-11-13 07:31:00+01:00
-tags:
-- VXLAN
+tags: [ VXLAN ]
 title: Sunset of VXLAN. Really?
 url: /2018/11/sunset-of-vxlan-really/
 ---

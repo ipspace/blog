@@ -3,8 +3,7 @@ date: 2011-02-01 07:02:00+01:00
 multihoming_tag: ipv6
 series:
 - multihoming
-tags:
-- IPv6
+tags: [ IPv6 ]
 title: IPv6 Provider Independent Addresses
 url: /2011/02/ipv6-provider-independent-addresses/
 ---

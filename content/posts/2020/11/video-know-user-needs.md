@@ -1,9 +1,7 @@
 ---
 date: 2020-11-20 07:59:00+00:00
 series_title: Know Your Users' Needs
-tags:
-- networking fundamentals
-- video
+tags: [ networking fundamentals, video ]
 title: 'Video: Know Your Users'' Needs'
 video_tag: netbiz
 networking-fundamentals_tag: v_b

@@ -3,10 +3,7 @@ date: 2014-03-03 07:06:00+01:00
 multihoming_tag: session
 series:
 - multihoming
-tags:
-- what went wrong
-- Internet
-- load balancing
+tags: [ what went wrong, Internet, load balancing ]
 title: iOS Uses Multipath TCP – Does It Matter?
 url: /2014/03/ios-uses-multipath-tcp-does-it-matter/
 ---

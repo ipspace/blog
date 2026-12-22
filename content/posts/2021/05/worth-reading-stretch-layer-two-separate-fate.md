@@ -5,9 +5,7 @@ high-availability_tag: dr
 series:
 - dr
 series_title: When Stretching Layer Two, Separate Your Fate
-tags:
-- design
-- high availability
+tags: [ design, high availability ]
 title: 'Worth Reading: When Stretching Layer Two, Separate Your Fate'
 ---
 Ethan Banks wrote the best one-line description of the crazy stuff we have to deal with in his [*When Stretching Layer Two, Separate Your Fate*](https://packetpushers.net/blog/when-stretching-layer-two-separate-your-fate/) blog post:

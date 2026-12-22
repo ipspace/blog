@@ -1,8 +1,7 @@
 ---
 date: 2017-03-02 13:43:00+01:00
 ospf_tag: areas
-tags:
-- OSPF
+tags: [ OSPF ]
 title: 'Nerd Knobs Save the Day: NSSA Saga Continues'
 url: /2017/03/nerd-knobs-save-day-nssa-saga-continues/
 pre_scroll: True

@@ -1,8 +1,7 @@
 ---
 date: 2010-07-06 06:57:00.001000+02:00
 eigrp_tag: details
-tags:
-- EIGRP
+tags: [ EIGRP ]
 title: EIGRP Offset Lists
 url: /2010/07/eigrp-offset-lists/
 ---

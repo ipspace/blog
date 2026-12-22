@@ -4,10 +4,7 @@ ha-cloud_tag: design
 series_weight: 900
 series:
 - ha-cloud
-tags:
-- Azure
-- cloud
-- switching
+tags: [ Azure, cloud, switching ]
 title: Azure Networking 101
 ---
 A few weeks ago I [described the basics of AWS networking](/2020/05/aws-networking-101/), now it's time to describe how different Azure is. 

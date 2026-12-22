@@ -1,9 +1,6 @@
 ---
 date: 2017-08-25 09:53:00+02:00
-tags:
-- automation
-- video
-- Ansible
+tags: [ automation, video, Ansible ]
 title: 'Video: Challenges of Data Center Fabric Deployments'
 series_title: 'Challenges of Data Center Fabric Deployments'
 url: /2017/08/challenges-of-data-center-fabric/

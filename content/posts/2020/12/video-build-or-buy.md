@@ -1,9 +1,7 @@
 ---
 date: 2020-12-04 07:07:00+00:00
 series_title: Should You Build or Buy a Solution?
-tags:
-- networking fundamentals
-- video
+tags: [ networking fundamentals, video ]
 title: 'Video: Should You Build or Buy a Solution?'
 video_tag: netbiz
 networking-fundamentals_tag: v_b

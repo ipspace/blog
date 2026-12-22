@@ -3,9 +3,7 @@ date: 2011-03-21 06:32:00+01:00
 mlag_tag: design
 series:
 - mlag
-tags:
-- bridging
-- link aggregation
+tags: [ bridging, link aggregation ]
 title: Don’t Try to Fake Multi-Chassis Link Aggregation (MLAG)
 url: /2011/03/dont-try-to-fake-multi-chassis-link/
 ---

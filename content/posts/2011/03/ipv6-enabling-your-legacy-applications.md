@@ -1,8 +1,6 @@
 ---
 date: 2011-03-23 06:39:00.004000+01:00
-tags:
-- IPv6
-- load balancing
+tags: [ IPv6, load balancing ]
 title: IPv6-Enabling Your Legacy Applications with F5 BIG-IP LTM
 url: /2011/03/ipv6-enabling-your-legacy-applications/
 ---

@@ -2,8 +2,7 @@
 date: 2022-06-13 06:38:00+00:00
 netlab_tag: vlan_vrf
 series_title: Combining VLANs with VRFs
-tags:
-- netlab
+tags: [ netlab ]
 title: 'netlab: Combining VLANs with VRFs'
 ---
 Last two weeks we focused on [access VLANs](/2022/05/netsim-vlan-simple/) and [VLAN trunk](/2022/06/netsim-vlan-trunk/) *[netlab](https://netlab.tools/)* implementation. Can we combine them with [VRFs](/2022/04/netsim-vrf-lite/)? Of course.

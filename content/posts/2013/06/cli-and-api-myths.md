@@ -3,9 +3,7 @@ cli_tag: basics
 date: 2013-06-24 07:38:00+02:00
 series:
 - cli
-tags:
-- SDN
-- network management
+tags: [ SDN, network management ]
 title: CLI and API Myths
 url: /2013/06/cli-and-api-myths/
 ---

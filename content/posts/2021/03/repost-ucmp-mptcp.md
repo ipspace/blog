@@ -4,9 +4,7 @@ multihoming_tag: session
 series:
 - UCMP
 - multihoming
-tags:
-- TCP
-- QoS
+tags: [ TCP, QoS ]
 title: 'Repost: Using MP-TCP to Utilize Unequal Links'
 ---
 In the *[Does Unequal-Cost Multipathing Make Sense](/2021/02/does-ucmp-make-sense/)* blog post I wrote (paraphrased):

@@ -1,7 +1,6 @@
 ---
 date: 2008-07-08 07:16:00.002000+02:00
-tags:
-- certifications
+tags: [ certifications ]
 title: The Value of Being a CCIE
 url: /2008/07/value-of-being-ccie/
 ---

@@ -4,9 +4,7 @@ dcbgp_tag: details
 series:
 - dcbgp
 - bgp-rr
-tags:
-- BGP
-- design
+tags: [ BGP, design ]
 title: Modern IBGP Design with AddPath and ORR
 bgp-rr_tag: paths
 ---

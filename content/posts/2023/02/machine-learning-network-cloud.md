@@ -1,9 +1,7 @@
 ---
 ai_tag: book
 date: 2023-02-14 07:15:00+00:00
-tags:
-- AI
-- worth reading
+tags: [ AI, worth reading ]
 title: 'MUST READ: Machine Learning for Network and Cloud Engineers'
 series_title: 'Machine Learning for Network and Cloud Engineers'
 ---

@@ -4,11 +4,7 @@ comment: |
   [SD-WAN](/tag/sd-wan/) is another solution to this challenge, and most startups working in this space (like Viptela) have been acquired by major networking or virtualization vendors.
 date: 2014-11-19 08:41:00+01:00
 high-availability_tag: infra
-tags:
-- IP routing
-- MPLS VPN
-- WAN
-- high availability
+tags: [ IP routing, MPLS VPN, WAN, high availability ]
 title: Coping with Byzantine Routing Failures
 url: /2014/11/coping-with-byzantine-routing-failures/
 series: vagg

@@ -1,10 +1,7 @@
 ---
 date: 2021-06-22 07:16:00+00:00
 ospf_tag: mp
-tags:
-- IP routing
-- OSPF
-- BGP
+tags: [ IP routing, OSPF, BGP ]
 title: Unexpected Interactions Between OSPF and BGP
 series: bgp-quirks
 bgp-quirks_tag: other

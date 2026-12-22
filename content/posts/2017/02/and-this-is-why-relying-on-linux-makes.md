@@ -1,9 +1,6 @@
 ---
 date: 2017-02-07 10:24:00+01:00
-tags:
-- automation
-- data center
-- Cumulus Linux
+tags: [ automation, data center, Cumulus Linux ]
 title: And This Is Why Relying on Linux Makes Sense
 url: /2017/02/and-this-is-why-relying-on-linux-makes/
 ---

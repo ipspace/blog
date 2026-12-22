@@ -2,8 +2,7 @@
 date: 2023-04-17 06:55:00+00:00
 netlab_tag: vlan_vrf
 series_title: Using VLAN and VRF Links
-tags:
-- netlab
+tags: [ netlab ]
 title: 'Using VLAN and VRF Links in netlab Topologies'
 ---
 I already mentioned the introduction of [VRF-](https://netlab.tools/module/vrf/#module-vrf-links) and [VLAN access](https://netlab.tools/module/vlan/#module-vlan-creating-access-links) links in

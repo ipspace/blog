@@ -1,10 +1,7 @@
 ---
 date: 2014-04-07 07:21:00+02:00
 dmvpn_tag: deploy
-tags:
-- design
-- DMVPN
-- BGP
+tags: [ design, DMVPN, BGP ]
 title: Real Life BGP Route Origination and BGP Next Hop Intricacies
 url: /2014/04/real-life-bgp-route-origination-and-bgp/
 series: bgp_nh

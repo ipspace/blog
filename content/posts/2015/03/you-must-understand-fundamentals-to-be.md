@@ -1,9 +1,6 @@
 ---
 date: 2015-03-23 07:59:00+01:00
-tags:
-- SDN
-- certifications
-- networking fundamentals
+tags: [ SDN, certifications, networking fundamentals ]
 title: You Must Understand the Fundamentals to Be Successful
 url: /2015/03/you-must-understand-fundamentals-to-be/
 weight: 1000

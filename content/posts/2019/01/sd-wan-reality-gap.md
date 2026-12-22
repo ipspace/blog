@@ -1,7 +1,6 @@
 ---
 date: 2019-01-09 08:35:00+01:00
-tags:
-- SD-WAN
+tags: [ SD-WAN ]
 title: SD-WAN Reality Gap
 url: /2019/01/sd-wan-reality-gap/
 sd-wan_tag: reality

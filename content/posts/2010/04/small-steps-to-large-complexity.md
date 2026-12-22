@@ -1,10 +1,6 @@
 ---
 date: 2010-04-06 06:46:00.003000+02:00
-tags:
-- firewall
-- PPP
-- IP routing
-- WAN
+tags: [ firewall, PPP, IP routing, WAN ]
 title: Small Steps to Large Complexity
 url: /2010/04/small-steps-to-large-complexity/
 ---

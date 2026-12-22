@@ -1,7 +1,6 @@
 ---
 date: 2015-08-29 07:49:00.002000+02:00
-tags:
-- humor
+tags: [ humor ]
 title: 'Must Read: James Mickens on Security'
 url: /2015/08/must-read-james-mickens-on-security/
 ---

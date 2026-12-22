@@ -1,10 +1,7 @@
 ---
 date: 2019-10-09 08:02:00+02:00
 evpn_tag: details
-tags:
-- EVPN
-- NSX
-- multicast
+tags: [ EVPN, NSX, multicast ]
 title: VMware NSX Killed My EVPN Fabric
 url: /2019/10/vmware-nsx-killed-my-evpn-fabric/
 ---

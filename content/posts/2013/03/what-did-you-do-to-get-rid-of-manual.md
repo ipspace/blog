@@ -1,10 +1,6 @@
 ---
 date: 2013-03-27 06:41:00+01:00
-tags:
-- SDN
-- data center
-- LAN
-- virtualization
+tags: [ SDN, data center, LAN, virtualization ]
 title: What Did You Do to Get Rid of Manual VLAN Provisioning?
 url: /2013/03/what-did-you-do-to-get-rid-of-manual/
 ---

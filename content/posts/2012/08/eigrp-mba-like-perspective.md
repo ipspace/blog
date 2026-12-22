@@ -1,8 +1,7 @@
 ---
 date: 2012-08-03 09:36:00+02:00
 eigrp_tag: basic
-tags:
-- EIGRP
+tags: [ EIGRP ]
 title: 'EIGRP: An MBA-Like Perspective'
 url: /2012/08/eigrp-mba-like-perspective/
 ---

@@ -2,8 +2,7 @@
 date: 2022-02-10 07:45:00+00:00
 lastmod: 2026-09-13 12:58:00
 netlab_tag: overview
-tags:
-- netlab
+tags: [ netlab ]
 title: Build Vagrant Boxes for Your Network Devices
 ---
 One of the toughest hurdles to overcome when building your own virtual networking lab is the slog of downloading VM images for your favorite network devices and building Vagrant boxes[^VB] in case you want to use them with Vagrant or [netlab](https://netlab.tools/).

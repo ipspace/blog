@@ -2,10 +2,7 @@
 date: 2020-10-07 06:05:00+00:00
 series:
 - host-firewalls
-tags:
-- firewall
-- data center
-- design
+tags: [ firewall, data center, design ]
 title: Fixing Firewall Ruleset Problem for Good
 ---
 Before we start: if you're new to my blog (or stumbled upon this blog post by incident) you might want to read the [Considerations for Host-Based Firewalls](/2020/09/considerations-host-based-firewalls/) for a brief overview of the challenge, and my explanation why [flow-tracking tools cannot be used to auto-generate firewall policies](/2020/09/flow-tracking-halting-problem/).

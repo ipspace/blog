@@ -1,7 +1,6 @@
 ---
 date: 2019-01-31 08:46:00+01:00
-tags:
-- SRv6
+tags: [ SRv6 ]
 title: 'SRv6: One Tool to Rule Them All'
 srv6_tag: intro
 url: /2019/01/srv6-one-tool-to-rule-them-all/

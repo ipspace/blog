@@ -1,9 +1,6 @@
 ---
 date: 2012-02-14 07:31:00+01:00
-tags:
-- SDN
-- OpenFlow
-- QoS
+tags: [ SDN, OpenFlow, QoS ]
 title: 'Bandwidth-on-Demand: Is OpenFlow the Silver Bullet?'
 url: /2012/02/bandwidth-on-demand-is-openflow-silver/
 ---

@@ -1,9 +1,7 @@
 ---
 ai_tag: read
 date: 2022-03-05 08:23:00+00:00
-tags:
-- AI
-- worth reading
+tags: [ AI, worth reading ]
 title: 'Worth Reading: AI Makes Animists of Us All'
 series_title: 'AI Makes Animists of Us All'
 ---

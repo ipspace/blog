@@ -1,10 +1,7 @@
 ---
 date: 2010-06-28 06:30:00.005000+02:00
 dmvpn_tag: quirk
-tags:
-- DMVPN
-- security
-- IP routing
+tags: [ DMVPN, security, IP routing ]
 title: uRPF Violation Logging Is Not Working on 12.4T
 url: /2010/06/urpf-violation-logging-not-working-on/
 ---

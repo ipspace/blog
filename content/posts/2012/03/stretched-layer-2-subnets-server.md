@@ -4,12 +4,7 @@ dr_tag: stretch
 high-availability_tag: dr
 series:
 - dr
-tags:
-- data center
-- workshop
-- fabric
-- virtualization
-- high availability
+tags: [ data center, workshop, fabric, virtualization, high availability ]
 title: Stretched Layer-2 Subnets – The Server Engineer Perspective
 url: /2012/03/stretched-layer-2-subnets-server/
 ---

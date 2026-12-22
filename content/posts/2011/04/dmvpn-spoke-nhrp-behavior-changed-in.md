@@ -1,8 +1,7 @@
 ---
 date: 2011-04-28 07:29:00.001000+02:00
 dmvpn_tag: quirk
-tags:
-- DMVPN
+tags: [ DMVPN ]
 title: DMVPN Spoke NHRP Behavior Changed in IOS Release 15.0M
 url: /2011/04/dmvpn-spoke-nhrp-behavior-changed-in/
 ---

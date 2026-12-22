@@ -5,11 +5,7 @@ high-availability_tag: external
 series:
 - anycast
 series_title: Ingress Traffic Flow in Multi-Data Center Deployments
-tags:
-- design
-- data center
-- WAN
-- high availability
+tags: [ design, data center, WAN, high availability ]
 title: 'Q&A: Ingress Traffic Flow in Multi-Data Center Deployments'
 url: /2016/11/q-ingress-traffic-flow-in-multi-data/
 ---

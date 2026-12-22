@@ -16,10 +16,7 @@ openflow_101_tag: use
 series:
 - openflow_101
 series_weight: 200
-tags:
-- design
-- SDN
-- OpenFlow
+tags: [ design, SDN, OpenFlow ]
 title: OpenFlow Deployment Models
 url: /2011/11/openflow-deployment-models/
 ---

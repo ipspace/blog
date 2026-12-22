@@ -3,9 +3,7 @@ date: 2017-12-18 09:33:00+01:00
 dcbgp_tag: abstract
 series:
 - dcbgp
-tags:
-- Internet
-- BGP
+tags: [ Internet, BGP ]
 title: 'BGP: The Tragedy of the Commons'
 url: /2017/12/bgp-tragedy-of-commons/
 ---

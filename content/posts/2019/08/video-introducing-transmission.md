@@ -1,9 +1,7 @@
 ---
 date: 2019-08-30 06:53:00+02:00
 series_title: Introducing Transmission Technologies
-tags:
-- networking fundamentals
-- video
+tags: [ networking fundamentals, video ]
 title: 'Video: Introducing Transmission Technologies'
 url: /2019/08/video-introducing-transmission/
 video_tag: net101

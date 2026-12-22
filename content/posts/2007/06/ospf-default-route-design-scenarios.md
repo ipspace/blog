@@ -1,9 +1,7 @@
 ---
 date: 2007-06-28 07:42:00.001000+02:00
 ospf_tag: default
-tags:
-- OSPF
-- IP routing
+tags: [ OSPF, IP routing ]
 title: 'OSPF Default Route: Design Scenarios'
 url: /2007/06/ospf-default-route-design-scenarios/
 ---

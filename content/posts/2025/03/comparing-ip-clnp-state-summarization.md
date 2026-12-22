@@ -7,8 +7,7 @@ comment: 'In early 2020 I created the _[Comparing IP and CLNP Addressing](https:
 date: 2025-03-19 07:59:00+01:00
 networking-fundamentals_tag: osi
 series_title: Network State Summarization
-tags:
-- networking fundamentals
+tags: [ networking fundamentals ]
 title: 'Comparing IP and CLNP: Network State Summarization'
 ---
 In the previous blog posts, we discussed how [TCP/IP and CLNP reach adjacent nodes and build ARP/ND/ES caches](/2024/10/comparing-ip-clnp-addressing/) and how they [reach off-subnet nodes](/2025/03/comparing-ip-clnp-off-subnet-nodes/). Now, let's move from the network edge into the network core and explore how the two protocol stacks reduce the amount of information they have to propagate in routing protocols.

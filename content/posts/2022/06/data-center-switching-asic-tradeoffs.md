@@ -2,9 +2,7 @@
 date: 2022-06-02 06:01:00+00:00
 series:
 - ASIC
-tags:
-- data center
-- switching
+tags: [ data center, switching ]
 title: Data Center Switching ASICs Tradeoffs
 ---
 A brief mention of Broadcom ASIC families in the _[Networking Hardware/Software Disaggregation in 2022](/2022/05/network-hardware-disaggregation-2022/)_ blog post triggered an interesting discussion of ASIC features and where one should use different ASIC families.

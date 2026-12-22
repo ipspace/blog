@@ -1,10 +1,7 @@
 ---
 date: 2016-08-18 13:12:00+02:00
 dmvpn_tag: integrate
-tags:
-- DMVPN
-- NAT
-- MPLS VPN
+tags: [ DMVPN, NAT, MPLS VPN ]
 title: Inter-VRF NAT in DMVPN Deployments
 url: /2016/08/inter-vrf-nat-in-dmvpn-deployments/
 ---

@@ -4,10 +4,7 @@ ha-cloud_tag: design
 high-availability_tag: cloud
 series:
 - ha-cloud
-tags:
-- AWS
-- virtualization
-- high availability
+tags: [ AWS, virtualization, high availability ]
 title: AWS Automatic EC2 Instance Recovery
 ---
 On March 30th 2022, AWS [announced](https://aws.amazon.com/about-aws/whats-new/2022/03/amazon-ec2-default-automatic-recovery/) automatic recovery of EC2 instances. Does that mean that AWS got feature-parity with VMware High Availability, or that VMware got it right from the very start? No and No.

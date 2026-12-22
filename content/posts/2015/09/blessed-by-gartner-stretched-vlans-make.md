@@ -3,9 +3,7 @@ date: 2015-09-08 09:25:00+02:00
 dr_tag: other
 series:
 - dr
-tags:
-- vMotion
-- WAN
+tags: [ vMotion, WAN ]
 title: 'Blessed by Gartner: Stretched VLANs Make Little Sense'
 url: /2015/09/blessed-by-gartner-stretched-vlans-make/
 ---

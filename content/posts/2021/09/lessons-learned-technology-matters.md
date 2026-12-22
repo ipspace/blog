@@ -1,9 +1,7 @@
 ---
 date: 2021-09-10 07:10:00+00:00
 series_title: 'Lessons Learned: Fundamentals Haven''t Changed'
-tags:
-- networking fundamentals
-- video
+tags: [ networking fundamentals, video ]
 title: 'Lessons Learned: Fundamentals Haven''t Changed'
 video_tag: netbiz
 networking-fundamentals_tag: v_l

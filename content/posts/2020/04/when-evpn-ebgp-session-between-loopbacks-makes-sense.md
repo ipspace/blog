@@ -5,10 +5,7 @@ evpn_tag: design
 series:
 - dcbgp
 series_weight: 550
-tags:
-- EVPN
-- BGP
-- design
+tags: [ EVPN, BGP, design ]
 title: When EVPN EBGP Session Between Loopbacks Makes Sense
 ---
 One of the attendees of our [Building Next-Generation Data Center](https://www.ipspace.net/Building_Next-Generation_Data_Center) online course submitted a picture-perfect solution to scalable layer-2 fabric design challenge:

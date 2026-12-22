@@ -6,10 +6,7 @@ netlab_tag: mpls
 pre_scroll: true
 series:
 - anycast
-tags:
-- MPLS
-- LDP
-- netlab
+tags: [ MPLS, LDP, netlab ]
 title: Anycast Works Just Fine with MPLS/LDP
 ---
 I stumbled upon an article praising the beauties of SR-MPLS that claimed:

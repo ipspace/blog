@@ -4,11 +4,7 @@ ha-cloud_tag: intro
 high-availability_tag: cloud
 series:
 - ha-cloud
-tags:
-- firewall
-- cloud
-- load balancing
-- high availability
+tags: [ firewall, cloud, load balancing, high availability ]
 title: Are Your Applications Cloud-Friendly?
 url: /2013/11/are-your-applications-cloud-friendly/
 ---

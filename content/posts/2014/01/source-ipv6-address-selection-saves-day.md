@@ -1,7 +1,6 @@
 ---
 date: 2014-01-14 07:31:00+01:00
-tags:
-- IPv6
+tags: [ IPv6 ]
 title: Source IPv6 Address Selection Saves the Day
 url: /2014/01/source-ipv6-address-selection-saves-day/
 ---

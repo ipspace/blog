@@ -3,9 +3,7 @@ date: 2019-10-29 10:56:00+01:00
 multihoming_tag: session
 series:
 - multihoming
-tags:
-- TCP
-- data center
+tags: [ TCP, data center ]
 title: 'Saved: TCP Is the Most Expensive Part of Your Data Center'
 url: /2019/10/saved-tcp-is-most-expensive-part-of/
 ---

@@ -4,12 +4,7 @@ dr_tag: fail_fix
 high-availability_tag: dr
 series:
 - dr
-tags:
-- data center
-- fabric
-- WAN
-- ACI
-- high availability
+tags: [ data center, fabric, WAN, ACI, high availability ]
 title: Cisco ACI – A Stretched Fabric That Actually Works
 url: /2015/03/cisco-aci-stretched-fabric-that/
 ---

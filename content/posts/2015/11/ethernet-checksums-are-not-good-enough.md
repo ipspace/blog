@@ -1,8 +1,6 @@
 ---
 date: 2015-11-25 14:37:00+01:00
-tags:
-- data center
-- SAN
+tags: [ data center, SAN ]
 title: Ethernet Checksums Are Not Good Enough for Storage 
 url: /2015/11/ethernet-checksums-are-not-good-enough/
 ---

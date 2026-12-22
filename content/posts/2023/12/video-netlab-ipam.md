@@ -2,9 +2,7 @@
 date: 2023-12-08 08:19:00+01:00
 netlab_tag: video
 series_title: netlab IP Address Management (IPAM)
-tags:
-- video
-- netlab
+tags: [ video, netlab ]
 title: 'Video: netlab IP Address Management (IPAM)'
 video_tag: netlab
 ---

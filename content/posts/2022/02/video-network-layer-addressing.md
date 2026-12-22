@@ -1,9 +1,7 @@
 ---
 date: 2022-02-11 08:07:00+00:00
 series_title: Network Layer Addressing
-tags:
-- networking fundamentals
-- video
+tags: [ networking fundamentals, video ]
 title: 'Video: Network Layer Addressing'
 video_tag: net101
 networking-fundamentals_tag: v_a

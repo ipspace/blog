@@ -1,11 +1,7 @@
 ---
 date: 2017-07-04 08:12:00+02:00
 high-availability_tag: app
-tags:
-- design
-- data center
-- WAN
-- high availability
+tags: [ design, data center, WAN, high availability ]
 title: Swimlanes, Read-Write Transactions and Session State
 url: /2017/07/swimlanes-read-write-transactions-and/
 ---

@@ -1,8 +1,6 @@
 ---
 date: 2010-09-02 07:14:00.002000+02:00
-tags:
-- switching
-- IP routing
+tags: [ switching, IP routing ]
 title: RIBs and FIBs (aka IP Routing Table and CEF Table)
 url: /2010/09/ribs-and-fibs/
 lastmod: 2020-12-26 13:51:00

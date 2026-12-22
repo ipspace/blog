@@ -1,10 +1,7 @@
 ---
 date: 2013-12-03 06:31:00+01:00
 dmvpn_tag: routing
-tags:
-- design
-- DMVPN
-- BGP
+tags: [ design, DMVPN, BGP ]
 title: BGP Routing in DMVPN Networks
 url: /2013/12/bgp-routing-in-dmvpn-networks/
 series: bgp-vpn

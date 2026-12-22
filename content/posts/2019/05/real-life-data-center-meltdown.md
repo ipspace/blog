@@ -4,11 +4,7 @@ dr_tag: fail
 high-availability_tag: dr
 series:
 - dr
-tags:
-- design
-- bridging
-- data center
-- high availability
+tags: [ design, bridging, data center, high availability ]
 title: Real-Life Data Center Meltdown
 url: /2019/05/real-life-data-center-meltdown/
 ---

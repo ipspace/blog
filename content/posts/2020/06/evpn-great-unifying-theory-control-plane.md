@@ -5,10 +5,7 @@ evpn_tag: intro
 series:
 - dcbgp
 series_weight: 500
-tags:
-- EVPN
-- VPN
-- MPLS
+tags: [ EVPN, VPN, MPLS ]
 title: 'EVPN: The Great Unifying Theory of VPN Control Planes?'
 ---
 I claimed that “*EVPN is the control plane for layer-2 and layer-3 VPNs*” in the *[Using VXLAN and EVPN to Build Active-Active Data Centers](/2018/11/interview-active-active-data-centers/)* interview a long long while ago and got this response from one of the readers:

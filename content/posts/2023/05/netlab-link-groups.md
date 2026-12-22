@@ -2,8 +2,7 @@
 date: 2023-05-22 06:45:00+00:00
 netlab_tag: guidelines
 series_title: Link Groups
-tags:
-- netlab
+tags: [ netlab ]
 title: 'Simplify netlab Topologies with Link Groups'
 ---
 Last month I described how you can simplify your VLAN- or VRF lab topologies with [VRF- and VLAN links](/2023/04/netlab-vrf-vlan-links/), automatically setting **vlan.access** or **vrf** attribute on a set of links. [Link groups](https://netlab.tools/links/#link-groups) allow you to do the same for any set of link attributes.

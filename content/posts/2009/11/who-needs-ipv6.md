@@ -1,7 +1,6 @@
 ---
 date: 2009-11-20 07:29:00.001000+01:00
-tags:
-- IPv6
+tags: [ IPv6 ]
 title: Who Needs IPv6?
 url: /2009/11/who-needs-ipv6/
 ---

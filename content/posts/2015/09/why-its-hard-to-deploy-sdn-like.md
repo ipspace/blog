@@ -3,8 +3,7 @@ cli_tag: challenge
 date: 2015-09-16 09:33:00+02:00
 series:
 - cli
-tags:
-- SDN
+tags: [ SDN ]
 title: Why It's Hard to Deploy SDN-Like Functionality Today
 url: /2015/09/why-its-hard-to-deploy-sdn-like/
 ---

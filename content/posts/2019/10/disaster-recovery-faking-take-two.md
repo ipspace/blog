@@ -4,10 +4,7 @@ dr_tag: fake
 high-availability_tag: dr
 series:
 - dr
-tags:
-- design
-- data center
-- high availability
+tags: [ design, data center, high availability ]
 title: Disaster Recovery Faking, Take Two
 url: /2019/10/disaster-recovery-faking-take-two/
 ---

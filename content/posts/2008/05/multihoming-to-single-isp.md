@@ -5,8 +5,7 @@ multihoming_tag: bgp
 series:
 - multihoming
 - vagg
-tags:
-- BGP
+tags: [ BGP ]
 title: Multihoming to a Single ISP
 url: /2008/05/multihoming-to-single-isp/
 vagg_tag: basics

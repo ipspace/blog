@@ -1,7 +1,6 @@
 ---
 date: 2019-03-12 09:19:00+01:00
-tags:
-- automation
+tags: [ automation ]
 title: Use Network Automation to Detect Software Bugs
 url: /2019/03/use-network-automation-to-detect/
 ---

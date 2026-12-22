@@ -1,10 +1,6 @@
 ---
 date: 2012-03-21 09:24:00+01:00
-tags:
-- SDN
-- data center
-- OpenFlow
-- virtualization
+tags: [ SDN, data center, OpenFlow, virtualization ]
 title: Scalable, Virtualized, Automated Data Center
 url: /2012/03/scalable-virtualized-automated-data/
 lastmod: 2020-12-25 18:17:00

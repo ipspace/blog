@@ -2,8 +2,7 @@
 date: 2022-09-19 07:08:00+00:00
 netlab_tag: archive
 series_title: BGP local-as, FRR and Cumulus Data Plane Enhancements (Release 1.3.1)
-tags:
-- netlab
+tags: [ netlab ]
 title: 'netlab Release 1.3.1: BGP Local-As, FRR and Cumulus Data Plane Enhancements'
 ---
 *netlab* release 1.3.1 contains major additions to FRR and Cumulus Linux, and new BGP features:

@@ -1,9 +1,6 @@
 ---
 date: 2010-03-01 06:34:00.002000+01:00
-tags:
-- BGP
-- MPLS VPN
-- QoS
+tags: [ BGP, MPLS VPN, QoS ]
 title: QPPB in MPLS VPN
 url: /2010/03/qppb-in-mpls-vpn/
 series: [ bgp-quirks, bgp-vpn ]

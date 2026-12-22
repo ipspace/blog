@@ -1,9 +1,6 @@
 ---
 date: 2013-08-14 07:38:00+02:00
-tags:
-- data center
-- overlay networks
-- virtualization
+tags: [ data center, overlay networks, virtualization ]
 title: Control Plane Protocols in Overlay Virtual Networks
 url: /2013/08/control-plane-protocols-in-overlay/
 ---

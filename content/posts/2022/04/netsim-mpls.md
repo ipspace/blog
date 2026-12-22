@@ -2,10 +2,7 @@
 date: 2022-04-04 06:52:00+00:00
 netlab_tag: archive
 series_title: MPLS Support (Release 1.2.0)
-tags:
-- MPLS
-- MPLS VPN
-- netlab
+tags: [ MPLS, MPLS VPN, netlab ]
 title: netlab MPLS Support
 ---
 *netlab* release 1.2.0 adds full-blown MPLS and MPLS/VPN support:

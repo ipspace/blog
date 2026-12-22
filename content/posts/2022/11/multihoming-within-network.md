@@ -3,9 +3,7 @@ date: 2022-11-17 06:51:00+00:00
 multihoming_tag: session
 series:
 - multihoming
-tags:
-- networking fundamentals
-- LISP
+tags: [ networking fundamentals, LISP ]
 title: Multihoming Cannot Be Solved Within a Network
 ---
 Henk made an [interesting comment](/2022/11/worth-reading-routing-never-solved-problem/#1487) that finally triggered me to organize my thoughts about network-level host multihoming[^SM]:

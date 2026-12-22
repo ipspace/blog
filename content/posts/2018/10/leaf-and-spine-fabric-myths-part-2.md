@@ -4,11 +4,7 @@ dcbgp_tag: design
 series:
 - dcbgp
 series_weight: 600
-tags:
-- design
-- data center
-- fabric
-- BGP
+tags: [ design, data center, fabric, BGP ]
 title: Leaf-and-Spine Fabric Myths (Part 2)
 url: /2018/10/leaf-and-spine-fabric-myths-part-2/
 ---

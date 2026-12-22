@@ -1,8 +1,6 @@
 ---
 date: 2015-10-22 11:05:00+02:00
-tags:
-- IP routing
-- CLNP
+tags: [ IP routing, CLNP ]
 title: Was CLNP Really Broken?
 url: /2015/10/was-clnp-really-broken/
 ---

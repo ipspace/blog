@@ -4,11 +4,7 @@ dr_tag: vendor
 high-availability_tag: dr
 series:
 - dr
-tags:
-- SDN
-- data center
-- virtualization
-- high availability
+tags: [ SDN, data center, virtualization, high availability ]
 title: Can You Afford to Reformat Your Data Center?
 url: /2015/11/can-you-afford-to-reformat-your-data/
 ---

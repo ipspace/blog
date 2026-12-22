@@ -1,11 +1,7 @@
 ---
 date: 2011-02-02 06:27:00.005000+01:00
 dmvpn_tag: integrate
-tags:
-- DMVPN
-- workshop
-- MPLS VPN
-- QoS
+tags: [ DMVPN, workshop, MPLS VPN, QoS ]
 title: End-to-End QoS Marking in MPLS/VPN-over-DMVPN Networks
 url: /2011/02/end-to-end-qos-marking-in-mplsvpn-over/
 ---

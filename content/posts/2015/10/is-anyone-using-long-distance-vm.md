@@ -4,10 +4,7 @@ dr_tag: avoid
 high-availability_tag: dr
 series:
 - dr
-tags:
-- vMotion
-- virtualization
-- high availability
+tags: [ vMotion, virtualization, high availability ]
 title: Is Anyone Using Long-Distance VM Mobility in Production?
 url: /2015/10/is-anyone-using-long-distance-vm/
 ---

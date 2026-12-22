@@ -10,9 +10,7 @@ series:
 - anycast
 - dcbgp
 - bgp-labs
-tags:
-- BGP
-- netlab
+tags: [ BGP, netlab ]
 title: Building a BGP Anycast Lab
 ---
 The _[Anycast Works Just Fine with MPLS/LDP](/2021/11/anycast-mpls/)_ blog post generated so much interest that I decided to check a few similar things, including running BGP-based anycast over a BGP-free core, and using BGP Labeled Unicast (BGP-LU).

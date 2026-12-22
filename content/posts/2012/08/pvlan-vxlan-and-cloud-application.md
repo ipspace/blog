@@ -1,9 +1,6 @@
 ---
 date: 2012-08-21 07:07:00+02:00
-tags:
-- VXLAN
-- cloud
-- overlay networks
+tags: [ VXLAN, cloud, overlay networks ]
 title: PVLAN, VXLAN and Cloud Application Architectures
 url: /2012/08/pvlan-vxlan-and-cloud-application/
 ---

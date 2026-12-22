@@ -4,8 +4,7 @@ dcbgp_tag: relevant
 series:
 - dcbgp
 - bgp-rr
-tags:
-- BGP
+tags: [ BGP ]
 title: BGP Route Reflector Myths
 bgp-rr_tag: basics
 ---

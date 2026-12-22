@@ -4,9 +4,7 @@ dr_tag: life
 high-availability_tag: dr
 series:
 - dr
-tags:
-- data center
-- high availability
+tags: [ data center, high availability ]
 title: Disasters and Recoveries, Part 1
 url: /2014/02/disasters-and-recoveries-part-1/
 ---

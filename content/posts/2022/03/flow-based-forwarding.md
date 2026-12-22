@@ -2,9 +2,7 @@
 date: 2022-03-08 06:12:00+00:00
 series:
 - forwarding
-tags:
-- networking fundamentals
-- switching
+tags: [ networking fundamentals, switching ]
 title: Flow-Based Packet Forwarding
 short_summary: |
   Now imagine you want to implement full-featured fast packet forwarding including ingress and egress ACLs, NAT, QoS... but find the required hardware (TCAM) too expensive. Wouldn't it be nice if we could send the first packet of every flow to a CPU to figure out what to do with it, then download the results into a high-speed flow cache so we could use them to switch subsequent packets in the same flow? Welcome to *[flow-based packet forwarding](/2015/12/is-flow-based-forwarding-just-marketing/)*.

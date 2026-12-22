@@ -1,8 +1,6 @@
 ---
 date: 2008-08-29 07:15:00+02:00
-tags:
-- BGP
-- load balancing
+tags: [ BGP, load balancing ]
 title: Load Balancing with Parallel EBGP Sessions
 url: /2008/08/load-balancing-with-parallel-ebgp/
 lastmod: 2020-12-28 12:35:00

@@ -3,10 +3,7 @@ date: 2014-01-20 07:13:00+01:00
 mlag_tag: design
 series:
 - mlag
-tags:
-- link aggregation
-- data center
-- virtualization
+tags: [ link aggregation, data center, virtualization ]
 title: vSphere Does Not Need LAG Bandaids – The Network Might
 url: /2014/01/vsphere-does-not-need-lag-bandaids/
 ---

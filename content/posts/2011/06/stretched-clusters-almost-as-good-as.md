@@ -4,9 +4,7 @@ high-availability_tag: ignore
 ha-cluster_tag: overview
 series:
 - ha-cluster
-tags:
-- data center
-- high availability
+tags: [ data center, high availability ]
 title: 'Stretched Clusters: Almost as Good as Heptagonal Wheels'
 url: /2011/06/stretched-clusters-almost-as-good-as/
 ---

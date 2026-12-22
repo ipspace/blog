@@ -1,9 +1,6 @@
 ---
 date: 2010-07-27 07:21:00.004000+02:00
-tags:
-- service providers
-- Internet
-- QoS
+tags: [ service providers, Internet, QoS ]
 title: P2P Traffic and the Internet, Part 2
 url: /2010/07/p2p-traffic-and-internet-part-2/
 ---

@@ -1,7 +1,6 @@
 ---
 date: 2019-01-17 08:52:00+01:00
-tags:
-- automation
+tags: [ automation ]
 title: Five Stages of Automation Grief
 url: /2019/01/five-stages-of-automation-grief/
 ---

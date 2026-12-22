@@ -1,9 +1,7 @@
 ---
 date: 2021-11-26 07:50:00+00:00
 series_title: Some Services Are Not Worth Delivering
-tags:
-- networking fundamentals
-- video
+tags: [ networking fundamentals, video ]
 title: 'Lesson Learned: Some Services Are Not Worth Delivering'
 video_tag: netbiz
 networking-fundamentals_tag: v_l

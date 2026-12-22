@@ -1,7 +1,6 @@
 ---
 date: 2008-04-08 07:34:00.001000+02:00
-tags:
-- BGP
+tags: [ BGP ]
 title: 'BGP Essentials: Non-Transit AS'
 url: /2008/04/bgp-essentials-non-transit-as/
 series: bgp-essentials

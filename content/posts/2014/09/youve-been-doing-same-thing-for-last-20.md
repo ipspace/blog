@@ -1,8 +1,6 @@
 ---
 date: 2014-09-17 07:21:00+02:00
-tags:
-- SDN
-- data center
+tags: [ SDN, data center ]
 title: You’ve Been Doing the Same Thing for the Last 20 Years
 url: /2014/09/youve-been-doing-same-thing-for-last-20/
 ---

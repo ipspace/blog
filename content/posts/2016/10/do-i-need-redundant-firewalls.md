@@ -4,11 +4,7 @@ ha-cluster_tag: firewall
 high-availability_tag: ignore
 series:
 - ha-cluster
-tags:
-- design
-- firewall
-- data center
-- high availability
+tags: [ design, firewall, data center, high availability ]
 title: Do I Need Redundant Firewalls?
 url: /2016/10/do-i-need-redundant-firewalls/
 ---

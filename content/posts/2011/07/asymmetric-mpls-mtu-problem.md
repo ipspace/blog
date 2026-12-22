@@ -1,9 +1,6 @@
 ---
 date: 2011-07-25T10:08:00.000+02:00
-tags:
-- firewall
-- MPLS
-- workshop
+tags: [ firewall, MPLS, workshop ]
 title: Asymmetric MPLS MTU Problem
 url: /2011/07/asymmetric-mpls-mtu-problem/
 ---

@@ -1,9 +1,6 @@
 ---
 date: 2008-05-17 07:23:00+02:00
-tags:
-- DNS
-- IP routing
-- training
+tags: [ DNS, IP routing, training ]
 title: Using IP Prefixes, AS Numbers and Domain Names in Examples
 url: /2008/05/private-domain-names/
 lastmod: 2021-01-05 07:47:00

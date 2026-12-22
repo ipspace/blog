@@ -4,11 +4,7 @@ dr_tag: avoid
 high-availability_tag: dr
 series:
 - dr
-tags:
-- data center
-- vMotion
-- virtualization
-- high availability
+tags: [ data center, vMotion, virtualization, high availability ]
 title: Long-Distance Workload Mobility in Perspective
 url: /2012/07/long-distance-workload-mobility-in/
 ---

@@ -3,8 +3,7 @@ date: 2021-01-18 07:32:00+00:00
 lastmod: 2021-07-12 18:06:00
 netlab_tag: archive
 series_title: Dual Stack Addressing, Junos vSRX Support
-tags:
-- netlab
+tags: [ netlab ]
 title: 'Build Virtual Lab Topology: Dual Stack Addressing, ArcOS  and Junos Support'
 ---
 In mid-December I [announced a set of tools](/2020/12/build-labs-netsim-tools/) that will help you build Vagrant-based remote labs much faster than writing Vagrantfiles and Ansible inventories by hand.

@@ -2,9 +2,7 @@
 date: 2023-01-26 07:55:00+00:00
 series:
 - ethernet
-tags:
-- LAN
-- security
+tags: [ LAN, security ]
 title: Hiding Malicious Packets Behind LLC SNAP Header
 ---
 A random tweet[^DT] pointed me to [Vulnerability Note VU#855201](https://kb.cert.org/vuls/id/855201) that documents four vulnerabilities exploiting a weird combination of LLC and VLAN headers can bypass layer-2 security on most network devices.

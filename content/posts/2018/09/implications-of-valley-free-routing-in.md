@@ -5,12 +5,7 @@ evpn_tag: design
 series:
 - valley-free
 - dcbgp
-tags:
-- design
-- data center
-- fabric
-- BGP
-- EVPN
+tags: [ design, data center, fabric, BGP, EVPN ]
 title: Implications of Valley-Free Routing in Data Center Fabrics
 url: /2018/09/implications-of-valley-free-routing-in/
 ---

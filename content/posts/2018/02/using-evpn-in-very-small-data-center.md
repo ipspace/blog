@@ -1,11 +1,7 @@
 ---
 date: 2018-02-06 09:01:00+01:00
 evpn_tag: designs
-tags:
-- design
-- data center
-- fabric
-- EVPN
+tags: [ design, data center, fabric, EVPN ]
 title: Using EVPN in Very Small Data Center Fabrics
 url: /2018/02/using-evpn-in-very-small-data-center/
 ---

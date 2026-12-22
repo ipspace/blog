@@ -4,12 +4,7 @@ dr_tag: intro
 high-availability_tag: dr
 series:
 - dr
-tags:
-- design
-- data center
-- WAN
-- virtualization
-- high availability
+tags: [ design, data center, WAN, virtualization, high availability ]
 title: 'Design Challenge: Multiple Data Centers Connected with Slow Links'
 url: /2015/04/design-challenge-multiple-data-centers/
 ---

@@ -5,8 +5,7 @@ pre_scroll: true
 series:
 - dcbgp
 - bgp-rr
-tags:
-- BGP
+tags: [ BGP ]
 title: Mixed Feelings About BGP Route Reflector Cluster ID
 bgp-rr_tag: basics
 ---
