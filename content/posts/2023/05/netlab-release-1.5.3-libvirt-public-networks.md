@@ -2,8 +2,7 @@
 date: 2023-05-15 07:56:00+00:00
 netlab_tag: archive
 series_title: libvirt Public Networks, containerlab 0.41.0 (Release 1.5.3)
-tags:
-- netlab
+tags: [ netlab ]
 title: 'netlab Release 1.5.3: libvirt Public Networks'
 ---
 *containerlab* [release 0.41.0](https://containerlab.dev/rn/0.41/) that came out a few days ago changed a few topology attributes with no backward compatibility, breaking *netlab* for anyone doing a new installation. The only way out of that conundrum was to push out a new *netlab* release that uses the new attributes and requires *containerlab* release 0.41.0 (more about that in a minute).

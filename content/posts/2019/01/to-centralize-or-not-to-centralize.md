@@ -4,10 +4,7 @@ ha-cluster_tag: sdn
 high-availability_tag: ignore
 series:
 - ha-cluster
-tags:
-- data center
-- fabric
-- high availability
+tags: [ data center, fabric, high availability ]
 title: To Centralize or Not to Centralize, That’s the Question
 url: /2019/01/to-centralize-or-not-to-centralize/
 ---

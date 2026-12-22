@@ -5,8 +5,7 @@ series:
 - mlag
 series_title: System Overview
 series_weight: 1000
-tags:
-- switching
+tags: [ switching ]
 title: 'MLAG Deep Dive: System Overview'
 ---
 [Multi-Chassis Link Aggregation](/series/mlag/) (MLAG) -- the ability to terminate a Port Channel/Link Aggregation Group on multiple switches -- is one of the more convoluted[^EVPN] bridging technologies[^BR]. After all, it's not trivial to persuade two boxes to behave like one and handle the myriad corner cases correctly.

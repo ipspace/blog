@@ -7,10 +7,7 @@ series:
 - ha-switching
 - distributed-systems
 series_title: Non-Stop Forwarding (NSF)
-tags:
-- switching
-- high availability
-- networking fundamentals
+tags: [ switching, high availability, networking fundamentals ]
 title: Non-Stop Forwarding (NSF) 101
 ---
 Non-Stop Forwarding (NSF) is one of those ideas that look great in a slide deck and marketing collaterals, but might turn into a giant can of worms once you try to implement them properly (see also: stackable switches or [VMware Fault Tolerance](/2021/01/vmware-fault-tolerance-woes/)). 

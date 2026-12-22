@@ -3,8 +3,7 @@ date: 2022-04-25 07:07:00+00:00
 netlab_tag: extend
 pre_scroll: true
 series_title: Multi-Platform Custom Configuration Templates
-tags:
-- netlab
+tags: [ netlab ]
 title: netlab Multi-Platform Custom Configuration Templates
 ---
 In the _[Building a BGP Anycast Lab](/2021/12/bgp-anycast-lab/)_ I described how you could use custom configuration templates to extend the *netlab* functionality. 

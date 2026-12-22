@@ -1,10 +1,7 @@
 ---
 date: 2017-10-09 08:48:00+02:00
 high-availability_tag: app
-tags:
-- design
-- data center
-- high availability
+tags: [ design, data center, high availability ]
 title: Solving the Problem in the Right Place
 url: /2017/10/solving-problem-in-right-place/
 ---

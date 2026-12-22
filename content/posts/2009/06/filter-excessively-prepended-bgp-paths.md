@@ -1,7 +1,6 @@
 ---
 date: 2009-06-15 07:00:00.005000+02:00
-tags:
-- BGP
+tags: [ BGP ]
 title: Filter Excessively Prepended BGP Paths
 url: /2009/06/filter-excessively-prepended-bgp-paths/
 series: bgp-config

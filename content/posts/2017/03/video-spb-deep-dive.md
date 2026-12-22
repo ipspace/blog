@@ -1,10 +1,7 @@
 ---
 date: 2017-03-24 09:11:00+01:00
 series_title: SPB Deep Dive
-tags:
-- data center
-- fabric
-- video
+tags: [ data center, fabric, video ]
 title: 'Video: SPB Deep Dive'
 url: /2017/03/video-spb-deep-dive/
 video_tag: clos

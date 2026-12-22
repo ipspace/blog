@@ -1,9 +1,7 @@
 ---
 date: 2010-06-23 06:57:00+02:00
 dmvpn_tag: quirk
-tags:
-- DMVPN
-- VPN
+tags: [ DMVPN, VPN ]
 title: Tunnel Route Selection and DMVPN Tunnel Protection Don’t Work Together
 url: /2010/06/tunnel-route-selection-and-dmvpn-tunnel/
 ---

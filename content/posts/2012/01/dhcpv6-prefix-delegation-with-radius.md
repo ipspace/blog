@@ -1,9 +1,6 @@
 ---
 date: 2012-01-21 13:52:00.001000+01:00
-tags:
-- DHCP
-- IPv6
-- PPP
+tags: [ DHCP, IPv6, PPP ]
 title: DHCPv6 Prefix Delegation with Radius Works in IOS Release 15.1
 url: /2012/01/dhcpv6-prefix-delegation-with-radius/
 ---

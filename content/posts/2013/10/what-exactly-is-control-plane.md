@@ -9,9 +9,7 @@ openflow_101_tag: intro
 series:
 - openflow_101
 series_weight: 290
-tags:
-- IP routing
-- SDN
+tags: [ IP routing, SDN ]
 title: What Exactly Is the Control Plane?
 url: /2013/10/what-exactly-is-control-plane/
 ---

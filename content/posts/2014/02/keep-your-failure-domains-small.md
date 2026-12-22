@@ -4,10 +4,7 @@ dr_tag: life
 high-availability_tag: dr
 series:
 - dr
-tags:
-- bridging
-- data center
-- high availability
+tags: [ bridging, data center, high availability ]
 title: Keep Your Failure Domains Small
 url: /2014/02/keep-your-failure-domains-small/
 ---

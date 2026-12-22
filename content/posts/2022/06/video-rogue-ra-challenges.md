@@ -1,10 +1,7 @@
 ---
 date: 2022-06-10 06:33:00+00:00
 series_title: Rogue IPv6 RA Challenges
-tags:
-- IPv6
-- security
-- video
+tags: [ IPv6, security, video ]
 title: 'Video: Rogue IPv6 RA Challenges'
 video_tag: ipv6sec
 ---

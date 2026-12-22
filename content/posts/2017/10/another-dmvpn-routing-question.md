@@ -1,10 +1,7 @@
 ---
 date: 2017-10-19 08:00:00+02:00
 dmvpn_tag: routing
-tags:
-- DMVPN
-- BGP
-- IP routing
+tags: [ DMVPN, BGP, IP routing ]
 title: Another DMVPN Routing Question
 url: /2017/10/another-dmvpn-routing-question/
 series: bgp-vpn

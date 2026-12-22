@@ -1,8 +1,7 @@
 ---
 date: 2021-10-18 06:57:00+00:00
 netlab_tag: overview
-tags:
-- netlab
+tags: [ netlab ]
 title: Start a Virtual Lab with a Single Command
 ---
 In mid-October I finally found time to add the icing to the *netlab* cake: **[netlab up](https://netlab.tools/netlab/up/)** command takes a lab topology and does everything needed to have a running virtual lab:

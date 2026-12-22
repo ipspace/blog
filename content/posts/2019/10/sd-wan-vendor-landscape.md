@@ -1,7 +1,6 @@
 ---
 date: 2019-10-21 08:22:00+02:00
-tags:
-- SD-WAN
+tags: [ SD-WAN ]
 title: SD-WAN Vendor Landscape
 url: /2019/10/sd-wan-vendor-landscape/
 sd-wan_tag: rant

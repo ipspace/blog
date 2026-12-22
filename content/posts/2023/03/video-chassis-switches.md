@@ -1,10 +1,7 @@
 ---
 date: 2023-03-24 07:23:00+00:00
 series_title: Chassis Switch Architectures
-tags:
-- data center
-- switching
-- video
+tags: [ data center, switching, video ]
 title: 'Video: Chassis Switch Architectures'
 video_tag: switch
 ---

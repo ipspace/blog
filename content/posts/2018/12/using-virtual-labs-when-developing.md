@@ -1,8 +1,6 @@
 ---
 date: 2018-12-07 08:57:00+01:00
-tags:
-- automation
-- labs
+tags: [ automation, labs ]
 title: Using Virtual Labs When Developing Network Automation Solutions
 url: /2018/12/using-virtual-labs-when-developing/
 series: [ cicd ]

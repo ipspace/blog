@@ -1,8 +1,6 @@
 ---
 date: 2008-03-15 07:13:00.002000+01:00
-tags:
-- syslog
-- EEM
+tags: [ syslog, EEM ]
 title: How Do I Detect Router Restarts?
 url: /2008/03/how-do-i-detect-router-restarts/
 ---

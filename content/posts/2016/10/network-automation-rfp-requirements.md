@@ -3,8 +3,7 @@ cli_tag: basics
 date: 2016-10-13 08:47:00+02:00
 series:
 - cli
-tags:
-- automation
+tags: [ automation ]
 title: Network Automation RFP Requirements
 url: /2016/10/network-automation-rfp-requirements/
 ---

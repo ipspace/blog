@@ -1,7 +1,6 @@
 ---
 date: 2020-01-27 09:10:00+01:00
-tags:
-- SD-WAN
+tags: [ SD-WAN ]
 title: Fast Failover in SD-WAN Networks
 url: /2020/01/fast-failover-in-sd-wan-networks/
 sd-wan_tag: myth

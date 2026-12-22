@@ -2,9 +2,7 @@
 date: 2020-09-18 06:52:00+00:00
 sd-wan_tag: cisco
 series_title: Cisco SD-WAN Routing Goodness
-tags:
-- SD-WAN
-- video
+tags: [ SD-WAN, video ]
 title: 'Video: Cisco SD-WAN Routing Goodness'
 video_tag: sd-wan
 ---

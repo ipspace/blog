@@ -7,8 +7,7 @@ comment: 'In early 2020 I created the _[Comparing IP and CLNP Addressing](https:
 date: 2025-03-05 08:08:00+01:00
 networking-fundamentals_tag: osi
 series_title: Reaching Off-Subnet Nodes
-tags:
-- networking fundamentals
+tags: [ networking fundamentals ]
 title: 'Comparing IP and CLNP: Reaching Off-Subnet Nodes'
 ---
 The previous blog post in this series discussed how [TCP/IP and CLNP reach adjacent nodes and build ARP/ND/ES caches](/2024/10/comparing-ip-clnp-addressing/). Now let's move one step further: how do nodes running IPv4/IPv6 or CLNP discover the first-hop router that could forward their traffic to off-subnet nodes they want to communicate with?

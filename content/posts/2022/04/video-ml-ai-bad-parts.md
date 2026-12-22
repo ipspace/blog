@@ -2,9 +2,7 @@
 ai_tag: video
 date: 2022-04-29 06:01:00+00:00
 series_title: The Long Tail of AI/ML Problems
-tags:
-- AI
-- video
+tags: [ AI, video ]
 title: 'Video: The Long Tail of AI/ML Problems'
 video_tag: ai
 ---

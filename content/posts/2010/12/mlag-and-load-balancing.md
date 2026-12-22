@@ -3,9 +3,7 @@ date: 2010-12-21 09:40:00.002000+01:00
 mlag_tag: overview
 series:
 - mlag
-tags:
-- link aggregation
-- load balancing
+tags: [ link aggregation, load balancing ]
 title: MLAG and Load Balancing
 url: /2010/12/mlag-and-load-balancing/
 ---

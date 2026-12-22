@@ -4,10 +4,7 @@ lastmod: 2022-05-08 09:21:00
 mlag_tag: overview
 series:
 - mlag
-tags:
-- link aggregation
-- switching
-- data center
+tags: [ link aggregation, switching, data center ]
 title: Multi-Chassis Link Aggregation (MLAG) Basics
 url: /2010/10/multi-chassis-link-aggregation-basics/
 ---

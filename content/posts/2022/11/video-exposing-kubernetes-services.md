@@ -1,8 +1,6 @@
 ---
 date: 2022-11-18 06:49:00+00:00
-tags:
-- containers
-- video
+tags: [ containers, video ]
 title: 'Video: Exposing Kubernetes Services to External Clients'
 series_title: 'Exposing Kubernetes Services to External Clients'
 video_tag: kubernetes

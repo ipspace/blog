@@ -1,12 +1,7 @@
 ---
 date: 2020-09-25 06:49:00+00:00
 series_title: What Are Bridging, Routing, and Switching?
-tags:
-- networking fundamentals
-- switching
-- bridging
-- routing
-- video
+tags: [ networking fundamentals, switching, bridging, IP routing, video ]
 title: 'Video: Bridging, Routing, Switching'
 video_tag: net101
 networking-fundamentals_tag: v_s

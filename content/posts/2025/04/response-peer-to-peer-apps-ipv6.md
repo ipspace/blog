@@ -1,7 +1,7 @@
 ---
 title: "Response: Peer-to-Peer Communication in IPv6 World"
 date: 2025-04-15 07:23:00+0200
-tags: [ IPv6, firewalls, NAT ]
+tags: [ IPv6, firewall, NAT ]
 ---
 Daryll Swer [posted a very informative response](https://blog.ipspace.net/2025/04/response-nat-traversal/#2598) to my [NAT Traversal Mess](https://blog.ipspace.net/2025/04/response-nat-traversal/) blog post, focusing on:
 

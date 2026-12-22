@@ -1,7 +1,6 @@
 ---
 date: 2018-09-05 08:12:00+02:00
-tags:
-- automation
+tags: [ automation ]
 series: [ niac ]
 niac_tag: principles
 title: Network Infrastructure as Code Is Nothing New

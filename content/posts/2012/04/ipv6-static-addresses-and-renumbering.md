@@ -6,8 +6,7 @@ date: 2012-04-04 06:54:00+02:00
 multihoming_tag: server
 series:
 - multihoming
-tags:
-- IPv6
+tags: [ IPv6 ]
 title: IPv6 Static Addresses and Renumbering
 url: /2012/04/ipv6-static-addresses-and-renumbering/
 ---

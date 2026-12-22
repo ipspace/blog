@@ -1,9 +1,7 @@
 ---
 date: 2020-02-21 07:38:00+01:00
 series_title: FRRouting Configuration and Performance Optimizations
-tags:
-- video
-- BGP
+tags: [ video, BGP ]
 title: 'Video: FRRouting Configuration and Performance Optimizations'
 url: /2020/02/video-frrouting-configuration-and/
 video_tag: frr

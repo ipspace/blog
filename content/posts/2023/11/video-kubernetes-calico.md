@@ -1,8 +1,6 @@
 ---
 date: 2023-11-10 08:49:00+00:00
-tags:
-- containers
-- video
+tags: [ containers, video ]
 title: 'Video: Kubernetes Calico Plugin'
 series_title: 'Kubernetes Calico Plugin'
 video_tag: kubernetes

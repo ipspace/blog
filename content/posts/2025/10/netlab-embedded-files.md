@@ -3,8 +3,7 @@ date: 2025-10-20 09:45:00+02:00
 netlab_tag: extend
 pre_scroll: true
 series_title: Embed Files in a Lab Topology
-tags:
-- netlab
+tags: [ netlab ]
 title: "netlab: Embed Files in a Lab Topology"
 ---
 Today, I'll focus on another feature of the new **[files](https://netlab.tools/plugins/files/)** plugin -- you can use it to embed any (hopefully small) file in a lab topology (**[configlets](/2025/10/netlab-configlets/)** are just a special case in which the plugin creates the relative file path from the **configlets** dictionary data).

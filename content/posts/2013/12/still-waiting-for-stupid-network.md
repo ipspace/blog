@@ -11,9 +11,7 @@ sdn_101_tag: extra
 series:
 - sdn_101
 series_weight: 140
-tags:
-- SDN
-- worth reading
+tags: [ SDN, worth reading ]
 title: Still Waiting for the Stupid Network
 url: /2013/12/still-waiting-for-stupid-network/
 ---

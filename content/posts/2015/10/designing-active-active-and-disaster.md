@@ -4,11 +4,7 @@ dr_tag: intro
 high-availability_tag: dr
 series:
 - dr
-tags:
-- design
-- data center
-- cloud
-- high availability
+tags: [ design, data center, cloud, high availability ]
 title: Designing Active-Active and Disaster Recovery Data Centers
 url: /2015/10/designing-active-active-and-disaster/
 ---

@@ -2,13 +2,11 @@
 date: 2020-11-19 07:28:00+00:00
 series:
 - fast-failover
-tags:
-- IP routing
+tags: [ IP routing ]
 title: 'Fast Failover: Topologies'
 short_summary: |
   Some failover techniques work better with simple or symmetric topologies. This blog post describes a hierarchy of complexity, from parallel links to topologies with no feasible alternate paths.
 sidebar_diagram: /2020/11/FRR_LFA.jpg
-
 ---
 In the [blog post introducing fast failover challenge](/2020/11/fast-failover-challenge/), I mentioned several typical topologies used in fast failover designs. It's time to explore them. 
 

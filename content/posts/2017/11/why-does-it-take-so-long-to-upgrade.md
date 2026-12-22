@@ -1,7 +1,6 @@
 ---
 date: 2017-11-20 07:59:00+01:00
-tags:
-- automation
+tags: [ automation ]
 title: Why Does It Take So Long to Upgrade Network Devices?
 url: /2017/11/why-does-it-take-so-long-to-upgrade/
 ---

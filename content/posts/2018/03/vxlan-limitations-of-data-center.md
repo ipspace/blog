@@ -1,9 +1,6 @@
 ---
 date: 2018-03-29 08:25:00+02:00
-tags:
-- VXLAN
-- switching
-- data center
+tags: [ VXLAN, switching, data center ]
 title: VXLAN Limitations of Data Center Switches
 url: /2018/03/vxlan-limitations-of-data-center/
 ---

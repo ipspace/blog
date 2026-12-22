@@ -1,7 +1,7 @@
 ---
 title: "DHCP Relaying Across a Firewall"
 date: 2023-09-12 06:36:00
-tags: [ DHCP, firewalls ]
+tags: [ DHCP, firewall ]
 series: dhcp-relay
 ---
 Chinar Trivedi wanted to know what happens when you insert a firewall in the DHCP data path ([original question](/2023/05/dhcp-redundant-vrf-relay/#1833).

@@ -1,10 +1,7 @@
 ---
 date: 2020-05-29 07:17:00+00:00
 series_title: What is Cumulus Linux All About
-tags:
-- data center
-- switching
-- video
+tags: [ data center, switching, video ]
 title: 'Updated: What Is Cumulus Linux All About'
 video_tag: cumulus
 ---

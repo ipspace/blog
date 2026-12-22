@@ -1,9 +1,6 @@
 ---
 date: 2012-02-27 07:55:00+01:00
-tags:
-- switching
-- data center
-- virtualization
+tags: [ switching, data center, virtualization ]
 title: Edge Virtual Bridging (802.1Qbg) – A Technology Refusing to Die
 url: /2012/02/edge-virtual-bridging-8021qbg/
 ---

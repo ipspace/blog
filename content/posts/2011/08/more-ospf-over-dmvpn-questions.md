@@ -2,9 +2,7 @@
 date: 2011-08-12 07:48:00.001000+02:00
 dmvpn_tag: routing
 ospf_tag: dmvpn
-tags:
-- DMVPN
-- OSPF
+tags: [ DMVPN, OSPF ]
 title: More OSPF-over-DMVPN Questions
 url: /2011/08/more-ospf-over-dmvpn-questions/
 ---

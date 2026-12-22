@@ -1,9 +1,6 @@
 ---
 date: 2013-03-28 06:56:00+01:00
-tags:
-- data center
-- LAN
-- virtualization
+tags: [ data center, LAN, virtualization ]
 title: Where Is My VLAN Provisioning Application?
 url: /2013/03/where-is-my-vlan-provisioning/
 ---

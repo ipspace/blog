@@ -1,10 +1,6 @@
 ---
 date: 2014-12-02 06:31:00+01:00
-tags:
-- bridging
-- MPLS
-- switching
-- IP routing
+tags: [ bridging, MPLS, switching, IP routing ]
 title: MPLS P-Router, Router or Layer-3 Switch?
 url: /2014/12/mpls-p-router-router-or-layer-3-switch/
 ---

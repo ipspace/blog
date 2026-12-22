@@ -1,8 +1,6 @@
 ---
 date: 2006-12-12 12:30:00+01:00
-tags:
-- CEF
-- load balancing
+tags: [ CEF, load balancing ]
 title: Fine-Tuning CEF Load Balancing
 url: /2006/12/fine-tuning-cef-load-sharing/
 ---

@@ -1,10 +1,6 @@
 ---
 date: 2016-04-18 09:58:00.002000+02:00
-tags:
-- MPLS
-- SDN
-- traffic engineering
-- SR-MPLS
+tags: [ MPLS, SDN, traffic engineering, SR-MPLS ]
 title: Zero Bandwidth Traffic Engineering
 url: /2016/04/zero-bandwidth-traffic-engineering/
 sr-mpls_tag: intro

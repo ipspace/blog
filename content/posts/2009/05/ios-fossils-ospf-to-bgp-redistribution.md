@@ -1,10 +1,7 @@
 ---
 date: 2009-05-13 06:27:00.004000+02:00
 ospf_tag: config
-tags:
-- OSPF
-- IOS fossils
-- BGP
+tags: [ OSPF, IOS fossils, BGP ]
 title: 'IOS Fossils: OSPF-to-BGP Redistribution'
 url: /2009/05/ios-fossils-ospf-to-bgp-redistribution/
 series: bgp-quirks

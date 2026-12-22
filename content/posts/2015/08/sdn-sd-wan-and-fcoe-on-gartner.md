@@ -1,9 +1,6 @@
 ---
 date: 2015-08-06 15:32:00+02:00
-tags:
-- SDN
-- SD-WAN
-- FCoE
+tags: [ SDN, SD-WAN, FCoE ]
 title: SDN, SD-WAN and FCoE on Gartner Networking Hype Cycle
 url: /2015/08/sdn-sd-wan-and-fcoe-on-gartner/
 sd-wan_tag: reality

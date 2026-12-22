@@ -1,9 +1,6 @@
 ---
 date: 2008-12-11 06:42:00+01:00
-tags:
-- network management
-- Tcl
-- QoS
+tags: [ network management, Tcl, QoS ]
 title: This Is QoS; Who Cares About Real-Time Response?
 url: /2008/12/this-is-qos-who-cares-about-real-time/
 ---

@@ -1,8 +1,6 @@
 ---
 date: 2008-04-03 06:34:00.001000+02:00
-tags:
-- network management
-- ERM
+tags: [ network management, ERM ]
 title: Use UDP Flood to Increase Router's CPU Load
 url: /2008/04/use-udp-flood-to-increase-router-cpu/
 ---

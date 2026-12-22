@@ -1,7 +1,6 @@
 ---
 date: 2015-07-09 09:30:00+02:00
-tags:
-- SD-WAN
+tags: [ SD-WAN ]
 title: Some Ridiculous SD-WAN Claims
 url: /2015/07/some-ridiculous-sd-wan-claims/
 sd-wan_tag: rant

@@ -1,7 +1,6 @@
 ---
 date: 2014-07-28 08:06:00+02:00
-tags:
-- bridging
+tags: [ bridging ]
 title: Is STP Really Evil?
 url: /2014/07/is-stp-really-evil/
 ---

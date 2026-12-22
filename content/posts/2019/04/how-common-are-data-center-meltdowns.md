@@ -4,10 +4,7 @@ dr_tag: fail
 high-availability_tag: dr
 series:
 - dr
-tags:
-- bridging
-- data center
-- high availability
+tags: [ bridging, data center, high availability ]
 title: How Common Are Data Center Meltdowns?
 url: /2019/04/how-common-are-data-center-meltdowns/
 ---

@@ -2,8 +2,7 @@
 date: 2022-04-19 06:53:00+00:00
 lastmod: 2023-04-27 09:00:00
 netlab_tag: overview
-tags:
-- netlab
+tags: [ netlab ]
 title: Everything Is Better with a GUI (Even netlab)
 ---
 Some people think that [everything is better with Bluetooth](https://www.youtube.com/watch?v=0KXoBcQER_0) (or maybe it's AI these days). They're clearly wrong; according to the ancient wisdom of product managers working for networking vendors, everything is better with a GUI.

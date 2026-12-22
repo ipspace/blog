@@ -1,10 +1,7 @@
 ---
 date: 2017-04-07 07:57:00+02:00
 series_title: Overlays in Data Center Fabrics
-tags:
-- data center
-- fabric
-- video
+tags: [ data center, fabric, video ]
 title: 'Video: Overlays in Data Center Fabrics'
 url: /2017/04/video-overlays-in-data-center-fabrics/
 video_tag: clos

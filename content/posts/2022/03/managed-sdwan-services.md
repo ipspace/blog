@@ -2,9 +2,7 @@
 date: 2022-03-25 07:19:00+00:00
 sd-wan_tag: ms
 series_title: Managed SD-WAN Services
-tags:
-- SD-WAN
-- video
+tags: [ SD-WAN, video ]
 title: 'Video: Managed SD-WAN Services'
 video_tag: sd-wan
 ---

@@ -2,10 +2,7 @@
 date: 2021-05-14 06:53:00+00:00
 sd-wan_tag: cisco
 series_title: Cisco SD-WAN Site Design
-tags:
-- SD-WAN
-- design
-- video
+tags: [ SD-WAN, design, video ]
 title: 'Video: Cisco SD-WAN Site Design'
 video_tag: sd-wan
 ---

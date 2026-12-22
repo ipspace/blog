@@ -1,8 +1,6 @@
 ---
 date: 2019-09-03 07:03:00+02:00
-tags:
-- automation
-- SDN
+tags: [ automation, SDN ]
 title: If You Have to Simulate Your Whole Network, You're Doing It Wrong
 url: /2019/09/if-you-have-to-simulate-your-whole/
 ---

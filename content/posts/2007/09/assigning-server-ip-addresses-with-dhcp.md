@@ -1,7 +1,6 @@
 ---
 date: 2007-09-19 07:56:00.001000+02:00
-tags:
-- DHCP
+tags: [ DHCP ]
 title: Assigning Server IP Addresses with DHCP
 url: /2007/09/assigning-server-ip-addresses-with-dhcp/
 ---

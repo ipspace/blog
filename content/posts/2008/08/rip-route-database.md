@@ -1,7 +1,6 @@
 ---
 date: 2008-08-26 07:07:00+02:00
-tags:
-- RIP
+tags: [ RIP ]
 title: RIP Route Database
 url: /2008/08/rip-route-database/
 rescued: 2026-12-18 08:00:00

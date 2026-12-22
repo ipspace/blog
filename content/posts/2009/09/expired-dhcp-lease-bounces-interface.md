@@ -1,7 +1,6 @@
 ---
 date: 2009-09-16 07:25:00.001000+02:00
-tags:
-- DHCP
+tags: [ DHCP ]
 title: Expired DHCP Lease Bounces the Interface
 url: /2009/09/expired-dhcp-lease-bounces-interface/
 ---

@@ -2,9 +2,7 @@
 date: 2022-06-08 06:16:00+00:00
 series:
 - ASIC
-tags:
-- data center
-- switching
+tags: [ data center, switching ]
 title: Select the Best Switching ASIC for the Job
 ---
 Last week I described some of the [data center switching ASIC design tradeoffs](/2022/06/data-center-switching-asic-tradeoffs/) and the ASIC families Broadcom created to fit somewhere in that multi-dimensional space. 

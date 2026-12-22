@@ -3,8 +3,7 @@ date: 2018-04-11 10:11:00+02:00
 multihoming_tag: ipv6
 series:
 - multihoming
-tags:
-- IPv6
+tags: [ IPv6 ]
 title: 'The Next Chapter in IPv6 Multihoming Saga'
 url: /2018/04/new-in-ipv6-next-chapter-in-ipv6/
 ---

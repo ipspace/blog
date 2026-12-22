@@ -1,8 +1,6 @@
 ---
 date: 2008-01-30 07:22:00+01:00
-tags:
-- BGP
-- IP routing
+tags: [ BGP, IP routing ]
 title: Redistributing Customer Routes into BGP
 url: /2008/01/redistributing-customer-routes-into-bgp/
 series: bgp-config

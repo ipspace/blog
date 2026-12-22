@@ -2,10 +2,7 @@
 date: 2017-04-24 11:51:00+02:00
 high-availability_tag: need
 series_weight: 770
-tags:
-- design
-- data center
-- high availability
+tags: [ design, data center, high availability ]
 title: Figure Out What the Customer Really Needs
 url: /2017/04/figure-out-what-customer-really-needs/
 ---

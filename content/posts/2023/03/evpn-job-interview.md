@@ -1,8 +1,7 @@
 ---
 date: 2023-03-29 06:31:00+00:00
 evpn_tag: intro
-tags:
-- EVPN
+tags: [ EVPN ]
 title: Studying EVPN to Prepare for a Job Interview
 ---
 An ipSpace.net subscriber sent me this question:

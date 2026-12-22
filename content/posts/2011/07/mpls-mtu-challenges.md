@@ -1,9 +1,6 @@
 ---
 date: 2011-07-15 07:18:00+02:00
-tags:
-- MPLS
-- workshop
-- MPLS VPN
+tags: [ MPLS, workshop, MPLS VPN ]
 title: The MPLS MTU Challenges
 url: /2011/07/mpls-mtu-challenges/
 ---

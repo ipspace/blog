@@ -25,9 +25,7 @@ openflow_101_tag: ugly
 series:
 - openflow_101
 series_weight: 150
-tags:
-- SDN
-- OpenFlow
+tags: [ SDN, OpenFlow ]
 title: SDN Controller Northbound API Is the Crucial Missing Piece
 url: /2012/09/sdn-controller-northbound-api-is/
 ---

@@ -2,9 +2,7 @@
 date: 2020-09-23 06:37:00+00:00
 series:
 - host-firewalls
-tags:
-- firewall
-- security
+tags: [ firewall, security ]
 title: Using Flow Tracking to Build Firewall Rulesets... and Halting Problem
 ---
 Peter Welcher identified the biggest network security hurdle faced by most enterprise IT environments in [his comment](/2020/09/considerations-host-based-firewalls/#111) to [Considerations for Host-based Firewalls (Part 1)](/2020/09/considerations-host-based-firewalls/) blog post:

@@ -1,9 +1,7 @@
 ---
 date: 2009-10-02 06:46:00.001000+02:00
 ospf_tag: config
-tags:
-- OSPF
-- IOS fossils
+tags: [ OSPF, IOS fossils ]
 title: 'IOS Fossils: Classful OSPF Redistribution'
 url: /2009/10/ios-fossils-classfull-ospf/
 ---

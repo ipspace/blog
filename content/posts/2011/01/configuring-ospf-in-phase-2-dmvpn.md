@@ -2,9 +2,7 @@
 date: 2011-01-19 06:43:00+01:00
 dmvpn_tag: routing
 ospf_tag: dmvpn
-tags:
-- DMVPN
-- OSPF
+tags: [ DMVPN, OSPF ]
 title: Configuring OSPF in a Phase 2 DMVPN Network
 url: /2011/01/configuring-ospf-in-phase-2-dmvpn/
 ---

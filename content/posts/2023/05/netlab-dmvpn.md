@@ -4,9 +4,7 @@ dmvpn_tag: deploy
 netlab_tag:
 - use
 pre_scroll: true
-tags:
-- netlab
-- DMVPN
+tags: [ netlab, DMVPN ]
 title: Building a DMVPN Test Lab with netlab
 ---
 I always love to hear about real-life [netlab](https://netlab.tools/) use cases, and try to make them even easier to implement with new netlab features -- that's how netlab got [custom Vagrant configuration templates](/2022/06/netsim-custom-vagrant-boxes/) and [per-node configuration templates](/2023/04/netlab-merge-config/). 

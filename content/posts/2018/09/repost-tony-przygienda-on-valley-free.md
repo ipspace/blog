@@ -2,10 +2,7 @@
 date: 2018-09-08 11:59:00+02:00
 series:
 - valley-free
-tags:
-- design
-- data center
-- IP routing
+tags: [ design, data center, IP routing ]
 title: 'Repost: Tony Przygienda on Valley-Free (or Non-ZigZag) Routing'
 url: /2018/09/repost-tony-przygienda-on-valley-free/
 ---

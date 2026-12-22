@@ -1,7 +1,6 @@
 ---
 date: 2008-07-09 07:11:00+02:00
-tags:
-- QoS
+tags: [ QoS ]
 title: QoS Policing in Cisco IOS
 url: /2008/07/qos-policing-in-cisco-ios/
 ---

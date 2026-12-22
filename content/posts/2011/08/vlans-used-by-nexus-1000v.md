@@ -1,9 +1,6 @@
 ---
 date: 2011-08-05T07:05:00.000+02:00
-tags:
-- switching
-- workshop
-- virtualization
+tags: [ switching, workshop, virtualization ]
 title: VLANs Used by Nexus 1000V
 url: /2011/08/vlans-used-by-nexus-1000v/
 ---

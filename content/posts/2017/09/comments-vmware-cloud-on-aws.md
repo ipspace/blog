@@ -3,10 +3,7 @@ date: 2017-09-07 11:56:00+02:00
 ha-cloud_tag: stretch
 series:
 - ha-cloud
-tags:
-- cloud
-- AWS
-- virtualization
+tags: [ cloud, AWS, virtualization ]
 title: 'Rant: VMware Cloud on AWS Marketing and Reality'
 url: /2017/09/comments-vmware-cloud-on-aws/
 ---

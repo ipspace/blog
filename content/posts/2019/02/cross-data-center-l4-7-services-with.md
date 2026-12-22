@@ -1,9 +1,6 @@
 ---
 date: 2019-02-19 08:31:00+01:00
-tags:
-- switching
-- data center
-- ACI
+tags: [ switching, data center, ACI ]
 title: Cross-Data-Center L4-7 Services with Cisco ACI
 url: /2019/02/cross-data-center-l4-7-services-with/
 ---

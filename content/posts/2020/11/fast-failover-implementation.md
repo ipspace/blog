@@ -2,8 +2,7 @@
 date: 2020-11-24 08:23:00+00:00
 series:
 - fast-failover
-tags:
-- IP routing
+tags: [ IP routing ]
 title: 'Fast Failover: Hardware and Software Implementations'
 short_summary: |
   The previous blog posts in this series described fast failover challenges, detection mechanisms, and topologies that can make fast failover a hard problem. It's time to discuss some details of hardware and software implementations.

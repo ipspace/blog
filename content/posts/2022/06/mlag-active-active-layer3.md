@@ -5,8 +5,7 @@ series:
 - mlag
 series_title: Layer-3 Forwarding
 series_weight: 700
-tags:
-- switching
+tags: [ switching ]
 title: 'MLAG Deep Dive: Layer-3 Forwarding'
 ---
 The [layer-2 forwarding](/2022/06/mlag-deep-dive-mac-learning/) and [flooding](/2022/06/mlag-deep-dive-flooding/) in an MLAG cluster are intricate but still reasonably easy to understand. Layer-3 gets more interesting; its quirks depend heavily on layer-2 implementation. While most MLAG implementations exhibit similar bridging behavior, expect interesting differences in routing behavior.

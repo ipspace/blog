@@ -2,10 +2,7 @@
 date: 2018-11-29 12:50:00+01:00
 evpn_tag: intro
 series_title: Active-Active Data Centers with VXLAN and EVPN
-tags:
-- VXLAN
-- data center
-- EVPN
+tags: [ VXLAN, data center, EVPN ]
 title: 'Interview: Active-Active Data Centers with VXLAN and EVPN'
 url: /2018/11/interview-active-active-data-centers/
 ---

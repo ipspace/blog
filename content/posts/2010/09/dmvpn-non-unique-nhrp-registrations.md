@@ -1,8 +1,7 @@
 ---
 date: 2010-09-27 06:32:00.002000+02:00
 dmvpn_tag: quirk
-tags:
-- DMVPN
+tags: [ DMVPN ]
 title: 'DMVPN: Non-Unique NHRP Registrations'
 url: /2010/09/dmvpn-non-unique-nhrp-registrations/
 ---

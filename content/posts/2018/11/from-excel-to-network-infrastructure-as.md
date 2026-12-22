@@ -4,10 +4,7 @@ media: http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_
 niac_tag: podcast
 series:
 - niac
-tags:
-- automation
-- podcast
-- Software Gone Wild
+tags: [ automation, podcast, Software Gone Wild ]
 title: From Excel to Network Infrastructure as Code with Carl Buchmann
 url: /2018/11/from-excel-to-network-infrastructure-as/
 ---

@@ -1,8 +1,6 @@
 ---
 date: 2019-03-21 09:50:00+01:00
-tags:
-- automation
-- data models
+tags: [ automation, data models ]
 title: Creating Automation Source-of-Truth from Device Configurations
 url: /2019/03/creating-automation-source-of-truth/
 series: [ ssot ]

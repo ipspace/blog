@@ -1,9 +1,6 @@
 ---
 date: 2007-12-14T07:06:00.002+01:00
-tags:
-- MPLS VPN
-- WAN
-- LAN
+tags: [ MPLS VPN, WAN, LAN ]
 title: Making the Case for Layer 2 and Layer 3 VPNs
 url: /2007/12/layer-2-or-layer-3-vpn-services/
 rescued: 2026-12-18 08:00:00

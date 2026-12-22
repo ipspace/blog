@@ -1,7 +1,6 @@
 ---
 date: 2008-01-23 06:53:00+01:00
-tags:
-- BGP
+tags: [ BGP ]
 title: 'Advertising Public IP Prefixes into the Internet'
 series: bgp-essentials
 url: /2008/01/bgp-essentials-advertising-public-ip/

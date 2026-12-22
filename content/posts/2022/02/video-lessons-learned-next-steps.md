@@ -2,9 +2,7 @@
 date: 2022-02-04 07:50:00+00:00
 networking-fundamentals_tag: v_l
 networking-fundamentals_title: The Way Forward
-tags:
-- networking fundamentals
-- video
+tags: [ networking fundamentals, video ]
 title: 'Lesson Learned: The Way Forward'
 video_tag: netbiz
 ---

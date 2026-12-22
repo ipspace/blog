@@ -1,8 +1,6 @@
 ---
 date: 2019-04-23 08:28:00+02:00
-tags:
-- automation
-- Ansible
+tags: [ automation, Ansible ]
 title: Text Files or Relational Database?
 url: /2019/04/text-files-or-relational-database/
 series: [ ssot ]

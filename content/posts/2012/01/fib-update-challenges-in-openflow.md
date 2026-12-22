@@ -1,11 +1,6 @@
 ---
 date: 2012-01-31 07:00:00+01:00
-tags:
-- SDN
-- switching
-- data center
-- workshop
-- OpenFlow
+tags: [ SDN, switching, data center, workshop, OpenFlow ]
 title: FIB Update Challenges in OpenFlow Networks
 url: /2012/01/fib-update-challenges-in-openflow/
 ---

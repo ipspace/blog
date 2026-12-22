@@ -5,10 +5,7 @@ ospf_tag: unnumbered
 pre_scroll: true
 series: unnumbered-interfaces
 subtitle: or how netlab made labbing fun again
-tags:
-- OSPF
-- load balancing
-- netlab
+tags: [ OSPF, load balancing, netlab ]
 title: OSPF ECMP with Unnumbered IPv4 Interfaces
 short_summary: |
   Can we do equal-cost multipathing over a set of unnumbered point-to-point links? Of course, that worked since the early days of OSPFv2.

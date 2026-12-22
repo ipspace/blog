@@ -1,9 +1,7 @@
 ---
 date: 2018-06-13 08:52:00+02:00
 intent-based-networking_tag: overview
-tags:
-- automation
-- intent-based networking
+tags: [ automation, intent-based networking ]
 title: What Is Intent-Based Networking?
 url: /2018/06/what-is-intent-based-networking/
 ---

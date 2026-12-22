@@ -2,11 +2,7 @@
 date: 2011-08-25 05:30:00+02:00
 dmvpn_tag: design
 ospf_tag: dmvpn
-tags:
-- DMVPN
-- OSPF
-- BGP
-- MPLS VPN
+tags: [ DMVPN, OSPF, BGP, MPLS VPN ]
 title: DMVPN as a Backup for MPLS/VPN
 url: /2011/08/dmvpn-as-backup-for-mplsvpn/
 series: bgp-vpn

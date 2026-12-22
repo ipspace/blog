@@ -3,8 +3,7 @@ date: 2021-03-29 07:12:00+00:00
 lastmod: 2021-07-12 18:00:03
 netlab_tag: archive
 series_title: Unnumbered Interfaces, Configuration Modules, OSPF
-tags:
-- netlab
+tags: [ netlab ]
 title: 'netsim-tools: Unnumbered Interfaces, Configuration Modules, OSPF'
 ---
 **TL&DR**: The [new release of netsim-tools](https://netlab.tools/release/0.4/) includes unnumbered interfaces, configuration modules, and OSPF configuration.

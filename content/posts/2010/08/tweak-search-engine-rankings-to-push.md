@@ -1,7 +1,6 @@
 ---
 date: 2010-08-24 07:16:00.003000+02:00
-tags:
-- IPv6
+tags: [ IPv6 ]
 title: Tweak the Search Engine Rankings to Push IPv6
 url: /2010/08/tweak-search-engine-rankings-to-push/
 ---

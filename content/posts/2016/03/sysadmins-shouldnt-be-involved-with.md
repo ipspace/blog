@@ -6,9 +6,7 @@ series:
 - dcbgp
 - multihoming
 series_weight: 700
-tags:
-- data center
-- BGP
+tags: [ data center, BGP ]
 title: Sysadmins Shouldn’t Be Involved with Routing
 url: /2016/03/sysadmins-shouldnt-be-involved-with/
 ---

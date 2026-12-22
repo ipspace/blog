@@ -1,9 +1,7 @@
 ---
 date: 2007-08-01 07:47:00.002000+02:00
 ospf_tag: default
-tags:
-- OSPF
-- IP routing
+tags: [ OSPF, IP routing ]
 title: 'Conditional OSPF Default Route: Tested Configuration'
 url: /2007/08/conditional-ospf-default-route-tested/
 ---

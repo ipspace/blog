@@ -1,8 +1,6 @@
 ---
 date: 2023-02-10 07:01:00+00:00
-tags:
-- containers
-- video
+tags: [ containers, video ]
 title: 'Video: Kubernetes SDN Architecture'
 series_title: 'Kubernetes SDN Architecture'
 video_tag: kubernetes

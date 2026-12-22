@@ -3,9 +3,7 @@ date: 2018-10-30 08:53:00+01:00
 lastmod: 2021-01-15 17:02:00
 series:
 - bgp-security
-tags:
-- Internet
-- BGP
+tags: [ Internet, BGP ]
 title: 'Internet Routing Security: It’s All About Business…'
 url: /2018/10/its-all-about-business/
 bgp-security_tag: rpki

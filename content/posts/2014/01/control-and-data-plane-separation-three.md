@@ -29,9 +29,7 @@ date: 2014-01-21 07:31:00+01:00
 sdn_hype_tag: back
 series:
 - sdn_hype
-tags:
-- SDN
-- OpenFlow
+tags: [ SDN, OpenFlow ]
 title: Control and Data Plane Separation – Three Years Later
 url: /2014/01/control-and-data-plane-separation-three/
 ---

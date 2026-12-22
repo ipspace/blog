@@ -1,8 +1,7 @@
 ---
 date: 2008-09-10 07:09:00+02:00
 ospf_tag: default
-tags:
-- OSPF
+tags: [ OSPF ]
 title: Default Routing in NSSA Area
 url: /2008/09/default-routing-in-nssa-area/
 ---

@@ -1,9 +1,6 @@
 ---
 date: 2012-04-16 07:35:00+02:00
-tags:
-- design
-- data center
-- fabric
+tags: [ design, data center, fabric ]
 title: Full Mesh Is the Worst Possible Fabric Architecture
 url: /2012/04/full-mesh-is-worst-possible-fabric/
 ---

@@ -1,7 +1,6 @@
 ---
 date: 2008-02-29 06:44:00.008000+01:00
-tags:
-- BGP
+tags: [ BGP ]
 title: Building Customer-Resilient BGP Networks
 url: /2008/02/building-customer-resilient-bgp/
 series: bgp-sp

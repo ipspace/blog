@@ -4,9 +4,7 @@ dr_tag: fail
 high-availability_tag: dr
 series:
 - dr
-tags:
-- bridging
-- high availability
+tags: [ bridging, high availability ]
 title: Another Spectacular Layer-2 Failure
 url: /2015/06/another-spectacular-layer-2-failure/
 ---

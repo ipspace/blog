@@ -4,9 +4,7 @@ dr_tag: fail
 high-availability_tag: dr
 series:
 - dr
-tags:
-- bridging
-- high availability
+tags: [ bridging, high availability ]
 title: STP Loops Strike Again
 url: /2012/04/stp-loops-strike-again/
 ---

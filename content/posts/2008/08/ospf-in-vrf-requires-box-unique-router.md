@@ -1,9 +1,7 @@
 ---
 date: 2008-08-01 07:00:00+02:00
 ospf_tag: config
-tags:
-- OSPF
-- MPLS VPN
+tags: [ OSPF, MPLS VPN ]
 title: OSPF in a VRF Requires a Box-Unique Router ID
 url: /2008/08/ospf-in-vrf-requires-box-unique-router/
 ---

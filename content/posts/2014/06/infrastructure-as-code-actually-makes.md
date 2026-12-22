@@ -1,8 +1,6 @@
 ---
 date: 2014-06-26 07:16:00+02:00
-tags:
-- automation
-- fabric
+tags: [ automation, fabric ]
 series: [ niac ]
 niac_tag: principles
 title: Infrastructure as Code Actually Makes Sense

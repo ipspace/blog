@@ -14,11 +14,7 @@ sdn_101_tag: extra
 series:
 - sdn_101
 series_weight: 80
-tags:
-- SDN
-- data center
-- OpenFlow
-- certifications
+tags: [ SDN, data center, OpenFlow, certifications ]
 title: SDN, Career Choices and Magic Graphs
 url: /2012/09/sdn-career-choices-and-magic-graphs/
 ---

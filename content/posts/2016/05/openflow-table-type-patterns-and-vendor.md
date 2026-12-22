@@ -1,8 +1,6 @@
 ---
 date: 2016-05-26 12:26:00+02:00
-tags:
-- SDN
-- OpenFlow
+tags: [ SDN, OpenFlow ]
 title: OpenFlow Table-Type-Patterns and Vendor Hype
 url: /2016/05/openflow-table-type-patterns-and-vendor/
 ---

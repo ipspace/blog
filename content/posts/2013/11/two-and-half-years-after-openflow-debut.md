@@ -15,9 +15,7 @@ date: 2013-11-11 05:59:00+01:00
 sdn_hype_tag: clueless
 series:
 - sdn_hype
-tags:
-- SDN
-- OpenFlow
+tags: [ SDN, OpenFlow ]
 title: Two and a Half Years After OpenFlow Debut, the Media Remains Clueless
 url: /2013/11/two-and-half-years-after-openflow-debut/
 ---

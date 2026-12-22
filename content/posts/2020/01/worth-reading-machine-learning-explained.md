@@ -1,9 +1,7 @@
 ---
 ai_tag: read
 date: 2020-01-25 10:44:00+01:00
-tags:
-- AI
-- worth reading
+tags: [ AI, worth reading ]
 title: 'Worth Reading: Machine Learning Explained'
 series_title: 'Machine Learning Explained'
 url: /2020/01/worth-reading-machine-learning-explained/

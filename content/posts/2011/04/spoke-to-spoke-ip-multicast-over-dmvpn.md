@@ -1,9 +1,7 @@
 ---
 date: 2011-04-20 07:35:00+02:00
 dmvpn_tag: integrate
-tags:
-- DMVPN
-- multicast
+tags: [ DMVPN, multicast ]
 title: Spoke-to-Spoke IP Multicast over DMVPN?
 url: /2011/04/spoke-to-spoke-ip-multicast-over-dmvpn/
 ---

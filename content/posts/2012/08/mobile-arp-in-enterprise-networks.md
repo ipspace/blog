@@ -1,9 +1,6 @@
 ---
 date: 2012-08-16 06:30:00+02:00
-tags:
-- ARP
-- IP routing
-- LISP
+tags: [ ARP, IP routing, LISP ]
 title: Mobile ARP in Enterprise Networks
 url: /2012/08/mobile-arp-in-enterprise-networks/
 ---

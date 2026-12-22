@@ -17,8 +17,7 @@ series:
 - sdn_101
 - cli
 series_weight: 130
-tags:
-- SDN
+tags: [ SDN ]
 title: Is CLI in My Way … or Is It Just a Symptom of a Bigger Problem?
 url: /2014/02/is-cli-in-my-way-or-is-it-just-symptom/
 ---

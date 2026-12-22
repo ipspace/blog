@@ -4,9 +4,7 @@ dcbgp_tag: rant
 evpn_tag: rant
 series:
 - dcbgp
-tags:
-- BGP
-- EVPN
+tags: [ BGP, EVPN ]
 title: Don’t Sugarcoat the Challenges You Have
 url: /2019/04/dont-sugarcoat-challenges-you-have/
 ---

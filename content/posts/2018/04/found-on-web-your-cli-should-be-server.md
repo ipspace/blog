@@ -3,8 +3,7 @@ cli_tag: real
 date: 2018-04-21 09:31:00+02:00
 series:
 - cli
-tags:
-- automation
+tags: [ automation ]
 title: 'Found on the Web: Your CLI Should Be a Server'
 url: /2018/04/found-on-web-your-cli-should-be-server/
 ---

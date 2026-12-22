@@ -1,9 +1,7 @@
 ---
 date: 2022-01-14 07:17:00+00:00
 series_title: Local Area Network Addressing
-tags:
-- networking fundamentals
-- video
+tags: [ networking fundamentals, video ]
 title: 'Video: Local Area Network Addressing'
 video_tag: net101
 networking-fundamentals_tag: v_a

@@ -1,8 +1,6 @@
 ---
 date: 2018-09-13 07:42:00+02:00
-tags:
-- automation
-- intent-based networking
+tags: [ automation, intent-based networking ]
 title: 'Worth Reading: Intent-Based Networking Taxonomy'
 lastmod: 2021-11-16 16:25:00
 url: /2018/09/worth-reading-intent-based-networking/

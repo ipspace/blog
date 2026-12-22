@@ -4,10 +4,7 @@ date: 2019-06-06 08:18:00+02:00
 intent-based-networking_tag: drawback
 series:
 - cli
-tags:
-- automation
-- intent-based networking
-- SDN
+tags: [ automation, intent-based networking, SDN ]
 title: Stop Using GUI to Configure SDN or Intent-Based Products
 url: /2019/06/stop-using-gui-to-configure-sdn-or/
 ---

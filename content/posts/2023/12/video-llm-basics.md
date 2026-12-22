@@ -2,9 +2,7 @@
 ai_tag: video
 date: 2023-12-15 07:57:00+01:00
 series_title: Language Model Basics
-tags:
-- AI
-- video
+tags: [ AI, video ]
 title: 'Video: Language Model Basics'
 video_tag: ai
 ---

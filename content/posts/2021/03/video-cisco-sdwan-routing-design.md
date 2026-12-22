@@ -2,9 +2,7 @@
 date: 2021-03-12 07:11:00+00:00
 sd-wan_tag: cisco
 series_title: Cisco SD-WAN Routing Design
-tags:
-- SD-WAN
-- video
+tags: [ SD-WAN, video ]
 title: 'Video: Cisco SD-WAN Routing Design'
 video_tag: sd-wan
 ---

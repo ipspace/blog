@@ -5,10 +5,7 @@ evpn_tag: design
 series:
 - dcbgp
 series_weight: 800
-tags:
-- design
-- BGP
-- EVPN
+tags: [ design, BGP, EVPN ]
 title: Scaling EVPN BGP Routing Designs
 url: /2018/05/typical-evpn-bgp-routing-designs/
 ---

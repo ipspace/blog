@@ -1,7 +1,7 @@
 ---
 title: "Video: Multi-Layer Switching and Tunneling"
 date: 2021-01-15 07:38:00
-tags: [ networking, networking fundamentals ]
+tags: [ networking fundamentals ]
 networking-fundamentals_tag: v_s
 series_title: "Multi-Layer Switching and Tunneling"
 ---

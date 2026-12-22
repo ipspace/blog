@@ -1,10 +1,7 @@
 ---
 date: 2015-03-12 08:43:00+01:00
 dmvpn_tag: routing
-tags:
-- SNMP
-- DMVPN
-- BGP
+tags: [ SNMP, DMVPN, BGP ]
 title: Reducing BGP SNMP Traps in DMVPN Networks
 url: /2015/03/reducing-bgp-snmp-traps-in-dmvpn/
 series: [ bgp-config, bgp-vpn ]

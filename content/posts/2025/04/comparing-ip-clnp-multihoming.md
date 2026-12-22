@@ -7,8 +7,7 @@ comment: 'In early 2020 I created the _[Comparing IP and CLNP Addressing](https:
 date: 2025-04-02 08:21:00+01:00
 networking-fundamentals_tag: osi
 series_title: Local (Node) Multihoming
-tags:
-- networking fundamentals
+tags: [ networking fundamentals ]
 title: 'Comparing IP and CLNP: Local (Node) Multihoming'
 ---
 Another area where CLNP is a clear winner when compared to the TCP/IP stack is multi-homed nodes (nodes with multiple interfaces, not [site multi-homing](https://blog.ipspace.net/series/multihoming/), where whole networks are connected to two upstream providers).

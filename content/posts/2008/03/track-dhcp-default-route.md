@@ -1,8 +1,6 @@
 ---
 date: 2008-03-29 07:04:00.004000+01:00
-tags:
-- DHCP
-- IP routing
+tags: [ DHCP, IP routing ]
 title: Track the DHCP Default Route
 url: /2008/03/track-dhcp-default-route/
 ---

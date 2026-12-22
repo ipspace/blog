@@ -1,8 +1,6 @@
 ---
 date: 2007-06-29 07:30:00.003000+02:00
-tags:
-- training
-- MPLS VPN
+tags: [ training, MPLS VPN ]
 title: Using MPLS VPN Books to Study for the CCIP Exam
 url: /2007/06/using-mpls-vpn-books-to-study-for-ccip/
 ---

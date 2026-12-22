@@ -1,7 +1,6 @@
 ---
 date: 2008-08-08 06:38:00+02:00
-tags:
-- BGP
+tags: [ BGP ]
 title: BGP Route Reflector Details
 url: /2008/08/bgp-route-reflector-details/
 lastmod: 2020-11-20 09:24:00

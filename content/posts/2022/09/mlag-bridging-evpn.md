@@ -4,10 +4,7 @@ evpn_tag: design
 mlag_tag: design
 series:
 - mlag
-tags:
-- EVPN
-- data center
-- design
+tags: [ EVPN, data center, design ]
 title: EVPN/VXLAN or Bridged Data Center Fabric?
 ---
 An attendee in the [Building Next-Generation Data Center](https://www.ipspace.net/Building_Next-Generation_Data_Center) online course sent me an interesting dilemma:

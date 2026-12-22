@@ -4,11 +4,7 @@ ha-cloud_tag: design
 series_weight: 1000
 series:
 - ha-cloud
-tags:
-- cloud
-- IP routing
-- AWS
-- Azure
+tags: [ cloud, IP routing, AWS, Azure ]
 title: Why Is Public Cloud Networking So Different?
 ---
 A while ago (eons before AWS introduced Gateway Load Balancer) I discussed the intricacies of [AWS](/2020/05/aws-networking-101/) and [Azure](/2020/05/azure-networking-101/) networking with a very smart engineer working for a security appliance vendor, and he said something along the lines of "_it shows these things were designed by software developers -- they have no idea how networks should work._" 

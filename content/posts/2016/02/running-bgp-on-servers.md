@@ -8,11 +8,7 @@ series:
 - multihoming
 - bgp-os
 series_weight: 900
-tags:
-- data center
-- BGP
-- high availability
-- Cumulus Linux
+tags: [ data center, BGP, high availability, Cumulus Linux ]
 title: Running BGP on Servers
 url: /2016/02/running-bgp-on-servers/
 bgp-os_tag: general

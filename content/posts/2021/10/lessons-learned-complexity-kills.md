@@ -1,9 +1,7 @@
 ---
 date: 2021-10-15 06:49:00+00:00
 series_title: 'Lessons Learned: Complexity Will Kill Your System'
-tags:
-- networking fundamentals
-- video
+tags: [ networking fundamentals, video ]
 title: 'Lessons Learned: Complexity Will Kill Your System'
 video_tag: netbiz
 networking-fundamentals_tag: v_l

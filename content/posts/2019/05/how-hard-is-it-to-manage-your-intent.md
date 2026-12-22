@@ -1,8 +1,6 @@
 ---
 date: 2019-05-23 09:20:00+02:00
-tags:
-- automation
-- intent-based networking
+tags: [ automation, intent-based networking ]
 title: How Hard Is It to Manage Your Intent?
 url: /2019/05/how-hard-is-it-to-manage-your-intent/
 intent-based-networking_tag: drawback

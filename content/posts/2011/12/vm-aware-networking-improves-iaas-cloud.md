@@ -1,9 +1,6 @@
 ---
 date: 2011-12-05 06:26:00+01:00
-tags:
-- switching
-- cloud
-- virtualization
+tags: [ switching, cloud, virtualization ]
 title: VM-Aware Networking Improves IaaS Cloud Scalability
 url: /2011/12/vm-aware-networking-improves-iaas-cloud/
 lastmod: 2024-05-20 17:58:00+02:00

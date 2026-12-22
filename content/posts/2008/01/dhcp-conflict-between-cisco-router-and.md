@@ -1,7 +1,6 @@
 ---
 date: 2008-01-10 07:35:00+01:00
-tags:
-- DHCP
+tags: [ DHCP ]
 title: DHCP Conflict Between a Cisco Router and Windows DHCP Server
 url: /2008/01/dhcp-conflict-between-cisco-router-and/
 ---

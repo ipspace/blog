@@ -5,9 +5,7 @@ high-availability_tag: need
 series:
 - distributed-systems
 series_weight: 800
-tags:
-- design
-- high availability
+tags: [ design, high availability ]
 title: Fifty Shades of High Availability
 ---
 A while ago we had an interesting exchange of ideas around inserting high-availability network appliance into a public cloud environment (TL&DR: it was really hard until AWS introduced Gateway Load Balancing), and someone quickly pointed out we're solving the wrong challenge because...

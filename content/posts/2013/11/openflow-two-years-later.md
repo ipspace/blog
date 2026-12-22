@@ -7,9 +7,7 @@ date: 2013-11-16 08:43:00+00:00
 sdn_hype_tag: back
 series:
 - sdn_hype
-tags:
-- OpenFlow
-- SDN
+tags: [ OpenFlow, SDN ]
 title: 'OpenFlow and SDN: Two Years After ONF Launch'
 ---
 Major vendors (with the exception of NEC) haven’t made any progress. Juniper still hasn’t delivered on its promises. Cisco still hasn’t shipped an OpenFlow switch or an SDN controller (although they’ve announced both months ago). Brocade supposedly has OpenFlow on their high-end routers and Arista supports OpenFlow on its old high-end switch (but not in GA EOS release). 

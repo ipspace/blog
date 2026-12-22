@@ -1,8 +1,6 @@
 ---
 date: 2012-08-09 06:27:00+02:00
-tags:
-- IPv6
-- security
+tags: [ IPv6, security ]
 title: Do You Need IPsec to Run IPv6?
 url: /2012/08/do-you-need-ipsec-to-run-ipv6/
 ---

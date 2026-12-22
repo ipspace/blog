@@ -2,10 +2,7 @@
 date: 2018-11-09 07:40:00+01:00
 sd-wan_tag: '101'
 series_title: SD-WAN Reference Design
-tags:
-- design
-- SD-WAN
-- video
+tags: [ design, SD-WAN, video ]
 title: 'Video: SD-WAN Reference Design'
 url: /2018/11/video-sdwan-reference-design/
 video_tag: sd-wan

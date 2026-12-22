@@ -5,8 +5,7 @@ mlag_tag: failure
 series:
 - mlag
 series_title: Rerouting around LAG Member Failures
-tags:
-- switching
+tags: [ switching ]
 ---
 [Craig Weinhold](https://www.linkedin.com/in/craig-weinhold-0230236/) pointed me to a complex topic I managed to ignore in my [MLAG Deep Dive series](/series/mlag/): how does an MLAG cluster reroute around a failure of a LAG member link?
 

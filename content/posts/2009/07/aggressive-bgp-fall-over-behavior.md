@@ -1,7 +1,6 @@
 ---
 date: 2009-07-29 07:05:00+02:00
-tags:
-- BGP
+tags: [ BGP ]
 title: Aggressive BGP Fall-Over Behavior
 url: /2009/07/aggressive-bgp-fall-over-behavior/
 series: bgp-quirks

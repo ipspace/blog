@@ -1,10 +1,6 @@
 ---
 date: 2011-08-22T04:00:00.000+02:00
-tags:
-- switching
-- data center
-- workshop
-- virtualization
+tags: [ switching, data center, workshop, virtualization ]
 title: Soft Switching Might Not Scale, but We Need It
 url: /2011/08/soft-switching-might-not-scale-but-we/
 ---

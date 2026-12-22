@@ -14,9 +14,7 @@ date: 2011-10-29 20:31:00.001000+02:00
 sdn_hype_tag: initial
 series:
 - sdn_hype
-tags:
-- OpenFlow
-- SDN
+tags: [ OpenFlow, SDN ]
 title: Network Field Day 2 and OpenFlow Symposium
 url: /2011/10/network-field-day-first-impressions/
 ---

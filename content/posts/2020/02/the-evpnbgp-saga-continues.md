@@ -4,10 +4,7 @@ dcbgp_tag: rant
 evpn_tag: rant
 series:
 - dcbgp
-tags:
-- design
-- BGP
-- EVPN
+tags: [ design, BGP, EVPN ]
 title: The EVPN/EBGP Saga Continues
 url: /2020/02/the-evpnbgp-saga-continues/
 ---

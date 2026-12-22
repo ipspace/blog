@@ -1,8 +1,6 @@
 ---
 date: 2013-04-04 07:33:00+02:00
-tags:
-- SDN
-- OpenFlow
+tags: [ SDN, OpenFlow ]
 title: The Many Paths to SDN
 url: /2013/04/the-many-paths-to-sdn/
 ---

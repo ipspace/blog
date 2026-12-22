@@ -1,7 +1,6 @@
 ---
 date: 2018-02-19 11:15:00+01:00
-tags:
-- automation
+tags: [ automation ]
 series: [ niac ]
 niac_tag: principles
 title: Automation Isn’t About Building a Button to Press

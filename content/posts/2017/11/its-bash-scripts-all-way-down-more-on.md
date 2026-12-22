@@ -3,8 +3,7 @@ cli_tag: cli-api
 date: 2017-11-27 08:56:00+01:00
 series:
 - cli
-tags:
-- automation
+tags: [ automation ]
 title: It’s Bash Scripts All the Way Down (More on CLI Versus API)
 url: /2017/11/its-bash-scripts-all-way-down-more-on/
 ---

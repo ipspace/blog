@@ -4,12 +4,7 @@ high-availability_tag: ignore
 ha-cluster_tag: overview
 series:
 - ha-cluster
-tags:
-- switching
-- data center
-- workshop
-- WAN
-- high availability
+tags: [ switching, data center, workshop, WAN, high availability ]
 title: 'Long-Distance IRF Fabric: Works Best in PowerPoint'
 url: /2011/09/long-distance-irf-fabric-works-best-in/
 ---

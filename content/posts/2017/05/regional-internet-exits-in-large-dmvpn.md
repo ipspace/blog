@@ -1,9 +1,7 @@
 ---
 date: 2017-05-17 14:39:00+02:00
 dmvpn_tag: design
-tags:
-- design
-- DMVPN
+tags: [ design, DMVPN ]
 title: Regional Internet Exits in Large DMVPN Deployment
 url: /2017/05/regional-internet-exits-in-large-dmvpn/
 ---

@@ -5,9 +5,7 @@ netlab_tag: use
 series:
 - dcbgp
 - bgp-rr
-tags:
-- BGP
-- netlab
+tags: [ BGP, netlab ]
 title: Optimal BGP Path Selection with BGP Additional Paths
 bgp-rr_tag: paths
 ---

@@ -1,8 +1,6 @@
 ---
 date: 2017-03-07 09:39:00+01:00
-tags:
-- data center
-- SD-WAN
+tags: [ data center, SD-WAN ]
 title: The Ever-Increasing Complexity
 url: /2017/03/the-ever-increasing-complexity/
 sd-wan_tag: rant

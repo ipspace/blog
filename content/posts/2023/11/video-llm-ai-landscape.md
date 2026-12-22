@@ -2,9 +2,7 @@
 ai_tag: video
 date: 2023-11-24 08:06:00+01:00
 series_title: Language Models in AI/ML Landscape
-tags:
-- AI
-- video
+tags: [ AI, video ]
 title: 'Video: Language Models in AI/ML Landscape'
 video_tag: ai
 ---

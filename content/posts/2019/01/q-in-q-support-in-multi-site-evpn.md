@@ -1,10 +1,7 @@
 ---
 date: 2019-01-23 08:43:00+01:00
 evpn_tag: mpls
-tags:
-- design
-- VXLAN
-- EVPN
+tags: [ design, VXLAN, EVPN ]
 title: Q-in-Q Support in Multi-Site EVPN
 url: /2019/01/q-in-q-support-in-multi-site-evpn/
 ---

@@ -1,8 +1,6 @@
 ---
 date: 2010-11-08 06:56:00.016000+01:00
-tags:
-- IPv6
-- workshop
+tags: [ IPv6, workshop ]
 title: 'IPv6 Addressing: How Wrong Can You Get It?'
 url: /2010/11/ipv6-addressing-how-wrong-can-you-get/
 ---

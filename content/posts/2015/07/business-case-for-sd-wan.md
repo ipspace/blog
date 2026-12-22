@@ -1,9 +1,6 @@
 ---
 date: 2015-07-02 09:16:00+02:00
-tags:
-- SD-WAN
-- SDN
-- WAN
+tags: [ SD-WAN, SDN, WAN ]
 title: Business Case for SD-WAN
 url: /2015/07/business-case-for-sd-wan/
 sd-wan_tag: bc

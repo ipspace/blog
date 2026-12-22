@@ -1,9 +1,7 @@
 ---
 date: 2023-09-18 06:34:00+00:00
 evpn_tag: intro
-tags:
-- EVPN
-- bridging
+tags: [ EVPN, bridging ]
 title: Dataplane MAC Learning with EVPN
 ---
 Johannes Resch submitted the following comment to the _[Is Dynamic MAC Learning Better Than EVPN?](/2023/04/evpn-dynamic-mac-learning/)_ blog post:

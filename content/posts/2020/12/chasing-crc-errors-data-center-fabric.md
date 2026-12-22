@@ -1,10 +1,7 @@
 ---
 date: 2020-12-02 07:13:00+00:00
 networking-fundamentals_tag: deep
-tags:
-- switching
-- data center
-- networking fundamentals
+tags: [ switching, data center, networking fundamentals ]
 title: Chasing CRC Errors in a Data Center Fabric
 ---
 One of my readers encountered an interesting problem when upgrading a data center fabric to 100 Gbps leaf-to-spine links:

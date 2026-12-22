@@ -3,9 +3,7 @@ date: 2015-06-16 07:56:00+02:00
 distributed-systems_tag: openflow
 series:
 - distributed-systems
-tags:
-- SDN
-- OpenFlow
+tags: [ SDN, OpenFlow ]
 title: Centralized Control Is Not Centralized Control Plane
 url: /2015/06/centralized-control-is-not-centralized/
 ---

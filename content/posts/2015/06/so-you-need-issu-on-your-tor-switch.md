@@ -3,11 +3,7 @@ date: 2015-06-08 08:34:00+02:00
 high-availability_tag: ignore
 series:
 - ha-switching
-tags:
-- data center
-- fabric
-- design
-- high availability
+tags: [ data center, fabric, design, high availability ]
 title: So You Need ISSU on Your ToR Switch? Really?
 url: /2015/06/so-you-need-issu-on-your-tor-switch/
 ---

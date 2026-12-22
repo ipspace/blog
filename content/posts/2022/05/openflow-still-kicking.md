@@ -14,8 +14,7 @@ lastmod: 2022-05-20 10:20:00
 sdn_hype_tag: back
 series:
 - sdn_hype
-tags:
-- OpenFlow
+tags: [ OpenFlow ]
 title: Is OpenFlow Still Kicking?
 ---
 Continuing the _[how real is the decade-old SDN hype](/2022/05/network-hardware-disaggregation-2022/)_ thread, let's try to figure out if anyone still uses OpenFlow. OpenFlow was [declared dead](/2016/12/response-on-death-of-openflow/) by the troubadour of the SDN movement in 2016, so it looks like the question is moot. However, nothing ever dies in networking (including [hop-by-hop IPv6 extension headers](/2022/04/hop-by-hop-pmtud/)), so here we go.

@@ -1,8 +1,6 @@
 ---
 date: 2011-06-30 06:13:00.003000+02:00
-tags:
-- data center
-- load balancing
+tags: [ data center, load balancing ]
 title: Multisite Clusters Done Right... by None Other Than Microsoft
 url: /2011/06/multisite-clusters-done-right-by-none/
 ---

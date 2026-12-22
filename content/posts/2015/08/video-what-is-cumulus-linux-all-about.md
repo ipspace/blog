@@ -1,11 +1,7 @@
 ---
 date: 2015-08-14 14:08:00+02:00
 series_title: What Is Cumulus Linux All About?
-tags:
-- data center
-- fabric
-- Cumulus Linux
-- video
+tags: [ data center, fabric, Cumulus Linux, video ]
 title: 'Video: What Is Cumulus Linux All About?'
 url: /2015/08/video-what-is-cumulus-linux-all-about/
 video_tag: cumulus

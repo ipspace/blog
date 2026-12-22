@@ -2,9 +2,7 @@
 date: 2023-03-10 07:48:00+01:00
 sd-wan_tag: '101'
 series_title: SD-WAN Backend Architecture
-tags:
-- SD-WAN
-- video
+tags: [ SD-WAN, video ]
 title: 'Video: SD-WAN Backend Architecture'
 video_tag: sd-wan
 ---

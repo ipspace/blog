@@ -1,10 +1,6 @@
 ---
 date: 2012-11-19 07:43:00+01:00
-tags:
-- VXLAN
-- data center
-- overlay networks
-- virtualization
+tags: [ VXLAN, data center, overlay networks, virtualization ]
 title: VXLAN Is Not a Data Center Interconnect Technology
 url: /2012/11/vxlan-is-not-data-center-interconnect/
 ---

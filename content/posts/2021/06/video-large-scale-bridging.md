@@ -1,10 +1,7 @@
 ---
 date: 2021-06-25 06:56:00+00:00
 series_title: Typical Large-Scale Bridging Use Cases
-tags:
-- video
-- bridging
-- networking fundamentals
+tags: [ video, bridging, networking fundamentals ]
 title: 'Video: Typical Large-Scale Bridging Use Cases'
 video_tag: net101
 networking-fundamentals_tag: v_s

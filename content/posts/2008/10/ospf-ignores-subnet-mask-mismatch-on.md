@@ -1,9 +1,7 @@
 ---
 date: 2008-10-16 06:34:00.001000+02:00
 ospf_tag: config
-tags:
-- OSPF
-- WAN
+tags: [ OSPF, WAN ]
 title: OSPF Ignores Subnet Mask Mismatch on Point-to-Point Links
 url: /2008/10/ospf-ignores-subnet-mask-mismatch-on/
 ---

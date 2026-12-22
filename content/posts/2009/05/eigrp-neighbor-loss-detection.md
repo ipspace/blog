@@ -1,8 +1,7 @@
 ---
 date: 2009-05-22 06:30:00+02:00
 eigrp_tag: details
-tags:
-- EIGRP
+tags: [ EIGRP ]
 title: EIGRP Neighbor Loss Detection
 url: /2009/05/eigrp-neighbor-loss-detection/
 ---

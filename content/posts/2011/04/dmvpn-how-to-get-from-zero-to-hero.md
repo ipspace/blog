@@ -1,8 +1,7 @@
 ---
 date: 2011-04-07 06:40:00+02:00
 dmvpn_tag: training
-tags:
-- DMVPN
+tags: [ DMVPN ]
 title: 'DMVPN: How to Get from Zero to Hero?'
 url: /2011/04/dmvpn-how-to-get-from-zero-to-hero/
 ---

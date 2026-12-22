@@ -1,9 +1,6 @@
 ---
 date: 2020-02-18 08:05:00+01:00
-tags:
-- VXLAN
-- overlay networks
-- NSX
+tags: [ VXLAN, overlay networks, NSX ]
 title: The Never-Ending "My Overlay Is Better Than Yours" Saga
 url: /2020/02/the-never-ending-my-overlay-is-better/
 ---

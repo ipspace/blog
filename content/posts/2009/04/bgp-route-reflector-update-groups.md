@@ -1,7 +1,6 @@
 ---
 date: 2009-04-02 07:05:00.002000+02:00
-tags:
-- BGP
+tags: [ BGP ]
 title: BGP Route Reflector Update Groups (Technical Details)
 url: /2009/04/bgp-route-reflector-update-groups/
 series: [ bgp-rr, bgp-quirks ]

@@ -11,9 +11,7 @@ high-availability_tag: multihoming
 multihoming_tag: ipv6
 series:
 - multihoming
-tags:
-- IPv6
-- high availability
+tags: [ IPv6, high availability ]
 title: 'Lack of IPv6 Multihoming: The Elephant in the Room?'
 url: /2009/05/lack-of-ipv6-multihoming-elephant-in/
 ---

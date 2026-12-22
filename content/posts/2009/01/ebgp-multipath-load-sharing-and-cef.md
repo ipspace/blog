@@ -1,9 +1,6 @@
 ---
 date: 2009-01-21 06:48:00+01:00
-tags:
-- CEF
-- BGP
-- load balancing
+tags: [ CEF, BGP, load balancing ]
 title: EBGP Multipath Load Sharing and CEF
 url: /2009/01/ebgp-multipath-load-sharing-and-cef/
 series: bgp-quirks

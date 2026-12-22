@@ -3,8 +3,7 @@ cli_tag: cli-api
 date: 2015-03-16 09:27:00+01:00
 series:
 - cli
-tags:
-- SDN
+tags: [ SDN ]
 title: We Have to Get Away from the Box-Focused Mentality
 url: /2015/03/we-have-to-get-away-from-box-focused/
 ---

@@ -4,10 +4,7 @@ dr_tag: fail_fix
 high-availability_tag: dr
 series:
 - dr
-tags:
-- bridging
-- Internet
-- high availability
+tags: [ bridging, Internet, high availability ]
 title: Whose Failure Domain Is It?
 url: /2014/03/whose-failure-domain-is-it/
 ---

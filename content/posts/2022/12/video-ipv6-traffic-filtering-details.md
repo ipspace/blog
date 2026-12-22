@@ -1,10 +1,7 @@
 ---
 date: 2022-12-09 06:24:00+00:00
 series_title: IPv6 Traffic Filtering Details
-tags:
-- IPv6
-- security
-- video
+tags: [ IPv6, security, video ]
 title: 'Video: IPv6 Traffic Filtering Details'
 video_tag: ipv6sec
 ---

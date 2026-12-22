@@ -4,12 +4,7 @@ dr_tag: fail_fix
 high-availability_tag: dr
 series:
 - dr
-tags:
-- bridging
-- VXLAN
-- switching
-- data center
-- high availability
+tags: [ bridging, VXLAN, switching, data center, high availability ]
 title: Are VXLAN-Based Large Layer-2 Domains Safer?
 url: /2017/09/are-vxlan-based-large-layer-2-domains/
 ---

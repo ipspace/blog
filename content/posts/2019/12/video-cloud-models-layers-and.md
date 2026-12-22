@@ -1,9 +1,7 @@
 ---
 date: 2019-12-06 09:05:00+01:00
 series_title: Cloud Models, Layers and Responsibilities
-tags:
-- cloud
-- video
+tags: [ cloud, video ]
 title: 'Video: Cloud Models, Layers and Responsibilities'
 url: /2019/12/video-cloud-models-layers-and/
 video_tag: cloud

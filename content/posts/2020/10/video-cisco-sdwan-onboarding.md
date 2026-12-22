@@ -2,9 +2,7 @@
 date: 2020-10-30 07:05:00+00:00
 sd-wan_tag: cisco
 series_title: Cisco SD-WAN Onboarding Process
-tags:
-- SD-WAN
-- video
+tags: [ SD-WAN, video ]
 title: 'Video: Cisco SD-WAN Onboarding Process'
 video_tag: sd-wan
 ---

@@ -1,10 +1,7 @@
 ---
 date: 2016-09-05 12:48:00+02:00
 ospf_tag: areas
-tags:
-- design
-- OSPF
-- WAN
+tags: [ design, OSPF, WAN ]
 title: Do We Still Need OSPF Areas and Summarization?
 url: /2016/09/do-we-still-need-ospf-areas-and/
 ---

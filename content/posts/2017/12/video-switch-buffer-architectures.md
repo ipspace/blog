@@ -1,11 +1,7 @@
 ---
 date: 2017-12-08 08:27:00+01:00
 series_title: Switch Buffer Architectures
-tags:
-- video
-- switching
-- data center
-- fabric
+tags: [ video, switching, data center, fabric ]
 title: 'Video: Switch Buffer Architectures'
 url: /2017/12/video-switch-buffer-architectures/
 video_tag: switch

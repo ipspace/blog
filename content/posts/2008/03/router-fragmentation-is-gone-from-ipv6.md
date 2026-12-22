@@ -1,7 +1,6 @@
 ---
 date: 2008-03-05 07:53:00.001000+01:00
-tags:
-- IPv6
+tags: [ IPv6 ]
 title: Router Fragmentation Is Gone from IPv6
 url: /2008/03/router-fragmentation-is-gone-from-ipv6/
 ---

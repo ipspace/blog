@@ -1,8 +1,6 @@
 ---
 date: 2018-09-26 08:56:00+02:00
-tags:
-- automation
-- AWS
+tags: [ automation, AWS ]
 title: Infrastructure-as-Code Tools
 url: /2018/09/infrastructure-as-code-tools/
 series: [ niac ]

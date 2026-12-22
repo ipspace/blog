@@ -1,9 +1,7 @@
 ---
 date: 2022-05-13 06:44:00+00:00
 series_title: Network Address Assignments
-tags:
-- networking fundamentals
-- video
+tags: [ networking fundamentals, video ]
 title: 'Video: Network Address Assignments'
 video_tag: net101
 networking-fundamentals_tag: v_a

@@ -1,8 +1,6 @@
 ---
 date: 2011-09-09 06:33:00+02:00
-tags:
-- BGP
-- EEM
+tags: [ BGP, EEM ]
 title: Shut Down BGP Session Based on Tracked Object
 url: /2011/09/shut-down-bgp-session-based-on-tracked/
 series: bgp-config

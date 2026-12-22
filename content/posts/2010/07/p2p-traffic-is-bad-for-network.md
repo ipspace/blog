@@ -1,9 +1,6 @@
 ---
 date: 2010-07-26 07:17:00+02:00
-tags:
-- service providers
-- Internet
-- QoS
+tags: [ service providers, Internet, QoS ]
 title: P2P Traffic Is Bad for the Network
 url: /2010/07/p2p-traffic-is-bad-for-network/
 ---

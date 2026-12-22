@@ -1,11 +1,7 @@
 ---
 date: 2017-04-21 09:12:00+02:00
 series_title: Routing on Hosts Deep Dive
-tags:
-- design
-- data center
-- fabric
-- video
+tags: [ design, data center, fabric, video ]
 title: 'Video: Routing on Hosts Deep Dive'
 url: /2017/04/video-routing-on-hosts-deep-dive/
 video_tag: clos

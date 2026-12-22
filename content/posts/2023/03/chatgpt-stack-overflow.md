@@ -1,8 +1,7 @@
 ---
 ai_tag: opinion
 date: 2023-03-23 07:03:00+00:00
-tags:
-- AI
+tags: [ AI ]
 title: Will ChatGPT Replace Stack Overflow?
 ---
 **TL&DR:** No. You can move on.

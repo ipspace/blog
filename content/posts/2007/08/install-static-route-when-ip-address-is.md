@@ -1,8 +1,6 @@
 ---
 date: 2007-08-23 08:07:00+02:00
-tags:
-- IP routing
-- SLA
+tags: [ IP routing, SLA ]
 title: Install a Static Route When an IP Address Is NOT Reachable
 url: /2007/08/install-static-route-when-ip-address-is/
 ---

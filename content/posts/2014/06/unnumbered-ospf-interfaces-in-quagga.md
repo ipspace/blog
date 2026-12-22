@@ -1,10 +1,7 @@
 ---
 date: 2014-06-24 07:09:00+02:00
 ospf_tag: config
-tags:
-- OSPF
-- fabric
-- Cumulus Linux
+tags: [ OSPF, fabric, Cumulus Linux ]
 title: Unnumbered OSPF Interfaces in Quagga (and Cumulus)
 url: /2014/06/unnumbered-ospf-interfaces-in-quagga/
 ---

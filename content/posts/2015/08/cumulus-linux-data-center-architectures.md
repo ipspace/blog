@@ -1,10 +1,6 @@
 ---
 date: 2015-08-28 10:18:00+02:00
-tags:
-- design
-- fabric
-- Cumulus Linux
-- data center
+tags: [ design, fabric, Cumulus Linux, data center ]
 title: Cumulus Linux Data Center Architectures
 url: /2015/08/cumulus-linux-data-center-architectures/
 ---

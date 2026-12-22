@@ -1,8 +1,7 @@
 ---
 date: 2020-01-15 07:56:00+01:00
 evpn_tag: details
-tags:
-- EVPN
+tags: [ EVPN ]
 title: EVPN Auto-Rd and Duplicate MAC Addresses
 url: /2020/01/evpn-auto-rd-and-duplicate-mac-addresses/
 ---

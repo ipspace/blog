@@ -1,7 +1,6 @@
 ---
 date: 2012-01-19 10:44:00+01:00
-tags:
-- IPv6
+tags: [ IPv6 ]
 title: IPv6 ND Managed-Config-Flag Is Just a Hint
 url: /2012/01/ipv6-nd-managed-config-flag-is-just/
 ---

@@ -6,11 +6,7 @@ high-availability_tag: dr
 series:
 - ha-cluster
 - dr
-tags:
-- data center
-- SAN
-- virtualization
-- high availability
+tags: [ data center, SAN, virtualization, high availability ]
 title: VMware VSAN Can Stretch – Should It?
 url: /2015/09/vmware-vsan-can-stretch-should-it/
 ---

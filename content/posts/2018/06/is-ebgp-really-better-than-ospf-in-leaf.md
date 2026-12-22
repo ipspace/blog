@@ -3,11 +3,7 @@ date: 2018-06-04 08:35:00+02:00
 dcbgp_tag: newrp
 series:
 - dcbgp
-tags:
-- design
-- fabric
-- BGP
-- IP routing
+tags: [ design, fabric, BGP, IP routing ]
 title: Is EBGP Really Better Than OSPF in Leaf-and-Spine Fabrics?
 url: /2018/06/is-ebgp-really-better-than-ospf-in-leaf/
 ---

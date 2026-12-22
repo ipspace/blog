@@ -1,9 +1,6 @@
 ---
 date: 2011-03-15 07:21:00.001000+01:00
-tags:
-- bridging
-- data center
-- workshop
+tags: [ bridging, data center, workshop ]
 title: Does Bridge Assurance Make UDLD Obsolete?
 url: /2011/03/does-bridge-assurance-make-udld/
 ---

@@ -1,8 +1,6 @@
 ---
 date: 2010-11-22 06:49:00.002000+01:00
-tags:
-- IP routing
-- EEM
+tags: [ IP routing, EEM ]
 title: Time-Based Static Routes
 url: /2010/11/time-based-static-routes/
 ---

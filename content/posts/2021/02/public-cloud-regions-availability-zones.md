@@ -5,9 +5,7 @@ high-availability_tag: cloud
 series:
 - cloud-subnets
 - ha-cloud
-tags:
-- cloud
-- high availability
+tags: [ cloud, high availability ]
 title: Availability Zones and Regions in AWS, Azure and GCP
 ---
 My friend Daniel Dib sent me this interesting question:

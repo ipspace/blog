@@ -1,9 +1,7 @@
 ---
 date: 2010-10-04 06:50:00+02:00
 eigrp_tag: deploy
-tags:
-- EIGRP
-- MPLS VPN
+tags: [ EIGRP, MPLS VPN ]
 title: Multiple EIGRP Autonomous Systems in a VRF
 url: /2010/10/multiple-eigrp-autonomous-systems-in/
 ---

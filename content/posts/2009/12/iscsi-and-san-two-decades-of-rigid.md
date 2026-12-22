@@ -1,9 +1,7 @@
 ---
 date: 2009-12-03 07:03:00.013000+01:00
 more_blurb: true
-tags:
-- data center
-- SAN
+tags: [ data center, SAN ]
 title: 'iSCSI and SAN: Two Decades of Rigid Mindsets'
 url: /2009/12/iscsi-and-san-two-decades-of-rigid/
 ---

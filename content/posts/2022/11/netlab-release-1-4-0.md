@@ -2,8 +2,7 @@
 date: 2022-11-07 07:41:00+00:00
 netlab_tag: archive
 series_title: EVPN Asymmetric IRB, Anycast Gateways, VRRP (Release 1.4.0)
-tags:
-- netlab
+tags: [ netlab ]
 title: 'netlab Release 1.4.0: EVPN Asymmetric IRB, Anycast Gateways, VRRP'
 ---
 The big three features of the [*netlab* release 1.4.0](https://netlab.tools/release/1.4/) are:

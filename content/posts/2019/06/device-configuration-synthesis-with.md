@@ -1,11 +1,7 @@
 ---
 date: 2019-06-21 08:30:00+02:00
 media: http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_103-NetComplete.mp3
-tags:
-- automation
-- podcast
-- SDN
-- Software Gone Wild
+tags: [ automation, podcast, SDN, Software Gone Wild ]
 title: Device Configuration Synthesis with NetComplete on Software Gone Wild
 url: /2019/06/device-configuration-synthesis-with/
 ---

@@ -1,10 +1,6 @@
 ---
 date: 2013-07-08 07:31:00+02:00
-tags:
-- data center
-- SAN
-- workshop
-- QoS
+tags: [ data center, SAN, workshop, QoS ]
 title: iSCSI with PFC?
 url: /2013/07/iscsi-with-pfc/
 lastmod: 2020-11-19 12:17:00

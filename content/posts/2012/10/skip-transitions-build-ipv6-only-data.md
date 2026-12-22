@@ -1,8 +1,6 @@
 ---
 date: 2012-10-22 06:57:00+02:00
-tags:
-- IPv6
-- data center
+tags: [ IPv6, data center ]
 title: Skip the Transitions, Build IPv6-Only Data Centers
 url: /2012/10/skip-transitions-build-ipv6-only-data/
 ---

@@ -1,9 +1,6 @@
 ---
 date: 2010-07-19 06:49:00.005000+02:00
-tags:
-- switching
-- data center
-- virtualization
+tags: [ switching, data center, virtualization ]
 title: Server Virtualization Has Totally Changed the Data Center Networking
 url: /2010/07/server-virtualization-has-totally/
 ---

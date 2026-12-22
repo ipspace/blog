@@ -5,10 +5,7 @@ ha-cluster_tag: design
 series_weight: 2000
 series:
 - ha-cluster
-tags:
-- design
-- BGP
-- high availability
+tags: [ design, BGP, high availability ]
 title: BGP as High Availability Protocol
 url: /2019/01/bgp-as-high-availability-protocol/
 ---

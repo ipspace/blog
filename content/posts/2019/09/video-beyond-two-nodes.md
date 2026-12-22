@@ -1,9 +1,7 @@
 ---
 date: 2019-09-13 09:59:00+02:00
 series_title: Beyond Two Nodes
-tags:
-- networking fundamentals
-- video
+tags: [ networking fundamentals, video ]
 title: 'Video: Beyond Two Nodes'
 url: /2019/09/video-beyond-two-nodes/
 video_tag: net101

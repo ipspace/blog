@@ -2,8 +2,7 @@
 date: 2016-04-05 10:35:00+02:00
 high-availability_tag: need
 series_weight: 650
-tags:
-- high availability
+tags: [ high availability ]
 title: 'High Availability Planning: Identify the Weakest Link'
 url: /2016/04/high-availability-planning-identify/
 ---

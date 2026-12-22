@@ -1,8 +1,7 @@
 ---
 date: 2023-04-20 06:11:00+00:00
 evpn_tag: design
-tags:
-- EVPN
+tags: [ EVPN ]
 title: Multi-Vendor EVPN Fabrics
 ---
 Daniel left an interesting comment on my _[Studying EVPN to Prepare for a Job Interview](/2023/03/evpn-job-interview/)_ blog post:

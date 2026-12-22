@@ -1,9 +1,6 @@
 ---
 date: 2015-06-23 08:04:00+02:00
-tags:
-- SD-WAN
-- SDN
-- WAN
+tags: [ SD-WAN, SDN, WAN ]
 title: Software-Defined WAN:Well-Orchestrated Duct Tape?
 url: /2015/06/software-defined-wanwell-orchestrated/
 sd-wan_tag: myth

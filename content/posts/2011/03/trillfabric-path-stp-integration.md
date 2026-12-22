@@ -1,9 +1,6 @@
 ---
 date: 2011-03-24 07:17:00.004000+01:00
-tags:
-- bridging
-- data center
-- TRILL
+tags: [ bridging, data center, TRILL ]
 title: TRILL/Fabric Path – STP Integration
 url: /2011/03/trillfabric-path-stp-integration/
 ---

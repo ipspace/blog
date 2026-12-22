@@ -4,10 +4,7 @@ dcbgp_tag: server
 series:
 - dcbgp
 series_weight: 850
-tags:
-- data center
-- BGP
-- virtualization
+tags: [ data center, BGP, virtualization ]
 title: Running BGP Between Virtual Machine and ToR Switch
 url: /2016/09/running-bgp-between-virtual-machine-and/
 ---

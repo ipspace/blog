@@ -1,9 +1,7 @@
 ---
 date: 2014-05-28 11:41:00+02:00
 lastmod: 2021-02-15 15:00:00 
-tags:
-- data center
-- fabric
+tags: [ data center, fabric ]
 title: How Line-Rate Is Line-Rate?
 url: /2014/05/how-line-rate-is-line-rate/
 ---

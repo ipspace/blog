@@ -1,10 +1,6 @@
 ---
 date: 2015-04-21 13:53:00+02:00
-tags:
-- bridging
-- data center
-- fabric
-- IP routing
+tags: [ bridging, data center, fabric, IP routing ]
 title: Rearchitecting L3-Only Networks
 url: /2015/04/rearchitecting-l3-only-networks/
 ---

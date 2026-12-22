@@ -4,8 +4,7 @@ lastmod: 2023-08-22 15:17:00
 ospf_tag: unnumbered
 series:
 - unnumbered-interfaces
-tags:
-- OSPF
+tags: [ OSPF ]
 title: Running OSPF over Unnumbered Ethernet Interfaces
 short_summary: |
   Can we run OSPFv2 over unnumbered point-to-point links? Yes, that's been defined in the very early OSPFv2 RFCs. But what does it take to make OSPFv2 work over unnumbered *Ethernet* interfaces?

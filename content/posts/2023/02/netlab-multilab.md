@@ -2,8 +2,7 @@
 date: 2023-02-20 06:52:00+00:00
 netlab_tag: guidelines
 series_title: Start Multiple Lab Instances on the Same Server
-tags:
-- netlab
+tags: [ netlab ]
 title: Start Multiple netlab Labs on the Same Server
 ---
 A heavy _netlab_ user sent me an email along these lines:

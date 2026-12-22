@@ -3,9 +3,7 @@ date: 2018-03-22 08:22:00+01:00
 mlag_tag: design
 series:
 - mlag
-tags:
-- link aggregation
-- data center
+tags: [ link aggregation, data center ]
 title: Is MLAG an Alternative to Stackable Switches?
 url: /2018/03/is-mlag-alternative-to-stackable/
 ---

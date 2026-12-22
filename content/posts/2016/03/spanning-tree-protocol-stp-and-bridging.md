@@ -1,9 +1,6 @@
 ---
 date: 2016-03-01 12:10:00+01:00
-tags:
-- bridging
-- data center
-- fabric
+tags: [ bridging, data center, fabric ]
 title: Spanning Tree Protocol (STP) and Bridging Loops
 url: /2016/03/spanning-tree-protocol-stp-and-bridging/
 ---

@@ -4,9 +4,7 @@ ha-cloud_tag: intro
 high-availability_tag: cloud
 series:
 - ha-cloud
-tags:
-- cloud
-- high availability
+tags: [ cloud, high availability ]
 title: Reliable or Unreliable Cloud Services?
 url: /2011/10/reliable-or-unreliable-cloud-services/
 ---

@@ -1,10 +1,6 @@
 ---
 date: 2018-01-09 09:42:00+01:00
-tags:
-- automation
-- intent-based networking
-- SDN
-- BGP
+tags: [ automation, intent-based networking, SDN, BGP ]
 title: 'BGP Route Selection: A Failure of Intent-Based Networking'
 url: /2018/01/bgp-route-selection-failure-of-intent/
 intent-based-networking_tag: drawback

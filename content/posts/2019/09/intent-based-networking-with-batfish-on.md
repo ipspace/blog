@@ -1,10 +1,7 @@
 ---
 date: 2019-09-06 08:08:00+02:00
 media: http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_104-Batfish.mp3
-tags:
-- intent-based networking
-- podcast
-- Software Gone Wild
+tags: [ intent-based networking, podcast, Software Gone Wild ]
 title: Intent-Based Networking with Batfish on Software Gone Wild
 url: /2019/09/intent-based-networking-with-batfish-on/
 intent-based-networking_tag: podcast

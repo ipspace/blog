@@ -1,7 +1,6 @@
 ---
 date: 2008-01-09 06:52:00+01:00
-tags:
-- BGP
+tags: [ BGP ]
 title: Fix a BGP AS Number Mismatch
 url: /2008/01/fix-bgp-as-number-mismatch/
 series: bgp-config

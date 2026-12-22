@@ -1,8 +1,7 @@
 ---
 date: 2013-03-14 07:03:00+01:00
 ospf_tag: details
-tags:
-- OSPF
+tags: [ OSPF ]
 title: Inter-Process OSPF Route Selection Rules
 url: /2013/03/inter-process-ospf-route-selection-rules/
 ---

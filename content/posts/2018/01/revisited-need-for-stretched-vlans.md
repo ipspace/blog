@@ -4,11 +4,7 @@ dr_tag: vendor
 high-availability_tag: dr
 series:
 - dr
-tags:
-- design
-- switching
-- data center
-- high availability
+tags: [ design, switching, data center, high availability ]
 title: 'Revisited: The Need for Stretched VLANs'
 url: /2018/01/revisited-need-for-stretched-vlans/
 ---

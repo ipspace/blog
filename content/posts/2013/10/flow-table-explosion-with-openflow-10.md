@@ -1,8 +1,6 @@
 ---
 date: 2013-10-21 11:17:00.001000+02:00
-tags:
-- SDN
-- OpenFlow
+tags: [ SDN, OpenFlow ]
 title: Flow Table Explosion with OpenFlow 1.0 (and Why We Need OpenFlow 1.3)
 url: /2013/10/flow-table-explosion-with-openflow-10/
 ---

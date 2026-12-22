@@ -7,11 +7,7 @@ series:
 - dcbgp
 - ha-cluster
 series_weight: 850
-tags:
-- design
-- firewall
-- BGP
-- high availability
+tags: [ design, firewall, BGP, high availability ]
 title: Tuning BGP Convergence in High-Availability Firewall Cluster Design
 url: /2019/12/tuning-bgp-convergence-in-high/
 ---

@@ -1,9 +1,6 @@
 ---
 date: 2015-01-19 07:42:00+01:00
-tags:
-- data center
-- fabric
-- load balancing
+tags: [ data center, fabric, load balancing ]
 title: Improving ECMP Load Balancing with Flowlets
 url: /2015/01/improving-ecmp-load-balancing-with/
 ---

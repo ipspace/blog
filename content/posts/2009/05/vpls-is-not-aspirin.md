@@ -1,9 +1,6 @@
 ---
 date: 2009-05-06 09:02:00.001000+02:00
-tags:
-- MPLS
-- switching
-- LAN
+tags: [ MPLS, switching, LAN ]
 title: VPLS Is Not Aspirin
 url: /2009/05/vpls-is-not-aspirin/
 ---

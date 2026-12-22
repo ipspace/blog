@@ -2,8 +2,7 @@
 date: 2014-03-11 07:43:00+01:00
 dmvpn_tag: basics
 series_weight: 200
-tags:
-- DMVPN
+tags: [ DMVPN ]
 title: The Fundamental Difference Between Phase 2 and Phase 3 DMVPN
 url: /2014/03/the-fundamental-difference-between/
 ---

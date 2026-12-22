@@ -14,9 +14,7 @@ date: 2011-05-10 06:45:00+02:00
 sdn_hype_tag: initial
 series:
 - sdn_hype
-tags:
-- SDN
-- OpenFlow
+tags: [ SDN, OpenFlow ]
 title: OpenFlow Is like IPv6
 url: /2011/05/openflow-is-like-ipv6/
 ---

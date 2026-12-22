@@ -1,9 +1,6 @@
 ---
 date: 2008-04-23 07:29:00.002000+02:00
-tags:
-- IP routing
-- WAN
-- ADSL
+tags: [ IP routing, WAN, ADSL ]
 title: Almost-Dynamic Routing over ADSL Interfaces
 url: /2008/04/almost-dynamic-routing-over-adsl/
 ---

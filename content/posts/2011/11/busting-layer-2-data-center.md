@@ -4,11 +4,7 @@ dr_tag: stretch
 high-availability_tag: dr
 series:
 - dr
-tags:
-- bridging
-- data center
-- WAN
-- high availability
+tags: [ bridging, data center, WAN, high availability ]
 title: Busting Layer-2 Data Center Interconnect Myths
 url: /2011/11/busting-layer-2-data-center/
 ---

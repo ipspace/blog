@@ -4,11 +4,7 @@ dcbgp_tag: relevant
 high-availability_tag: fail
 series:
 - dcbgp
-tags:
-- design
-- BGP
-- high availability
-- virtualization
+tags: [ design, BGP, high availability, virtualization ]
 title: Circular Dependencies Considered Harmful
 ---
 A while ago, my friend Nicola Modena sent me another intriguing curveball:

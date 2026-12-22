@@ -5,8 +5,7 @@ lastmod: 2021-12-20 18:44:00
 series:
 - bgp-cap
 - dcbgp
-tags:
-- BGP
+tags: [ BGP ]
 title: 'Highlights: Dynamic Negotiation of BGP Capabilities'
 ---
 The _[Dynamic Negotiation of BGP Capabilities](/2021/11/bgp-dynamic-capability/)_ blog post generated almost no comments, apart from the #facepalm realization that a [certain network operating system resets IBGP sessions when the sole EBGP session goes down](/2021/11/bgp-dynamic-capability/#891), but there were a few interesting comments on LinkedIn and Twitter.

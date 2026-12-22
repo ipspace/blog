@@ -1,7 +1,6 @@
 ---
 date: 2020-02-17 08:36:00+01:00
-tags:
-- automation
+tags: [ automation ]
 title: 'Automation Story: Building a Network Inventory Database'
 url: /2020/02/automation-story-building-network/
 series: [ ssot ]

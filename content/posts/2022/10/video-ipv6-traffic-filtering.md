@@ -1,10 +1,7 @@
 ---
 date: 2022-10-07 06:25:00+00:00
 series_title: Traffic Filtering in the Age of IPv6
-tags:
-- IPv6
-- security
-- video
+tags: [ IPv6, security, video ]
 title: 'Video: Traffic Filtering in the Age of IPv6'
 video_tag: ipv6sec
 ---

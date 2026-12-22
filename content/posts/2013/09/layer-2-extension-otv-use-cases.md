@@ -3,10 +3,7 @@ date: 2013-09-19 07:02:00+02:00
 dr_tag: stretch
 series:
 - dr
-tags:
-- bridging
-- data center
-- WAN
+tags: [ bridging, data center, WAN ]
 title: Layer-2 Extension (OTV) Use Cases
 url: /2013/09/layer-2-extension-otv-use-cases/
 ---

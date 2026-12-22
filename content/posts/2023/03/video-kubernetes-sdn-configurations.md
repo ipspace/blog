@@ -1,8 +1,6 @@
 ---
 date: 2023-03-31 07:07:00+00:00
-tags:
-- containers
-- video
+tags: [ containers, video ]
 title: 'Video: Sample Kubernetes SDN Implementations'
 series_title: 'Sample Kubernetes SDN Implementations'
 video_tag: kubernetes

@@ -4,12 +4,7 @@ dr_tag: fail
 high-availability_tag: dr
 series:
 - dr
-tags:
-- bridging
-- data center
-- workshop
-- fabric
-- high availability
+tags: [ bridging, data center, workshop, fabric, high availability ]
 title: VLANs and Failure Domains Revisited
 url: /2016/02/vlans-and-failure-domains-revisited/
 ---

@@ -1,7 +1,6 @@
 ---
 date: 2008-03-13 07:11:00.001000+01:00
-tags:
-- BGP
+tags: [ BGP ]
 title: The Mysteries of the “Internet” BGP Community
 url: /2008/03/misteries-of-internet-bgp-community/
 series: bgp-quirks

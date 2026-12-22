@@ -1,9 +1,6 @@
 ---
 date: 2013-09-17 07:22:00+02:00
-tags:
-- network management
-- cloud
-- web
+tags: [ network management, cloud, web ]
 title: Monitor Public SaaS Providers with ThousandEyes
 url: /2013/09/monitor-public-saas-providers-with/
 ---

@@ -1,10 +1,6 @@
 ---
 date: 2017-10-13 09:48:00+02:00
-tags:
-- design
-- data center
-- fabric
-- video
+tags: [ design, data center, fabric, video ]
 series_title: 'Building a Pure Layer-3 Data Center with Cumulus Linux'
 title: 'Video: Building a Pure Layer-3 Data Center with Cumulus Linux'
 url: /2017/10/video-building-pure-layer-3-data-center/

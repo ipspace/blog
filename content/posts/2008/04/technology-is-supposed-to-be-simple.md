@@ -1,8 +1,6 @@
 ---
 date: 2008-04-10 08:50:00.002000+02:00
-tags:
-- NTP
-- training
+tags: [ NTP, training ]
 title: Technology Is Supposed to Be Simple, Right?
 url: /2008/04/technology-is-supposed-to-be-simple/
 ---

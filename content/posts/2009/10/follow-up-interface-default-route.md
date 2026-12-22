@@ -1,8 +1,6 @@
 ---
 date: 2009-10-12 06:25:00.005000+02:00
-tags:
-- ARP
-- IP routing
+tags: [ ARP, IP routing ]
 title: 'Follow-Up: Interface Default Route'
 url: /2009/10/follow-up-interface-default-route/
 ---

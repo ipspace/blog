@@ -3,9 +3,7 @@ cicd_tag: solution
 date: 2019-01-11 08:38:00+01:00
 series:
 - cicd
-tags:
-- automation
-- firewall
+tags: [ automation, firewall ]
 title: Firewall Ruleset Automation with CI Pipeline
 url: /2019/01/firewall-ruleset-automation-with-ci/
 ---

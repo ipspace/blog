@@ -1,7 +1,6 @@
 ---
 date: 2009-04-07 07:18:00+02:00
-tags:
-- QoS
+tags: [ QoS ]
 title: Traffic Shaping in Cisco IOS
 url: /2009/04/traffic-shaping-in-cisco-ios/
 ---

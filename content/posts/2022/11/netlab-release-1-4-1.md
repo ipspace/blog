@@ -2,8 +2,7 @@
 date: 2022-11-28 07:12:00+00:00
 netlab_tag: archive
 series_title: Cisco ASAv (Release 1.4.1)
-tags:
-- netlab
+tags: [ netlab ]
 title: 'netlab Release 1.4.1: Cisco ASAv'
 ---
 The star of the [*netlab* release 1.4.1](https://netlab.tools/release/1.4/) is [Cisco ASAv support](https://netlab.tools/platforms/): IPv4 and IPv6 addressing, IS-IS and BGP, and libvirt box building instructions.

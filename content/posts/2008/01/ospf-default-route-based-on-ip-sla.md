@@ -1,9 +1,7 @@
 ---
 date: 2008-01-24 07:32:00+01:00
 ospf_tag: default
-tags:
-- OSPF
-- IP routing
+tags: [ OSPF, IP routing ]
 title: OSPF Default Route Based on IP SLA
 url: /2008/01/ospf-default-route-based-on-ip-sla/
 ---

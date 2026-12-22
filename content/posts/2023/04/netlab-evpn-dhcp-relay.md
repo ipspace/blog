@@ -5,11 +5,7 @@ netlab_tag: use
 pre_scroll: true
 series:
 - dhcp-relay
-tags:
-- netlab
-- DHCP
-- EVPN
-- IP routing
+tags: [ netlab, DHCP, EVPN, IP routing ]
 title: DHCP Relaying in EVPN VRFs
 ---
 After [figuring out how DHCP relaying works](/2023/03/dhcp-relay-process/) and testing it with[ VRFs](/2023/03/netlab-vrf-dhcp-relay/) and in [VXLAN segments](/2023/03/netlab-vxlan-dhcp-relay/), it seems like a no-brainer to make it work with EVPN.

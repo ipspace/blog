@@ -1,10 +1,7 @@
 ---
 date: 2020-01-24 08:23:00+01:00
 series_title: FRRouting Architecture
-tags:
-- video
-- BGP
-- IP routing
+tags: [ video, BGP, IP routing ]
 title: 'Video: FRRouting Architecture'
 url: /2020/01/video-frrouting-architecture/
 video_tag: frr

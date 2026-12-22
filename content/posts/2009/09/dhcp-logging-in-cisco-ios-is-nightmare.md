@@ -1,7 +1,6 @@
 ---
 date: 2009-09-28 06:43:00.001000+02:00
-tags:
-- DHCP
+tags: [ DHCP ]
 title: DHCP Logging In Cisco IOS Is a Nightmare
 url: /2009/09/dhcp-logging-in-cisco-ios-is-nightmare/
 ---

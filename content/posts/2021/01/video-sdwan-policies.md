@@ -2,9 +2,7 @@
 date: 2021-01-08 06:33:00+00:00
 sd-wan_tag: cisco
 series_title: Cisco SD-WAN Policies and Centralized Magic
-tags:
-- video
-- SD-WAN
+tags: [ video, SD-WAN ]
 title: 'Video: Cisco SD-WAN Policies and Centralized Magic'
 video_tag: sd-wan
 ---

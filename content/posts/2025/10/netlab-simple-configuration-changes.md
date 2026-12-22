@@ -3,8 +3,7 @@ date: 2025-10-02 08:19:00+00:00
 netlab_tag: extend
 pre_scroll: true
 series_title: Applying Simple Configuration Changes
-tags:
-- netlab
+tags: [ netlab ]
 title: "netlab: Applying Simple Configuration Changes"
 ---
 For years, netlab has had [custom configuration templates](https://netlab.tools/custom-config-templates/) that can be used to deploy custom configurations onto lab devices. The custom configuration templates can be Jinja2 templates, and you can create [different templates (for the same functionality) for different platforms](/2022/04/multi-platform-custom-netsim-config/). However, using that functionality if you need an extra command or two makes approximately as much sense as using a Kubernetes cluster to deploy a *[BusyBox](https://en.wikipedia.org/wiki/BusyBox)* container.

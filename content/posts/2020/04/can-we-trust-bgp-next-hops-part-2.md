@@ -4,9 +4,7 @@ dcbgp_tag: abstract
 series:
 - bgp_nh
 - dcbgp
-tags:
-- BGP
-- IP routing
+tags: [ BGP, IP routing ]
 title: Can We Trust BGP Next Hops (Part 2)?
 bgp_nh_tag: trust
 ---

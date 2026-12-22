@@ -1,9 +1,7 @@
 ---
 date: 2020-03-06 08:08:00+01:00
 series_title: FRRouting Usability Enhancements
-tags:
-- video
-- BGP
+tags: [ video, BGP ]
 title: 'Video: FRRouting Usability Enhancements'
 url: /2020/03/video-frrouting-usability-enhancements/
 video_tag: frr

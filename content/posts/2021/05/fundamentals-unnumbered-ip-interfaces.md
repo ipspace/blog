@@ -3,9 +3,7 @@ date: 2021-05-19 07:21:00+00:00
 lastmod: 2024-08-13 07:46:00+02:00
 series:
 - unnumbered-interfaces
-tags:
-- IP routing
-- networking fundamentals
+tags: [ IP routing, networking fundamentals ]
 title: 'Back to Basics: Unnumbered IPv4 Interfaces'
 short_summary: |
   The decision to use interface addresses in IPv4 caused interesting problems in dial-up scenarios, resulting in numerous implementations of _unnumbered IPv4 interfaces_.

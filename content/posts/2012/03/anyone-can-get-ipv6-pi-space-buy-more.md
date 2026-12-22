@@ -7,8 +7,7 @@ multihoming_tag: ipv6
 series:
 - multihoming
 - LISP
-tags:
-- IPv6
+tags: [ IPv6 ]
 title: Anyone Can Get IPv6 PI Space – Buy More RAM and TCAM?
 url: /2012/03/anyone-can-get-ipv6-pi-space-buy-more/
 ---

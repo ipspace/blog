@@ -1,11 +1,6 @@
 ---
 date: 2014-10-09 07:31:00+02:00
-tags:
-- bridging
-- data center
-- overlay networks
-- WAN
-- LISP
+tags: [ bridging, data center, overlay networks, WAN, LISP ]
 title: 'VXLAN and OTV: The Saga Continues'
 url: /2014/10/vxlan-and-otv-saga-continues/
 ---

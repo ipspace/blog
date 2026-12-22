@@ -3,10 +3,7 @@ date: 2010-12-07 06:08:00+01:00
 multihoming_tag: server
 series:
 - multihoming
-tags:
-- IPv6
-- Internet
-- CLNP
+tags: [ IPv6, Internet, CLNP ]
 title: CLNP and the Multihoming Myths
 url: /2010/12/clnp-and-multihoming-myths/
 ---

@@ -1,10 +1,7 @@
 ---
 date: 2021-06-23 06:56:00+00:00
 ospf_tag: mp
-tags:
-- SDN
-- OSPF
-- BGP
+tags: [ SDN, OSPF, BGP ]
 title: Why Do We Need BGP-LS?
 series: bgp-sp
 bgp-sp_tag: te

@@ -1,9 +1,7 @@
 ---
 date: 2022-11-25 07:55:00+00:00
 series_title: Cloud Infrastructure-as-Code
-tags:
-- video
-- cloud
+tags: [ video, cloud ]
 title: 'Video: Cloud Infrastructure-as-Code'
 video_tag: cloud
 ---

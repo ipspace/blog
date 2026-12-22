@@ -1,10 +1,7 @@
 ---
 date: 2016-09-15 08:08:00+02:00
 dmvpn_tag: other
-tags:
-- design
-- DMVPN
-- WAN
+tags: [ design, DMVPN, WAN ]
 title: Should I Use L2VPN+MACSEC or L3VPN+GETVPN?
 url: /2016/09/should-i-use-l2vpnmacsec-or-l3vpngetvpn/
 ---

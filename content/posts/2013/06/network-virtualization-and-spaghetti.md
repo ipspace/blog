@@ -1,10 +1,6 @@
 ---
 date: 2013-06-17 07:28:00+02:00
-tags:
-- SDN
-- data center
-- overlay networks
-- virtualization
+tags: [ SDN, data center, overlay networks, virtualization ]
 title: Network Virtualization and Spaghetti Wall
 url: /2013/06/network-virtualization-and-spaghetti/
 ---

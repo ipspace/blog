@@ -4,9 +4,7 @@ date: 2018-05-10 08:03:00+02:00
 intent-based-networking_tag: drawback
 series:
 - cli
-tags:
-- automation
-- intent-based networking
+tags: [ automation, intent-based networking ]
 title: Layers of Single-Pane-of-Glass Abstractions Won’t Solve Your Problems
 url: /2018/05/layers-of-single-pane-of-glass/
 ---

@@ -2,8 +2,7 @@
 date: 2023-06-12 06:14:00+00:00
 netlab_tag: archive
 series_title: New Junos Platforms (Release 1.5.4)
-tags:
-- netlab
+tags: [ netlab ]
 title: 'netlab Release 1.5.4: New Junos Platforms'
 ---
 Stefano Sasso added two new Junos platforms in _netlab_ [release 1.5.4](https://netlab.tools/release/1.5/#release-1-5-4):

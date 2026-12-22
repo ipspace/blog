@@ -1,11 +1,7 @@
 ---
 date: 2021-03-05 08:00:00+00:00
 series_title: Path Discovery in Transparent Bridging and Routing
-tags:
-- networking fundamentals
-- bridging
-- IP routing
-- video
+tags: [ networking fundamentals, bridging, IP routing, video ]
 title: 'Video: Path Discovery in Transparent Bridging and Routing'
 video_tag: net101
 networking-fundamentals_tag: v_s

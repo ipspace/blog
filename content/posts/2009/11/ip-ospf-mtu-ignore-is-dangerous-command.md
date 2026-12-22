@@ -1,8 +1,7 @@
 ---
 date: 2009-11-23 06:38:00.004000+01:00
 ospf_tag: config
-tags:
-- OSPF
+tags: [ OSPF ]
 title: “ip ospf mtu-ignore” Is a Dangerous Command
 url: /2009/11/ip-ospf-mtu-ignore-is-dangerous-command/
 ---

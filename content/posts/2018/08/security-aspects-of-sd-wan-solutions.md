@@ -1,9 +1,6 @@
 ---
 date: 2018-08-23 07:48:00+02:00
-tags:
-- SDN
-- WAN
-- SD-WAN
+tags: [ SDN, WAN, SD-WAN ]
 title: Security Aspects of SD-WAN Solutions
 url: /2018/08/security-aspects-of-sd-wan-solutions/
 sd-wan_tag: security

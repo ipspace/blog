@@ -1,7 +1,6 @@
 ---
 date: 2019-01-14 08:34:00+01:00
-tags:
-- automation
+tags: [ automation ]
 title: What Is Continuous Integration?
 series: [ cicd ]
 cicd_tag: principles

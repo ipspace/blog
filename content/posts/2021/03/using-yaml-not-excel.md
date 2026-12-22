@@ -4,8 +4,7 @@ lastmod: 2021-03-17 06:30:00
 series:
 - ssot
 ssot_tag: details
-tags:
-- automation
+tags: [ automation ]
 title: Using YAML Instead of Excel in Network Automation Solutions
 ---
 One of the attendees of our network automation course asked a question along these lines:

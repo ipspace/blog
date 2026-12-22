@@ -1,9 +1,7 @@
 ---
 date: 2015-10-12 08:27:00+02:00
 dmvpn_tag: routing
-tags:
-- DMVPN
-- IP routing
+tags: [ DMVPN, IP routing ]
 title: DMVPN Split Default Routing
 url: /2015/10/dmvpn-split-default-routing/
 ---

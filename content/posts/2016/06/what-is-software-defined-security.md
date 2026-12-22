@@ -1,9 +1,6 @@
 ---
 date: 2016-06-01 12:45:00+02:00
-tags:
-- security
-- SDN
-- SD-WAN
+tags: [ security, SDN, SD-WAN ]
 title: What Is Software-Defined Security?
 url: /2016/06/what-is-software-defined-security/
 sd-wan_tag: rant

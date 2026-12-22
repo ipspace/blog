@@ -9,11 +9,7 @@ openflow_101_tag: intro
 series:
 - openflow_101
 series_weight: 280
-tags:
-- SDN
-- switching
-- data center
-- OpenFlow
+tags: [ SDN, switching, data center, OpenFlow ]
 title: What Is OpenFlow?
 url: /2011/04/what-is-openflow/
 ---

@@ -3,9 +3,7 @@ cli_tag: basics
 date: 2016-05-06 09:51:00+02:00
 series:
 - cli
-tags:
-- podcast
-- SDN
+tags: [ podcast, SDN ]
 title: API Does Not SDN Make
 url: /2016/05/api-does-not-sdn-make/
 ---

@@ -1,12 +1,7 @@
 ---
 date: 2018-01-19 08:20:00+01:00
 media: http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_86-Packet_Forwarding_on_Linux.mp3
-tags:
-- podcast
-- scalability
-- IP routing
-- Software Gone Wild
-- Cumulus Linux
+tags: [ podcast, scalability, IP routing, Software Gone Wild, Cumulus Linux ]
 title: Packet Forwarding on Linux on Software Gone Wild
 url: /2018/01/packet-forwarding-on-linux-on-software/
 ---

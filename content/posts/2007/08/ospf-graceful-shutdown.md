@@ -1,8 +1,7 @@
 ---
 date: 2007-08-14 07:15:00+02:00
 ospf_tag: details
-tags:
-- OSPF
+tags: [ OSPF ]
 title: OSPF Graceful Shutdown
 url: /2007/08/ospf-graceful-shutdown/
 ---

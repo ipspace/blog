@@ -1,9 +1,7 @@
 ---
 date: 2013-08-17 17:55:00+02:00
 dmvpn_tag: integrate
-tags:
-- DMVPN
-- QoS
+tags: [ DMVPN, QoS ]
 title: RSVP over DMVPN
 url: /2013/08/rsvp-over-dmvpn/
 ---

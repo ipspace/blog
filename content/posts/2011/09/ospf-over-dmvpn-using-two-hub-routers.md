@@ -2,9 +2,7 @@
 date: 2011-09-14 06:36:00+02:00
 dmvpn_tag: routing
 ospf_tag: dmvpn
-tags:
-- DMVPN
-- OSPF
+tags: [ DMVPN, OSPF ]
 title: OSPF-over-DMVPN Using Two Hub Routers
 url: /2011/09/ospf-over-dmvpn-using-two-hub-routers/
 ---

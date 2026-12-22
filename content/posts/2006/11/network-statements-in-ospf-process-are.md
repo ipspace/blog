@@ -1,7 +1,6 @@
 ---
 date: 2006-11-18 12:22:00+01:00
-tags:
-- OSPF
+tags: [ OSPF ]
 title: Network Statements in the OSPF Process Are No Longer Order-Dependent
 url: /2006/11/network-statements-in-ospf-process-are/
 ospf_tag: config

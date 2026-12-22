@@ -1,13 +1,7 @@
 ---
 date: 2015-09-18 08:14:00+02:00
 media: http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_40-Dynamic_Link_State_Protocol_with_Adara.mp3
-tags:
-- podcast
-- SD-WAN
-- SDN
-- QoS
-- WAN
-- Software Gone Wild
+tags: [ podcast, SD-WAN, SDN, QoS, WAN, Software Gone Wild ]
 title: DLSP – QoS-Aware Routing Protocol on Software Gone Wild
 url: /2015/09/dlsp-qos-aware-routing-protocol-on/
 sd-wan_tag: weird

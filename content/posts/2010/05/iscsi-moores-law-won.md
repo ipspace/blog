@@ -1,9 +1,6 @@
 ---
 date: 2010-05-24 07:09:00.005000+02:00
-tags:
-- IP services
-- SAN
-- workshop
+tags: [ IP services, SAN, workshop ]
 title: 'iSCSI: Moore’s Law Won'
 url: /2010/05/iscsi-moores-law-won/
 ---

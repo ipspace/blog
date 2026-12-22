@@ -1,9 +1,6 @@
 ---
 date: 2010-11-05 08:46:00+01:00
-tags:
-- VPN
-- MPLS VPN
-- QoS
+tags: [ VPN, MPLS VPN, QoS ]
 title: Solving the MPLS/VPN QoS Challenge
 url: /2010/11/solving-mplsvpn-qos-challenge/
 ---

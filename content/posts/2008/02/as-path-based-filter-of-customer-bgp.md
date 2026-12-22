@@ -1,7 +1,6 @@
 ---
 date: 2008-02-13 07:04:00.003000+01:00
-tags:
-- BGP
+tags: [ BGP ]
 title: AS-Path Based Filter of Customer BGP Routes
 url: /2008/02/as-path-based-filter-of-customer-bgp/
 series: bgp-security

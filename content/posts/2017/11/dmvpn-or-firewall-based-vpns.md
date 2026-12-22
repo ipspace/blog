@@ -1,11 +1,7 @@
 ---
 date: 2017-11-08 10:27:00+01:00
 dmvpn_tag: alternative
-tags:
-- design
-- firewall
-- DMVPN
-- VPN
+tags: [ design, firewall, DMVPN, VPN ]
 title: DMVPN or Firewall-Based VPNs?
 url: /2017/11/dmvpn-or-firewall-based-vpns/
 ---

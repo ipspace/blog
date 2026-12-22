@@ -1,9 +1,6 @@
 ---
 date: 2009-11-13 07:29:00.002000+01:00
-tags:
-- security
-- WAN
-- EEM
+tags: [ security, WAN, EEM ]
 title: Detect DoS Attacks with EEM
 url: /2009/11/detect-dos-attacks-with-eem/
 ---

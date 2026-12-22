@@ -1,11 +1,7 @@
 ---
 date: 2019-11-29 08:45:00+01:00
 media: http://media.blubrry.com/ipspace/stream.ipspace.net/nuggets/podcast/Show_107-IP_Fabric.mp3
-tags:
-- automation
-- intent-based networking
-- podcast
-- Software Gone Wild
+tags: [ automation, intent-based networking, podcast, Software Gone Wild ]
 title: IP Fabric with Gian-Paolo Boarina on Software Gone Wild
 url: /2019/11/ip-fabric-with-gian-paolo-boarina-on/
 intent-based-networking_tag: podcast

@@ -2,8 +2,7 @@
 date: 2021-06-30 07:42:00+00:00
 series:
 - coffee-break
-tags:
-- training
+tags: [ training ]
 title: Thank You for Everything Irena, We'll Miss You Badly
 ---
 In February 2018, [Irena Marčetič](https://www.linkedin.com/in/irenamarcetic/) joined ipSpace.net to fix the (lack of) marketing. After getting that done, she quickly took over most of sales, support, logistics, content production, guest speaker coordination... If you needed anything from us in the last few years, it was probably Irena answering your requests and helping you out.

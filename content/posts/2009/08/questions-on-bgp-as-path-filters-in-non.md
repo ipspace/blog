@@ -1,7 +1,6 @@
 ---
 date: 2009-08-18 21:07:00.003000+02:00
-tags:
-- BGP
+tags: [ BGP ]
 title: Questions on BGP AS-Path Filters in Non-Transit Networks
 url: /2009/08/questions-on-bgp-as-path-filters-in-non/
 series: bgp-security

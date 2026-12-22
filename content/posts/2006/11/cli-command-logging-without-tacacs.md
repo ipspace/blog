@@ -1,10 +1,6 @@
 ---
 date: 2006-11-07 15:56:00+01:00
-tags:
-- syslog
-- access control
-- logging
-- EEM
+tags: [ syslog, access control, logging, EEM ]
 title: CLI Command Logging Without TACACS+
 url: /2006/11/cli-command-logging-without-tacacs/
 ---

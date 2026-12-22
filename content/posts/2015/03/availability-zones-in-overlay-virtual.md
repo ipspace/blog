@@ -4,10 +4,7 @@ dr_tag: fail_fix
 high-availability_tag: dr
 series:
 - dr
-tags:
-- SDN
-- overlay networks
-- high availability
+tags: [ SDN, overlay networks, high availability ]
 title: Availability Zones in Overlay Virtual Networks
 url: /2015/03/availability-zones-in-overlay-virtual/
 ---

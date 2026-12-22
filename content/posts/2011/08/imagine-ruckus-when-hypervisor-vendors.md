@@ -1,10 +1,6 @@
 ---
 date: 2011-08-03 06:33:00.002000+02:00
-tags:
-- bridging
-- data center
-- TRILL
-- virtualization
+tags: [ bridging, data center, TRILL, virtualization ]
 title: Imagine the Ruckus When the Hypervisor Vendors Wake Up
 url: /2011/08/imagine-ruckus-when-hypervisor-vendors/
 ---

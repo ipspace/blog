@@ -4,11 +4,7 @@ dr_tag: avoid
 high-availability_tag: dr
 series:
 - dr
-tags:
-- design
-- data center
-- WAN
-- high availability
+tags: [ design, data center, WAN, high availability ]
 title: 'Workload Mobility and Reality: Bandwidth Constraints'
 url: /2014/10/workload-mobility-and-reality-bandwidth/
 ---

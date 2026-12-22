@@ -1,8 +1,7 @@
 ---
 date: 2017-02-02 08:24:00+01:00
 ospf_tag: fa
-tags:
-- OSPF
+tags: [ OSPF ]
 title: Why OSPF Needs Forwarding Address with NSSA Areas
 url: /2017/02/why-ospf-needs-forwarding-address-with/
 ---

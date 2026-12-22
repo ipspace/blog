@@ -1,8 +1,6 @@
 ---
 date: 2008-06-29 07:28:00+02:00
-tags:
-- BGP
-- IP routing
+tags: [ BGP, IP routing ]
 title: Is Internet Melting Down?
 url: /2008/06/is-internet-melting-down/
 series: bgp-sp

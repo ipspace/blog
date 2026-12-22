@@ -2,10 +2,7 @@
 date: 2022-09-01 06:43:00+00:00
 series:
 - if_port
-tags:
-- switching
-- IP routing
-- networking fundamentals
+tags: [ switching, IP routing, networking fundamentals ]
 title: Router Interfaces and Switch Ports
 lastmod: 2025-03-11 10:49:00+01:00
 sidebar_diagram: /2022/09/layer-3-switch-interfaces-ports.png

@@ -1,8 +1,7 @@
 ---
 date: 2008-10-18 07:02:00.005000+02:00
 ospf_tag: adj
-tags:
-- OSPF
+tags: [ OSPF ]
 title: 'Challenge: Establish OSPF Adjacency on a LAN Interface'
 url: /2008/10/ospf-challenge-1-establish-ospf/
 ---

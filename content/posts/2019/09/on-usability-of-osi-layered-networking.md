@@ -1,9 +1,7 @@
 ---
 date: 2019-09-24 08:49:00+02:00
 networking-fundamentals_tag: must
-tags:
-- networking fundamentals
-- CLNP
+tags: [ networking fundamentals, CLNP ]
 title: On the Usability of OSI Layered Networking Model
 url: /2019/09/on-usability-of-osi-layered-networking/
 weight: 100

@@ -4,10 +4,7 @@ dcbgp_tag: abstract
 ospf_tag: rant
 series:
 - dcbgp
-tags:
-- OSPF
-- BGP
-- IP routing
+tags: [ OSPF, BGP, IP routing ]
 title: 'Routing Protocols: Perfect Example of RFC 1925 Rule 5'
 url: /2017/10/routing-protocols-perfect-example-of/
 ---

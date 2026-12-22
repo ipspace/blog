@@ -1,8 +1,6 @@
 ---
 date: 2011-06-21 10:24:00.001000+02:00
-tags:
-- QoS
-- WAN
+tags: [ QoS, WAN ]
 title: Some More QoS Basics
 url: /2011/06/some-more-qos-basics/
 ---

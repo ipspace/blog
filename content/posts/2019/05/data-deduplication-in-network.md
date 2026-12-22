@@ -1,8 +1,6 @@
 ---
 date: 2019-05-21 08:17:00+02:00
-tags:
-- automation
-- data models
+tags: [ automation, data models ]
 title: Data Deduplication in Network Automation Data Models
 url: /2019/05/data-deduplication-in-network/
 series: [ ssot ]

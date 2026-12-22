@@ -1,8 +1,6 @@
 ---
 date: 2021-05-28 07:19:00+00:00
-tags:
-- containers
-- video
+tags: [ containers, video ]
 title: 'Video: Kubernetes Principles'
 series_title: 'Kubernetes Principles'
 video_tag: kubernetes

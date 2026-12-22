@@ -2,8 +2,7 @@
 date: 2022-10-10 06:22:00+00:00
 netlab_tag: archive
 series_title: Mikrotik RouterOS 7, Additional EVPN Platforms (Release 1.3.2)
-tags:
-- netlab
+tags: [ netlab ]
 title: 'netlab Release 1.3.2: Mikrotik RouterOS 7, Additional EVPN Platforms'
 ---
 The star of the [*netlab* release 1.3.2](https://netlab.tools/release/1.3/) is [Mikrotik RouterOS version 7](https://netlab.tools/platforms/). Stefano Sasso did a fantastic job adding support for VLANs, VRFs, OSPFv2, OSPFv3, BGP, MPLS, and MPLS/VPN, plus the libvirt [box-building recipe](https://netlab.tools/labs/routeros7/).
