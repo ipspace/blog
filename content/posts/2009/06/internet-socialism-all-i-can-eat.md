@@ -1,0 +1,15 @@
+---
+url: /2009/06/internet-socialism-all-i-can-eat/
+title: "Internet Socialism: All-I-Can-Eat Mentality"
+date: "2009-06-18T07:18:00.001+02:00"
+tags: [ Internet ]
+---
+Every few months, my good friend Jeremy finds a reason to [write another post](https://web.archive.org/web/20090615120934/http://packetlife.net/blog/2009/jun/11/addressing-elephant-tubes/) (archived) against [bandwidth throttling](https://arstechnica.com/business/news/2009/01/how-canadian-isps-throttle-the-internet.ars) and usage-based billing. Unfortunately, all the blog posts of this world will not change the basic fact (sometimes known as the [first law of thermodynamics](https://en.wikipedia.org/wiki/First_law_of_thermodynamics)): there is no free lunch. Applied to this particular issue:
+<!--more-->
+- Any form of fixed Internet pricing is effectively an "all-you-can-eat" buffet. Such a buffet works as long as the visitors' stomach sizes have comparable capacity. In the high-speed Internet world a torrent user can consume two or three orders of magnitude more resources than a regular user.
+- In an environment where a minority of users consumes most of the resources, you're simply forced to treat the large consumers differently. Otherwise, you're forcing the majority to pay for the excesses of the few and the majority will eventually revolt (which is why the big socialist experiments didn't work).
+- Obviously you need to upgrade your network as the average use increases, but being forced to upgrade due to a few large consumers and distributing the costs across the whole customer base simply does not make sense (not to mention the fact that [providing Internet connectivity is far away from being a lucrative business](https://web.archive.org/web/20090318122253/http://www.renesys.com/blog/2008/11/will-work-for-bandwidth.shtml) (archived)).
+
+Unfortunately, the basic facts are usually obscured by controversies like [companies choosing PR disasters over fixing their networks](https://web.archive.org/web/20090406073715/http://packetlife.net/blog/2009/apr/03/time-warner-cable-wants-55-40gb/) (archived) or Service Providers incompetent enough to [call port scanning a DOS attack](/2009/06/new-wireless-dos-attacks-maybe-not/). It's also highly unreasonable to [expect the users to consume less than 5GB a month and charge any over-the-quota traffic without any safeguards](https://web.archive.org/web/20090512105142/http://www.businessweek.com/technology/content/mar2009/tc20090331_726397.htm) (archived).
+
+There are technical solutions (for example, Cisco's SCE) that allow the Service Providers to give each user a fair share of the bandwidth (or even limit the number of TCP/UDP sessions in a time period). However, without end-users and bloggers adopting a realistic view of the world, we're facing a lose-lose scenario. Whatever the Service Providers do, however much they might invest in their network (and charge everyone), however reasonable their throttling/capping decisions might be, the all-I-can-eat zealots will cry foul ... or am I yet again completely wrong?
