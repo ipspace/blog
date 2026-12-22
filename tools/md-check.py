@@ -168,7 +168,9 @@ def check_summary_break(text: str, path: str) -> None:
 # A post using a tag with a landing page (content/tags/<tag>/_index.md) needs a
 # '<tag>_tag' front matter field, unless it belongs to a series whose landing
 # page uses the same tag (the tag landing page lists the series, not individual
-# posts)
+# posts) or to a series the tag landing page links to (/series/<name>/). Tags
+# whose landing page has no sub-categories (no series-listing shortcode with a
+# 'tag' parameter, for example /tag/lisp/) don't need the field at all
 #
 LANDING_CACHE = {}
 
@@ -187,13 +189,29 @@ def series_tag_slugs(series: str) -> set:
   tags = fm.get('tags') if isinstance(fm,dict) else None
   return { tag_slug(t) for t in tags if isinstance(t,str) } if isinstance(tags,list) else set()
 
+def tag_linked_series(slug: str) -> set:
+  """Series linked from the tag landing page (for example, a hand-made list of series)"""
+  (_,text) = read_landing_page(f'content/tags/{slug}/_index.md')
+  return { tag_slug(s) for s in re.findall(r'\(/series/([^/)#]+)/?\)',text or '') }
+
+def tag_has_sections(slug: str) -> bool:
+  """Does the tag landing page list its posts in sub-categories (series-listing with a 'tag' parameter)?"""
+  (_,text) = read_landing_page(f'content/tags/{slug}/_index.md')
+  for params in re.findall(r'\{\{<\s*series-listing\s+(.*?)/?>\}\}',text or ''):
+    params = dict(re.findall(r'(\w+)="([^"]*)"',params))
+    if params.get('tag') and not any(k in params for k in ('series','source_series','source_tag')):
+      return True
+  return False
+
 def check_tag_category(slug: str, frontmatter: dict, path: str) -> None:
-  if f'{slug}_tag' in frontmatter:
+  if f'{slug}_tag' in frontmatter or not tag_has_sections(slug):
     return
   series = frontmatter.get('series') or []
   if isinstance(series,str):
     series = [ series ]
   if any(isinstance(s,str) and slug in series_tag_slugs(s) for s in series):
+    return
+  if any(isinstance(s,str) and tag_slug(s) in tag_linked_series(slug) for s in series):
     return
   reportError(f'{slug}_tag frontmatter field is missing',path)
 
