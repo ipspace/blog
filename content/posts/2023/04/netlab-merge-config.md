@@ -1,10 +1,9 @@
 ---
 date: 2023-04-24 07:39:00+00:00
 dmvpn_tag: other
-tags:
-- netlab
-- DMVPN
+tags: [ netlab, DMVPN ]
 title: Use Existing (DMVPN) Device Configurations in netlab
+netlab_tag: use
 ---
 [Anne Baretta](/kb/NetAutJourney/) decided to use _[netlab](https://netlab.tools/)_ to test a proposed DMVPN topology. As _netlab_ doesn't support DMVPN (and probably never will), he decided to use _netlab_ capabilities to start the lab topology and perform initial configuration, adding DMVPN configuration commands as _custom configurations_. Here's how he described the process:
 

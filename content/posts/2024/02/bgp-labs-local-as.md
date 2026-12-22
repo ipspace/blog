@@ -4,7 +4,7 @@ series_title: "Use Multiple AS Numbers on the Same Router"
 date: 2024-02-06 07:43:00+01:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: bgp-labs
 bgp-labs_tag: session
 ---

@@ -3,7 +3,7 @@ title: "Dynamic BGP Peers"
 date: 2024-11-22 07:58:00+02:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: [ bgp-rr, bgp-labs ]
 bgp-rr_tag: labs
 bgp-labs_tag: session

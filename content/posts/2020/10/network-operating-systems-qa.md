@@ -1,7 +1,8 @@
 ---
 title: "Network Operating Systems: Questions and Answers"
 date: 2020-10-02 06:04:00
-tags: [ data center,video ]
+tags: [ data center, video ]
+video_tag: switch
 ---
 [James Miles](https://www.linkedin.com/in/james-m-974903a0/) got tons of really interesting questions while watching the [Network Operating System Models](https://www.ipspace.net/Network_Operating_System_Models) webinar by [Dinesh Dutt](https://www.ipspace.net/Author:Dinesh_Dutt), and the only reasonable thing to do when he sent them over  was to schedule a Q&A session with Dinesh to discuss them.
 

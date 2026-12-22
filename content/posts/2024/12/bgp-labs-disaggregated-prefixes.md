@@ -3,7 +3,7 @@ title: "Use Disaggregated BGP Prefixes to Influence Inbound Internet Traffic"
 date: 2024-12-13 08:14:00+01:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: bgp-labs
 bgp-labs_tag: policy
 ---

@@ -4,7 +4,7 @@ series_title: "Use BGP Communities in a Routing Policy"
 date: 2023-12-13 07:50:00+01:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: bgp-labs
 bgp-labs_tag: policy
 ---

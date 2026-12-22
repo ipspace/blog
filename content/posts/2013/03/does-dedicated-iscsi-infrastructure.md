@@ -1,12 +1,9 @@
 ---
 date: 2013-03-21 07:30:00+01:00
-tags:
-- data center
-- SAN
-- FCoE
-- high availability
+tags: [ data center, SAN, FCoE, high availability ]
 title: Does Dedicated iSCSI Infrastructure Make Sense?
 url: /2013/03/does-dedicated-iscsi-infrastructure/
+high-availability_tag: infra
 ---
 [Chris Marget](https://www.fragmentationneeded.net) recently asked a really interesting question:
 

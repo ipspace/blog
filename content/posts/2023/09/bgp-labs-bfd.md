@@ -4,7 +4,7 @@ series_title: "Use BFD to Speed Up Convergence"
 date: 2023-09-27 06:32:00
 tags: [ BGP, netlab, BFD ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: bgp-labs
 bgp-labs_tag: basic
 bfd_tag: lab

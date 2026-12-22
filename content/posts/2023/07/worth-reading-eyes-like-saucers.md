@@ -3,7 +3,7 @@ title: "Worth Reading: Eyes like Saucers"
 series_title: Eyes that glaze over. Eyes like saucers. Eyes that narrow.
 date: 2023-07-20 07:36:00
 tags: [ worth reading, AI ]
-AI_tag: read
+ai_tag: read
 ---
 [Gerben Wierda](https://www.linkedin.com/in/gerbenwierda/) published a [nice description of common reactions to new unicorn-dust-based technologies](https://ea.rna.nl/2023/07/16/eyes-that-glaze-over-eyes-like-saucers-eyes-that-narrow/):
 

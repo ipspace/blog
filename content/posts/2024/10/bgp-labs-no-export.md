@@ -3,7 +3,7 @@ title: "Using BGP NO_EXPORT Community to Filter Transit Routes"
 date: 2024-10-14 07:25:00+02:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: bgp-labs
 bgp-labs_tag: policy
 ---

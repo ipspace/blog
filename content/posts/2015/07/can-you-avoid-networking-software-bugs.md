@@ -1,12 +1,9 @@
 ---
 date: 2015-07-14 14:29:00+02:00
-tags:
-- design
-- data center
-- WAN
-- high availability
+tags: [ design, data center, WAN, high availability ]
 title: Can You Avoid Networking Software Bugs?
 url: /2015/07/can-you-avoid-networking-software-bugs/
+high-availability_tag: fail
 ---
 One of my readers sent me an interesting reliability design question. It all started with a catastrophic WAN failure:
 

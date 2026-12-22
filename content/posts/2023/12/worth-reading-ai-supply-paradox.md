@@ -3,7 +3,7 @@ title: "Worth Reading: The AI Supply Paradox"
 series_title: "The AI Supply Paradox"
 date: 2023-12-17 06:57:00
 tags: [ worth reading, AI ]
-AI_tag: read
+ai_tag: read
 ---
 Eric Hoel published a [spot-on analysis of AI disruptiveness](https://www.theintrinsicperspective.com/p/excuse-me-but-the-industries-ai-is), including this gem:
 

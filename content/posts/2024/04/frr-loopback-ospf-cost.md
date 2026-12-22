@@ -2,6 +2,7 @@
 title: "FRRouting Loopback Interfaces and OSPF Costs"
 date: 2024-04-17 08:56:00+0100
 tags: [ OSPF ]
+ospf_tag: details
 ---
 **TL&DR:** FRRouting advertises the IP prefix on the **lo** loopback interface with zero cost.
 

@@ -3,6 +3,7 @@ title: "netlab: Version-Specific Topology Files"
 date: 2023-12-14 08:18:00+0100
 tags: [ netlab ]
 pre_scroll: True
+netlab_tag: details
 ---
 **TL&DR**: If you're using *[netlab](https://netlab.tools/)* to build labs for your personal use, you can skip this one, but if you plan to use it to create training labs (like my [BGP labs](https://bgplabs.net/) project), you might want to keep reading.
 

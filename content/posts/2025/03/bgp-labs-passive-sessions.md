@@ -3,7 +3,7 @@ title: "Passive BGP Sessions"
 date: 2025-03-28 07:40:00+02:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: bgp-labs
 bgp-labs_tag: session
 ---

@@ -2,6 +2,7 @@
 title: "Interview: Will AI Replace the Networking Engineers?"
 date: 2021-03-26 07:47:00
 tags: [ automation, video ]
+video_tag: career
 ---
 In the [second half of my chat](https://www.youtube.com/watch?v=EKpyXPqfxIc) with [David Bombal](https://davidbombal.com/) we focused on automation and AI in networking. Even though we discussed many things, including the dangers of doing a repeatable job, and how to make yourself unique, David chose a nice click-bait headline *Will AI Replace the Networking Engineers?*. According to *[Betteridge's law of headlines](https://en.wikipedia.org/wiki/Betteridge%27s_law_of_headlines)* the answer is still *NO*, but it's obvious AI will replace the low-level easy-to-automate jobs (as [textile workers found out](https://en.wikipedia.org/wiki/Luddite) almost 200 years ago).
 

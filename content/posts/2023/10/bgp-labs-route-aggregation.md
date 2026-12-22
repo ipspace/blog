@@ -4,7 +4,7 @@ series_title: "Route Aggregation"
 date: 2023-10-04 09:32:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: bgp-labs
 bgp-labs_tag: basic
 ---

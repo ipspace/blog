@@ -4,7 +4,7 @@ series_title: "Use BGP Route Reflectors"
 date: 2023-12-06 07:36:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: [ bgp-rr, bgp-labs ]
 bgp-rr_tag: labs
 bgp-labs_tag: ibgp

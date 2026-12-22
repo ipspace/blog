@@ -1,10 +1,9 @@
 ---
 date: 2014-10-24 07:40:00+02:00
-tags:
-- MPLS
-- video
+tags: [ MPLS, video ]
 title: 'MPLS 101: Introduction to Label Distribution Protocol (LDP)'
 url: /2014/10/tech-talks-introduction-to-label/
+video_tag: mpls
 ---
 In the third part of [MPLS Tech Talks](/2014/09/tech-talks-essence-of-mpls/), we focused on the role of label distribution protocol (LDP) and its operation in frame-mode MPLS.
 

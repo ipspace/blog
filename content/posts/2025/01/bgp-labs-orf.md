@@ -3,7 +3,7 @@ title: "Use BGP Outbound Route Filters (ORF) for IP Prefixes"
 date: 2025-01-24 08:11:00+01:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: bgp-labs
 bgp-labs_tag: policy
 ---

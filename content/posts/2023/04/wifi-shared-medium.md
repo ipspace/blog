@@ -2,6 +2,7 @@
 title: "Turning WiFi into a Thick Yellow Cable"
 date: 2023-04-07 07:09:00
 tags: [ security, switching, video ]
+video_tag: net101
 ---
 The "beauty" (from an attacker perspective) of the original shared-media Ethernet was the ability to see all traffic sent to other hosts. While it's trivial to steal someone else's IPv4 address, the ability to see their traffic allowed you to hijack their TCP sessions without the victim being any wiser (apart from the obvious session timeout). Really smart attackers could go a step further, insert themselves into the forwarding path, and inject extra payload into unencrypted sessions.
 

@@ -4,7 +4,7 @@ series_title: "Protect EBGP Sessions"
 date: 2023-09-21 06:32:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: [ bgp-security, bgp-labs ]
 bgp-security_tag: labs
 bgp-labs_tag: basic

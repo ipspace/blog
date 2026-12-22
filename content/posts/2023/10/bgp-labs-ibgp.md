@@ -4,7 +4,7 @@ series_title: "Build Larger Networks with IBGP"
 date: 2023-10-18 06:14:00
 tags: [ BGP, netlab ]
 netlab_tag: ignore
-BGP_tag: lab
+bgp_tag: lab
 series: bgp-labs
 bgp-labs_tag: ibgp
 ---
