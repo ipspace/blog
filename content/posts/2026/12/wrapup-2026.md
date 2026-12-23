@@ -16,4 +16,4 @@ Try disconnecting from the crazy pace of the networking world, leaving the AI co
 * [SR-MPLS](https://sr-mpls.bgplabs.net/) -- 8 lab topologies
 * [SRv6](https://srv6.bgplabs.net/) -- 7 lab topologies
 
-Finally, I'd like to wish you all the best in 2026!
+Finally, I'd like to wish you all the best in 2027!
