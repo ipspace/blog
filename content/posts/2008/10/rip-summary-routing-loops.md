@@ -2,12 +2,23 @@
 date: 2008-10-21 07:00:00+02:00
 tags: [ RIP ]
 title: RIP Interface Summaries Cause Routing Loops
-rescued: 2026-12-19 08:00:00
+lastmod: 2026-12-23 09:24:00+01:00
 ---
 {{<ct3_rescue>}}
 
 When a RIP summary address is configured on an interface with the **ip** **summary-address rip** ***network mask*** configuration command, a corresponding summary route pointing to *Null 0* is not installed in the IP routing table, resulting in routing loops in networks where the summarization is improperly configured.
 <!--more-->
+{{<long-quote>}}
+**Update 2023-12-23**: The article describes two independent undesired behaviors:
+
+1. A Cisco IOS router advertises a RIP summary address without having a corresponding summary route (pointing to *null0*) in its routing table. That's a perfect recipe for a routing loop.
+2. Older versions of Cisco IOS accepted the locally configured RIP summary in incoming RIP updates, resulting in an immediate routing loop.
+
+The latter behavior (which caused the routing loop described in this article) is still present in Cisco IOS 15.9(3)M9, but has been fixed in Cisco IOS XE release 17. The latest version of Cisco IOS XE still does not generate a RIP summary route, which can cause a routing loop when combined with other summary routes (for example, the default route).
+
+The _netlab_ topology you can use to reproduce this behavior is [available on GitHub](https://github.com/ipspace/netlab-examples/tree/master/RIP/summary).
+{{</long-quote>}}
+
 In the network shown in the following diagram, the RIP summary address is configured only on a single core-to-access link:
 
 {{<figure src="/2008/10/RIP_ImproperSummary.png" caption="Figure 1: Simple RIP network with incorrect summary-address design">}}
