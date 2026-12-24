@@ -1,6 +1,6 @@
 ---
 name: word-article-migration
-description: Republish an old article the author wrote in Microsoft Word (NIL IP Corner and similar 2006-2010 articles) as a multi-page knowledge-base article in content/kb/Internet/ (or another KB section). Use when the author drops a .doc/.docx file and its diagrams into .git/xfer and asks to migrate, convert, or republish it, or asks to migrate one of the remaining articles listed in /Users/Shared/sv-pipi/nil-articles.md.
+description: Republish an old article the author wrote in Microsoft Word (NIL IP Corner and similar 2006-2010 articles) as a multi-page knowledge-base article in content/kb/Internet/ (or another KB section). Use when the author drops a .doc/.docx file and its diagrams into .git/xfer and asks to migrate, convert, or republish it, or asks to migrate one of the remaining articles listed in /Users/Shared/sv-pipi/nil-articles.md. Also covers the 2016/2017 automation.ipspace.net articles (a different Word template), which go into blog posts instead of the KB.
 ---
 
 # Migrating Word articles into the knowledge base
@@ -188,3 +188,39 @@ migration note, and that the article does **not** appear in the "Other Articles"
 Tell the author the branch, the page split, the dates, the link changes, the changes to other
 pages (index, deleted teaser post and its comments), typos you noticed, and anything you weren't
 sure about (lists you rebuilt, diagrams that don't match the text).
+
+## Automation-site articles (2016/2017 template)
+
+The author's automation.ipspace.net wiki articles (links like `automation.ipspace.net/Example:...`, which now
+redirect to a course start page) also survive only as Word documents. They use a different template, so
+`doc2md.py` doesn't apply. Convert them with `docx2md-automation.py` (next to this file):
+
+```bash
+python3 .claude/skills/word-article-migration/docx2md-automation.py ".git/xfer/<Article>.docx" <scratchpad>/media > <scratchpad>/article.md
+```
+
+The template uses Word paragraph styles, which the script maps with `automation-styles.lua`: `code` paragraphs
+become one fenced code block (indentation preserved: the script turns spaces into non-breaking spaces before
+`pandoc` collapses them), `Info`/`More` become `{{<note info>}}`, `Note` becomes `{{<note>}}`, `Warn` becomes
+`{{<note warn>}}`, Heading 1 (the article title) is dropped, and Heading 2/3 become `###`/`####`. It also drops
+the decorative box icons (`LAMP.png`), tightens lists, and writes straight quotes outside code. Review the
+output anyway: Word autocorrected some command-line options into en dashes (`–a`, `–m`), and lists that
+continue after a code block become two lists.
+
+Where they go (agreed with the author in December 2026):
+
+* Insert each article into the blog post that most obviously is just a pointer to it. Keep the post's
+  intro, add `<!--more-->`, then a `{{<note warn>}}` saying which tool versions the article describes
+  (for example *written in January 2017 for Ansible release 2.2*), then the article without its title and
+  without intro sentences the post already has. Remove the "Read more on automation.ipspace.net" jump link
+  and unlink the pointers to the article. Migrate the post to Markdown first if it's still HTML (see the
+  `blog-migration` skill).
+* Articles that no post points to become new back-dated posts (dated close to the Word document, on a
+  free publication date, in the morning), linked from a related post if one exists.
+* Point other links to the article (`automation.ipspace.net/Example:...`) to the blog post that now
+  contains it. Links to course-structure pages (`Public:1-Getting_Started`, `Description#...`) stay as
+  they are.
+* Shift `####` headings to `###` when the article has no `###`, run `chicago.py` (in the
+  `blog-migration` skill) on the result, and check the links: files in the author's GitHub repositories
+  have often moved (look for them in the repository, or link to the version in an old commit) before
+  falling back to archive.org.

@@ -144,6 +144,7 @@ Compare the Markdown with the original HTML and fix these known converter artifa
 | `pandoc` simple/grid tables (columns aligned with spaces and `----` rules) | Hugo's Markdown renderer doesn't render them: convert to a pipe table (`\| a \| b \|` with a `\|---\|` separator) |
 | Unneeded backslash escapes: `\'`, `\"`, `\...`, `\@`, `\$` | Remove the backslash. Keep escapes that matter in Markdown (`\*`, `\_`, `\[`, `\|` in tables, `\<`) -- `\*\*\*\*` is usually the author censoring a word (`the dismal **** called MPLS-TE`), not an artifact. **Keep `\"` in CLI commands and other literal strings** (`**show ip bgp quote-regexp \"^$\"**`): Hugo's typographer turns straight quotes without a backslash into curly quotes, which break copy-paste. Remove `\"` only around ordinary prose quotes |
 | Empty or split emphasis: `****`, `**foo** **bar**`, commands split around italic arguments (`**neighbor** ***a.b.c.d*** **soft in**`, `**alias exec** **mybgp** **show** ...`) | Remove empty markers; merge into one bold run with the italic argument inside it: `**neighbor *a.b.c.d* soft in**` |
+| Command-line options in prose: `**--c**`, `**--connection=local**`, or an en dash (`–c`) that Word/Blogger autocorrected | Hugo's typographer turns `--` into an en dash even inside bold text, so `**--c**` renders as **–c**. Check the option against the code printouts (`-c paramiko` means the option is `-c`): fix single-dash options to `**-c**`, and put double-dash options in a code span (`` `--connection=local` ``), which the typographer leaves alone |
 | Author corrections: `<del class="error">old</del><ins class="corr">new</ins>` become `~~old~~[new]{.underline}` | `~~old~~ new` -- the format Markdown posts use for corrections |
 | `-   item` lists with extra spaces | Fine as is; don't reformat |
 | `<script>` elements (embedded tweets load `platform.twitter.com/widgets.js`) | **Remove them** -- Hugo renders raw HTML as is (`goldmark.renderer.unsafe`), so a kept script runs third-party code on the page. Keep the tweet's text as a `>` quote with a link to the tweet, and mention it in your report |
@@ -235,7 +236,11 @@ The individual checks:
    in `static/`, and that the summary (the text before `<!--more-->`) is a complete
    paragraph. Posts whose `url` ends in `.html` don't get an `index.md.txt` Markdown copy
    (expected). Check that CLI commands in the text kept straight quotes.
-4. **Links:** for every `http://` link, try the `https://` variant (`curl -sL -m 15`) and
+4. **Links:** `links.sh` (next to this file) collects the external links of the migrated posts and
+   checks them as described below (`https://` first, two user agents, effective URL and page title):
+   `bash .claude/skills/blog-migration/links.sh <scratchpad>/links content/posts/YYYY/MM/*.md > <scratchpad>/linkres.txt`.
+   Review every line: a `200` that ends on a different URL or a generic title is a dead link.
+   For every `http://` link, try the `https://` variant (`curl -sL -m 15`) and
    switch only if it returns 200 *and* lands on the same content -- a redirect to a search
    or home page (Cisco documentation does that) isn't a working link. Check the existing
    `https://` links too; they can be dead as well. Skip URLs embedded in `web.archive.org`
@@ -246,6 +251,9 @@ The individual checks:
    `https://`; a page title is a quick way to spot generic pages) get replaced with an
    archive.org copy from the time the post was published:
 
+   * `archive.py` (next to this file) does the next two steps for a list of `<url> <YYYYMMDD>`
+     lines (the date is the post's publication date) and prints each snapshot with its page title:
+     `python3 .claude/skills/blog-migration/archive.py <scratchpad>/arch.txt`. The manual way:
    * Find the snapshot closest to the post date with
      `https://archive.org/wayback/available?url=<url>&timestamp=<YYYYMMDD>`. When it
      returns nothing, try the CDX API, which finds more captures:
@@ -271,10 +279,32 @@ it with the local preview (`hugo server`, then the same path on `http://localhos
 
 ## Batches
 
-For several posts, run the converter on all of them, then review and clean them one by
-one against the HTML (the artifacts differ per post; a small Python script that applies
-exact, count-checked replacements per file works well), run `verify.sh` on the whole
-batch, and report per post. Keep a batch to a size the author can review in one sitting
+For several posts, run the converter on all of them, then run `clean.py` (next to this
+file) on the whole batch:
+
+```bash
+python3 .claude/skills/blog-migration/clean.py . content/posts/YYYY/MM/post ...
+```
+
+It applies the mechanical fixes from steps 3 and 4: it restores the original front matter
+(with single-line, deduplicated `tags`, so the title and multi-line fields come back
+unmangled), wraps the paragraphs that had a box class in the HTML, maps leftover `:::`
+blocks, turns images into `figure` shortcodes (largest local variant), removes spans and
+attributes, fixes corrections and superscripts, shifts `####` headings when the post has
+no `###`, and removes needless escapes (keeping `\"` in bold and code). It prints what it
+couldn't handle: boxes it couldn't place, unknown `:::` classes, and `separator` divs with
+text (possible figure captions). **It doesn't replace the review:** afterwards, go
+through every post against the HTML (the remaining artifacts differ per post; a small
+Python script that applies exact, count-checked replacements per file works well), add
+`<tag>_tag` fields, run `chicago.py`, then `verify.sh` on the whole batch, `links.sh`
+and `archive.py` for the links, and report per post.
+
+Run `md-check.py` on the whole batch: a migrated post that shares its publication date with another post is an error the HTML version never triggered. The author accepts these overlaps for old posts; mention them in the report instead of changing the date.
+
+To prepare several batches for review at once, give each batch its own branch and
+worktree (`git worktree add -b <branch> /tmp/<dir> master`) and keep the commit message
+in that worktree's git directory (`$(git rev-parse --git-dir)/CLAUDE_COMMIT_MSG`), so the
+author can review, commit, and merge them one at a time. Keep a batch to a size the author can review in one sitting
 (around 10 posts) unless asked otherwise.
 
 The author may delete some of the migrated posts as irrelevant. After that, check that
