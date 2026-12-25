@@ -18,11 +18,13 @@ dc_more:
     title: "Data Center Fabric Architectures"
 extra:
   - link: https://www.ipspace.net/Ivan_Pepelnjak_on_SearchTelecom
-    title: "Articles Ivan wrote for SearchTelecom"
+    title: "Service Provider-related articles published by SearchTelecom"
+  - link: https://www.ipspace.net/Ivan_Pepelnjak_on_SearchNetworking
+    title: "Data Center and Virtualization-related articles published by SearchNetworking"
   - link: https://www.ipspace.net/Ivan_Pepelnjak_on_Certifications
     title: Certification-Related Articles and Blog Posts
 ---
-While we produce most of our content as either [short blog posts](https://blog.ipspace.net/) or [online webinars](https://www.ipspace.net/Webinars) and [courses](https://www.ipspace.net/Courses), you'll also find numerous longer-form articles on our web site.
+While we produce most of our content as either [short blog posts](https://blog.ipspace.net/) or [online webinars](https://www.ipspace.net/Webinars) and [courses](https://www.ipspace.net/Courses), you'll also find numerous longer-form articles on our web site.
 
 ## Featured Network Automation Articles
 
@@ -38,5 +40,6 @@ While we produce most of our content as either [short blog posts](https://blog.
 
 ## Even More to Explore
 
-{{<series-listing series="kb" tag="more" bytitle="yes" reverse="yes" links="extra">}}
+Ivan wrote hundreds of articles for various industry publications, web sites and shared blogs. Some of them can be found on the following pages:
 
+{{<series-listing series="kb" tag="more" bytitle="yes" reverse="yes" links="extra">}}

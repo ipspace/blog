@@ -4,15 +4,20 @@ tags: [ SDN, switching, data center, workshop, OpenFlow, virtualization ]
 title: 'OpenFlow: A Perfect Tool to Build SMB Data Center'
 url: /2012/03/openflow-perfect-tool-to-build-smb-data/
 ---
-When I was [writing about the NEC+IBM OpenFlow trials](/2012/02/necibm-enterprise-openflow-you-can/), I figured out a perfect use case for OpenFlow-controlled network forwarding: SMB data centers that need less than a few hundred physical servers -- be it bare-metal servers or hypervisor hosts (hat tip to [Brad Hedlund](https://bradhedlund.com/) for nudging me in the right direction a while ago)
+When I was [writing about the NEC+IBM OpenFlow trials](/2012/02/necibm-enterprise-openflow-you-can/), I figured out a perfect use case for OpenFlow-controlled network forwarding: SMB data centers that need fewer than a few hundred physical servers -- be it bare-metal servers or hypervisor hosts (hat tip to [Brad Hedlund](https://bradhedlund.com/) for nudging me in the right direction a while ago)
 
 {{<note>}}As I wrote before, [OpenFlow-controlled network forwarding](/2011/11/big-switch-networks-might-actually-make/) (example: NEC, BigSwitch) [experiences a totally different set of problems](/2012/01/fib-update-challenges-in-openflow/) than OpenFlow-controlled edge (example: Nicira or [XenServer vSwitch Controller](http://support.citrix.com/article/CTX130423)).{{</note>}}
+
+{{<note update>}}
+**2026-12-25:** While a few engineers might disagree, [OpenFlow died years ago](/2022/05/openflow-still-kicking/).
+{{</note>}}
+
 <!--more-->
 ### The Dream
 
 As you can imagine, it's extremely simple to configure an OpenFlow-controlled switch: configure its own IP address, management VLAN, and controller's IP address, and let the controller do the rest.
 
-Once the networking vendors figure out "the fine details", they could use dedicated management ports for out-of-band [OpenFlow control plane](/2011/04/what-is-openflow/) (similar to what [QFabric is doing today](/2011/09/qfabric-part-1-hardware-architecture/)), DHCP to assign an IP address to the switch, and a new DHCP option to tell the switch where the controller is. The DHCP server would obviously run on the OpenFlow controller, and the whole control plane infrastructure would be completely isolated from the outside world, making it pretty secure.
+Once the networking vendors figure out "the fine details," they could use dedicated management ports for out-of-band [OpenFlow control plane](/2011/04/what-is-openflow/) (similar to what [QFabric is doing today](/2011/09/qfabric-part-1-hardware-architecture/)), DHCP to assign an IP address to the switch, and a new DHCP option to tell the switch where the controller is. The DHCP server would obviously run on the OpenFlow controller, and the whole control plane infrastructure would be completely isolated from the outside world, making it pretty secure.
 
 The extra hardware cost for significantly reduced complexity (no per-switch configuration and a single management/SNMP IP address): two dumb 1GE switches (to make the setup redundant), hopefully running MLAG (to get rid of STP).
 
@@ -24,7 +29,7 @@ Finally, assuming server virtualization is the most common use case in a SMB dat
 
 **End result**: decently large layer-2 network with no STP, automatic multipathing, and automatic adjustment to VLAN changes, with a single management interface, and the minimum number of moving parts. How cool is that?
 
-{{<figure src="http://upload.wikimedia.org/wikipedia/en/a/a3/Escher%27s_Relativity.jpg" caption="Auto-configured data center with no spanning tree? Sure, why not ([Relativity by M.C.Escher](http://en.wikipedia.org/wiki/File:Escher%27s_Relativity.jpg)">}}
+{{<figure src="http://upload.wikimedia.org/wikipedia/en/a/a3/Escher%27s_Relativity.jpg" caption="Auto-configured data center with no spanning tree? Sure, why not ([Relativity by M.C.Escher](http://en.wikipedia.org/wiki/File:Escher%27s_Relativity.jpg))">}}
 
 ### Scenario\#1 -- GE-Attached Servers
 
@@ -32,7 +37,7 @@ If you decide to use GE-attached servers, and run virtual machines on them, it w
 
 You could easily build a GE Clos fabric using switches from NEC America: [PF5240](https://web.archive.org/web/20120506210946/http://www.necam.com/PFlow/doc.cfm?t=PFlowPF5240Switch) (archived) (ToR switch) as leaf nodes (you'd have almost no oversubscription with 48 GE ports and 4 x 10GE uplinks), and [PF5820](http://www.necam.com/Docs/?id=ba0dadc4-f253-4a8a-b27a-a791378f9acf) (10 GE switch) as spine nodes and interconnection point with the rest of the network.
 
-Using just two PF5820 spine switches you could get over 1200 1GE server ports -- enough to connect 200 to 300 servers (around 5000 VMs).
+Using just two PF5820 spine switches, you could get over 1200 1GE server ports -- enough to connect 200 to 300 servers (around 5000 VMs).
 
 You\'d want to keep the number of switches controlled by the OpenFlow controller low to avoid scalability issues. NEC claims they can control up to 50 ToR switches with a controller cluster; I would be slightly more conservative.
 
@@ -50,7 +55,7 @@ Anyhow, assuming all the bumps eventually do get ironed out, you could have a ve
 
 I remain skeptical, mostly because every vendor seems obsessed with cloud computing and [zettascale](/2011/04/new-data-center-switches-from-force10/) data centers, ignoring [mid-scale market](https://telecomoccasionally.wordpress.com/2012/02/20/mid-market-innovators-dilemma/) ... but there might be silver lining. This idea would make most sense if you'd be able to buy a prepackaged data center (think VCE block) at a reasonably low price (to make it attractive to SMB customers).
 
-A few companies have all the components one would need in a SMB data center (Dell, HP, IBM), and Dell just might be able to pull it off (while HP is telling everyone how they'll [forever change the networking industry](https://web.archive.org/web/20120312121624/http://searchnetworking.techtarget.com/news/2240037298/HP-Discover-Wheres-the-core-networking-evolution) (archived)). And now that I've mentioned Dell: how about configuring your data center through a user-friendly web interface, and have it shipped to your location in a few weeks.
+A few companies have all the components one would need in a SMB data center (Dell, HP, IBM), and Dell just might be able to pull it off (while HP is telling everyone how they'll [forever change the networking industry](/2011/07/hp-discover-core-networking/)). And now that I've mentioned Dell: how about configuring your data center through a user-friendly web interface, and have it shipped to your location in a few weeks.
 
 ### More Information
 
