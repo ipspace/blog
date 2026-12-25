@@ -11,10 +11,10 @@
           </div>
         {{ end}}
       {{ end }}
-      {{ $truncated := and (or .Truncated .Params.summary) (not $full) }}
+      {{ $truncated := and (or .Truncated .RawSummary) (not $full) }}
       {{ if $truncated }}
-        {{ if .Params.summary }}
-          {{ .Params.summary|markdownify }}
+        {{ if .RawSummary }}
+          {{ .RawSummary|markdownify }}
         {{ else }}
           {{ .Summary }}
         {{ end }}

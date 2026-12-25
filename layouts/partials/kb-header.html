@@ -23,17 +23,17 @@
     {{ with .Params.kb_parent }}
       {{ $parent := where (where $.Parent.Pages "Params.kb_section" .) "Params.index" "!=" nil }}
       {{ range first 1 $parent }}
-      <a href="{{ .Permalink }}">{{ or .Params.index_title .Params.title }}</a> »
+      <a href="{{ .Permalink }}">{{ or .Params.index_title .Title }}</a> »
       {{ end }}
     {{ end }}
   {{ end }}
   {{ if (not .Params.index) }}
     {{ range first 1 $index }}
-      <a href="{{ .Permalink }}">{{ or .Params.index_title .Params.title }}</a> »
+      <a href="{{ .Permalink }}">{{ or .Params.index_title .Title }}</a> »
     {{ end }}
     {{ or .Params.toc_title .Title }}
   {{ else }}
-    {{ .Params.title }}
+    {{ .Title }}
   {{ end }}
 </p>
 {{ end }}

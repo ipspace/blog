@@ -8,6 +8,6 @@
 {{ end }}
 {{ range .Page.Scratch.Get "kb_pages" }}
 {{    $title := .Title }}
-  <li><a href="{{ .Permalink }}">{{ or .Params.index_title .Params.title }}</a></li>
+  <li><a href="{{ .Permalink }}">{{ or .Params.index_title .Title }}</a></li>
 {{ end }}
 </ul>

@@ -1,6 +1,6 @@
 
 > **Note:** The following text written by Ivan Pepelnjak was originally published{{ with .Get "title" }} as *{{ . }}*{{ end }} on SearchTelecom.com. That website no longer exists. We retrieved the original text from the Internet Archive, cleaned it up, and republished it on ipSpace.net blog
-{{- with .Page.Params.rescued }} on {{ time.Format "January 2, 2006" . }}{{ else }}{{ if .Page.Params.lastmod }} on {{ .Page.Lastmod.Format "January 2, 2006" }}{{ end }}{{ end }}.
+{{- with .Page.Params.rescued }} on {{ time.Format "January 2, 2006" . }}{{ else }} on {{ .Page.Lastmod.Format "January 2, 2006" }}{{ end }}.
 >
 > Please remember that the text was written in {{ with .Get "year" }}{{ . }}{{ else }}{{ .Page.Date.Format "2006" }}{{ end }} and reflects the state of networking industry or technology at that time.
 
