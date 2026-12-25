@@ -21,6 +21,8 @@ extra:
     title: "Service Provider-related articles published by SearchTelecom"
   - link: https://www.ipspace.net/Ivan_Pepelnjak_on_SearchNetworking
     title: "Data Center and Virtualization-related articles published by SearchNetworking"
+  - link: https://www.ipspace.net/Ivan_Pepelnjak_on_SearchEnterpriseWan
+    title: "WAN and MPLS-related articles published by SearchEnterpriseWan"
   - link: https://www.ipspace.net/Ivan_Pepelnjak_on_Certifications
     title: Certification-Related Articles and Blog Posts
 ---
