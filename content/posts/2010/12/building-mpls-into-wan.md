@@ -7,7 +7,7 @@ rescued: 2026-12-25 08:00:00
 Many IT network architects are afraid to use unknown and notoriously complex technologies like Multiprotocol Label Switching (MPLS) -- and with good reason. Ask an enterprise network designer about building an MPLS network for their enterprise WAN, and they'll probably reply, "Isn't that a service provider technology? Why should I use MPLS in my enterprise network?" They would be right to question this. This is because MPLS VPNs were developed to help service providers offer scalable IP-based VPN networks. However, as enterprise IT evolves from traditional cost-center departments into service-driven private cloud organizations, IT departments are becoming de facto service providers by offering multi-tenant services to their clients -- whether those clients are from external organizations or various departments in their own company.
 <!--more-->
 {{<note update>}}
-**2026-12-25:** According to Industry Evangelists™, one SHOULD NOT use MPLS/VPN in the brave new SD-WAN world. Alas, if you have to provide multiple routing domains (VRFs) in your network, you might find that the ideas in this article are still slightly relevant.
+**2026-12-25:** According to Industry Evangelists™, one SHOULD NOT use MPLS/VPN in the brave new SD-WAN world. Alas, if you need multiple routing domains (VRFs) in your network, you might find the ideas in this article still somewhat relevant.
 {{</note>}}
 
 {{<st_rescue year="2010" site="SearchEnterpriseWAN.com" title="When should companies consider building MPLS networks into their WANs?">}}
