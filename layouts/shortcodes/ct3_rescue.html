@@ -7,7 +7,7 @@
   and republished it on ipSpace.net blog
   {{ if .Page.Params.rescued }}
     on {{ dateFormat "January 2, 2006" .Page.Params.rescued }}
-  {{ else if .Page.Params.lastmod }}
-    on {{ with .Page.Lastmod }}{{ dateFormat "January 2, 2006" . }}{{ end }}
+  {{ else }}
+    on {{ dateFormat "January 2, 2006" .Page.Lastmod }}
   {{ end }}
 </div>
