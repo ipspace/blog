@@ -9,9 +9,7 @@
 {{- $out := slice "---" (printf "title: %s" ($title | jsonify)) (printf "url: %s" .Permalink) -}}
 {{- if and .IsPage (not .Date.IsZero) -}}
 {{-   $out = $out | append (printf "date: %s" (.Date.Format "2006-01-02")) -}}
-{{- end -}}
-{{- with .Params.lastmod -}}
-{{-   $out = $out | append (printf "lastmod: %s" (time.Format "2006-01-02" .)) -}}
+{{-   $out = $out | append (printf "lastmod: %s" (.Lastmod.Format "2006-01-02")) -}}
 {{- end -}}
 {{- with $author -}}
 {{-   $out = $out | append (printf "author: %s" (. | jsonify)) -}}

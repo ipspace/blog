@@ -6,7 +6,6 @@ minimal_sidebar: true
 tags: [ high availability, BGP ]
 bgp_tag: using_series
 high-availability_tag: infra
-date: 2023-03-10 07:47:00
 sidebar_box: HA
 series_weight: 500
 ---
