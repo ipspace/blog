@@ -1,6 +1,6 @@
 ---
 baseURL: https://blog.ipspace.net/
-languageCode: en-us
+locale: en-us
 title: ipSpace.net blog
 theme: ipspace
 summaryLength: 100
@@ -27,6 +27,9 @@ taxonomies:
 services:
   rss:
     limit: 1024
+
+security:
+  allowContent: [ '! ^text/org$' ]
 
 # Markdown versions of pages (index.md.txt) for AI agents and other tools.
 # Hugo writes the Markdown output only when themes/ipspace/layouts/partials/markdown/enabled.code
