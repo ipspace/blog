@@ -6,9 +6,7 @@ url: /kb/Internet/
 index: true
 kb_tag: more
 ---
-In early 2000s I wrote a number of articles describing interesting TCP/IP features. They were migrated to a different platform several times, and most of the old URLs are broken. Here's the list of working links as of December 2020.
-
-I also decided to clean up, update and repost some of them on ipSpace.net.
+In early 2000s I wrote a number of articles describing interesting TCP/IP features. The original platforms on which they were posted are long dead; I cleaned up, updated and reposted those worth saving on ipSpace.net.
 
 ### Internetworking Technologies
 
