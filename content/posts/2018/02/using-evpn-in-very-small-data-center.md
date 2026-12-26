@@ -53,7 +53,7 @@ EVPN does reduce configuration complexity in fast-growing environments that can'
 
 ### Want to Know More?
 
-If you're building a small fabric with just a few switches, you might get a good design [following recipes you find on the Internet](http://www.ipspace.net/Optimize_Data_Center_Infrastructure)... but when you start building larger fabrics, your designs will be better if you understand the underlying technology and its tradeoffs. You'll discover those in the [Data Center webinars](http://www.ipspace.net/Roadmap/Data_center_webinars) and [Designing and Building Data Center Fabrics self-paced online course](http://www.ipspace.net/Designing_and_Building_Data_Center_Fabrics).
+If you're building a small fabric with just a few switches, you might get a good design [following recipes you find on the Internet](/kb/DCInfra/)... but when you start building larger fabrics, your designs will be better if you understand the underlying technology and its tradeoffs. You'll discover those in the [Data Center webinars](http://www.ipspace.net/Roadmap/Data_center_webinars) and [Designing and Building Data Center Fabrics self-paced online course](http://www.ipspace.net/Designing_and_Building_Data_Center_Fabrics).
 
 Some of you will have to design more than just the transport fabric. You'll find all the material from the data center fabrics course and more details on compute, virtualization, storage, and network services in the [Building Next-Generation Data Center](http://www.ipspace.net/Building_Next-Generation_Data_Center) instructor-led online course.
 

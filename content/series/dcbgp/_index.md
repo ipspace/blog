@@ -13,8 +13,8 @@ You must use BGP as the endpoint reachability routing protocol in your data cent
 
 -   [Leaf-and-Spine Fabric Architectures](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures)
 -   [EVPN Technical Deep Dive](https://www.ipspace.net/EVPN_Technical_Deep_Dive)
--   [Using BGP in a Data Center Leaf-and-Spine Fabric](https://www.ipspace.net/Data_Center_BGP/)
--   [BGP in EVPN-Based Data Center Fabrics](https://www.ipspace.net/Data_Center_BGP/BGP_in_EVPN-Based_Data_Center_Fabrics)
+-   [Using BGP in a Data Center Leaf-and-Spine Fabric](/kb/DCBGP/)
+-   [BGP in EVPN-Based Data Center Fabrics](/kb/DCBGP/30-evpn/)
 -   [BGP Navel Gazing](/2020/06/bgp-navel-gazing/) (Software Gone Wild episode 112)
 -   [Can We Trust Routing Protocols](https://rule11.tech/the-hedge-pdocast-episode-43-ivan-pepelnjak-and-trusting-routing-protocols/) (The Hedge episode 43)
 -   [Cool or Hot? Lapukhov + Nkposong’s BGP SDN](https://packetpushers.net/podcasts/heavy-networking/hn164-cool-or-hot-lapukhov-nkposongs-bgp-sdn/) (Packet Pushers episode 164)

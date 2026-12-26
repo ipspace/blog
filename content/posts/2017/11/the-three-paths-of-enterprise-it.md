@@ -34,7 +34,7 @@ I'm pretty sure we could identify further distinct environments at the edges of 
 * **High-performance computing** clusters. Throughput and latency are so important that they use technologies you rarely see anywhere else like Infiniband and RDMA.
 * **High-frequency trading**. Reducing latency is their prime objective -- they are the customers prompting Cisco and Arista to develop switches with forwarding delay measured in nanoseconds. They often go as far as using FPGAs in data center switches or SmartNICs to reduce the amount of data processing done on the servers.
 * **Service provider clouds** that try to reinvent centralized packet forwarding using virtualized network devices running on generic cloud infrastructure. They must focus on packet forwarding performance but often use technologies like Linux networking stack that were never designed for fast packet forwarding, and hope that crazy tricks like SmartNIC offloads will save the day.
-* **Small data centers** that don't need [more than two switches](https://www.ipspace.net/Optimize_Data_Center_Infrastructure/) but often get duped into buying a leaf-and-spine fabric (for future expansion) using [complex technology](/2018/02/using-evpn-in-very-small-data-center/) and controlled with a black-box solution (example: Cisco ACI) or overpriced intent-based system.
+* **Small data centers** that don't need [more than two switches](/kb/DCInfra/) but often get duped into buying a leaf-and-spine fabric (for future expansion) using [complex technology](/2018/02/using-evpn-in-very-small-data-center/) and controlled with a black-box solution (example: Cisco ACI) or overpriced intent-based system.
 
 ### Back to Enterprise IT
 

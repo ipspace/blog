@@ -9,13 +9,6 @@ sidebar:
 - HTML_Products
 - HTML_About
 url: /kb/
-dc_more:
-  - link: https://www.ipspace.net/Data_Center_BGP
-    title: "Using BGP in a Data Center Leaf-and-Spine Fabric"
-  - link: https://www.ipspace.net/Optimize_Data_Center_Infrastructure
-    title: "Optimize Your Data Center Infrastructure"
-  - link: https://www.ipspace.net/Data_Center_Fabric_Architectures_(Descriptions)
-    title: "Data Center Fabric Architectures"
 extra:
   - link: https://www.ipspace.net/Ivan_Pepelnjak_on_SearchTelecom
     title: "Service Provider-related articles published by SearchTelecom"
@@ -34,7 +27,7 @@ While we produce most of our content as either [short blog posts](https://blog.i
 
 ## Featured Data Center Articles
 
-{{<series-listing series="kb" tag="dc" bytitle="yes" reverse="yes" links="dc_more">}}
+{{<series-listing series="kb" tag="dc" bytitle="yes" reverse="yes">}}
 
 ## Other Articles on ipSpace.net
 

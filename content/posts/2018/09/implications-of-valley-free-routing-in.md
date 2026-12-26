@@ -9,7 +9,7 @@ tags: [ design, data center, fabric, BGP, EVPN ]
 title: Implications of Valley-Free Routing in Data Center Fabrics
 url: /2018/09/implications-of-valley-free-routing-in/
 ---
-As I explained in a [previous blog post](/2018/09/valley-free-routing-in-data-center/), most leaf-and-spine best-practices (as in: what to do if you have no clue) use [BGP as the IGP routing protocol](https://www.ipspace.net/Data_Center_BGP/BGP_Fabric_Routing_Protocol) ([regardless of whether it’s needed](/2018/05/is-ospf-or-is-is-good-enough-for-my/)) with the [same AS number shared across all spine switches](https://www.ipspace.net/Data_Center_BGP/Autonomous_Systems_and_AS_Numbers) to implement valley-free routing.
+As I explained in a [previous blog post](/2018/09/valley-free-routing-in-data-center/), most leaf-and-spine best-practices (as in: what to do if you have no clue) use [BGP as the IGP routing protocol](/kb/DCBGP/10-routing-protocol/) ([regardless of whether it’s needed](/2018/05/is-ospf-or-is-is-good-enough-for-my/)) with the [same AS number shared across all spine switches](/kb/DCBGP/20-as-numbers/) to implement valley-free routing.
 
 This design has an interesting consequence: when a link between a leaf and a spine switch fails, they can no longer communicate.
 <!--more-->
@@ -23,7 +23,7 @@ No big deal, right? After all, we built the data center fabric to exchange traff
 
 {{<note info>}}You’ll find more details in the [leaf-and-spine fabrics](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) webinar.{{</note>}}
 
-There’s another interesting consequence. As you might know, some vendors love [designs that use IBGP or EBGP EVPN sessions between loopback interfaces of leaf and spine switches on top of EBGP underlay](https://www.ipspace.net/Data_Center_BGP/BGP_in_EVPN-Based_Data_Center_Fabrics).
+There’s another interesting consequence. As you might know, some vendors love [designs that use IBGP or EBGP EVPN sessions between loopback interfaces of leaf and spine switches on top of EBGP underlay](/kb/DCBGP/30-evpn/).
 
 Guess what happens after the L1-C1 link failure: the EVPN session between loopback interfaces (regardless of whether it’s an IBGP or EBGP session) is lost no matter what because L1 cannot reach C1 (and vice versa) anyway.
 

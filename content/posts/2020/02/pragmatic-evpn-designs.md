@@ -5,7 +5,7 @@ tags: [ design, EVPN ]
 title: Pragmatic EVPN Designs
 url: /2020/02/pragmatic-evpn-designs/
 ---
-While running the *[Using VXLAN And EVPN To Build Active-Active Data Centers](https://www.ipspace.net/Using_VXLAN_And_EVPN_To_Build_Active-Active_Data_Centers)* workshop in early December 2019, I got the usual set of questions about using BGP as the underlay routing protocol in EVPN fabrics, and the [various convoluted designs](https://www.ipspace.net/Data_Center_BGP/BGP_in_EVPN-Based_Data_Center_Fabrics) like IBGP-over-EBGP or EBGP-between-loopbacks over directly-connected-EBGP that some vendors love so much.
+While running the *[Using VXLAN And EVPN To Build Active-Active Data Centers](https://www.ipspace.net/Using_VXLAN_And_EVPN_To_Build_Active-Active_Data_Centers)* workshop in early December 2019, I got the usual set of questions about using BGP as the underlay routing protocol in EVPN fabrics, and the [various convoluted designs](/kb/DCBGP/30-evpn/) like IBGP-over-EBGP or EBGP-between-loopbacks over directly-connected-EBGP that some vendors love so much.
 
 I got a question along the same lines from one of the readers of my [latest EPVN rant](/2020/02/the-evpnbgp-saga-continues/) who described how convoluted it is to implement the design he'd like to use with the gear he has (I won't name any vendor because hazardous chemical substances get mentioned when I do).
 <!--more-->

@@ -8,7 +8,7 @@ tags: [ design, data center, BGP ]
 title: Valley-Free Routing in Data Center Fabrics
 url: /2018/09/valley-free-routing-in-data-center/
 ---
-You might have noticed that almost every *[BGP as Data Center IGP](https://www.ipspace.net/Data_Center_BGP)* design uses [the same AS number on all spine switches](https://www.ipspace.net/Data_Center_BGP/Autonomous_Systems_and_AS_Numbers) (there are exceptions coming from people who use BGP as RIP with AS-path length serving as hop count… but let’s not go there).
+You might have noticed that almost every *[BGP as Data Center IGP](/kb/DCBGP/)* design uses [the same AS number on all spine switches](/kb/DCBGP/20-as-numbers/) (there are exceptions coming from people who use BGP as RIP with AS-path length serving as hop count… but let’s not go there).
 
 There are two reasons for that design choice:
 <!--more-->

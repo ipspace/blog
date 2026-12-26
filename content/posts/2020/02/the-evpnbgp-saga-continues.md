@@ -8,7 +8,7 @@ tags: [ design, BGP, EVPN ]
 title: The EVPN/EBGP Saga Continues
 url: /2020/02/the-evpnbgp-saga-continues/
 ---
-[Aldrin](http://aldrinisaac.blogspot.com/) wrote a well-thought-out comment to my *[EVPN Dilemma](/2019/11/the-evpn-dilemma/)* blog post explaining why he thinks it makes sense to use [Juniper's IBGP (EVPN) over EBGP (underlay) design](https://www.ipspace.net/Data_Center_BGP/BGP_in_EVPN-Based_Data_Center_Fabrics#IBGP-Based_EVPN_on_Top_of_EBGP-Based_Fabric_Routing). The only problem I have is that I forcefully disagree with many of his assumptions.
+[Aldrin](http://aldrinisaac.blogspot.com/) wrote a well-thought-out comment to my *[EVPN Dilemma](/2019/11/the-evpn-dilemma/)* blog post explaining why he thinks it makes sense to use [Juniper's IBGP (EVPN) over EBGP (underlay) design](/kb/DCBGP/30-evpn/#ibgp-based-evpn-on-top-of-ebgp-based-fabric-routing). The only problem I have is that I forcefully disagree with many of his assumptions.
 
 He started with an in-depth explanation of why EBGP over directly-connected interfaces makes little sense:
 <!--more-->

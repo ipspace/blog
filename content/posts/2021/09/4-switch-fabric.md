@@ -3,7 +3,7 @@ title: "Building a Small Data Center Fabric with Four Switches"
 date: 2021-09-23 06:37:00
 tags: [ data center, fabric, design ]
 ---
-One of my subscribers has to build a small data center fabric that's just a tad too big for [two switch design](https://www.ipspace.net/Optimize_Data_Center_Infrastructure/Build_an_Optimized_Fabric).
+One of my subscribers has to build a small data center fabric that's just a tad too big for [two switch design](/kb/DCInfra/60-fabric/).
 
 > For my datacenter I would need two 48 ports 10GBASE-T switches and two 48 port 10/25G fibber switches. So I was watching the *[Small Fabrics and Lower-Speed Interfaces](https://my.ipspace.net/bin/get/Clos/2.1%20-%20Small%20Fabrics%20and%20Lower-Speed%20Interfaces.mp4?doccode=Clos)* part of *[Physical Fabric Design](https://my.ipspace.net/bin/list?id=Clos#PHY_TOPOLOGY)* to make up my mind. There you talk about the possibility to do a leaf and spine with 4 switches and connect servers to the spine.
 

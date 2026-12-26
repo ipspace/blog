@@ -20,7 +20,7 @@ The most obvious approach would thus be to use BGP-based control plane with an u
 -   Use [any IGP suitable for the size of your network](/2018/05/is-ospf-or-is-is-good-enough-for-my/). Some service providers have over a thousand routers in a single OSPF or IS-IS area. Even in highly-meshed environments (leaf-and-spine fabrics), OSPF or IS-IS easily scale to over a hundred switches.
 -   Use IBGP to transport EVPN BGP updates, and BGP route reflectors for scalability.
 
-In data centers using EBGP as an IGP replacement, you could use the existing EBGP sessions to carry IPv4 (underlay) and EVPN (overlay) address families. For more information on this approach and some alternative designs read the [BGP in EVPN-Based Data Center Fabrics](http://www.ipspace.net/Data_Center_BGP/BGP_in_EVPN-Based_Data_Center_Fabrics) part of [Using BGP in Data Center Leaf-and-Spine Fabrics](http://www.ipspace.net/Data_Center_BGP) document.
+In data centers using EBGP as an IGP replacement, you could use the existing EBGP sessions to carry IPv4 (underlay) and EVPN (overlay) address families. For more information on this approach and some alternative designs read the [BGP in EVPN-Based Data Center Fabrics](/kb/DCBGP/30-evpn/) part of [Using BGP in Data Center Leaf-and-Spine Fabrics](/kb/DCBGP/) document.
 
 ### Beyond a Single Autonomous System or Fabric
 
@@ -55,7 +55,7 @@ While recent merchant silicon ASICs implement RIOT (Routing In-and-Out of VXLAN 
 
 ### More EVPN Information
 
--   An [overview of using BGP in data center fabrics](http://www.ipspace.net/Data_Center_BGP) including [EVPN considerations](http://www.ipspace.net/Data_Center_BGP/BGP_in_EVPN-Based_Data_Center_Fabrics).
+-   An [overview of using BGP in data center fabrics](/kb/DCBGP/) including [EVPN considerations](/kb/DCBGP/30-evpn/).
 -   [EVPN Deep Dive](http://www.ipspace.net/EVPN_Technical_Deep_Dive) (focused on data center fabrics using VXLAN).
 
 ### Revision History

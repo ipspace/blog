@@ -34,7 +34,7 @@ In principle, it's true. In practice, most environments don't need that scale. I
 
 As far as I can see, you have (approximately) four options when selecting the underlay routing protocol:
 
--   [You don't need more than two switches](https://www.ipspace.net/Optimize_Data_Center_Infrastructure), making all design discussions moot;
+-   [You don't need more than two switches](/kb/DCInfra/), making all design discussions moot;
 -   You select OSPF, IS-IS or EBGP based on the last blog post you found on the Internet... and get the fabric you deserve ;)
 -   You use EBGP because you trust your \$vendor;
 -   You figure out how data center fabrics really work (if you do them right, they are nothing more than simple IP networks), and then use the routing and switching knowledge you already have to design them.

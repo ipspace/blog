@@ -34,7 +34,7 @@ That worked well for L2-only scenarios, as well as asymmetric IRB and centralize
 
 [^VLL]: One would hope that someone would realize it might make sense to treat the VXLAN tunnel as another VLAN interface (like all other platforms). Alas, we weren't so lucky.
 
-But wait, it only gets better if you want to be a member of the Kool GIFEE crowd and run [EVPN-over-EBGP](https://www.ipspace.net/Data_Center_BGP/BGP_in_EVPN-Based_Data_Center_Fabrics) (even the sane *[direct EBGP sessions](/2024/10/evpn-designs-ebgp/)* scenario):
+But wait, it only gets better if you want to be a member of the Kool GIFEE crowd and run [EVPN-over-EBGP](/kb/DCBGP/30-evpn/) (even the sane *[direct EBGP sessions](/2024/10/evpn-designs-ebgp/)* scenario):
 
 * The EBGP EVPN routes with loopbacks as the next hop (the usual setup) *are not accepted* unless the EBGP session is configured as an **ebgp-multihop** session. I found no other nerd knob that would say "EBGP next hop could be anything."
 * IOS/XE EVPN implementation desperately tries to change the EVPN BGP next hop on the EBGP sessions. The **neighbor next-hop-unchanged** (the usual fix) command didn't work for me; I had to create a route map that set the **ip next-hop** to **unchanged** and apply it to outbound EVPN updates.
