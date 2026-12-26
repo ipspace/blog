@@ -46,7 +46,7 @@ Every single data center switching vendor (including Arista, Cisco, Cumulus, Ext
 
 Unfortunately, EVPN has many options, and vendors implemented different subsets of those options, resulting in what I call _SIP of virtual networking_ (have you ever tried to get SIP working between VoIP products of different vendors?). While vendors claim their products interoperate (and participate in testing events to prove it), there are still many ways things can go wrong.
 
-For example, the vendors can't agree on simple things like [what the best routing protocol is for the underlay](https://www.ipspace.net/Data_Center_BGP/BGP_Fabric_Routing_Protocol) and [how you should run BGP in the overlay](https://www.ipspace.net/Data_Center_BGP/BGP_in_EVPN-Based_Data_Center_Fabrics). Each vendor promotes a slightly different approach, making a designer's job a true nightmare.
+For example, the vendors can't agree on simple things like [what the best routing protocol is for the underlay](/kb/DCBGP/10-routing-protocol/) and [how you should run BGP in the overlay](/kb/DCBGP/30-evpn/). Each vendor promotes a slightly different approach, making a designer's job a true nightmare.
 
 > Is the implementation straightforward, or can things go wrong?
 

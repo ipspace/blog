@@ -12,7 +12,7 @@ title: BGP AS Numbers on MLAG Members
 ---
 I got this question about the use of AS numbers on data center leaf switches participating in an MLAG cluster:
 
-> In the _[Leaf-and-Spine Fabric Architectures](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures)_ you [made the recommendation](https://my.ipspace.net/bin/get/Clos/7.12%20-%20Routing%20Protocol%20Selection.mp4?doccode=Clos) to have the same AS number on all members of an MLAG cluster and run iBGP between them. In the _[Autonomous Systems and AS Numbers](https://www.ipspace.net/Data_Center_BGP/Autonomous_Systems_and_AS_Numbers)_ article you discuss the option of having different AS number per leaf. Which one should I use… and do I still need the EBGP peering between the leaf pair?
+> In the _[Leaf-and-Spine Fabric Architectures](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures)_ you [made the recommendation](https://my.ipspace.net/bin/get/Clos/7.12%20-%20Routing%20Protocol%20Selection.mp4?doccode=Clos) to have the same AS number on all members of an MLAG cluster and run iBGP between them. In the _[Autonomous Systems and AS Numbers](/kb/DCBGP/20-as-numbers/)_ article you discuss the option of having different AS number per leaf. Which one should I use… and do I still need the EBGP peering between the leaf pair?
 
 As always, there’s a bit of a gap between theory and practice ;), but let's start with a leaf-and-spine fabric diagram illustrating both concepts:
 <!--more-->
@@ -26,7 +26,7 @@ Regardless of which design you choose, you still need BGP peering between MLAG m
 
 ### More Details
 
-* Start with the [Data Center BGP](https://www.ipspace.net/Data_Center_BGP/) article
+* Start with the [Data Center BGP](/kb/DCBGP/) article
 * Explore [Leaf-and-Spine Fabric Architectures](https://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) webinar
 * If you're interested in deploying EVPN in your data center fabric, I can highly recommend the [EVPN Technical Deep Dive](https://www.ipspace.net/EVPN_Technical_Deep_Dive) webinar
 

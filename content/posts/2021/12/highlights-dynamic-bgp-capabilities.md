@@ -33,7 +33,7 @@ If your network is not big enough to justify a pair of devices per address famil
 
 [^DS]: Thanks a million to [Dmytro Shypovalov](https://routingcraft.net/contact/) for setting me straight -- I claimed it cannot be done.
 
-[^EVPN]: Similar to how some people [run IBGP over EBGP](https://www.ipspace.net/Data_Center_BGP/BGP_in_EVPN-Based_Data_Center_Fabrics) when [trying to implement BGP-only data center](/2020/02/the-evpnbgp-saga-continues/) with devices that [were not designed to run EVPN over EBGP](/2019/04/dont-sugarcoat-challenges-you-have/).
+[^EVPN]: Similar to how some people [run IBGP over EBGP](/kb/DCBGP/30-evpn/) when [trying to implement BGP-only data center](/2020/02/the-evpnbgp-saga-continues/) with devices that [were not designed to run EVPN over EBGP](/2019/04/dont-sugarcoat-challenges-you-have/).
 
 Your life becomes much easier if your vendor implemented [Multisession BGP draft](https://datatracker.ietf.org/doc/html/draft-ietf-idr-bgp-multisession-07), another interesting idea that has been stuck in _draft_ limbo for almost a decade for no apparent reason. Topic for yet another blog post.
 

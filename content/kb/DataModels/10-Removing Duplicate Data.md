@@ -9,7 +9,7 @@ I started this article with a typical first attempt at describing a leaf-and-spi
 
 ## Removing Duplicate AS Numbers
 
-Assuming we’re designing a reasonable EBGP-based fabric (as opposed to [IBGP-over-EBGP monstrosity](https://www.ipspace.net/Data_Center_BGP/BGP_in_EVPN-Based_Data_Center_Fabrics#IBGP-Based_EVPN_on_Top_of_EBGP-Based_Fabric_Routing) with [**neighbor local-as** cheating all over the place](/2018/05/dissecting-ibgpebgp-junos-configuration/)) each switch in the fabric has a single AS number.
+Assuming we’re designing a reasonable EBGP-based fabric (as opposed to [IBGP-over-EBGP monstrosity](/kb/DCBGP/30-evpn/#ibgp-based-evpn-on-top-of-ebgp-based-fabric-routing) with [**neighbor local-as** cheating all over the place](/2018/05/dissecting-ibgpebgp-junos-configuration/)) each switch in the fabric has a single AS number.
 <!--more-->
 Specifying AS numbers for the BGP peers is thus unnecessary - all you need to do is to specify the peer name and look up the AS number specified in the peer data structure when creating BGP configuration.
 

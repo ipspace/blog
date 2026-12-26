@@ -9,7 +9,7 @@ series: [ bgp-quirks, bgp-vpn ]
 bgp-quirks_tag: other
 bgp-vpn_tag: evpn
 ---
-After documenting the [basic challenges of using EBGP and 4-byte AS numbers with EVPN automatic route targets](http://www.ipspace.net/Data_Center_BGP/EVPN_Route_Target_Considerations), I asked my friends working for various vendors how their implementation solves these challenges. This is what [Krzysztof Szarkowicz](https://www.oreilly.com/pub/au/6140) sent me on specifics of Junos implementation:
+After documenting the [basic challenges of using EBGP and 4-byte AS numbers with EVPN automatic route targets](/kb/DCBGP/40-route-targets/), I asked my friends working for various vendors how their implementation solves these challenges. This is what [Krzysztof Szarkowicz](https://www.oreilly.com/pub/au/6140) sent me on specifics of Junos implementation:
 <!--more-->
 Four byte ASN can be used with EVPN (from Junos 13.x), including within an EVPN RT community, where the AS number takes four bytes, leaving two bytes for the VPN ID. Here is an example of EVPN advertisement with four-byte ASN from Junos EVPN PE:
 

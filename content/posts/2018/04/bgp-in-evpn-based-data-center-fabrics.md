@@ -17,12 +17,12 @@ As usual, there were three kinds of comments:
 -   People like Paul [saying](/2018/01/bgp-in-evpn-based-data-center-fabrics/#c5055854090187969717) "while I understand your discussion, nothing else would work for my fabric". Fair point -- if you have to carry 1M prefixes around you cannot use generic design guidelines found on the Internet;
 -   Anonymous commenters being annoyed because I called their baby ugly (more about this in another blog post).
 
-Anyway, Alex' comments triggered a major rewrite of the [BGP in EVPN-Based Data Center Fabrics](http://www.ipspace.net/Data_Center_BGP/BGP_in_EVPN-Based_Data_Center_Fabrics) section of [Using BGP in Data Center Leaf-and-Spine Fabrics article](http://www.ipspace.net/Data_Center_BGP). It took me a long time to figure out how to structure it, and then more than a week ironing out the kinks based on feedback from people way closer to actual BGP source code than I ever was.
+Anyway, Alex' comments triggered a major rewrite of the [BGP in EVPN-Based Data Center Fabrics](/kb/DCBGP/30-evpn/) section of [Using BGP in Data Center Leaf-and-Spine Fabrics article](/kb/DCBGP/). It took me a long time to figure out how to structure it, and then more than a week ironing out the kinks based on feedback from people way closer to actual BGP source code than I ever was.
 
-The [new version of the document is online](http://www.ipspace.net/Data_Center_BGP/BGP_in_EVPN-Based_Data_Center_Fabrics). There are still a few missing bits and pieces, like route target implications of using numerous AS numbers in a single EVPN fabric, or performance differences between IBGP and EBGP-based EVPN designs.
+The [new version of the document is online](/kb/DCBGP/30-evpn/). There are still a few missing bits and pieces, like route target implications of using numerous AS numbers in a single EVPN fabric, or performance differences between IBGP and EBGP-based EVPN designs.
 
 For even more details, watch [*EVPN Technical Deep Dive*](http://www.ipspace.net/EVPN_Technical_Deep_Dive) and [*Leaf and Spine Architectures*](http://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) webinars.
 
 {{<jump>}}
-[More...](http://www.ipspace.net/Data_Center_BGP/BGP_in_EVPN-Based_Data_Center_Fabrics)
+[More...](/kb/DCBGP/30-evpn/)
 {{</jump>}}

@@ -70,6 +70,6 @@ Finally, it's interesting to note that using IBGP without IGP, with spine switch
 
 ### Want to Know More?
 
--   Start with [Using BGP in Data Center Leaf-and-Spine Fabrics](http://www.ipspace.net/Data_Center_BGP) document;
+-   Start with [Using BGP in Data Center Leaf-and-Spine Fabrics](/kb/DCBGP/) document;
 -   Watch [Leaf-and-Spine Fabric Architectures](http://www.ipspace.net/Leaf-and-Spine_Fabric_Architectures) webinar;
 -   [Building Next-Generation Data Center](https://www.ipspace.net/Building_Next-Generation_Data_Center) online course.

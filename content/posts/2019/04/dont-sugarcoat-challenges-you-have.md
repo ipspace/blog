@@ -8,7 +8,7 @@ tags: [ BGP, EVPN ]
 title: Don’t Sugarcoat the Challenges You Have
 url: /2019/04/dont-sugarcoat-challenges-you-have/
 ---
-Last year I got into somewhat-heated discussion with a few engineers who followed the advice to [run IBGP EVPN address family on top of an EBGP underlay](https://www.ipspace.net/Data_Center_BGP/BGP_in_EVPN-Based_Data_Center_Fabrics).
+Last year I got into somewhat-heated discussion with a few engineers who followed the advice to [run IBGP EVPN address family on top of an EBGP underlay](/kb/DCBGP/30-evpn/).
 
 My main argument was simple: this is not how BGP was designed and how it's commonly used, and twisting it this way requires a schizophrenic BGP routing process, which introduces unnecessary complexity (even though it [looks simple in Junos configuration](/2018/05/dissecting-ibgpebgp-junos-configuration/)) and might confuse people who have to run the network after the brilliant designer is gone.
 <!--more-->
