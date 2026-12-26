@@ -63,7 +63,7 @@ I'm guessing that the [original question](/2020/02/the-evpnbgp-saga-continues/#3
 
 Considering everything I wrote above, _reachability != functionality_, and the myriad things that can go wrong, I would consider this a minor detail, and the least of your worries. Also, remember the conclusion of my previous blog post on this topic: "_You might as well stop bothering and get a life, networks usually work reasonably well._"
 
-{{<note info>}}If this section sounds like Latin (and I agree it's convoluted), [start with this article](https://www.ipspace.net/Data_Center_BGP/BGP_in_EVPN-Based_Data_Center_Fabrics), and explore my [previous EVPN blog posts](/tag/evpn/). I'm getting tired of repeating myself and walking in circles.{{</note>}}
+{{<note info>}}If this section sounds like Latin (and I agree it's convoluted), [start with this article](/kb/DCBGP/30-evpn/), and explore my [previous EVPN blog posts](/tag/evpn/). I'm getting tired of repeating myself and walking in circles.{{</note>}}
 
 ### More to Explore
 

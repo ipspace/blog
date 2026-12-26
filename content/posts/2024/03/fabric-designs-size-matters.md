@@ -19,7 +19,7 @@ If one would try to group data center fabrics based on their size, one might get
 
 * Hyperscalers. They're doing whatever it is they're doing. Some of them are silent (AWS), and others boast how smart they are (Google), even though whatever they're doing is irrelevant to almost everyone.
 * Large IP fabrics (including content providers and non-VMware public clouds). They're running some subset of OSPF/IS-IS/IBGP/EBGP. Of course, you can use that on any mix of vendor boxes; that's how we run the global Internet. 
-* Enterprise data centers. Most don't need more than [two switches](https://www.ipspace.net/Optimize_Data_Center_Infrastructure/) per site. Few organizations need more than a single leaf-and-spine fabric with four ([or six or eight](/2023/03/leaf-switches-four-uplinks/)) spines.
+* Enterprise data centers. Most don't need more than [two switches](/kb/DCInfra/) per site. Few organizations need more than a single leaf-and-spine fabric with four ([or six or eight](/2023/03/leaf-switches-four-uplinks/)) spines.
 
 Building a single enterprise data center fabric with switches from multiple vendors is thus primarily an exercise in futility – the operational costs of dealing with multiple operating systems, vendor support centers, and tooling quirks probably outweigh the acquisition savings.
 

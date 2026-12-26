@@ -11,7 +11,7 @@ title: Why Is OSPF Not Using TCP?
 
 I wasn't there when OSPF was designed, but I have a few possible explanations. Let's start with the _what functionality should the transport protocol provide_ reasons:
 <!--more-->
-**TCP has point-to-point sessions**. That's [more than good enough today](https://www.ipspace.net/Data_Center_BGP/) when everything is a ~~router~~ layer-3 switch, but in early days routers were expensive, and it was quite common to have numerous edge routers connected to a shared layer-2 segment. OSPF DR/BDR uses IP multicast to send the same information to all neighbors at once.
+**TCP has point-to-point sessions**. That's [more than good enough today](/kb/DCBGP/) when everything is a ~~router~~ layer-3 switch, but in early days routers were expensive, and it was quite common to have numerous edge routers connected to a shared layer-2 segment. OSPF DR/BDR uses IP multicast to send the same information to all neighbors at once.
 
 **TCP provides a single stream**, whereas OSPF has per-LSA retransmission capabilities. A dropped OSPF LSA does not prevent other LSAs from being sent to a neighbor, a dropped TCP packet stalls the TCP session.
 

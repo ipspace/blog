@@ -20,7 +20,7 @@ The only seemingly weird decision he made: he decided to run the EVPN EBGP sessi
 <!--more-->
 {{<figure src="/2020/04/EVPN-EBGP-Loopback-Design.jpg" caption="EBGP EVPN session between loopback interfaces" >}}
 
-Regular readers of my blog probably know [how I feel about that solution](https://www.ipspace.net/Data_Center_BGP/BGP_in_EVPN-Based_Data_Center_Fabrics), and so I politely asked him what made him do that. He came back with an interesting explanation:
+Regular readers of my blog probably know [how I feel about that solution](/kb/DCBGP/30-evpn/), and so I politely asked him what made him do that. He came back with an interesting explanation:
 
 * At the moment there’s a single link between a core switch and a WAN edge router, but they might have to go to parallel links when the traffic increases;
 * He could use MLAG or routed interfaces between core switches and WAN edge routers;

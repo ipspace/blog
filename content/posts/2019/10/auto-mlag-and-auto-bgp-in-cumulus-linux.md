@@ -14,7 +14,7 @@ When I first met Cumulus Networks engineers ([during NFD9](/2015/02/networking-f
 I was [ranting about the more traditional approach to data center fabric configuration](/2015/05/stupidities-of-switch-programming/) resulting in dozens if not hundreds of device configuration commands in 2013... and other vendors still haven\'t done much in this respect in the meantime.
 {{</note>}}
 
-After solving the BGP configuration challenge (could you imagine configuring BGP in a leaf-and-spine fabric with just a few commands in 2015), they did the same thing with EVPN configuration, where they decided to implement the simplest possible design ([EBGP-only fabric running EBGP EVPN sessions on leaf-to-spine links](https://www.ipspace.net/Data_Center_BGP/BGP_in_EVPN-Based_Data_Center_Fabrics)), resulting in another round of configuration simplicity.
+After solving the BGP configuration challenge (could you imagine configuring BGP in a leaf-and-spine fabric with just a few commands in 2015), they did the same thing with EVPN configuration, where they decided to implement the simplest possible design ([EBGP-only fabric running EBGP EVPN sessions on leaf-to-spine links](/kb/DCBGP/30-evpn/)), resulting in another round of configuration simplicity.
 <!--more-->
 {{<note>}}
 Of course you can always apply RFC 1925 Rule 6 and solve the same challenge by adding another layer of abstraction, this time using network automation with complex templates... but it turns out that the [state management needed to do that gets complex](/2017/08/challenges-of-data-center-fabric/), and your life becomes much easier if you don't have to keep that state.

@@ -48,7 +48,7 @@ In practice, I don't think that handling this particular failure scenario is wor
 
 Of course we can solve the above problem with BGP. What else did you expect? 
 
-Imagine you're [(mis)using EBGP as your IGP](https://www.ipspace.net/Data_Center_BGP/), and your vendor:
+Imagine you're [(mis)using EBGP as your IGP](/kb/DCBGP/), and your vendor:
 
 * Tweaked their BGP implementation to propagate [DMZ Link Bandwidth extended community](https://tools.ietf.org/html/draft-ietf-idr-link-bandwidth-07) across EBGP sessions (described in an [informational draft](https://tools.ietf.org/html/draft-mohanty-bess-ebgp-dmz-00))
 * Tweaked their handling of DMZ Link Bandwidth to advertise cumulative downstream bandwidth
