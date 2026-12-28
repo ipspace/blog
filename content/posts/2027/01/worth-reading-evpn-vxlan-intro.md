@@ -13,5 +13,6 @@ series_weight: 1000
 * [VXLAN in Detail and Introducing EVPN](https://www.packetswitch.co.uk/vxlan-in-detail-and-introducing-evpn/) (paid)
 * [EVPN Multihoming with ESI LAG (Type 1 and Type 4 Routes)](https://www.packetswitch.co.uk/evpn-multihoming-with-esi-lag-type-1-and-type-4-routes/)
 * [EVPN MAC Mobility and Loop Detection](https://www.packetswitch.co.uk/evpn-mac-mobility-and-loop-detection/)
+* [Underlay and Overlay Routing Protocol Options](https://www.packetswitch.co.uk/evpnvxlan-underlay-and-overlay-options-ebgp-ospf-and-ibgp/)
 
 I'm sure he'll keep going, and I'll keep updating the above list.
